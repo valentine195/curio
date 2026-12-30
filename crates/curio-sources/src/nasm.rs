@@ -23,6 +23,7 @@ struct NasmCursor {
 pub struct NasmConnector {
     source_id: &'static str,
     index_url: String,
+    require_online_media: bool,
     http: RateLimitedClient,
     shard_urls: OnceCell<Vec<String>>,
 }
@@ -38,6 +39,7 @@ impl NasmConnector {
             index_url: format!(
                 "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/{source_id}/index.txt"
             ),
+            require_online_media: source_id != "nasm",
             http: RateLimitedClient::new(rate_limit_rps)?,
             shard_urls: OnceCell::new(),
         })
@@ -71,6 +73,12 @@ impl NasmConnector {
             .await?;
         Ok(urls.as_slice())
     }
+}
+
+fn has_edan_online_media(val: &Value) -> bool {
+    val.pointer("/content/descriptiveNonRepeating/online_media/media")
+        .and_then(Value::as_array)
+        .is_some_and(|arr| !arr.is_empty())
 }
 
 #[async_trait::async_trait]
@@ -122,6 +130,9 @@ impl SourceConnector for NasmConnector {
                     if let Ok(val) = serde_json::from_str::<Value>(trimmed)
                         && let Some(ext_id) = val.get("id").and_then(Value::as_str)
                     {
+                        if self.require_online_media && !has_edan_online_media(&val) {
+                            continue;
+                        }
                         records.push(RawRecord {
                             external_id: ext_id.to_string(),
                             payload: val,
@@ -144,6 +155,7 @@ impl SourceConnector for NasmConnector {
                     if !trimmed.is_empty() && line_no >= cur.line_offset {
                         if let Ok(val) = serde_json::from_str::<Value>(&trimmed)
                             && let Some(ext_id) = val.get("id").and_then(Value::as_str)
+                            && (!self.require_online_media || has_edan_online_media(&val))
                         {
                             records.push(RawRecord {
                                 external_id: ext_id.to_string(),

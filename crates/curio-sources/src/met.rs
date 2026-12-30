@@ -5,15 +5,13 @@ use curio_core::{
     CanonicalMedia, CanonicalObject, CanonicalTag, IngestionMode, LicenseType, MediaKind,
     NormalizeError, RawBatch, RawRecord, SourceConnector, SourceError,
 };
-use futures::stream::{self, StreamExt};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 use std::collections::HashSet;
 use tokio::sync::OnceCell;
 
 const MET_API_BASE: &str = "https://collectionapi.metmuseum.org/public/collection/v1";
-const BATCH_SIZE: usize = 40;
-const FETCH_CONCURRENCY: usize = 4;
+const BATCH_SIZE: usize = 25;
 
 /// Curated set of diverse Met departments interleaved round-robin so even bounded
 /// backfills span paintings, armor, Egypt, Asia, music, photography, and antiquity.
@@ -135,25 +133,61 @@ impl SourceConnector for MetConnector {
         let end = (cur.offset + BATCH_SIZE).min(all_ids.len());
         let slice = &all_ids[cur.offset..end];
 
-        let fetched: Vec<Option<RawRecord>> = stream::iter(slice.iter().copied())
-            .map(|id| async move {
-                let url = format!("{MET_API_BASE}/objects/{id}");
-                match self.http.get(&url).await {
-                    Ok(resp) if resp.status().is_success() => match resp.json::<Value>().await {
-                        Ok(val) if val.get("objectID").is_some() => Some(RawRecord {
+        // Fetch sequentially (rate-limited to ~1 rps) and abort immediately on WAF/403 or 429
+        // instead of silently burning through thousands of IDs while blocked.
+        let mut records = Vec::with_capacity(slice.len());
+        let mut consecutive_failures = 0usize;
+        for &id in slice {
+            let url = format!("{MET_API_BASE}/objects/{id}");
+            match self.http.get(&url).await {
+                Ok(resp) if resp.status().is_success() => {
+                    consecutive_failures = 0;
+                    if let Ok(val) = resp.json::<Value>().await
+                        && val.get("objectID").is_some()
+                    {
+                        records.push(RawRecord {
                             external_id: id.to_string(),
                             payload: val,
-                        }),
-                        _ => None,
-                    },
-                    _ => None,
+                        });
+                    }
                 }
-            })
-            .buffer_unordered(FETCH_CONCURRENCY)
-            .collect()
-            .await;
-
-        let records: Vec<RawRecord> = fetched.into_iter().flatten().collect();
+                Err(SourceError::RateLimited {
+                    retry_after_secs,
+                    message,
+                }) => {
+                    return Err(SourceError::RateLimited {
+                        retry_after_secs,
+                        message,
+                    });
+                }
+                Err(SourceError::Http(msg)) if msg.contains("403") => {
+                    return Err(SourceError::RateLimited {
+                        retry_after_secs: Some(900),
+                        message: format!("Met API blocked/challenged request ({msg})"),
+                    });
+                }
+                Err(SourceError::Http(msg)) if msg.contains("404") => {
+                    // Deleted/non-public Met object ID — safe to skip
+                    consecutive_failures = 0;
+                }
+                Err(e) => {
+                    consecutive_failures += 1;
+                    tracing::warn!(id, error = %e, "Met object fetch failed");
+                    if consecutive_failures >= 5 {
+                        return Err(e);
+                    }
+                }
+                Ok(resp) => {
+                    let st = resp.status();
+                    if st.as_u16() == 403 || st.as_u16() == 429 {
+                        return Err(SourceError::RateLimited {
+                            retry_after_secs: Some(900),
+                            message: format!("Met API returned HTTP {st}"),
+                        });
+                    }
+                }
+            }
+        }
         let next_cursor = if end >= all_ids.len() {
             None
         } else {
