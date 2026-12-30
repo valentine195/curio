@@ -1,13 +1,17 @@
 use bytes::Bytes;
+use curio_core::format_pgvector;
 use curio_db::{models::MediaLookupRow, PgPool};
+use fastembed::{EmbeddingModel, TextEmbedding, TextInitOptions};
 use moka::future::Cache;
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
-use std::sync::Arc;
+use std::sync::{Arc, Mutex as StdMutex};
 use std::time::{Duration, SystemTime};
 use tokio::sync::{Mutex, OnceCell, Semaphore};
 use uuid::Uuid;
+
+const BGE_QUERY_PREFIX: &str = "Represent this sentence for searching relevant passages: ";
 
 pub type SingleflightResult = Result<(Bytes, String), ProxyErrorKind>;
 
@@ -24,6 +28,8 @@ pub struct AppState {
     pub pool: PgPool,
     pub http: reqwest::Client,
     pub media_lookup_cache: Cache<Uuid, Option<MediaLookupRow>>,
+    pub query_embed_cache: Cache<String, String>,
+    pub query_embedder: Arc<OnceCell<Option<Arc<StdMutex<TextEmbedding>>>>>,
     pub transcode_semaphore: Arc<Semaphore>,
     pub inflight: Arc<Mutex<HashMap<String, Arc<OnceCell<SingleflightResult>>>>>,
     pub disk_cache: Arc<DiskLruCache>,
@@ -47,16 +53,84 @@ impl AppState {
             .time_to_live(Duration::from_secs(300))
             .build();
 
+        let query_embed_cache = Cache::builder()
+            .max_capacity(2_000)
+            .time_to_live(Duration::from_secs(3600))
+            .build();
+
         let disk_cache = Arc::new(DiskLruCache::new(cache_dir, max_cache_bytes)?);
 
         Ok(Self {
             pool,
             http,
             media_lookup_cache,
+            query_embed_cache,
+            query_embedder: Arc::new(OnceCell::new()),
             transcode_semaphore: Arc::new(Semaphore::new(transcode_permits.max(1))),
             inflight: Arc::new(Mutex::new(HashMap::new())),
             disk_cache,
         })
+    }
+
+    /// Ensures the local ONNX query embedder (`BGESmallENV15Q`, 384-dim) is loaded.
+    /// Returns `None` if initialization fails so keyword search still works seamlessly.
+    pub async fn get_query_embedder(&self) -> Option<Arc<StdMutex<TextEmbedding>>> {
+        self.query_embedder
+            .get_or_init(|| async {
+                tokio::task::spawn_blocking(|| {
+                    let cache_dir = std::env::var("FASTEMBED_CACHE_DIR")
+                        .map(PathBuf::from)
+                        .unwrap_or_else(|_| std::env::temp_dir().join("curio-fastembed-cache"));
+                    let _ = std::fs::create_dir_all(&cache_dir);
+                    tracing::info!(
+                        model = "BGESmallENV15Q",
+                        cache_dir = %cache_dir.display(),
+                        "Loading local ONNX query embedder for hybrid search"
+                    );
+                    let opts = TextInitOptions::new(EmbeddingModel::BGESmallENV15Q)
+                        .with_cache_dir(cache_dir)
+                        .with_show_download_progress(false);
+                    match TextEmbedding::try_new(opts) {
+                        Ok(model) => {
+                            tracing::info!("Local ONNX query embedder ready");
+                            Some(Arc::new(StdMutex::new(model)))
+                        }
+                        Err(e) => {
+                            tracing::warn!(error = %e, "Failed loading query embedder; falling back to keyword search");
+                            None
+                        }
+                    }
+                })
+                .await
+                .ok()
+                .flatten()
+            })
+            .await
+            .clone()
+    }
+
+    /// Embeds a search query into a 384-dim pgvector literal with an in-memory LRU cache.
+    pub async fn embed_query_cached(&self, raw_q: &str) -> Option<String> {
+        let normalized = raw_q.trim().to_ascii_lowercase();
+        if normalized.chars().count() < 3 {
+            return None;
+        }
+        if let Some(cached) = self.query_embed_cache.get(&normalized).await {
+            return Some(cached);
+        }
+        let embedder = self.get_query_embedder().await?;
+        let prompt = format!("{BGE_QUERY_PREFIX}{normalized}");
+        let vec = tokio::task::spawn_blocking(move || {
+            let mut guard = embedder.lock().ok()?;
+            guard.embed(vec![prompt], None).ok()?.into_iter().next()
+        })
+        .await
+        .ok()
+        .flatten()?;
+
+        let lit = format_pgvector(&vec);
+        self.query_embed_cache.insert(normalized, lit.clone()).await;
+        Some(lit)
     }
 }
 

@@ -65,6 +65,11 @@ pub async fn list_objects(
         })
         .unwrap_or_default();
 
+    let query_embedding = match params.q.as_deref() {
+        Some(q) if q.trim().chars().count() >= 3 => state.embed_query_cached(q).await,
+        _ => None,
+    };
+
     let query = SearchQuery {
         q: params.q,
         sources,
@@ -79,6 +84,7 @@ pub async fn list_objects(
         sort: params.sort,
         cursor: params.cursor,
         limit: params.limit.unwrap_or(24).clamp(1, 100),
+        query_embedding,
     };
 
     match search_objects(&state.pool, &query).await {

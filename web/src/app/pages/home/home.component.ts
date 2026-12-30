@@ -57,6 +57,21 @@ import { CurioApiService } from '../../services/curio-api.service';
       </div>
     </section>
 
+    <section class="container era-section" aria-label="Browse by historical era">
+      <div class="era-strip">
+        @for (era of eras; track era.label) {
+          <a
+            class="era-tile"
+            [routerLink]="['/collections']"
+            [queryParams]="era.params"
+          >
+            <span class="era-name">{{ era.label }}</span>
+            <span class="era-years tabular">{{ era.years }}</span>
+          </a>
+        }
+      </div>
+    </section>
+
     <section class="container featured">
       <div class="section-header">
         <h2>Selected Works</h2>
@@ -86,6 +101,26 @@ import { CurioApiService } from '../../services/curio-api.service';
         </div>
       }
     </section>
+
+    @if (highlights3d().length > 0) {
+      <section class="container featured shelf-3d" aria-label="Interactive 3D highlights">
+        <div class="section-header">
+          <h2>Interactive 3D</h2>
+          <a class="view-all" [routerLink]="['/collections']" [queryParams]="{ has_3d: 'true' }">
+            All 3D models
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="gallery-grid">
+          @for (item of highlights3d(); track item.id) {
+            <app-object-card [item]="item" />
+          }
+        </div>
+      </section>
+    }
   `,
   styles: `
     .hero {
@@ -213,8 +248,69 @@ import { CurioApiService } from '../../services/curio-api.service';
       }
     }
 
+    .era-section {
+      padding: 0 28px 36px;
+    }
+
+    .era-strip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+
+    .era-tile {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      transition: background 140ms ease, border-color 140ms ease;
+
+      &:hover {
+        background: var(--surface-subtle);
+        border-color: var(--border);
+      }
+
+      .era-name {
+        font-family: var(--font-serif);
+        font-size: 1.125rem;
+        line-height: 1.2;
+        color: var(--ink);
+      }
+
+      .era-years {
+        font-size: var(--text-label);
+        color: var(--ink-faint);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .era-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .era-section {
+        padding: 0 16px 28px;
+      }
+      .era-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+      }
+    }
+
     .featured {
-      padding: 20px 28px 72px;
+      padding: 20px 28px 56px;
+    }
+
+    .shelf-3d {
+      padding-top: 8px;
+      padding-bottom: 72px;
     }
 
     .section-header {
@@ -258,19 +354,33 @@ export class HomeComponent implements OnInit {
   query = '';
   readonly skeletons = [1, 2, 3, 4, 5, 6, 7, 8];
   readonly items = signal<ObjectSummary[]>([]);
+  readonly highlights3d = signal<ObjectSummary[]>([]);
   readonly loading = signal(true);
   readonly wandering = signal(false);
   readonly suggestions = signal<SuggestItem[]>([]);
   private suggestTimer: ReturnType<typeof setTimeout> | null = null;
 
+  readonly eras: { label: string; years: string; params: Record<string, number> }[] = [
+    { label: 'Antiquity', years: 'Before 500 CE', params: { year_max: 499 } },
+    { label: 'Medieval', years: '500–1450', params: { year_min: 500, year_max: 1450 } },
+    { label: 'Early Modern', years: '1451–1799', params: { year_min: 1451, year_max: 1799 } },
+    { label: '19th Century', years: '1800–1899', params: { year_min: 1800, year_max: 1899 } },
+    { label: 'Modern Era', years: '1900–1959', params: { year_min: 1900, year_max: 1959 } },
+    { label: 'Space Age', years: '1960–Present', params: { year_min: 1960 } },
+  ];
+
   ngOnInit(): void {
     this.title.setTitle('Curio — Museum Collections');
-    this.api.searchObjects({ limit: 12, sort: 'discovery' }).subscribe({
+    this.api.searchObjects({ limit: 8, sort: 'discovery' }).subscribe({
       next: (res) => {
         this.items.set(res.items);
         this.loading.set(false);
       },
       error: () => this.loading.set(false),
+    });
+    this.api.searchObjects({ has_3d: true, limit: 4, sort: 'discovery' }).subscribe({
+      next: (res) => this.highlights3d.set(res.items),
+      error: () => this.highlights3d.set([]),
     });
   }
 

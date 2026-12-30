@@ -755,6 +755,7 @@ dependencies = [
  "clap",
  "curio-core",
  "curio-db",
+ "fastembed",
  "futures",
  "hex",
  "image",

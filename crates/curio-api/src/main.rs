@@ -50,6 +50,12 @@ async fn main() -> Result<()> {
         args.transcode_permits,
     )?;
 
+    // Warm the local ONNX query embedder in the background so the first search is fast
+    let warm_state = state.clone();
+    tokio::spawn(async move {
+        let _ = warm_state.get_query_embedder().await;
+    });
+
     let app = build_router(state);
     tracing::info!(addr = %args.bind_addr, "Starting curio-api");
 

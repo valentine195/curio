@@ -23,6 +23,8 @@ pub struct SearchQuery {
     pub sort: Option<String>,
     pub cursor: Option<String>,
     pub limit: i64,
+    /// Optional 384-dim pgvector literal (`[0.12,...]`) for hybrid semantic search.
+    pub query_embedding: Option<String>,
 }
 
 #[derive(Debug, Serialize, Deserialize)]
@@ -65,6 +67,11 @@ fn apply_filters<'a>(qb: &mut QueryBuilder<'a, Postgres>, query: &'a SearchQuery
                 qb.push(" OR word_similarity(");
                 qb.push_bind(trimmed);
                 qb.push(", m.name) >= 0.45))");
+            }
+            if let Some(ref emb) = query.query_embedding {
+                qb.push(" OR (o.embedding IS NOT NULL AND (o.embedding <=> ");
+                qb.push_bind(emb);
+                qb.push("::vector) <= 0.34)");
             }
             qb.push(")");
         }
@@ -193,11 +200,17 @@ pub async fn search_objects(
             let q_trimmed = query.q.as_deref().unwrap_or("").trim();
             qb.push(" ORDER BY (CASE WHEN o.search_vector @@ websearch_to_tsquery('english', ");
             qb.push_bind(q_trimmed);
-            qb.push(") THEN 2.0 ELSE 0.0 END + ts_rank_cd(o.search_vector, websearch_to_tsquery('english', ");
+            qb.push(") THEN 1.6 ELSE 0.0 END + ts_rank_cd(o.search_vector, websearch_to_tsquery('english', ");
             qb.push_bind(q_trimmed);
             qb.push(")) + word_similarity(");
             qb.push_bind(q_trimmed);
-            qb.push(", o.title)) DESC, o.has_primary_image DESC, o.quality_score DESC, o.id ASC");
+            qb.push(", o.title)");
+            if let Some(ref emb) = query.query_embedding {
+                qb.push(" + CASE WHEN o.embedding IS NOT NULL THEN GREATEST(0.0, 1.0 - (o.embedding <=> ");
+                qb.push_bind(emb);
+                qb.push("::vector)) * 2.4 ELSE 0.0 END");
+            }
+            qb.push(") DESC, o.has_primary_image DESC, o.quality_score DESC, o.id ASC");
         }
         "date_asc" => {
             qb.push(" ORDER BY o.year_start ASC NULLS LAST, o.quality_score DESC, o.id ASC");

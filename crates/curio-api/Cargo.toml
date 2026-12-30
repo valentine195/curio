@@ -11,6 +11,7 @@ chrono.workspace = true
 clap.workspace = true
 curio-core = { path = "../curio-core" }
 curio-db = { path = "../curio-db" }
+fastembed = { version = "8", default-features = false, features = ["onnx", "ort-download-binaries-rustls-tls", "hf-hub-rustls-tls", "fancy-regex"] }
 hex.workspace = true
 image.workspace = true
 moka.workspace = true
