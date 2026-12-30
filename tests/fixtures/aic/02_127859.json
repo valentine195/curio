@@ -1,0 +1,122 @@
+{
+  "_score": 14350.6045,
+  "alt_image_ids": [
+    "2e074049-ba1e-5ca2-ace5-ffaf02316f43"
+  ],
+  "api_link": "https://api.artic.edu/api/v1/artworks/127859",
+  "artist_display": "Egyptian; probably Thebes (now Luxor), Egypt",
+  "artist_title": "Ancient Egyptian",
+  "artist_titles": [
+    "Ancient Egyptian"
+  ],
+  "artwork_type_title": "Architectural fragment",
+  "classification_title": "Stelae",
+  "classification_titles": [
+    "Stelae",
+    "architectural fragment",
+    "stone",
+    "sculpture",
+    "ancient art"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Museum Purchase Fund",
+  "date_display": "Middle Kingdom, early Dynasty 12, about 1956–1877 BCE",
+  "date_end": -1877,
+  "date_start": -1956,
+  "department_title": "Arts of Africa",
+  "description": "<p>This stela was colored with a mixture of pigment and tempera. First, however, it was sculpted in raised and sunken relief; only later were some of its surfaces embellished with black, brown, green, yellow, and white paint. It commemorates for all eternity a man named Amenemhat and his wife, Hemet. Before them are two offering tables stacked with food. Their son appears in the upper right at a smaller scale. In addition to the hieroglyphs in the field, a brief text also appears on the top and right border.</p>\n<p>Egyptian art is highly symbolic. The left side of the composition is the dominant position; the placement there of Amenemhat and Hemet conveys their importance. He stands in front of his wife, stressing that he is the head of the household. The social difference between them is indicated by the color of their skin. His is dark reddish brown and hers is yellow; he is active outdoors, while the home is her realm. They both wear traditional clothing and jewelry.</p>\n<p>The goal of the artist was to immortalize the essential elements of his subjects. This representation reflects conventions for portraying the human form as a composite diagram made up of different views. Amenemhat and Hemet are shown with their heads in profile, their shoulders frontal, and their chests, buttocks, and legs in profile. These positions offered the most characteristic and comprehensive views of the human form. Also, depth is represented by height, so the offerings at the top of the composition should be understood as the farthest away.</p>\n<p>The brightly colored, raised-relief hieroglyphs within the scene record the names of the subjects, their lineage, and voice offerings, which refer to the belief that offerings could consist of actual food, images of food, written references to it, or the recitation of prayers that call for provisions. Carved in sunken relief and painted blue, hieroglyphs along the top and right record a conventional prayer for food to sustain Amenemhat and Hemet in the afterlife.</p>\n",
+  "dimensions": "31.1 × 41.7 × 6.7 cm (12 1/4 × 16 3/8 × 2 5/8 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": 6,
+      "diameter": null,
+      "height": 31,
+      "width": 41
+    }
+  ],
+  "id": 127859,
+  "image_id": "9365a024-75ce-75e9-756f-1c2c96eadec9",
+  "is_public_domain": true,
+  "material_titles": [
+    "limestone",
+    "carbonate rock",
+    "sedimentary rock",
+    "rock",
+    "inorganic material",
+    "pigment",
+    "colorant"
+  ],
+  "medium_display": "Limestone and pigment",
+  "place_of_origin": "Egypt",
+  "short_description": "This vibrantly painted stela commemorates the husband and wife Amenemhat and Hemet in the youthful state they intended to inhabit for eternity. The table piled with food ensures their eternal nourishment and also reflects the practice of family and community members honoring their dead. A stela like this would have been placed in a public location where visitors could come to recite the inscriptions aloud.",
+  "style_title": "twelfth dynasty",
+  "subject_titles": [
+    "funerary art",
+    "priests",
+    "writing",
+    "vegetables",
+    "people",
+    "meat",
+    "food",
+    "fabric",
+    "Egypt",
+    "death",
+    "Bread",
+    "wordplay",
+    "women",
+    "men",
+    "offering",
+    "tables",
+    "Hieroglyphs"
+  ],
+  "technique_titles": [
+    "carving",
+    "painting (image making)"
+  ],
+  "term_titles": [
+    "limestone",
+    "carving",
+    "twelfth dynasty",
+    "Stelae",
+    "funerary art",
+    "architectural fragment",
+    "carbonate rock",
+    "sedimentary rock",
+    "rock",
+    "inorganic material",
+    "pigment",
+    "colorant",
+    "painting (image making)",
+    "middle kingdom",
+    "priests",
+    "stone",
+    "sculpture",
+    "ancient art",
+    "ancient",
+    "writing",
+    "vegetables",
+    "people",
+    "meat",
+    "food",
+    "fabric",
+    "egyptian",
+    "Egypt",
+    "death",
+    "Bread",
+    "wordplay",
+    "women",
+    "men",
+    "offering",
+    "tables",
+    "Hieroglyphs"
+  ],
+  "thumbnail": {
+    "alt_text": "A rectangular stone slab is painted with two large figures with medium-dark skin in profile, a man and a woman. Surrounding them are various food items, as well as a smaller male figure holding a large piece of meat. Across the top are hieroglyphics.",
+    "height": 8574,
+    "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAAHVqYYF2a4p5aaaSf56PgKmVgKqbjKicjqmdjrafjqSckqaelaeelamfkrSkkbCnmbmzp7qypriyqbu1qr62qr62rMCkk8KtmMWxl8CyocK0pcu2pcW9ss7DtgAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYoFRBU8Q8TqIVAZVZlwBw3YYNxHIYDaKEADs=",
+    "width": 10717
+  },
+  "title": "Stela of Amenemhat and Hemet",
+  "updated_at": "2026-12-28T23:25:35-06:00"
+}

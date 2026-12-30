@@ -1,0 +1,476 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699630788920,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "13c03ba7-dbf9-3d58-b146-0ec7305ce134",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-182626",
+      "processed": 1796859507800,
+      "sequence": 30300862,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co182626",
+      "uuid": "13c03ba7-dbf9-3d58-b146-0ec7305ce134"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Materia Medica & Pharmacology",
+        "type": "category1",
+        "value": "SCM - Materia Medica & Pharmacology"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1801",
+          "source": "catalogue",
+          "to": "1900",
+          "value": "1801-1900"
+        },
+        {
+          "from": "1801",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1900",
+          "value": "1801-1900"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Unknown maker"
+            }
+          ],
+          "summary": {
+            "title": "Unknown maker"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-21665",
+            "uid": "cp21665",
+            "uuid": "2b819f5a-2e1d-3432-8d8a-a01bf2ab3f86"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-11-06"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Unknown maker"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Europe"
+            }
+          ],
+          "summary": {
+            "title": "Europe"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-512",
+            "uid": "cd512",
+            "uuid": "c5c1c405-b31b-3366-91b9-b39846272597"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-11-06"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Europe"
+          }
+        }
+      ]
+    },
+    "cumulation": {
+      "@entity": "lifecycle",
+      "collector": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Sir Henry Wellcome's Museum Collection"
+            }
+          ],
+          "summary": {
+            "title": "Sir Henry Wellcome's Museum Collection"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Carton for \"Trilene\" tablets"
+      },
+      {
+        "type": "web description",
+        "value": "‘Trilene’ tablets are advertised on this box as “the only cure for stoutness”. Stoutness is another, older word for being overweight. It was a so-called ‘patent medicine’ whose recipe was secret. It is unlikely to have been of much practical use."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "A661213"
+      },
+      {
+        "type": "Making the Modern World Gallery Interpretation Number",
+        "value": "4"
+      },
+      {
+        "value": "63/1965"
+      }
+    ],
+    "inscription": [
+      {
+        "details": [
+          {
+            "transcription": "TRILENE/.../THE ONLY/CURE/for/STOUTNESS/..."
+          }
+        ],
+        "location": "lid",
+        "method": "printed",
+        "type": "inscription"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {},
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 27 mm x 60 mm x 70 mm, .022 kg"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "2 3/4"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "70"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "1 1/16"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "27"
+        },
+        {
+          "dimension": "weight",
+          "units": "kg",
+          "value": "0.022"
+        },
+        {
+          "dimension": "weight",
+          "units": "lbs",
+          "value": "0.0485"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "2 3/8"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "60"
+        },
+        {
+          "units": "mm",
+          "value": "70"
+        },
+        {
+          "units": "mm",
+          "value": "27"
+        },
+        {
+          "units": "mm",
+          "value": "57"
+        }
+      ],
+      "display": "overall: 27 mm x 60 mm x 70 mm, .022 kg"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-2840",
+          "source": "smgi",
+          "uid": "i2840",
+          "uuid": "9121ed94-94c6-3c78-8a1f-73e8aa5a54cb"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "2/840/large_a661213.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1013
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 281121
+              }
+            },
+            "modified": 1697087765000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/2/840/large_thumbnail_a661213.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 485
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54941
+              }
+            },
+            "modified": 1697087765000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "2/840/medium_a661213.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 874
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 114176
+              }
+            },
+            "modified": 1697087765000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "2/840/medium_thumbnail_a661213.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 291
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 38496
+              }
+            },
+            "modified": 1697087765000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "2/840/small_thumbnail_a661213.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 73
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29492
+              }
+            },
+            "modified": 1697087765000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "2/840/Carton_for__Trilene__tablets.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4196
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2766
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34847768
+              }
+            },
+            "modified": 1697087765000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Carton for \"Trilene\" tablets"
+          }
+        ],
+        "upload_sort": "2015-06-04 16:30:28"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "box"
+      },
+      {
+        "type": "object name",
+        "value": "box"
+      }
+    ],
+    "summary": {
+      "title": "Box for 'Trilene' tablets, Europe, 1801-1900"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Box for 'Trilene' tablets, Europe, 1801-1900"
+      }
+    ]
+  },
+  "id": "co182626",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co182626/box-for-trilene-tablets-europe-1801-1900"
+  },
+  "relationships": {},
+  "type": "objects"
+}

@@ -1,0 +1,367 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv913bc9065-a10a-4972-abf1-81cc38d3eec8",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_001-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf44a0c8167-7ec7-47df-b5c5-40e07a15c12d",
+            "height": 3520,
+            "id": "media:NASM-E89DA833E1FF2_001-000001",
+            "idsId": "NASM-E89DA833E1FF2_001-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3643x3643",
+                "height": 3643,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_001-000001.jpg",
+                "width": 3643
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_001-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_001-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_001-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_002-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf44a51bb09-4b0c-4626-a622-e43e38554972",
+            "height": 3520,
+            "id": "media:NASM-E89DA833E1FF2_002-000001",
+            "idsId": "NASM-E89DA833E1FF2_002-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3643x3643",
+                "height": 3643,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_002-000001.jpg",
+                "width": 3643
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_002-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_002-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_002-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_003-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf4aad6d7bb-1843-4846-9961-c5c0265e4df3",
+            "height": 3627,
+            "id": "media:NASM-E89DA833E1FF2_003-000001",
+            "idsId": "NASM-E89DA833E1FF2_003-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5472x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_003-000001.jpg",
+                "width": 5472
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_003-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_003-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_003-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_004-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf48fceca12-b853-49e8-ac7a-0b2f496a1bf8",
+            "height": 3520,
+            "id": "media:NASM-E89DA833E1FF2_004-000001",
+            "idsId": "NASM-E89DA833E1FF2_004-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3643x3643",
+                "height": 3643,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_004-000001.jpg",
+                "width": 3643
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_004-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_004-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_004-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_005-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf484f62841-781b-4dee-bc21-53b458967f23",
+            "height": 3520,
+            "id": "media:NASM-E89DA833E1FF2_005-000001",
+            "idsId": "NASM-E89DA833E1FF2_005-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3643x3643",
+                "height": 3643,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_005-000001.jpg",
+                "width": 3643
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_005-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_005-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_005-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_006-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf4a1af1a59-0fa7-4977-b15c-ff772efc13ac",
+            "height": 3520,
+            "id": "media:NASM-E89DA833E1FF2_006-000001",
+            "idsId": "NASM-E89DA833E1FF2_006-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3643x3643",
+                "height": 3643,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_006-000001.jpg",
+                "width": 3643
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_006-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_006-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_006-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_007-000001",
+            "extDescrAccessibility": "Diam 82mm, l 78mm; experimental; silver on black;venturi oper.",
+            "guid": "http://n2t.net/ark:/65665/gf419166a26-e499-4f6a-83b9-09f5e14dfa2a",
+            "height": 3520,
+            "id": "media:NASM-E89DA833E1FF2_007-000001",
+            "idsId": "NASM-E89DA833E1FF2_007-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3643x3643",
+                "height": 3643,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_007-000001.jpg",
+                "width": 3643
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_007-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-E89DA833E1FF2_007-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_007-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          }
+        ],
+        "mediaCount": 7
+      },
+      "record_ID": "nasm_A19570561000",
+      "record_link": "http://n2t.net/ark:/65665/nv913bc9065-a10a-4972-abf1-81cc38d3eec8",
+      "title": {
+        "content": "Indicator, Fuel Flow",
+        "label": "Object Name"
+      },
+      "title_sort": "INDICATOR, FUEL FLOW",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the Department of Commerce",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1930",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19570561000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "National Bureau of Standards",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Diam 82mm, l 78mm; experimental; silver on black; venturi oper.",
+          "label": "Physical Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "INSTRUMENTS-Engine & Fuel",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Plastic, Glass, Copper Alloy, Rubber, Paint",
+          "label": "Materials"
+        },
+        {
+          "content": "3-D: 8.1 × 7.9 × 9.2cm (3 3/16 × 3 1/8 × 3 5/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States of America",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1930s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United States of America",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "National Bureau of Standards"
+      ],
+      "object_type": [
+        "Engines"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States of America"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Instruments"
+      ]
+    }
+  },
+  "docSignature": "c5d6ac374559068ad353051728026f3c",
+  "hash": "02858d75c1625f0d0ec5c7dfaf137aa2d54378b2",
+  "id": "ld1-1643400021979-1643400022750-1",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Indicator, Fuel Flow",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19570561000",
+  "version": ""
+}

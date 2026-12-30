@@ -1,0 +1,1303 @@
+{
+  "accession_date": "1922-06-09T00:00:00",
+  "accession_number": "1922.1133",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2013-06-20T19:16:59",
+      "full": {
+        "filesize": "134982796",
+        "height": "5795",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt0_full.tif",
+        "width": "7763"
+      },
+      "print": {
+        "filesize": "1713738",
+        "height": "2538",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt0_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "182971",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt0_web.jpg",
+        "width": "1196"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2009-12-09T01:50:06",
+      "full": {
+        "filesize": "44865824",
+        "height": "3437",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt1_full.tif",
+        "width": "4347"
+      },
+      "print": {
+        "filesize": "7342730",
+        "height": "2688",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt1_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "836713",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt1_web.jpg",
+        "width": "1130"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2009-11-13T16:25:47",
+      "full": {
+        "filesize": "51160904",
+        "height": "3564",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt2_full.tif",
+        "width": "4783"
+      },
+      "print": {
+        "filesize": "6988238",
+        "height": "2533",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt2_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "815482",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt2_web.jpg",
+        "width": "1199"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2008-08-13T14:09:15",
+      "full": {
+        "filesize": "44865488",
+        "height": "3437",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt3_full.tif",
+        "width": "4347"
+      },
+      "print": {
+        "filesize": "7087105",
+        "height": "2688",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt3_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "807664",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt3_web.jpg",
+        "width": "1130"
+      }
+    }
+  ],
+  "alternate_titles": [
+    "Club Night"
+  ],
+  "artists_tags": [
+    "male"
+  ],
+  "artlens_description": null,
+  "athena_id": 92937,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "Rihn, Andrew. \"On Bellows and Rodin: Stag Fights, Explosions, and Spectatorship,\" <em>Cleveland Review of Books, </em>November 4, 2022.",
+      "page_number": "https://www.clereviewofbooks.com/writing/on-bellows-and-rodin-stag-fights-explosions-and-spectatorship",
+      "url": ""
+    },
+    {
+      "citation": "Saggese, Jordana Moore. Heavyweight : Black Boxers and the Fight for Representation. Durham: Duke University Press, 2024.",
+      "page_number": "Mentioned, pp. 184-85, 197, 202, 214-16, 223; reproduced, p. 186.",
+      "url": ""
+    },
+    {
+      "citation": "Schjeldahl, Peter, \"Young and Gifted,\" <em>New Yorker</em>, June 25, 2012.",
+      "page_number": "Mentioned pp. 78-79; reproduced p. 78.",
+      "url": ""
+    },
+    {
+      "citation": "Lopez, Jonathan, \"Packing a Punch,\" <em>Art and Antiques </em>(June 2012).",
+      "page_number": "Mentioned pp. 24-25; reproduced p. 40.",
+      "url": ""
+    },
+    {
+      "citation": "",
+      "page_number": "",
+      "url": ""
+    },
+    {
+      "citation": "Wolfe, M. Melissa, ed. <em>George Bellows Revisited : New Considerations of the Painter’s Oeuvre</em>. (Newcastle upon Tyne: Cambridge Scholars Publishing, 2016).",
+      "page_number": "Mentioned pp. 9-10, 103; reproduced p. 7.",
+      "url": ""
+    },
+    {
+      "citation": "Davidson, Susan, ed. <em>Art in America : 300 Years of Innovation</em>. (London: Merrell, 2007).",
+      "page_number": "Mentioned p. 30; reproduced p. 32.",
+      "url": ""
+    },
+    {
+      "citation": "Wallraf-Richartz-Gesellschaft in Köln, and Wallraf-Richartz-Museum--Fondation Corboud. <em>Es War Einmal in Amerika : 300 Jahre US-Amerikanische Kunst.</em> Edited by Barbara Schaefer and Anita Hachmann. Köln: Wienand Verlag : Wallraf-Richartz-Museum &amp; Fondation Corboud, 2018.",
+      "page_number": "Mentioned, p. 168-69; reproduced, p. 168.",
+      "url": ""
+    },
+    {
+      "citation": "Raspe, Becky, \"Curator Corner,\" <em>Canvas</em> (Fall 2018).",
+      "page_number": "Mentioned and reproduced, p. 46.",
+      "url": ""
+    },
+    {
+      "citation": "Kelly, Grace V., \"Ohio-Born Artists Hold Front Rank in Museum's U.S. Painting Exhibition,\" <em>Plain Dealer, </em>Women's Magazine and Amusement Section.",
+      "page_number": "Mentioned, p. 14-C.",
+      "url": ""
+    },
+    {
+      "citation": "Wallach, Alan. <em>Trouble in Paradise : Twenty-Four Essays on the Social History of American Art</em>. Leiden: Brill, 2025.",
+      "page_number": "Mentioned p. 325; reproduced p. 327.",
+      "url": ""
+    },
+    {
+      "citation": "Milliken, William M. \"The Second Exhibition of Contemporary American Painting.\" <em>The Bulletin of the Cleveland Museum of Art.</em> 9:6 (June, 1922). 95-102.",
+      "page_number": "Mentioned: p. 95-96; Reproduced: p. 106",
+      "url": "https://www.jstor.org/stable/25136578"
+    },
+    {
+      "citation": "Glasier, Jessie C. \"Museum Gets Prize-Winning Canvases: Bellows Subject, Kent Landscape Are Acquisitions.\" <em>The Plain Dealer </em>(Cleveland, OH), June 18, 1922.",
+      "page_number": "Reproduced: p. 3",
+      "url": null
+    },
+    {
+      "citation": "\"Cleveland Museum Acquires Typical Pictures by Bellows and Kent.\" <em>American Art News.</em> 20:37 (24 June 1922). pp. 1-10.",
+      "page_number": "Reproduced: p. 6",
+      "url": null
+    },
+    {
+      "citation": "Milliken, William M. \"Two Examples of Modern Painting: The Maine Coast, by Rockwell Kent.\" <em>The Bulletin of the Cleveland Museum of Art.</em> 9:10 (December, 1922). pp. 171-175.",
+      "page_number": "Reproduced: front cover",
+      "url": null
+    },
+    {
+      "citation": "<em>Memorial Exhibition of the Work of George Bellows. </em>New York, NY: Metropolitan Museum of Art, 1925.",
+      "page_number": "Mentioned: p. 18, 24; Reproduced: p. 48",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1925.",
+      "page_number": "Reproduced: p. 36",
+      "url": "https://archive.org/details/CMAHandbook_80839/page/n38"
+    },
+    {
+      "citation": "Cortissoz, Royal. \"Paintings and Prints by George Bellows: The Memorial Exhibition at the Metropolitan.\" <em>New York Herald Tribune</em> (New York, NY), October 11, 1925.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "T. S. “Bellows’ Lithographs.” <em>The Bulletin of the Cleveland Museum of Art</em> 13, no. 2 (February 1926): 32–33, 37.",
+      "page_number": "Mentioned: p. 32-33; Reproduced: p. 37",
+      "url": "http://www.jstor.org/stable/25136902"
+    },
+    {
+      "citation": "Isham, Samuel, and Royal Cortissoz. <em>The History of American Painting</em>. New York, NY: Macmillan Company, 1927.",
+      "page_number": "Mentioned: p. 576-579; Reproduced: p. 568",
+      "url": null
+    },
+    {
+      "citation": "Mather, Frank Jewett, Charles Rufus Morey, and W. J. Henderson. <em>The Pageant of America: The American Spirit in Art</em>. New Haven, CT: Yale University Press, 1927.",
+      "page_number": "Mentioned: p. 138-139, 153-154; Reproduced: p. 153, fig. 249",
+      "url": null
+    },
+    {
+      "citation": "\"Un Artiste Americain.\" <em>L'illustration.</em> 85 (September, 1927). pp. 308-31.",
+      "page_number": "Reproduced: p. 310",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1928.",
+      "page_number": "Reproduced: p. 44",
+      "url": "https://archive.org/details/CMAHandbook1928/page/n48"
+    },
+    {
+      "citation": "Bellows, Emma S. <em>The Paintings of George Bellows</em>. New York, NY: A.A. Knopf, 1929.",
+      "page_number": "Mentioned: p. VIII-XI; Reproduced: fig. 20",
+      "url": null
+    },
+    {
+      "citation": "Kelly, Grace V. \"'Stag at Sharkey's.\" <em>The Plain Dealer </em>(Cleveland, OH), May 9, 1929.",
+      "page_number": "Mentioned: p. 24",
+      "url": null
+    },
+    {
+      "citation": "Eggers, George W. <em>George Bellows</em>. New York: Whitney Museum of American Art, 1931.",
+      "page_number": "Mentioned: p. 7-18; Reproduced: p. 42-43",
+      "url": null
+    },
+    {
+      "citation": "Neuhaus, Eugen. <em>The History &amp; Ideals of American Art</em>. Stanford University, CA: Stanford University Press; London: Oxford University Press, 1931.",
+      "page_number": "Reproduced: p. 339-340",
+      "url": null
+    },
+    {
+      "citation": "Clark, Edna Maria. <em>Ohio Art and Artists</em>. Richmond, VA: Garrett &amp; Massie, 1932.",
+      "page_number": "p. 205-210",
+      "url": null
+    },
+    {
+      "citation": "<em>American Painting &amp; Sculpture, 1862-1932</em>. New York, NY: Museum of Modern Art, 1932.",
+      "page_number": "Mentioned: p. 25",
+      "url": null
+    },
+    {
+      "citation": "<em>Olympic Competition and Exhibition of Art: Catalogue of the Exhibition at the Los Angeles Museum of History, Science and Art</em>: Los Angeles, CA: Neuner Printing &amp; Lithograph Co., 1932.",
+      "page_number": "Mentioned: p. 50; Reproduced: illus. section",
+      "url": null
+    },
+    {
+      "citation": "Mechlin, Leila. \"The Olympic Art Exhibition.\" <em>The American Magazine of Art.</em> 25:3 (September, 1932). p. 136-150.",
+      "page_number": "Mentioned: p. 148",
+      "url": null
+    },
+    {
+      "citation": "\"Art's Progress in America for 100 Years Shown at World's Fair.\" <em>The Art Diges</em>t. 8:16 (15 May 1933). p. 28-29.",
+      "page_number": "Mentioned: p. 28-29; Reproduced: 29",
+      "url": null
+    },
+    {
+      "citation": "Frankfurter, Alfred M. \"Art in the Century of Progress.\" <em>The Fine Arts.</em> 20:2 (June, 1933). p. 7-8, 59-61.",
+      "page_number": "Mentioned: p. 7-8, 59-61; Reproduced: p. 44",
+      "url": null
+    },
+    {
+      "citation": "\"A Stag at Sharkey's.\" <em>Chicago Tribune</em> (Chicago, IL), October 22, 1933.",
+      "page_number": "Reproduced:",
+      "url": null
+    },
+    {
+      "citation": "\"The Picture of the Week.\" <em>The Plain Dealer </em>(Cleveland, OH), November 12 1933.",
+      "page_number": "Reproduced",
+      "url": null
+    },
+    {
+      "citation": "Pollak, Frances M., and Greta A. Cornell. \"George Wesley Bellows-Painter and Graver.\" <em>The Index of Twentieth Century Artists</em>. 1:6 (March, 1934). p. 92-93.",
+      "page_number": "Mentioned: p. 92-93",
+      "url": null
+    },
+    {
+      "citation": "Gardner, Helen. <em>Art Through the Ages: An Introduction to Its History &amp; Significance</em>. New York: Harcourt, Brace and Company, 1936.",
+      "page_number": "Mentioned: p. 687",
+      "url": null
+    },
+    {
+      "citation": "Burroughs, Alan. <em>Limners and Likenesses; Three Centuries of American Painting</em>. Cambridge, MA: Harvard University Press, 1936.",
+      "page_number": "Mentioned: p. 206-211.",
+      "url": null
+    },
+    {
+      "citation": "<em>Catalogue of the Twentieth Anniversary Exhibition of the Cleveland Museum of Art: The Official Art Exhibit of the Great Lakes Exposition.</em> Cleveland, Ohio: Artcraft Printing Company, 1936.",
+      "page_number": "Mentioned: p. 129-130",
+      "url": null
+    },
+    {
+      "citation": "<em>Catalogue of an Exhibition of American Painting from 1860 Until Today at the Cleveland Museum of Art</em>. Cleveland, OH: Artcraft Printing Co., 1937.",
+      "page_number": "Mentioned: p. 11-12, no. 5",
+      "url": null
+    },
+    {
+      "citation": "<em>Trois siècles d'art aux États-Unis: exposition organisée en collaboration avec le Museum of Modern Art, New-York</em>. Paris, France: Éditions des musées nationaux, 1938.",
+      "page_number": "Reproduced: illus. fig. 28",
+      "url": null
+    },
+    {
+      "citation": "\"Bellows (1882-1925).\" <em>Life, </em>31 October 1938.",
+      "page_number": "Reproduced",
+      "url": null
+    },
+    {
+      "citation": "<em>Life in America: A Special Loan Exhibition of Paintings Held During the Period of the New York World's Fair, April 24 to October 29</em>. New York, NY: [Scribner Press], 1939.",
+      "page_number": "Mentioned and Reproduced: p. 211",
+      "url": null
+    },
+    {
+      "citation": "Francis, Henry. \"Loans to Important Exhibitions.\" <em>The Bulletin of the Cleveland Museum of Art </em>26, no. 7 (July 1939): 123",
+      "page_number": "Mentioned: p. 123",
+      "url": "https://www.jstor.org/stable/25138029"
+    },
+    {
+      "citation": "Stites, Raymond S. <em>The Arts and Man</em>. New York, NY: Whittlesey House; London: McGraw-Hill Book Company, Inc., 1940.",
+      "page_number": "Mentioned: p. 804-806; Reproduced: p. 806",
+      "url": null
+    },
+    {
+      "citation": "<em>An Exhibition of Great Paintings in Aid of the Canadian Red Cross and of Small Pictures by Members of the Ontario Society of Artists</em>. Toronto, Canada: The Art Gallery of Toronto, 1940.",
+      "page_number": "Reproduced: p. 24",
+      "url": null
+    },
+    {
+      "citation": "McB[ride], H[enry]. \"As to the Style in Art.\" <em>The Sun</em> (New York, NY), January 6, 1940.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Francis, Henry Sayles. \"The Lithographs of George Wesley Bellows.\" <em>Print Collector's Quarterly. </em>27 (April, 1940). p. 138-165.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Milliken, William M. \"Silver Jubilee Exhibition.\" <em>The Bulletin of the Cleveland Museum of Art</em> 28, no. 6 (1941): 88-111.",
+      "page_number": "Mentioned: p. 89; Reproduced: p. 111",
+      "url": "https://www.jstor.org/stable/25140932"
+    },
+    {
+      "citation": "\"Cleveland Offers the Evidence for the First 25 Years.\" <em>ARTnews.</em> 40:11 (September, 1941). p. 13-25.",
+      "page_number": "Mentioned: p. 13, 25; Reproduced: p. 25",
+      "url": null
+    },
+    {
+      "citation": "Boswell, Peyton. <em>George Bellows</em>. New York, NY: Crown Publishers, 1942.",
+      "page_number": "Mentioned: p. 9-30; Reproduced: p. 37",
+      "url": null
+    },
+    {
+      "citation": "Walker, John, and Macgill James. <em>Great American Paintings from Smibert to Bellows, 1729-1924</em>. London: Oxford University Press, 1943.",
+      "page_number": "Mentioned: p. 1, 17-20; Reproduced: p. 21, fig. 101",
+      "url": null
+    },
+    {
+      "citation": "Boswell, Peyton. \"Bellows' First Patron.\" <em>Art Digest.</em> 18 (15 January 1943).",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "<em>Sport in American Art</em>. Boston, MA: Museum of Fine Arts, Boston, 1944.",
+      "page_number": "Mentioned: p. 8",
+      "url": null
+    },
+    {
+      "citation": "Edgell, George H. \"Pursuit of Pleasure in Paint: Boston Presents the First Exhibition of 'Sport in American Art.'\" <em>ARTnews.</em> 43:12 (1-14 October, 1944). p. 13-26.",
+      "page_number": "Mentioned: p. 13-14, 26; Reproduced: p. 15",
+      "url": null
+    },
+    {
+      "citation": "<em>Paintings in the Cleveland Museum of Art. </em>[Cleveland]: The Cleveland Museum of Art, 1945.",
+      "page_number": "Reproduced: p. 15",
+      "url": "https://archive.org/details/CMAPaintings1945/page/n23"
+    },
+    {
+      "citation": "Tunis, John R. \"Painter of the Prize Ring Drama: The National Gallery Honors George Bellows, Who Captured Not Only the Color, But Also the Cruelty of the Prize Ring.\" <em>The New York Times Magazine</em> (New York, NY), 7 January 1945.",
+      "page_number": "Mentioned: p. 18; Reproduced: p. 19",
+      "url": null
+    },
+    {
+      "citation": "Sweet, Frederick A. \"Bellows 23 Years after Dempsey-Firpo.\" <em>ARTnews.</em> 44:19 (January, 1946). p. 12-28.",
+      "page_number": "Mentioned: p. 12-13, 27-28",
+      "url": null
+    },
+    {
+      "citation": "<em>American Painting: From the Eighteenth Century to the Present Day</em>. London, England: The Tate Gallery, 1946.",
+      "page_number": "Mentioned: p. 9",
+      "url": null
+    },
+    {
+      "citation": "<em>George Bellows: Paintings, Drawings and Prints</em>. Chicago, IL: The Art Institute of Chicago, 1946.",
+      "page_number": "Mentiond: p. 37",
+      "url": null
+    },
+    {
+      "citation": "Bulliet, C. J. \"First Full View of George Bellows for Chicago.\"<em> Art Digest. </em>21 (1 February 1946).",
+      "page_number": "Mentioned: p. 8",
+      "url": null
+    },
+    {
+      "citation": "\"George W. Bellows: An American Master of Realistic Painting Comes Into His Own With Big Memorial Show.\" <em>Life,</em> March 25, 1946.",
+      "page_number": "Mentioned: p. 75-83; 1917 lithograph Reproduced: p. 76-77",
+      "url": null
+    },
+    {
+      "citation": "Rich, Daniel Catton. \"Bellows Revalued.\" <em>Magazine of Art. </em>39 (April, 1946): p. 145-147.",
+      "page_number": "Mentioned: p. 145-147",
+      "url": null
+    },
+    {
+      "citation": "\"American Art: From the XVIIIth Century to the Present Day: Pictures Now on Exhibition at the Tate Gallery.\" <em>The Illustrated London News,</em> June 22, 1946.",
+      "page_number": "Mentioned: p. 688-689; Reproduced: p. 688",
+      "url": null
+    },
+    {
+      "citation": "Sutton, Denys. \"La Peinture Américaine à la Tate Gallery.\" <em>Gazette des Beaux-Arts</em>, June 28, 1946.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Winchester, Alice. \"American Painting in London: A Comment on The Tate Gallery Exhibition.\" <em>Antiques. </em>51:2 (February, 1947). p. 100-127.",
+      "page_number": "Mentioned: p. 100-101, 108, 127",
+      "url": null
+    },
+    {
+      "citation": "Dame, Lawrence.\"Regarding Art: The Stags on Ropes.\" <em>Boston Herald,</em> October 17, 1948.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Gardner, Helen. <em>Art Through the Ages</em>. 3rd edition. New York: Harcourt, Brace and Co, 1949.",
+      "page_number": "Mentioned: p. 395-396; Reproduced: p. 395",
+      "url": null
+    },
+    {
+      "citation": "\"Revolt in Boston: Shootin' Resumes in the Art World.\" <em>Life,</em> February 21, 1949.",
+      "page_number": "Reproduced: p. 85",
+      "url": null
+    },
+    {
+      "citation": "<em>Catalogue de reproductions en couleurs de la peinture de 1860 à 1949</em>. Paris: UNESCO, 1949.",
+      "page_number": "Mentioned: p. 44-45; Reproduced: p. 45",
+      "url": null
+    },
+    {
+      "citation": "Rowland, Benjamin, Jr. \"American Painting Since 1900.\" <em>Phoenix</em>. 4 (April 1949). p. 85-111.",
+      "page_number": "Reproduced: p. 91",
+      "url": null
+    },
+    {
+      "citation": "Robb, David M. <em>The Harper History of Painting: The Occidental Tradition</em>. New York: Harper, 1951.",
+      "page_number": "Mentioned: p. 892-896; Reproduced: p. 894, fig. 494",
+      "url": null
+    },
+    {
+      "citation": "Bazin, Germain. <em>History of Modern Painting</em>. New York: Hyperion Press; distributed by Macmillan, 1951.",
+      "page_number": "Mentioned: p. 285, 287; Reproduced: p. 290",
+      "url": null
+    },
+    {
+      "citation": "\"Pittura Americana Moderna.\" <em>Sele arte</em>. Firenze: Studio italiano di storia dell'arte, 1952.",
+      "page_number": "Mentioned: p. 13-16; Reproduced: p. 13",
+      "url": null
+    },
+    {
+      "citation": "Brown, Milton W. <em>American Painting: From the Armory Show to the Depression.</em> Princeton, NJ: Princeton University Press, 1955.",
+      "page_number": "Mentioned: p. 33-36, 167-172; Reproduced: p. 34",
+      "url": null
+    },
+    {
+      "citation": "Morris, Charles W. <em>Varieties of Human Value</em>. Chicago, IL: University of Chicago Press, 1956.",
+      "page_number": "Mentioned: p. 144-162; Reproduced: fig. 77",
+      "url": null
+    },
+    {
+      "citation": "Craven, Thomas. <em>The Rainbow Book of Art</em>. Cleveland: World Pub. Co, 1956.",
+      "page_number": "Mentioned: p. 236-237; Reproduced: p. 233",
+      "url": null
+    },
+    {
+      "citation": "Schulberg, Budd. <em>The Harder They Fall</em>. 2nd edition. New York: Random House Publishing, 1956.",
+      "page_number": "Reproduced: cover",
+      "url": null
+    },
+    {
+      "citation": "Eliot, Alexander. <em>Three Hundred Years of American Painting</em>. New York: Time Inc, 1957.",
+      "page_number": "Mentioned: p. 284, 289-293; Reproduced: p. 290",
+      "url": null
+    },
+    {
+      "citation": "<em>George Bellows: A Retrospective Exhibition</em>. Washington, DC: National Gallery of Art, 1957.",
+      "page_number": "Reproduced: p. 47",
+      "url": null
+    },
+    {
+      "citation": "<em>Paintings by George Bellows at Columbus Gallery of Fine Arts. </em>Columbus, OH: The Columbus Gallery of Fine Arts, 1957.",
+      "page_number": "Reproduced: cover",
+      "url": null
+    },
+    {
+      "citation": "Huth, John F. \"An Artist at Ohio.\" <em>Pictorial Magazine</em>, <em>The Plain Dealer </em>(Cleveland, OH), January 20, 1957.",
+      "page_number": "Reproduced: p. 18; Mentioned; pp. 18-19",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+      "page_number": "Mentioned and Reproduced: cat. no. 550",
+      "url": "https://archive.org/details/CMAHandbook1958/page/n102"
+    },
+    {
+      "citation": "Milliken, William Mathewson. <em>The Cleveland Museum of Art Collections</em>. Cleveland, OH: Cleveland Museum of Art, 1960.",
+      "page_number": "Mentioned: p. 40-42",
+      "url": null
+    },
+    {
+      "citation": "Munro, Eleanor C. <em>The Golden Encyclopedia of Art: Painting, Sculpture, Architecture, and Ornament, from Prehistoric Times to the Twentieth Century</em>. New York: Golden Press, 1961.",
+      "page_number": "Reproduced: p. 243",
+      "url": null
+    },
+    {
+      "citation": "<em>The Fireside Book of Boxing. </em>Edited by Wilfred Charles Heinz. New York: Simon And Schuster, 1961.",
+      "page_number": "Reproduced: front cover",
+      "url": null
+    },
+    {
+      "citation": "Chase, Alice Elizabeth. <em>Famous Paintings: An Introduction to Art</em>. New York: Platt &amp; Munk, 1962.",
+      "page_number": "Reproduced: p. 54-55",
+      "url": null
+    },
+    {
+      "citation": "Selvig, Forrest, ed. <em>Four Centuries of American Art</em>. Minneapolis, MN: The Minneapolis Institute of Arts, 1963.",
+      "page_number": "Reproduced: p. 23",
+      "url": null
+    },
+    {
+      "citation": "Bazin, Germain. <em>Kindlers Malerei Lexikon: 1000 Malersignaturen, 1200 farbige Reproducktionen, 3000 schwarzweisse Reproduktionen in sechs Bänden</em>. Zurich: Kindler Verlag, 1964.",
+      "page_number": "Mentioned: p. 302-303; Reproduced: p. 302.",
+      "url": null
+    },
+    {
+      "citation": "<em>200 Years of American Painting, April 1-May 31, 1964</em>. St. Louis, MO: City Art Museum of St. Louis, 1964.",
+      "page_number": "Mentioned and Reproduced: p. 35",
+      "url": null
+    },
+    {
+      "citation": "Seaver, Edwin. \"The Sand Cart, George Bellows (American School 1882-1925).\" <em>Book-of-the-Month-Club News</em>, 1965.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Morgan, Charles H. <em>George Bellows, Painter of America</em>. New York: Reynal, 1965.",
+      "page_number": "Mentioned: p. 9, 69, 98-102, 124-127, 197-199, 217-221, 254-255; Reproduced: pp. 320, 321",
+      "url": null
+    },
+    {
+      "citation": "Laver, James. <em>The Age of Optimism: Manners and Morals 1848-1914</em>. London: Weidenfeld &amp; Nicolson, 1966.",
+      "page_number": "Reproduced",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+      "page_number": "Reproduced: p. 190",
+      "url": "https://archive.org/details/CMAHandbook1966/page/n214"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+      "page_number": "Reproduced: p. 190",
+      "url": "https://archive.org/details/CMAHandbook1969/page/n214"
+    },
+    {
+      "citation": "Brown, Milton W. <em>American Painting: From the Armory Show to the Depression.</em> Princeton, NJ: The University Press, 1972.",
+      "page_number": "Reproduced: P. 34",
+      "url": ""
+    },
+    {
+      "citation": "“A Check List. American Paintings and Water Colors of the Eighteenth, Nineteenth, and Early Twentieth Centuries in the Cleveland Museum of Art.” <em>The Bulletin of the Cleveland Museum of Art</em> 60, no. 1 (January 1973): 21–35.",
+      "page_number": "Mentioned and reproduced: p. 22, no. 15",
+      "url": "http://www.jstor.org/stable/25152465"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+      "page_number": "Reproduced: p. 236",
+      "url": "https://archive.org/details/CMAHandbook1978/page/n256"
+    },
+    {
+      "citation": "<em>George Wesley Bellows: Paintings, Drawings, and Prints</em>. Columbus, OH: Columbus Museum of Art, 1979.",
+      "page_number": "Reproduced: p. 23",
+      "url": null
+    },
+    {
+      "citation": "Kitaj, R. B., and Timothy Hyman. \"A Return to London\" IN <em>Kitaj Paintings, Drawings, Pastels.</em> John Ashebury, Joe Shannon, Jane Livingston, 41. New York, N.Y.: Thames and Hudson, 1983.",
+      "page_number": "Mentioned: p. 41",
+      "url": null
+    },
+    {
+      "citation": "Ohio Historical Society, and Ohio History Connection. Timeline: A Publication of the Ohio Historical Society. [Columbus, Ohio]: The Society, 1984.",
+      "page_number": "20",
+      "url": null
+    },
+    {
+      "citation": "Salwen, Peter. <em>Upper West Side Story: A History and Guide. </em>New York: Abbeville Press Publishers, 1989.",
+      "page_number": "Referenced: p. 181-182, 202",
+      "url": null
+    },
+    {
+      "citation": "Haskell, Barbara. <em>The American Century: Art &amp; Culture, 1900-1950</em>. New York, NY: Whitney Museum of American Art, 1999.",
+      "page_number": "Mentioned and Reproduced: p. 92-93",
+      "url": null
+    },
+    {
+      "citation": "Adams, Henry. <em>What's American about American art?: a gallery tour in the Cleveland Museum of Art. </em>Cleveland: Cleveland Museum of Art, 2008.",
+      "page_number": "Reproduced: p. 46 - 47",
+      "url": ""
+    },
+    {
+      "citation": "Vacha, John. \"Art Gets It's Due.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 51, no. 4 (July/August 2011): 7-9.",
+      "page_number": "Mentioned and reproduced: p. 9",
+      "url": "https://archive.org/details/CMAMM2011-04/page/6/mode/2up"
+    },
+    {
+      "citation": "Christie, Manson &amp; Woods International Inc. American Art. New York: Christie's, December 5, 2013 .",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+      "page_number": "Mentioned and reproduced: P. 54",
+      "url": ""
+    },
+    {
+      "citation": "Fagg, John. \"George Bellows.\" <em>Print Quarterly.</em> 31:1 (March 2014). 107-111.",
+      "page_number": "Reproduced: p. 110, fig. 106.",
+      "url": null
+    },
+    {
+      "citation": "Gillies, Max. \"Exploring Ohio's Art.\" <em>Fine Art Connoisseur. </em>11:5 (September/October 2014).",
+      "page_number": "Reproduced: p. 100",
+      "url": null
+    },
+    {
+      "citation": "Milan, Wardell, Cay Sophie Rabinowitz, Alvin Hall, Carter E. Foster, and Leslie Hewitt. <em>Wardell Milan: Between Late Summer and Early Fall</em>. New York, NY : Osmos Books, 2015.",
+      "page_number": "Reproduced: P. 37",
+      "url": null
+    },
+    {
+      "citation": "Brock, Charles. \"George Bellows: Reviews and Reflections.\" In <em>George Bellows Revisited: New Considerations of the Painter's Oeuvre.</em> Melissa M. Wolfe, ed. Newcastle upon Tyne, UK: Cambridge Scholars Publishing, 2016.",
+      "page_number": "Reproduced: p. 7, fig. 1.1. Mentioned 9, 10, 103, 105.",
+      "url": null
+    },
+    {
+      "citation": "Cole, Mark. \"This Sporting Life: The work of artist (and athlete) George Bellows.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 56, no. 3 (May/June 2016): 13.",
+      "page_number": "Reproduced and Mentioned: p. 13",
+      "url": "https://archive.org/details/CMAMM2016-03"
+    },
+    {
+      "citation": "Boylan, Alexis L. <em>Ashcan Art, Whiteness, and the Unspectacular Man.</em> New York: Bloomsbury Academic, 2017.",
+      "page_number": "Reproduced: pl. 4",
+      "url": null
+    },
+    {
+      "citation": "Slayton, Robert A. <em>Beauty in the City: The Ashcan School. </em>Albany: Excelsior Editions, State University of New York Press, 2017.",
+      "page_number": "Reproduced: p. 143, fig. 8.13",
+      "url": null
+    },
+    {
+      "citation": "Corbett, David Peters. Die Ashcan School: Lebensbilder der New Yorker und iher Stadt. In <em>Es war einmal in Amerika: 300 Jahre US-Amerikanische Kunst, 164-171. </em>Barbara Schaefer and Anita Hachmann, 2018.",
+      "page_number": "Reproduced; p. 168, abb. 13",
+      "url": null
+    },
+    {
+      "citation": "Johnston, April Nehring. <em>The Making of Cleveland's Artist: The Aesthetic and Cultural Politics of Boundary Crossing in the Industrial Landscape Paintings of Carl Gaertner, 1923-1952.</em> Thesis, Washington University, 2019.",
+      "page_number": "Mentioned: P. 24",
+      "url": null
+    },
+    {
+      "citation": "Sublette, J. Mark. <em>Maynard Dixon's American West: Along the Distant Mesa</em>. Tucson, AZ: Mark Sublette Medicine Man Gallery, 2018.",
+      "page_number": "Mentioned and reproduced: p. 267, fig. 318",
+      "url": null
+    },
+    {
+      "citation": "\"Punch drunk.\" <em>Christie's magazine</em> (November/December 2019): 108-117.",
+      "page_number": "Mentioned p. 113-114; Reproduced p. 116-117",
+      "url": null
+    },
+    {
+      "citation": "Santos, Guillermo. \"Jonathan Barbieri y Los Santos Bebedores.\" In <em>La Pierde Almas: Historia de Una Cantina, </em>edited by Jonathan Barbieri, 33-41. [Santa María del Tule, Oaxaca, México]: Quarentena Ediciones, 2021.",
+      "page_number": "Mentioned and reproduced: p. 37",
+      "url": ""
+    },
+    {
+      "citation": "Guttmann, Allen. \"Representation.\" In <em>A Cultural History of Sport, </em>edited by Mike Huggins, 187-215.London, UK: Bloomsbury Academic, 2021.",
+      "page_number": "Mentioned and reproduced: p. 196, fig. 8.4",
+      "url": ""
+    },
+    {
+      "citation": "Pearson, Harry. \"Competitive streaks.\"<em> Apollo</em> 193, no. 698 (June 2021): 60-65.",
+      "page_number": "Reproduction p.60, fig. 1; mentioned p. 64",
+      "url": ""
+    },
+    {
+      "citation": "Cueff, Alain. <em>Ciels d'Amérique 1801-2001</em>. Paris: Belles Lettres, 2023.",
+      "page_number": "Mentioned and reproduced: P. 175-176, fig. 63",
+      "url": ""
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "American - Painting",
+  "collection_mapped": "American Painting",
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "1909",
+  "creation_date_earliest": 1909,
+  "creation_date_latest": 1909,
+  "creators": [
+    {
+      "biography": "An accomplished athlete, George Bellows (1882–1925) was an especially appropriate artist to address the subject of sports. Born and raised in Columbus, Ohio, he played baseball and basketball as a youth, developing sufficient ability to letter in both at Ohio State University. According to some accounts, scouts for the Cincinnati Reds took notice of his shortstop talents. However, Bellows’s first love, art, ultimately intervened, and after his junior year he relocated to New York to study painting. In a remarkably short period he became the leading artist of his generation, a reputation fueled through boxing subjects such as <em>Stag at Sharkey’s.</em> In his later years he developed recreational passions for tennis and billiards, which he routinely played with friends. Bellows’s life was cut short at the age of 42, due to complications after his appendix ruptured.",
+      "birth_year": "1882",
+      "creation_age": 27,
+      "death_year": "1925",
+      "description": "George Bellows (American, 1882–1925)",
+      "extent": null,
+      "gender": "male",
+      "id": 3005,
+      "include_extent": false,
+      "last_updated_in_athena": "2022-09-21T17:13:28.027",
+      "name": "George Bellows",
+      "name_in_original_language": null,
+      "origin": "(American, 1882–1925)",
+      "qualifier": null,
+      "role": "artist",
+      "use_in_caption": true,
+      "weight": 1
+    }
+  ],
+  "creditline": "Hinman B. Hurlbut Collection",
+  "culture": [
+    "United States"
+  ],
+  "current_loan": {},
+  "current_location": "208 American Gilded Age and Realism",
+  "date_added_to_oa": null,
+  "date_text": "1909",
+  "department": "American Painting and Sculpture",
+  "description": "Bellows was no stranger to Sharkey’s Athletic Club, a raucous saloon with a backroom boxing ring, located near his studio. Founded by Tom “Sailor” Sharkey, an ex-fighter who had also served in the US Navy, the club attracted men seeking to watch or participate in matches. Because public boxing was illegal in New York at the time, a private event had to be arranged in order for a bout to take place. Participation was usually limited to members of a particular club, but whenever an outsider competed, he was given temporary membership and known as a “stag.” Although boxing had its share of detractors who considered it uncouth at best or barbaric at worst, its proponents—among them President Theodore Roosevelt—regarded it a healthy manifestation of manliness. Around the time Bellows painted <em>Stag at Sharkey’s, </em>boxing was moving from a predominantly working-class enterprise to one with greater genteel appeal. For some contemporaries, boxing was a powerful analogy for the notion that only the strongest and fittest would flourish in modern society.",
+  "did_you_know": "George Bellows was raised in Columbus, Ohio, and attended Ohio State University where he played baseball and basketball.",
+  "dimensions": {
+    "framed": {
+      "depth": 0.085,
+      "depth_inch": 3,
+      "depth_inch_fraction": 0.375,
+      "height": 1.1,
+      "height_inch": 43,
+      "height_inch_fraction": 0.3125,
+      "width": 1.405,
+      "width_inch": 55,
+      "width_inch_fraction": 0.3125
+    },
+    "unframed": {
+      "height": 0.92,
+      "height_inch": 36,
+      "height_inch_fraction": 0.25,
+      "width": 1.226,
+      "width_inch": 48,
+      "width_inch_fraction": 0.25
+    }
+  },
+  "dimensions_searchable": {
+    "depth": 8.5,
+    "extent": "Framed",
+    "height": 110.0,
+    "length": 0.0,
+    "width": 140.5
+  },
+  "early_education_description": null,
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>Second Exhibition of Contemporary American Painting</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 8-July 10, 1922).",
+        "id": 616736,
+        "opening_date": "1922-06-08T00:00:00",
+        "title": "Second Exhibition of Contemporary American Painting"
+      },
+      {
+        "description": "<i>Memorial Exhibition of the Work of George Bellows</i>. The Metropolitan Museum of Art (organizer) (co-organizer) (October 12-November 22, 1925).",
+        "id": 315560,
+        "opening_date": "1925-10-12T05:00:00",
+        "title": "Memorial Exhibition of the Work of George Bellows"
+      },
+      {
+        "description": "<i>The George Wesley Bellows Memorial Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 16-March 22, 1926).",
+        "id": 354980,
+        "opening_date": "1926-02-16T05:00:00",
+        "title": "The George Wesley Bellows Memorial Exhibition"
+      },
+      {
+        "description": "<i>The George Bellows Exhibition</i>. Columbus Museum of Art, Columbus, OH (organizer) (co-organizer) (January 22-March 1, 1931).",
+        "id": 315582,
+        "opening_date": "1931-01-22T05:00:00",
+        "title": "The George Bellows Exhibition"
+      },
+      {
+        "description": "<i>Olympic Competition and Exhibition of Art</i>. Natural History Museum of Los Angeles, Los Angeles, CA (organizer) (co-organizer) (July 30, 1932-August 31, 1931).",
+        "id": 315601,
+        "opening_date": "1932-07-30T04:00:00",
+        "title": "Olympic Competition and Exhibition of Art"
+      },
+      {
+        "description": "<i>American Painting & Sculpture 1862-1932</i>. Museum of Modern Art, NY (organizer) (co-organizer) (October 31, 1932-January 31, 1933).",
+        "id": 315604,
+        "opening_date": "1932-10-31T05:00:00",
+        "title": "American Painting & Sculpture 1862-1932"
+      },
+      {
+        "description": "<i>Century of Progress: Exhibition of Paintings and Sculpture</i>. Art Institute of Chicago (organizer) (co-organizer) (June 1-November 1, 1933).",
+        "id": 315608,
+        "opening_date": "1933-06-01T04:00:00",
+        "title": "Century of Progress: Exhibition of Paintings and Sculpture"
+      },
+      {
+        "description": "<i>A Loan Exhibition of American Paintings Since 1900</i>. William Rockhill Nelson Gallery (co-organizer) (December 10, 1933-January 31, 1934).",
+        "id": 315619,
+        "opening_date": "1933-12-10T05:00:00",
+        "title": "A Loan Exhibition of American Paintings Since 1900"
+      },
+      {
+        "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+        "id": 312517,
+        "opening_date": "1936-06-26T04:00:00",
+        "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition"
+      },
+      {
+        "description": "<i>Exhibition of American Painting from 1860 Until Today</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-October 4, 1937).",
+        "id": 312462,
+        "opening_date": "1937-06-23T04:00:00",
+        "title": "Exhibition of American Painting from 1860 Until Today"
+      },
+      {
+        "description": "<i>Trois Siècles d'art aux Etats-Unis</i>. Galerie national du Jeu de Paume, Paris, France (organizer) (co-organizer) (May 24-July 31, 1938).",
+        "id": 315639,
+        "opening_date": "1938-05-24T04:00:00",
+        "title": "Trois Siècles d'art aux Etats-Unis"
+      },
+      {
+        "description": "<i>Life in America: A Special Loan Exhibition of Paintings Held During the Period of the New York World's Fair</i>. The Metropolitan Museum of Art, New York, NY (organizer) (co-organizer) (April 24-October 29, 1939).",
+        "id": 315643,
+        "opening_date": "1939-04-24T05:00:00",
+        "title": "Life in America: A Special Loan Exhibition of Paintings Held During the Period of the New York World's Fair"
+      },
+      {
+        "description": "<i>An Exhibition of Great Paintings in Aid of the Canadian Red Cross and of Small Pictures by Members of The Ontario Society of Artists</i>. Art Gallery of Ontario, Ontario M5T 1G4, Canada (organizer) (co-organizer) (November 15-December 15, 1940).",
+        "id": 315650,
+        "opening_date": "1940-11-15T05:00:00",
+        "title": "An Exhibition of Great Paintings in Aid of the Canadian Red Cross and of Small Pictures by Members of The Ontario Society of Artists"
+      },
+      {
+        "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+        "id": 312341,
+        "opening_date": "1941-06-23T04:00:00",
+        "title": "The Silver Jubilee Exhibition"
+      },
+      {
+        "description": "<i>Sport in American Art</i>. Museum of Fine Arts, Boston, Boston, MA (organizer) (co-organizer) (October 10-December 10, 1944).",
+        "id": 315655,
+        "opening_date": "1944-10-10T04:00:00",
+        "title": "Sport in American Art"
+      },
+      {
+        "description": "<i>George Bellows: Paintings, Drawings, and Prints</i>. The Art Institute of Chicago, Chicago, IL (organizer) (co-organizer) (January 31-March 10, 1946).",
+        "id": 315676,
+        "opening_date": "1946-01-31T05:00:00",
+        "title": "George Bellows: Paintings, Drawings, and Prints"
+      },
+      {
+        "description": "<i>American Paintings: From the Eighteenth Century to the Present Day</i>. Tate Modern, London, United Kingdom of Great Britain and Northern Ireland (organizer) (co-organizer) (June 1-July 31, 1946).",
+        "id": 315679,
+        "opening_date": "1946-06-01T04:00:00",
+        "title": "American Paintings: From the Eighteenth Century to the Present Day"
+      },
+      {
+        "description": "<i>Sport in Art</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (co-organizer) (January 24-February 22, 1948).",
+        "id": 315684,
+        "opening_date": "1948-01-24T05:00:00",
+        "title": "Sport in Art"
+      },
+      {
+        "description": "<i>The Ring and the Glove</i>. Addison Gallery of American Art, Andover, MA (co-organizer) (September 17-November 14, 1948).",
+        "id": 315689,
+        "opening_date": "1948-09-17T04:00:00",
+        "title": "The Ring and the Glove"
+      },
+      {
+        "description": "<i>Milestones of American Painting in Our Century</i>. Montréal Museum of Fine Arts, Montreal, Quebec, Canada (March 15-April 15, 1948); Colorado Springs Fine Arts Center, CO (May 5-June 25, 1948); The Institute of Contemporary Art, Boston, Boston, MA (organizer) (co-organizer) (January 20-March 1, 1949); Fine Arts Museums of San Francisco, de Young Museum, San Francisco, CA (July 10-August 25, 1949); Los Angeles County Museum of Art, Los Angeles, CA (September 7-October 16, 1949); The Cleveland Museum of Art, Cleveland, OH (November 3-December 18, 1949).",
+        "id": 315693,
+        "opening_date": "1949-01-20T05:00:00",
+        "title": "Milestones of American Painting in Our Century"
+      },
+      {
+        "description": "<i>Aspects of New York City Life</i>. The Century Association (organizer) (co-organizer) (March 1-April 30, 1950).",
+        "id": 315703,
+        "opening_date": "1950-03-01T05:00:00",
+        "title": "Aspects of New York City Life"
+      },
+      {
+        "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+        "id": 311898,
+        "opening_date": "1951-06-20T04:00:00",
+        "title": "35th Anniversary Exhibition"
+      },
+      {
+        "description": "<i>Exhibition of Sporting Art</i>. The Century Association (organizer) (co-organizer) (January 13-March 28, 1954).",
+        "id": 315706,
+        "opening_date": "1954-01-13T05:00:00",
+        "title": "Exhibition of Sporting Art"
+      },
+      {
+        "description": "<i>Art: The International Language</i>. The Cleveland Museum of Art (October 2-November 4, 1956).",
+        "id": 300857,
+        "opening_date": "1956-10-02T04:00:00",
+        "title": "Art: The International Language"
+      },
+      {
+        "description": "<i>George Bellows: A Retrospective Exhibition</i>. National Gallery of Art (organizer) (co-organizer) (January 19-February 24, 1957).",
+        "id": 315754,
+        "opening_date": "1957-01-19T05:00:00",
+        "title": "George Bellows: A Retrospective Exhibition"
+      },
+      {
+        "description": "<i>Paintings by George Bellows</i>. Columbus Museum of Art, Columbus, OH (organizer) (co-organizer) (March 21-April 21, 1957).",
+        "id": 315758,
+        "opening_date": "1957-03-21T05:00:00",
+        "title": "Paintings by George Bellows"
+      },
+      {
+        "description": "<i>Four Centuries of American Art</i>. Minneapolis Institute of Arts, MN (organizer) (co-organizer) (November 27, 1963-January 19, 1964).",
+        "id": 315762,
+        "opening_date": "1963-11-27T05:00:00",
+        "title": "Four Centuries of American Art"
+      },
+      {
+        "description": "<i>200 Years of American Painting</i>. Saint Louis Art Museum, St. Louis, MO (organizer) (co-organizer) (April 1-May 31, 1964).",
+        "id": 315769,
+        "opening_date": "1964-04-01T05:00:00",
+        "title": "200 Years of American Painting"
+      },
+      {
+        "description": "<i>Triumph of Realism: An Exhibition of European and American Realist Paintings 1850-1910</i>. The Brooklyn Museum, Brooklyn, NY (organizer) (co-organizer) (October 3-November 19, 1967).",
+        "id": 315773,
+        "opening_date": "1967-10-03T04:00:00",
+        "title": "Triumph of Realism: An Exhibition of European and American Realist Paintings 1850-1910"
+      },
+      {
+        "description": "<i>The Painters' America: Rural and Urban Life, 1810-1910</i>. Whitney Museum of American Art, New York, NY (organizer) (co-organizer) (September 18-November 10, 1974); Museum of Fine Arts, Houston, Houston, TX (December 5, 1974-January 19, 1975); Oakland Museum of California, Oakland, CA (February 10-March 30, 1975).",
+        "id": 315797,
+        "opening_date": "1974-09-18T04:00:00",
+        "title": "The Painters' America: Rural and Urban Life, 1810-1910"
+      },
+      {
+        "description": "<i>Heritage and Horizon: American Painting 1776 - 1976</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (March 7-April 11, 1976); The Detroit Institute of Arts, Detroit, MI (May 2-June 13, 1976); The Toledo Museum of Art, Toledo, OH (July 4-August 15, 1976); The Cleveland Museum of Art, Cleveland, OH (September 8-October 10, 1976).",
+        "id": 302330,
+        "opening_date": "1976-03-07T05:00:00",
+        "title": "Heritage and Horizon: American Painting 1776 - 1976"
+      },
+      {
+        "description": "<i>George Wesley Bellows: Paintings, Drawings, and Prints</i>. Columbus Museum of Art, Columbus, OH (organizer) (co-organizer) (April 1-May 8, 1979); Virginia Museum of Fine Arts, Richmond, VA (June 29-August 5, 1979); Des Moines Art Center, Des Moines, IA (September 17-October 28, 1979); Worcester Art Museum, Worcester, MA (November 16-December 28, 1979).",
+        "id": 315829,
+        "opening_date": "1979-04-01T05:00:00",
+        "title": "George Wesley Bellows: Paintings, Drawings, and Prints"
+      },
+      {
+        "description": "<i>Bellows: The Boxing Pictures</i>. National Gallery of Art (organizer) (co-organizer) (September 5, 1982-January 2, 1983).",
+        "id": 315863,
+        "opening_date": "1982-09-05T04:00:00",
+        "title": "Bellows: The Boxing Pictures"
+      },
+      {
+        "description": "<i>The Paintings of George Bellows</i>. Whitney Museum of American Art, New York, NY (February 16-May 10, 1992); Columbus Museum of Art, Columbus, OH (October 11, 1992-January 3, 1993); Amon Carter Museum, Fort Worth, TX (February 20-May 9, 1993).",
+        "id": 316624,
+        "opening_date": "1992-02-16T05:00:00",
+        "title": "The Paintings of George Bellows"
+      },
+      {
+        "description": "<i>Metropolitan Lives: The Ashcan Artists and Their New York, 1897-1917</i>. National Museum of American Art, Washington, DC (co-organizer) (November 17, 1995-March 17, 1996).",
+        "id": 316631,
+        "opening_date": "1995-11-17T05:00:00",
+        "title": "Metropolitan Lives: The Ashcan Artists and Their New York, 1897-1917"
+      },
+      {
+        "description": "<i>The American Century: Art and Culture 1900-2000 (Part 1: 1900-1950)</i>. Whitney Museum of American Art, New York, NY (organizer) (April 22-September 5, 1999).",
+        "id": 218347,
+        "opening_date": "1999-04-22T00:00:00",
+        "title": "The American Century: Art and Culture 1900-2000 (Part 1: 1900-1950)"
+      },
+      {
+        "description": "<i>CMA Highlights</i>. The Cleveland Museum of Art (organizer) (June 21-September 11, 2005).",
+        "id": 179631,
+        "opening_date": "2005-06-21T00:00:00",
+        "title": "CMA Highlights"
+      },
+      {
+        "description": "<i>George Bellows (1882-1925)</i>. National Gallery of Art, Landover, MD (organizer) (June 10-October 8, 2012); The Metropolitan Museum of Art, New York, NY (November 13, 2012-February 18, 2013); Royal Academy of Arts, London, United Kingdom of Great Britain and Northern Ireland (March 16-June 9, 2013).",
+        "id": 177291,
+        "opening_date": "2012-06-10T00:00:00",
+        "title": "George Bellows (1882-1925)"
+      },
+      {
+        "description": "<i>George Bellows and the American Experience</i>. Columbus Museum of Art, Columbus, OH (organizer) (August 23, 2013-January 4, 2014).",
+        "id": 222001,
+        "opening_date": "2013-08-23T00:00:00",
+        "title": "George Bellows and the American Experience"
+      },
+      {
+        "description": "<i>Stag at Sharkey’s: George Bellows and the Art of Sports</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (May 14-September 18, 2016).",
+        "id": 200468,
+        "opening_date": "2016-05-14T00:00:00",
+        "title": "Stag at Sharkey’s: George Bellows and the Art of Sports"
+      }
+    ],
+    "legacy": [
+      {
+        "description": "Columbus, The Columbus Gallery of Fine Arts, The George Bellows Exhibition (22 January-1 March 1931), see Bulletin of The Columbus Gallery of Fine Arts (January, 1931), vol. 1, no. 1, cat. no. 269, illus. p. I, 15.",
+        "opening_date": "1931-01-22T00:00:00"
+      },
+      {
+        "description": "Chicago, The Art Institute of Chicago, Century of Progress: Exhibition of Paintings and Sculpture (1 June-1 November 1933), illus. cat. no. 434, listed p. 60.",
+        "opening_date": "1933-06-01T00:00:00"
+      },
+      {
+        "description": "Cleveland, The Cleveland Museum of Art, The Twentieth Anniversary Exhibition of The Cleveland Museum of Art; The Official Art Exhibit of The Great Lakes Exposition (26 June-4 October 1936)",
+        "opening_date": "1936-06-26T00:00:00"
+      },
+      {
+        "description": "New York, Whitney Museum of American Art, New York Realists, 1900-1914 (9 February-5 March 1937), cat. no. 8, illus., listed p. 12.",
+        "opening_date": "1937-02-09T00:00:00"
+      },
+      {
+        "description": "Philadelphia, The Philadelphia Museum, Art in the United States: Painting, Sculpture, Prints, Crafts (20 June-13 September 1942), illus.",
+        "opening_date": "1942-06-20T00:00:00"
+      },
+      {
+        "description": "Buffalo, The Buffalo Fine Arts Academy, Albright Art Gallery, Sport in Art (24 January-22 February 1948), no. 5.",
+        "opening_date": "1948-01-24T00:00:00"
+      },
+      {
+        "description": "Andover, MA, Addison Gallery of American Art, Phillips Academy, The Ring and the Glove (17 September-14 November 1948), see Bellows: The Boxing Pictures p. 76: the exhibition originated at the Museum of the City of New York, Stag was only shown at Addison and did not appear in the catalogue.",
+        "opening_date": "1948-09-17T00:00:00"
+      },
+      {
+        "description": "Boston, Institute of Contemporary Art, Milestones of American Painting in Our Century (20 January-1 March 1949); traveled to: Montreal, Art Association of Montreal (15 March-15 April 1949); Colorado Springs, Colorado Springs Fine Arts Center (5 May-25 June 1949); San Francisco, M. H. de Young Museum (10 July-25 August 1949); Los Angeles, Los Angeles County Museum (7 September-16 October 1949); Cleveland, The Cleveland Museum of Art (3 November-18 December 1949); cat. no. 3, listed p. 29, pp. 38-39, illus. p. 39.",
+        "opening_date": "1949-01-20T00:00:00"
+      },
+      {
+        "description": "Boston, The Institute of Contemporary Art; traveled to: Louisville, J. B. Speed Memorial Gallery; San Francisco, M. H. de Young Musuem; Buffalo, Albright Gallery; Montreal, Art Association of Montreal; Cleveland, The Cleveland Museum of Art; notes that the exhibition toured from 1 January-31 December, but does not give specific dates.",
+        "opening_date": null
+      },
+      {
+        "description": "New York, The Century Association, Aspects of New York City Life (1 March-30 April 1950), listed in catalogue.",
+        "opening_date": "1950-03-01T00:00:00"
+      },
+      {
+        "description": "New York, The Century Association, Exhibition of Sporting Art (13 January-28 March 1954), listed in catalogue.",
+        "opening_date": "1954-01-13T00:00:00"
+      },
+      {
+        "description": "Columbus, The Columbus Gallery of Fine Arts, Paintings by George Bellows (21 March-21 April 1957), cat. no. 11, illus. front cover.",
+        "opening_date": "1957-03-21T00:00:00"
+      },
+      {
+        "description": "Brooklyn, The Brooklyn Museum, Triumph of Realism: An Exhibition of European and American Realist Paintings 1850-1910 (3 October-19 November 1967), see Bellows: The Boxing Pictures p. 76: not in catalogue and did not go on tour.",
+        "opening_date": "1967-10-03T00:00:00"
+      },
+      {
+        "description": "New York, Whitney Museum of American Art, The Painters' America: Rural and Urban Life, 1810-1910 (20 September-10 November 1974); traveled to: Houston, The Museum of Fine Arts (5 December 1974-19 January 1975); Oakland, The Oakland Museum (10 February-30 March 1975), cat. no. 6, illus. p. 132, fig. 154.",
+        "opening_date": "1974-09-20T00:00:00"
+      },
+      {
+        "description": "Buffalo, Albright-Knox Art Gallery, Heritage and Horizon: American Painting 1776-1976 (6 March-11 April 1976); traveled to: Detroit, The Detroit Institute of Arts (5 May-13 June 1976); Toledo, The Toledo Museum of Art (4 July-15 August 1976); Cleveland, The Cleveland Museum of Art (8 September-10 October 1976); cat. no. 38, illus.",
+        "opening_date": "1976-03-06T00:00:00"
+      },
+      {
+        "description": "Washington, D.C., National Gallery of Art, Bellows: The Boxing Pictures (5 September-2 January 1983), illus. cat. no. 2, plate 4, also included E. A. Carmean, Jr.'s essay \"Bellows: The Boxing Paintings,\" pp. 27-47, illus. in article p. 32, fig. 28; listed p. 74 with small illus.",
+        "opening_date": "1983-09-05T00:00:00"
+      },
+      {
+        "description": "Los Angeles, Los Angeles County Museum of Art, The Paintings of George Bellows (16 February-10 May 1992); traveled to: New York, Whitney Museum of American Art (5 June-30 August 1992); Columbus, Columbus Museum of Art (11 October 1992-3 January 1993); Fort Worth, Amon Carter Museum (20 February-9 May 1993); illus. figs. 16, 17 in Michael Quick's essay \"Technique and Theory: The Evolution of George Bellows' Painting Style,\" and fig. 9 in Marianne Doezema's \"The 'Real' New York;\" cat. not numbered.",
+        "opening_date": "1992-02-16T00:00:00"
+      },
+      {
+        "description": "Washington, D. C., National Museum of American Art, Metropolitan Lives: The Ashcan Artists and Their New York, 1897-1917 (17 November 1995-17 March 1996), illus. fig. 179, p. 164, also included pp. 46-48, 81-88, 156-158, 163-171, 208-210, 215-217, 220, 223. (Not in CMA library: OCLC 921076645)",
+        "opening_date": "1995-11-17T00:00:00"
+      },
+      {
+        "description": "New York, Whitney Museum of American Art, The American Century: Art &amp; Culture 1900-1950 (23 April-22 August 1999)",
+        "opening_date": "1999-04-23T00:00:00"
+      },
+      {
+        "description": "The Cleveland Museum of Art (06/21/2005 - 09/11/2005); \"CMA Highlights\"",
+        "opening_date": "2005-06-21T00:00:00"
+      },
+      {
+        "description": "National Gallery of Art, Washington, DC (6/10/2012 - 10/8/2012),Metropolitan Museum of Art, NY (11/13/2012 - 2/18/2013), and the Royal Academy of Arts, London, UK (3/16/2013): \"George Bellows (1882-1925)\", ex. cat. no. 17, p, 82, detail on cover and inside cover. (Not in CMA library: OCLC 801141298)",
+        "opening_date": "2012-06-10T00:00:00"
+      },
+      {
+        "description": "Philadelphia, The Pennsylvania Academy of the Fine Arts, The One Hundred and Fifth Annual Exhibition of The Pennsylvania Academy of the Fine Arts (23 January-20 March 1910), cat. no. 323, listed p. 37 as Club Night.",
+        "opening_date": "1910-01-23T00:00:00"
+      },
+      {
+        "description": "New York, Galleries 29-31 West Thirty-Fifth St., Exhibition of Independent Artists (1-27 April 1910), cat. no 20 as Club Night.",
+        "opening_date": "1910-04-01T00:00:00"
+      },
+      {
+        "description": "New York, Madison Gallery, (early 1911), see Bellows: The Boxing Pictures p. 75.",
+        "opening_date": "1911-01-01T00:00:00"
+      },
+      {
+        "description": "Syracuse, Syracuse Museum of Fine Arts, Summer Exhibition of Paintings by American Artists (10 May-1 October 1911), no. 1 as Club Night; see Bulletin of Syracuse Museum of Fine Arts (October, 1911.",
+        "opening_date": "1911-05-10T00:00:00"
+      },
+      {
+        "description": "Chicago, Marshall Filed (1911), see Bellows: The Boxing Pictures p. 75.",
+        "opening_date": "1911-01-01T00:00:00"
+      },
+      {
+        "description": "Curtis Studios (1911), see Bellows: The Boxing Pictures p. 75.",
+        "opening_date": "1911-01-01T00:00:00"
+      },
+      {
+        "description": "Cedar Rapids, IA, The Cedar Rapids Art Association, Art Gallery, Public Library, Iowa, Fifth Annual Art Exhibition (5-14 February 1913), no. 2.",
+        "opening_date": "1913-02-05T00:00:00"
+      },
+      {
+        "description": "Rochester, NY, Rochester Industrial Exposition (7-19 September 1914), no. 6 as Club Night; see Bellows: The Boxing Pictures p. 75.",
+        "opening_date": "1914-09-07T00:00:00"
+      },
+      {
+        "description": "Chicago, The Art Institute of Chicago, Paintings by George Bellows (10 December 1914-3 January 1915), no. 16 as Club Night; see Bulletin of The Art Institute of Chicago (1 January 1915), vol. IX, no. 1, p. 2-4, 8.",
+        "opening_date": "1914-12-10T00:00:00"
+      },
+      {
+        "description": "Detroit, Detroit Museum of Art, Exhibition of Paintings by George Bellows (6-29 January 1915), no. 16 as Club Night; see Bulletin of The Detroit Museum of Art (January, 1915), vol. IX, no. 1, pp. 2, 4.",
+        "opening_date": "1915-01-06T00:00:00"
+      },
+      {
+        "description": "Los Angeles, Los Angeles Museum of History, Science, and Art, Paintings by George Bellows (7-28 February 1915), no. 16 as Club Night.",
+        "opening_date": "1915-02-07T00:00:00"
+      },
+      {
+        "description": "Minneapolis, The Minneapolis Institute of Art, Paintings by Lester D. Boronda; Paintings by George Bellows (4-31 May 1915), no. 37 as Club Night; see Bulletin of The Minneapolis Institute of Arts (May, 1915), vol. IV, no. 5, p. 46.",
+        "opening_date": "1915-05-04T00:00:00"
+      },
+      {
+        "description": "Muskegon, MI, Hackley Art Gallery, Exhibition of Oil Paintings by George Bellows (9 June-August 1915), as Club Night.",
+        "opening_date": "1915-06-01T00:00:00"
+      },
+      {
+        "description": "Worcester, MA, Worcester Art Museum, Exhibition of Paintings by George Bellows, New York City (5-26 September 1915), no. 13 as Club Night.",
+        "opening_date": "1915-09-05T00:00:00"
+      },
+      {
+        "description": "Cincinnati, Cincinnati Art Museum, Special Exhibition of Paintings by Mr. George Bellows (October, 1915), no. 4 as Club Night.",
+        "opening_date": "1915-10-01T00:00:00"
+      },
+      {
+        "description": "New York, Sponsored by The Junior Art Patrons of America, Fine Arts Building, First Retrospective Exhibition of American Art (7-21 May 1921), cat. no. 10, listed p. 13, not illus.",
+        "opening_date": "1921-05-07T00:00:00"
+      }
+    ]
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1922.1133-stag-at-sharkey-s"
+    ],
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q3425144"
+    ]
+  },
+  "find_spot": null,
+  "former_accession_numbers": [
+    "1059.1922",
+    "1133.1922"
+  ],
+  "gallery_donor_text": "The Cleveland Foundation Gallery",
+  "has_conservation_images": false,
+  "id": 92937,
+  "image_credit": null,
+  "images": {
+    "annotation": null,
+    "full": {
+      "filename": "1922.1133_full.tif",
+      "filesize": "249794924",
+      "height": "7890",
+      "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_full.tif",
+      "width": "10552"
+    },
+    "print": {
+      "filename": "1922.1133_print.jpg",
+      "filesize": "1240178",
+      "height": "2542",
+      "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_print.jpg",
+      "width": "3400"
+    },
+    "web": {
+      "filename": "1922.1133_web.jpg",
+      "filesize": "152341",
+      "height": "893",
+      "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_web.jpg",
+      "width": "1194"
+    }
+  },
+  "impression": null,
+  "inscriptions": [
+    {
+      "inscription": "signed upper left:  Geo Bellows, / Copyrighted 190[9]; inscribed on back:  Geo Bellows / 146 E. 19th St. N.Y. / \"Club Night\" / 67.",
+      "inscription_remark": null,
+      "inscription_translation": null,
+      "sortorder": null
+    }
+  ],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": true,
+  "is_nazi_era_provenance": false,
+  "last_updated_in_athena": "2026-10-19T10:35:01.93",
+  "legal_status": "accessioned",
+  "measurements": "Framed: 110 x 140.5 x 8.5 cm (43 5/16 x 55 5/16 x 3 3/8 in.); Unframed: 92 x 122.6 cm (36 1/4 x 48 1/4 in.)",
+  "medium_mapped": "oil on canvas",
+  "models": null,
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": "By 1922",
+      "description": "(Marie Sterner, New York, sold to the Cleveland Museum of Art)",
+      "footnotes": [
+        "<div><!--block-->Marie Sterner, owner of the Marie Sterner Gallery in New York, was Bellows' dealer.</div>"
+      ],
+      "sortorder": 1
+    },
+    {
+      "citations": [],
+      "date": "1922-",
+      "description": "The Cleveland Museum of Art, Cleveland, OH",
+      "footnotes": [],
+      "sortorder": 2
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "object",
+  "related_works": [
+    {
+      "description": "A Stag at Sharkey's, 1916. George Bellows (American, 1882–1925). Lithograph; image: 26.7 x 20 cm (10 1/2 x 7 7/8 in.). The Cleveland Museum of Art, Gift of Charles T. Brooks, 1921.909",
+      "id": 103801,
+      "relationship": null
+    }
+  ],
+  "share_license_status": "CC0",
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "sortable_date": 1909,
+  "state_of_the_work": null,
+  "support_materials": [],
+  "technique": "oil on canvas",
+  "title": "Stag at Sharkey's",
+  "tombstone": "Stag at Sharkey's, 1909. George Bellows (American, 1882–1925). Oil on canvas; framed: 110 x 140.5 x 8.5 cm (43 5/16 x 55 5/16 x 3 3/8 in.); unframed: 92 x 122.6 cm (36 1/4 x 48 1/4 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1922.1133",
+  "type": "Painting",
+  "updated_at": "2026-10-20 11:25:15.110000",
+  "url": "https://clevelandart.org/art/1922.1133",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "1968.22"
+      },
+      {
+        "accession_number": "1968.100"
+      },
+      {
+        "accession_number": "2009.22.75"
+      },
+      {
+        "accession_number": "1976.2"
+      },
+      {
+        "accession_number": "2023.197.11"
+      },
+      {
+        "accession_number": "1953.156"
+      }
+    ],
+    "updated_on": "2026-10-19T00:00:00"
+  }
+}

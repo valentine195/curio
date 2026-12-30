@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: curio-config
+  namespace: curio
+data:
+  BIND_ADDR: "0.0.0.0:8080"
+  MEDIA_CACHE_DIR: "/var/cache/curio/media"
+  MEDIA_CACHE_MAX_BYTES: "16106127360"
+  TRANSCODE_PERMITS: "4"
+  POLL_INTERVAL_MS: "2000"
+  RUST_LOG: "info,curio_api=info,curio_worker=info"

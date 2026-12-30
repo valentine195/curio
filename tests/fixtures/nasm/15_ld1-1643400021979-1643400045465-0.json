@@ -1,0 +1,228 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv98b1c1293-4e83-4df9-b9bc-6e648e6c9d56",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A20140329000-NASM2016-02451",
+            "extDescrAccessibility": "Robbins Medallion, STS-7, sterling silver. Obverse:  Challenger, Crippen, Fabian, Hauck, Ride, Thagard, Launched June 18, 1983, Landed June 24, 1983, RW15 Edwards AFB, CA.  Reverse reproduces STS-7 patch.",
+            "guid": "http://n2t.net/ark:/65665/gf4eea78dd3-dcd4-48b1-a8b8-5c20c1a1165e",
+            "height": 4480,
+            "id": "media:NASM-A20140329000-NASM2016-02451",
+            "idsId": "NASM-A20140329000-NASM2016-02451",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "2721x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02451.tif",
+                "width": 2721
+              },
+              {
+                "dimensions": "2721x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02451.jpg",
+                "width": 2721
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02451_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02451_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A20140329000-NASM2016-02451",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4063
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A20140329000-NASM2016-02452",
+            "extDescrAccessibility": "Robbins Medallion, STS-7, sterling silver. Obverse:  Challenger, Crippen, Fabian, Hauck, Ride, Thagard, Launched June 18, 1983, Landed June 24, 1983, RW15 Edwards AFB, CA.  Reverse reproduces STS-7 patch.",
+            "guid": "http://n2t.net/ark:/65665/gf4b07af98f-146c-4228-aaf2-88bd385ee99b",
+            "height": 4480,
+            "id": "media:NASM-A20140329000-NASM2016-02452",
+            "idsId": "NASM-A20140329000-NASM2016-02452",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "2721x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02452.tif",
+                "width": 2721
+              },
+              {
+                "dimensions": "2721x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02452.jpg",
+                "width": 2721
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02452_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A20140329000-NASM2016-02452_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A20140329000-NASM2016-02452",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4063
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nasm_A20140329000",
+      "record_link": "http://n2t.net/ark:/65665/nv98b1c1293-4e83-4df9-b9bc-6e648e6c9d56",
+      "title": {
+        "content": "Medallion, Robbins, STS-7, Sally Ride",
+        "label": "Object Name"
+      },
+      "title_sort": "MEDALLION, ROBBINS, STS-7, SALLY RIDE",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Tam O'Shaughnessy",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A20140329000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Robbins Co.",
+          "label": "Manufacturer"
+        },
+        {
+          "content": "Sally K. Ride",
+          "label": "Owner"
+        }
+      ],
+      "notes": [
+        {
+          "content": "This numbered STS-7 Robbins medallion was owned by Dr. Sally K. Ride. STS-7 was historic for making Ride the first American woman in space. The medallion's design incorporates the shuttle's large robotic \"arm\" bent in the shape of a seven, signifying the mission number. The starburst below the shuttle uses gender symbols, four male and one female, to create a five-pointed star representing the crew members. The first photograph of a shuttle in orbit was taken during STS-7, and Ride, along with another crew member specially trained to operate the robotic arm, arranged for the arm to be seen in the photograph in the shape of a seven, the same as it appears on the medallion.",
+          "label": "Summary"
+        },
+        {
+          "content": "Sally Ride became the first American woman in space when she flew aboard STS-7 in 1983. Her second and last space mission was STS-41G in 1984. A physicist with a Ph.D., she joined the astronaut corps in 1978 as a part of the first class of astronauts recruited specifically for the Space Shuttle Program. Viewed as a leader in the NASA community, she served on the Rogers Commission after the Challenger disaster in 1986 as well as the Columbia Accident Investigation Board (CAIB) in 2003. She also led the task force that produced a visionary strategic planning report in 1987 titled, “NASA Leadership and America’s Future in Space,” but known popularly as the Ride Report.",
+          "label": "Summary"
+        },
+        {
+          "content": "After she retired from NASA in 1987, Dr. Ride taught first at Stanford and later at the University of California, San Diego. Until her death in 2012, she was president and CEO of Sally Ride Science, a company that promoted science education.",
+          "label": "Summary"
+        },
+        {
+          "content": "Dr. Ride’s partner, Dr. Tam O’Shaughnessy, donated the medallion to the Museum in 2013.",
+          "label": "Summary"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "MEMORABILIA-Events",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Silver Metal",
+          "label": "Materials"
+        },
+        {
+          "content": "Overall: 3.8 × 0.3cm (1 1/2 × 1/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States of America",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United States of America",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Ride, Sally K.",
+        "Robbins Co."
+      ],
+      "object_type": [
+        "Memorabilia"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States of America"
+      ],
+      "usage_flag": [
+        "Space",
+        "Women",
+        "Space Shuttle",
+        "Popular Culture",
+        "Missions",
+        "Memorabilia"
+      ]
+    }
+  },
+  "docSignature": "b2f53d16c7c18b77e5d0ce614ae2d678",
+  "hash": "039c4df2669c549ae361ca4f109adafbbc7b51fe",
+  "id": "ld1-1643400021979-1643400045465-0",
+  "lastTimeUpdated": 1792830826,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Medallion, Robbins, STS-7, Sally Ride",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A20140329000",
+  "version": ""
+}

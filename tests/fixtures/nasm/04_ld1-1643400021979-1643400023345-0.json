@@ -1,0 +1,349 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv9fcbba9f8-7ce0-466f-93df-06f404ec6b30",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_001-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf4cd7a8194-9f79-4bc0-97f5-40297cf3538d",
+            "height": 3520,
+            "id": "media:NASM-21470783E78E2_001-000001",
+            "idsId": "NASM-21470783E78E2_001-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_001-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_001-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_001-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_001-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_002-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf420187ee6-bcb4-4d1b-9d95-5f9640dcfdd7",
+            "height": 3520,
+            "id": "media:NASM-21470783E78E2_002-000001",
+            "idsId": "NASM-21470783E78E2_002-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_002-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_002-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_002-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_002-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_003-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf4293cadfa-73bd-4983-a5f4-e0ff69c9ee02",
+            "height": 3627,
+            "id": "media:NASM-21470783E78E2_003-000001",
+            "idsId": "NASM-21470783E78E2_003-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5472x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_003-000001.jpg",
+                "width": 5472
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_003-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_003-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_003-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_004-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf43c79c122-e94a-4f93-a9f3-022bfd64aa76",
+            "height": 3520,
+            "id": "media:NASM-21470783E78E2_004-000001",
+            "idsId": "NASM-21470783E78E2_004-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_004-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_004-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_004-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_004-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_005-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf4a34e506f-d79b-4eae-b5cb-4550e1ba62dd",
+            "height": 3520,
+            "id": "media:NASM-21470783E78E2_005-000001",
+            "idsId": "NASM-21470783E78E2_005-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_005-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_005-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_005-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_005-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_006-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf43e63010c-c86c-4fe9-b44b-f0aa776d1945",
+            "height": 3520,
+            "id": "media:NASM-21470783E78E2_006-000001",
+            "idsId": "NASM-21470783E78E2_006-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_006-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_006-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_006-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_006-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_007-000001",
+            "extDescrAccessibility": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+            "guid": "http://n2t.net/ark:/65665/gf4cc1f5b82-fa76-4037-a34d-76d8bc605324",
+            "height": 3520,
+            "id": "media:NASM-21470783E78E2_007-000001",
+            "idsId": "NASM-21470783E78E2_007-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_007-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_007-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-21470783E78E2_007-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_007-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          }
+        ],
+        "mediaCount": 7
+      },
+      "record_ID": "nasm_A19601472000",
+      "record_link": "http://n2t.net/ark:/65665/nv9fcbba9f8-7ce0-466f-93df-06f404ec6b30",
+      "title": {
+        "content": "Generator, Tachometer, German,",
+        "label": "Object Name"
+      },
+      "title_sort": "GENERATOR, TACHOMETER, GERMAN,",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the U.S. Air Force",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19601472000",
+          "label": "Inventory Number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+          "label": "Physical Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "INSTRUMENTS-Engine & Fuel",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Steel, Non-Magnetic Metal Alloy, Paint",
+          "label": "Materials"
+        },
+        {
+          "content": "3-D: 6 × 6 × 9.2cm (2 3/8 × 2 3/8 × 3 5/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Germany",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "Germany",
+            "type": "Country"
+          }
+        }
+      ],
+      "object_type": [
+        "Engines"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Germany"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Instruments"
+      ]
+    }
+  },
+  "docSignature": "f652ca11f9ab2df21e4e4d19824174df",
+  "hash": "013292b94193c7341efda15c0bd461298b7bcaa2",
+  "id": "ld1-1643400021979-1643400023345-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Generator, Tachometer, German,",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19601472000",
+  "version": ""
+}

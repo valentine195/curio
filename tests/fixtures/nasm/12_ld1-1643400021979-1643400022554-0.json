@@ -1,0 +1,361 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv9eaad715f-42a3-4eca-981e-9d0b5be662aa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_001-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf410988055-86f3-4f0a-ae2b-fc89e16a34aa",
+            "height": 3520,
+            "id": "media:NASM-4754D067E6662_001-000001",
+            "idsId": "NASM-4754D067E6662_001-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_001-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_001-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_001-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_001-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_002-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf4851069b5-7b85-4b38-a82b-71e1bd6b4493",
+            "height": 3520,
+            "id": "media:NASM-4754D067E6662_002-000001",
+            "idsId": "NASM-4754D067E6662_002-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_002-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_002-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_002-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_002-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_003-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf40c46cceb-9594-4a99-acfa-958bf4e7765c",
+            "height": 3627,
+            "id": "media:NASM-4754D067E6662_003-000001",
+            "idsId": "NASM-4754D067E6662_003-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5472x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_003-000001.jpg",
+                "width": 5472
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_003-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_003-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_003-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_004-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf48498326e-52f0-47cd-bf0d-4f847b1b33f2",
+            "height": 3520,
+            "id": "media:NASM-4754D067E6662_004-000001",
+            "idsId": "NASM-4754D067E6662_004-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_004-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_004-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_004-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_004-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_005-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf45b5ff421-392f-4b45-ab30-eb205fce1ccb",
+            "height": 3520,
+            "id": "media:NASM-4754D067E6662_005-000001",
+            "idsId": "NASM-4754D067E6662_005-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_005-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_005-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_005-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_005-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_006-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf4f138272b-dd2c-47b7-bfd9-c99dcbc99402",
+            "height": 3520,
+            "id": "media:NASM-4754D067E6662_006-000001",
+            "idsId": "NASM-4754D067E6662_006-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_006-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_006-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_006-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_006-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_007-000001",
+            "extDescrAccessibility": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+            "guid": "http://n2t.net/ark:/65665/gf48aecab8d-e5c3-46fb-8ae8-8b4973bc0de2",
+            "height": 3520,
+            "id": "media:NASM-4754D067E6662_007-000001",
+            "idsId": "NASM-4754D067E6662_007-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_007-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_007-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-4754D067E6662_007-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_007-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          }
+        ],
+        "mediaCount": 7
+      },
+      "record_ID": "nasm_A19570099000",
+      "record_link": "http://n2t.net/ark:/65665/nv9eaad715f-42a3-4eca-981e-9d0b5be662aa",
+      "title": {
+        "content": "Barograph",
+        "label": "Object Name"
+      },
+      "title_sort": "BAROGRAPH",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the Department of Commerce",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19570099000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Douglass Products Corp.",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+          "label": "Physical Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "INSTRUMENTS-Scientific",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Steel, Aluminum Alloy, Copper Alloy, Paper, Coated Leather, Synthetic Fabric, Plastic, Paint, Grease Pencil, Adhesive, Ink, Unknown Sealant",
+          "label": "Materials"
+        },
+        {
+          "content": "3-D: 12.4 × 8.6 × 4.1cm (4 7/8 × 3 3/8 × 1 5/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States of America",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United States of America",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Douglass Products Corp."
+      ],
+      "object_type": [
+        "Scientific instruments"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States of America"
+      ],
+      "topic": [
+        "Science"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Instruments"
+      ]
+    }
+  },
+  "docSignature": "9df47634314a88cbdb357c25a9fffc30",
+  "hash": "02041203f01aafddf22f0ed59cd8725d36f3ced9",
+  "id": "ld1-1643400021979-1643400022554-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Barograph",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19570099000",
+  "version": ""
+}

@@ -1,0 +1,6516 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699637073839,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "88d8c30f-c1d5-39f2-8c09-b1a18bb2b268",
+            "source": "enh-ss"
+          },
+          {
+            "id": "88d8c30f-c1d5-39f2-8c09-b1a18bb2b268",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-146411",
+      "processed": 1783374943637,
+      "sequence": 28907230,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co146411",
+      "uuid": "88d8c30f-c1d5-39f2-8c09-b1a18bb2b268"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Biochemistry",
+        "type": "category1",
+        "value": "SCM - Biochemistry"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1953",
+          "source": "catalogue",
+          "to": "1953",
+          "value": "1953"
+        },
+        {
+          "from": "1953",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1953",
+          "value": "1953"
+        },
+        {
+          "from": "1953",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1953",
+          "value": "1953"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Crick, Francis; Watson, James Dewey"
+            }
+          ],
+          "summary": {
+            "title": "Crick, Francis; Watson, James Dewey"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-37755",
+            "uid": "cp37755",
+            "uuid": "9d823f11-0eaf-316e-af6b-cab9eb4bbbd8"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-11-24"
+                }
+              ],
+              "type": "SAC"
+            }
+          },
+          "summary": {
+            "title": "James Dewey Watson"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-37182",
+            "uid": "cp37182",
+            "uuid": "00fc1f7e-0370-32e4-b97e-61a10fbcb5a7"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-11-24"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "maker; SAC"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Francis Crick"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "England, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "England, United Kingdom"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-139",
+            "uid": "cd139",
+            "uuid": "9660ec71-ab89-3a8d-a4fa-31b90d197dc0"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-11-24"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "England"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Reconstruction of the double helix model of DNA, originally by Francis Crick and James Watson, 1953, using some of the original metal plates, made by Farooq Hussain at King's College London, 1977"
+      },
+      {
+        "type": "web description",
+        "value": "In 1953, the British and American molecular biologists Francis Crick and James Watson pulled off one of the most profound scientific triumphs of the century. Using their knowledge of chemical bonds, along with X-ray crystallography results from the British chemist Rosalind Franklin, they worked out the double-helix structure of DNA (deoxyribonucleic acid), the molecule that acts as a blueprint for all living things.\n\nWithin a decade, scientists had worked out how information is coded along the molecule. This reconstruction of Watson and Crick's model includes some of the original metal plates they used (Inv. No. 1977-300)."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1977-310"
+      },
+      {
+        "type": "file number",
+        "value": "996/45/3"
+      },
+      {
+        "type": "potential piece",
+        "value": "TEMP1073977"
+      },
+      {
+        "value": "T/1977-310"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "King's College, London"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 1850 mm x 1230 mm x 1250 mm,"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "49 3/16"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "1250"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "72 13/16"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "1850"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "48 7/16"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "1230"
+        }
+      ],
+      "display": "overall: 1850 mm x 1230 mm x 1250 mm,"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-40774",
+          "source": "smgi",
+          "uid": "i40774",
+          "uuid": "fa6aa892-1d4d-3581-abea-68f9443d126b"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/774/large_1977_0310__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 123474
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/40/774/large_thumbnail_1977_0310__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30654
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/774/medium_1977_0310__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 55178
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/774/medium_thumbnail_1977_0310__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21832
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/774/small_thumbnail_1977_0310__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15826
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/774/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50584744
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "1"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:37"
+      },
+      {
+        "@admin": {
+          "id": "media-40775",
+          "source": "smgi",
+          "uid": "i40775",
+          "uuid": "bc2d0211-8c53-3c95-a116-15a0f96eb86e"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/775/large_1977_0310__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 123681
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/775/large_thumbnail_1977_0310__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30847
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/775/medium_1977_0310__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54951
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/775/medium_thumbnail_1977_0310__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21826
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/775/small_thumbnail_1977_0310__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15806
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/775/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47870242
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "2"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:38"
+      },
+      {
+        "@admin": {
+          "id": "media-40772",
+          "source": "smgi",
+          "uid": "i40772",
+          "uuid": "11594841-f710-3bee-93f1-a60c3e9212bd"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/772/large_1977_0310__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 122189
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/772/large_thumbnail_1977_0310__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30801
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/772/medium_1977_0310__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54624
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/772/medium_thumbnail_1977_0310__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21985
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/772/small_thumbnail_1977_0310__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15941
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/772/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50634264
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "3"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:36"
+      },
+      {
+        "@admin": {
+          "id": "media-40773",
+          "source": "smgi",
+          "uid": "i40773",
+          "uuid": "b9992d5d-58ba-3ac0-af95-49411c799519"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/773/large_1977_0310__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 122644
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/773/large_thumbnail_1977_0310__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30540
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/773/medium_1977_0310__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54555
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/773/medium_thumbnail_1977_0310__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21706
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/773/small_thumbnail_1977_0310__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15750
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/773/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 48018208
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "4"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:37"
+      },
+      {
+        "@admin": {
+          "id": "media-40770",
+          "source": "smgi",
+          "uid": "i40770",
+          "uuid": "eccafe26-7b3d-30da-bae5-4a20be14b1cb"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/770/large_1977_0310__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 119097
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/770/large_thumbnail_1977_0310__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30334
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/770/medium_1977_0310__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53709
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/770/medium_thumbnail_1977_0310__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21662
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/770/small_thumbnail_1977_0310__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15730
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/770/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47608842
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "5"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:35"
+      },
+      {
+        "@admin": {
+          "id": "media-40771",
+          "source": "smgi",
+          "uid": "i40771",
+          "uuid": "878d8062-0128-35a4-aef9-ded02a1d28d8"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/771/large_1977_0310__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 119559
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/771/large_thumbnail_1977_0310__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30440
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/771/medium_1977_0310__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54197
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/771/medium_thumbnail_1977_0310__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21844
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/771/small_thumbnail_1977_0310__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15826
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/771/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47546096
+              }
+            },
+            "modified": 1697052760000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "6"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:36"
+      },
+      {
+        "@admin": {
+          "id": "media-40768",
+          "source": "smgi",
+          "uid": "i40768",
+          "uuid": "24907915-2842-3fba-b234-6ca8d7214a85"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/768/large_1977_0310__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 119142
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/768/large_thumbnail_1977_0310__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30181
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/768/medium_1977_0310__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53692
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/768/medium_thumbnail_1977_0310__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21639
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/768/small_thumbnail_1977_0310__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15799
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/768/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47818266
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "7"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:34"
+      },
+      {
+        "@admin": {
+          "id": "media-40769",
+          "source": "smgi",
+          "uid": "i40769",
+          "uuid": "0b502689-2e80-341c-b6f4-7385aacdadc7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/769/large_1977_0310__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 119481
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/769/large_thumbnail_1977_0310__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30817
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/769/medium_1977_0310__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54198
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/769/medium_thumbnail_1977_0310__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22111
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/769/small_thumbnail_1977_0310__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16281
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/769/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47924392
+              }
+            },
+            "modified": 1697052759000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "8"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:35"
+      },
+      {
+        "@admin": {
+          "id": "media-40800",
+          "source": "smgi",
+          "uid": "i40800",
+          "uuid": "e4a2aabb-4e9e-3e10-a4bc-9843ff3e7a78"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/800/large_1977_0310__0033_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1150
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 148018
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/800/large_thumbnail_1977_0310__0033_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 321
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30574
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/800/medium_1977_0310__0033_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 769
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63682
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/800/medium_thumbnail_1977_0310__0033_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 23695
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/800/small_thumbnail_1977_0310__0033_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18632
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/800/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5474
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7312
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 61684976
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "9"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:50"
+      },
+      {
+        "@admin": {
+          "id": "media-40801",
+          "source": "smgi",
+          "uid": "i40801",
+          "uuid": "9642dc37-b70a-37e8-9dc5-d1b4b9912bc8"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/801/large_1977_0310__0034_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 171403
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/801/large_thumbnail_1977_0310__0034_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 40077
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/801/medium_1977_0310__0034_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 71473
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/801/medium_thumbnail_1977_0310__0034_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 28007
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/801/small_thumbnail_1977_0310__0034_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18986
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/801/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 55474654
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "10"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:50"
+      },
+      {
+        "@admin": {
+          "id": "media-40798",
+          "source": "smgi",
+          "uid": "i40798",
+          "uuid": "b8c028fa-4261-344d-b740-6dc2db7d8f12"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/798/large_1977_0310__0031_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1150
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 181172
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/798/large_thumbnail_1977_0310__0031_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 321
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33842
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/798/medium_1977_0310__0031_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 769
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 76617
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/798/medium_thumbnail_1977_0310__0031_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25174
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/798/small_thumbnail_1977_0310__0031_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19575
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/798/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5474
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7312
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 62283102
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "11"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:49"
+      },
+      {
+        "@admin": {
+          "id": "media-40799",
+          "source": "smgi",
+          "uid": "i40799",
+          "uuid": "2c2e179f-7d9b-385f-8642-4a0d157255d5"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/799/large_1977_0310__0032_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1265
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 174515
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/799/large_thumbnail_1977_0310__0032_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 389
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 38343
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/799/medium_1977_0310__0032_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 699
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 66129
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/799/medium_thumbnail_1977_0310__0032_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 233
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27529
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/799/small_thumbnail_1977_0310__0032_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 58
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19383
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/799/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5983
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4927
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42983656
+              }
+            },
+            "modified": 1697052767000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "12"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:49"
+      },
+      {
+        "@admin": {
+          "id": "media-40796",
+          "source": "smgi",
+          "uid": "i40796",
+          "uuid": "61df12d6-df73-33ff-abb4-30edab4b447a"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/796/large_1977_0310__0029_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 193727
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/796/large_thumbnail_1977_0310__0029_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42924
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/796/medium_1977_0310__0029_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 78640
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/796/medium_thumbnail_1977_0310__0029_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29505
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/796/small_thumbnail_1977_0310__0029_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19598
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/796/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 62064368
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "13"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:48"
+      },
+      {
+        "@admin": {
+          "id": "media-40797",
+          "source": "smgi",
+          "uid": "i40797",
+          "uuid": "4f3f8802-bfb2-3694-a08f-49e8f465e3b6"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/797/large_1977_0310__0030_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1150
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 222248
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/797/large_thumbnail_1977_0310__0030_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 321
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 36732
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/797/medium_1977_0310__0030_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 769
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 88229
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/797/medium_thumbnail_1977_0310__0030_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26772
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/797/small_thumbnail_1977_0310__0030_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20694
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/797/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5474
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7312
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 60751810
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "14"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:48"
+      },
+      {
+        "@admin": {
+          "id": "media-40794",
+          "source": "smgi",
+          "uid": "i40794",
+          "uuid": "b3408a4a-b132-3f83-8ebb-08cc47aaef41"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/794/large_1977_0310__0027_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 122063
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/794/large_thumbnail_1977_0310__0027_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29899
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/794/medium_1977_0310__0027_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53260
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/794/medium_thumbnail_1977_0310__0027_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21466
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/794/small_thumbnail_1977_0310__0027_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15847
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/794/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 57429394
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "15"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:47"
+      },
+      {
+        "@admin": {
+          "id": "media-40795",
+          "source": "smgi",
+          "uid": "i40795",
+          "uuid": "ea0adf5a-5e25-3ec4-87ef-1417ad23a118"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/795/large_1977_0310__0028_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 123900
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/795/large_thumbnail_1977_0310__0028_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30950
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/795/medium_1977_0310__0028_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54325
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/795/medium_thumbnail_1977_0310__0028_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22250
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/795/small_thumbnail_1977_0310__0028_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16617
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/795/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 56698156
+              }
+            },
+            "modified": 1697052766000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "16"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:47"
+      },
+      {
+        "@admin": {
+          "id": "media-40792",
+          "source": "smgi",
+          "uid": "i40792",
+          "uuid": "e5babc0c-9101-38b4-b4de-3e37edaa18a4"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/792/large_1977_0310__0025_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 123104
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/792/large_thumbnail_1977_0310__0025_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30734
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/792/medium_1977_0310__0025_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54303
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/792/medium_thumbnail_1977_0310__0025_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21971
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/792/small_thumbnail_1977_0310__0025_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16197
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/792/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54339662
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "17"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:46"
+      },
+      {
+        "@admin": {
+          "id": "media-40793",
+          "source": "smgi",
+          "uid": "i40793",
+          "uuid": "00cdc16c-a918-3e85-bab0-3dcfcc947206"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/793/large_1977_0310__0026_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 122377
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/793/large_thumbnail_1977_0310__0026_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30180
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/793/medium_1977_0310__0026_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53245
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/793/medium_thumbnail_1977_0310__0026_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21562
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/793/small_thumbnail_1977_0310__0026_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15971
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/793/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 57566834
+              }
+            },
+            "modified": 1697052765000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "18"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:47"
+      },
+      {
+        "@admin": {
+          "id": "media-40790",
+          "source": "smgi",
+          "uid": "i40790",
+          "uuid": "07273e52-cf88-33f1-ad6d-ac7eb39631ac"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/790/large_1977_0310__0023_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 118860
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/790/large_thumbnail_1977_0310__0023_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29718
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/790/medium_1977_0310__0023_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 52519
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/790/medium_thumbnail_1977_0310__0023_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21511
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/790/small_thumbnail_1977_0310__0023_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15929
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/790/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 57823454
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "19"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:45"
+      },
+      {
+        "@admin": {
+          "id": "media-40791",
+          "source": "smgi",
+          "uid": "i40791",
+          "uuid": "d3db0c7f-6efc-3a08-9d7c-f3e735b27159"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/791/large_1977_0310__0024_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 119829
+              }
+            },
+            "modified": 1729182503000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/791/large_thumbnail_1977_0310__0024_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22568
+              }
+            },
+            "modified": 1729182503000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/791/medium_1977_0310__0024_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 431
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31940
+              }
+            },
+            "modified": 1729182503000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/791/medium_thumbnail_1977_0310__0024_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 14206
+              }
+            },
+            "modified": 1729182503000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/791/small_thumbnail_1977_0310__0024_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8522
+              }
+            },
+            "modified": 1729182503000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/791/EReconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54284972
+              }
+            },
+            "modified": 1729182503000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "20"
+        },
+        "upload_sort": "2015-06-04 20:56:46"
+      },
+      {
+        "@admin": {
+          "id": "media-40788",
+          "source": "smgi",
+          "uid": "i40788",
+          "uuid": "7e6eb4c0-921d-3c03-bb6c-03fab04fa3ef"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/788/large_1977_0310__0021_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 121650
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/788/large_thumbnail_1977_0310__0021_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29918
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/788/medium_1977_0310__0021_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53256
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/788/medium_thumbnail_1977_0310__0021_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21414
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/788/small_thumbnail_1977_0310__0021_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15847
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/788/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53751982
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "21"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:44"
+      },
+      {
+        "@admin": {
+          "id": "media-40789",
+          "source": "smgi",
+          "uid": "i40789",
+          "uuid": "daa277d2-ee58-3a6a-930f-7a716a4dcb88"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/789/large_1977_0310__0022_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 120135
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/789/large_thumbnail_1977_0310__0022_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30393
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/789/medium_1977_0310__0022_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53306
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/789/medium_thumbnail_1977_0310__0022_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22051
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/789/small_thumbnail_1977_0310__0022_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16447
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/789/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53724586
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "22"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:45"
+      },
+      {
+        "@admin": {
+          "id": "media-40786",
+          "source": "smgi",
+          "uid": "i40786",
+          "uuid": "c9aeeaea-a607-36ad-a948-47ac68ed7337"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/786/large_1977_0310__0019_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 124678
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/786/large_thumbnail_1977_0310__0019_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31079
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/786/medium_1977_0310__0019_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 55084
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/786/medium_thumbnail_1977_0310__0019_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22294
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/786/small_thumbnail_1977_0310__0019_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16242
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/786/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54154780
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "23"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:43"
+      },
+      {
+        "@admin": {
+          "id": "media-40787",
+          "source": "smgi",
+          "uid": "i40787",
+          "uuid": "d512a3a9-2094-37c1-8b5b-923bd53cfe16"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/787/large_1977_0310__0020_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 123365
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/787/large_thumbnail_1977_0310__0020_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30456
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/787/medium_1977_0310__0020_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53798
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/787/medium_thumbnail_1977_0310__0020_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21777
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/787/small_thumbnail_1977_0310__0020_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15929
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/787/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54022148
+              }
+            },
+            "modified": 1697052764000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "24"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:44"
+      },
+      {
+        "@admin": {
+          "id": "media-40784",
+          "source": "smgi",
+          "uid": "i40784",
+          "uuid": "baae6680-ab82-3909-834f-772c2ddf098a"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/784/large_1977_0310__0017_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 124092
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/784/large_thumbnail_1977_0310__0017_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30478
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/784/medium_1977_0310__0017_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54049
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/784/medium_thumbnail_1977_0310__0017_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21707
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/784/small_thumbnail_1977_0310__0017_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15844
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/784/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54056754
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "25"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:42"
+      },
+      {
+        "@admin": {
+          "id": "media-40785",
+          "source": "smgi",
+          "uid": "i40785",
+          "uuid": "0aa87d00-269d-3a51-a052-ec0df7b995ac"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/785/large_1977_0310__0018_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 125729
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/785/large_thumbnail_1977_0310__0018_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30919
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/785/medium_1977_0310__0018_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 55356
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/785/medium_thumbnail_1977_0310__0018_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21984
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/785/small_thumbnail_1977_0310__0018_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16019
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/785/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54037106
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "26"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:43"
+      },
+      {
+        "@admin": {
+          "id": "media-40782",
+          "source": "smgi",
+          "uid": "i40782",
+          "uuid": "e0c15602-6bde-3391-b688-983e2a7762fd"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/782/large_1977_0310__0015_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 147569
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/782/large_thumbnail_1977_0310__0015_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34994
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/782/medium_1977_0310__0015_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 62910
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/782/medium_thumbnail_1977_0310__0015_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24150
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/782/small_thumbnail_1977_0310__0015_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16941
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/782/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 58882758
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "27"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:41"
+      },
+      {
+        "@admin": {
+          "id": "media-40783",
+          "source": "smgi",
+          "uid": "i40783",
+          "uuid": "9d17bce8-308e-3ece-8567-395057d69a6d"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/783/large_1977_0310__0016_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 164654
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/783/large_thumbnail_1977_0310__0016_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 38669
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/783/medium_1977_0310__0016_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 70196
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/783/medium_thumbnail_1977_0310__0016_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26452
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/783/small_thumbnail_1977_0310__0016_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18110
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/783/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 58449612
+              }
+            },
+            "modified": 1697052763000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "28"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:42"
+      },
+      {
+        "@admin": {
+          "id": "media-40780",
+          "source": "smgi",
+          "uid": "i40780",
+          "uuid": "525b09d5-1b5e-3439-99c0-40d39380227d"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/780/large_1977_0310__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 161979
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/780/large_thumbnail_1977_0310__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 39118
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/780/medium_1977_0310__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 69907
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/780/medium_thumbnail_1977_0310__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26467
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/780/small_thumbnail_1977_0310__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17996
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/780/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 58866498
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "29"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:40"
+      },
+      {
+        "@admin": {
+          "id": "media-40781",
+          "source": "smgi",
+          "uid": "i40781",
+          "uuid": "135c31ba-0d79-314d-92e4-8aa548cb52b7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/781/large_1977_0310__0014_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 146049
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/781/large_thumbnail_1977_0310__0014_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35330
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/781/medium_1977_0310__0014_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 769
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63161
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/781/medium_thumbnail_1977_0310__0014_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24525
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/781/small_thumbnail_1977_0310__0014_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17165
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/781/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 58079218
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "30"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:41"
+      },
+      {
+        "@admin": {
+          "id": "media-40778",
+          "source": "smgi",
+          "uid": "i40778",
+          "uuid": "a69f6416-ffed-3ca3-9d08-dc63d0b48d94"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/778/large_1977_0310__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 122369
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/778/large_thumbnail_1977_0310__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31231
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/778/medium_1977_0310__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 55055
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/778/medium_thumbnail_1977_0310__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22313
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/778/small_thumbnail_1977_0310__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16102
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/778/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50283512
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "31"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:39"
+      },
+      {
+        "@admin": {
+          "id": "media-40779",
+          "source": "smgi",
+          "uid": "i40779",
+          "uuid": "fbd75b7f-4423-3392-9cc2-da4d35a3bc46"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/779/large_1977_0310__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 119114
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/779/large_thumbnail_1977_0310__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30548
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/779/medium_1977_0310__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53989
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/779/medium_thumbnail_1977_0310__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21832
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/779/small_thumbnail_1977_0310__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15884
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/779/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50051566
+              }
+            },
+            "modified": 1697052762000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "32"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:40"
+      },
+      {
+        "@admin": {
+          "id": "media-40776",
+          "source": "smgi",
+          "uid": "i40776",
+          "uuid": "f52d9477-bfd3-37c5-896e-0f73830e987c"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/776/large_1977_0310__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 125222
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/776/large_thumbnail_1977_0310__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31717
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/776/medium_1977_0310__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 56084
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/776/medium_thumbnail_1977_0310__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22542
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/776/small_thumbnail_1977_0310__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16159
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/776/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 48079242
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "33"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:38"
+      },
+      {
+        "@admin": {
+          "id": "media-40777",
+          "source": "smgi",
+          "uid": "i40777",
+          "uuid": "69e49c85-6cad-3855-98ab-9ef8dab262fe"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/777/large_1977_0310__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1119
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 124234
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/777/large_thumbnail_1977_0310__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 439
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31569
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/777/medium_1977_0310__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 791
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 56261
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/777/medium_thumbnail_1977_0310__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 264
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22443
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "40/777/small_thumbnail_1977_0310__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 66
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16107
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "40/777/Reconstruction_of_the_double_helix_model_of_DNA_built_by.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6915
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5038
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 52103116
+              }
+            },
+            "modified": 1697052761000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "34"
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Reconstruction of the double helix model of DNA built by"
+          }
+        ],
+        "upload_sort": "2015-06-04 20:56:39"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "molecular model"
+      },
+      {
+        "type": "object name",
+        "value": "molecular model"
+      }
+    ],
+    "summary": {
+      "title": "Crick and Watson's DNA Molecular Model"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Crick and Watson's DNA Molecular Model"
+      }
+    ]
+  },
+  "id": "co146411",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co146411/crick-and-watsons-dna-molecular-model"
+  },
+  "relationships": {
+    "people": {
+      "data": [
+        {
+          "id": "undefined",
+          "type": "people"
+        },
+        {
+          "id": "undefined",
+          "type": "people"
+        }
+      ]
+    }
+  },
+  "type": "objects"
+}

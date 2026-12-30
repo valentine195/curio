@@ -1,0 +1,1274 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699639426658,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "9b3c66d5-7bec-34b1-b9f6-a140e823bc82",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-8405258",
+      "processed": 1796118125932,
+      "sequence": 30173901,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co8405258",
+      "uuid": "9b3c66d5-7bec-34b1-b9f6-a140e823bc82"
+    },
+    "category": [
+      {
+        "museum": "SIM",
+        "name": "Motive Power",
+        "type": "category1",
+        "value": "SIM - Motive Power"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1864",
+          "source": "catalogue",
+          "to": "1864",
+          "value": "1864"
+        },
+        {
+          "from": "1864",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1864",
+          "value": "1864"
+        }
+      ],
+      "maker": [
+        {
+          "@admin": {
+            "id": "agent-146708",
+            "uid": "cp146708",
+            "uuid": "7e1783a0-fa3e-34d0-8525-fb066a51dec8"
+          },
+          "@entity": "reference",
+          "@link": {
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Earnshaw & Holt"
+          }
+        },
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Earnshaw & Holt"
+            }
+          ],
+          "summary": {
+            "title": "Earnshaw & Holt"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Rochdale, Rochdale, Greater Manchester, England, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "Rochdale, Rochdale, Greater Manchester, England, United Kingdom"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-820",
+            "uid": "cd820",
+            "uuid": "fd8f0a7c-7b9b-35cd-8a1a-f9238e9063d0"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2015",
+                  "primary": true,
+                  "to": "2015",
+                  "value": "2015-02-03"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Rochdale"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Horizontal single-cylinder condensing engine, made by Earnshaw and Holt, Rochdale, 1864. Slide valve, speed 63 rpm, power output 250 horsepower."
+      },
+      {
+        "type": "web description",
+        "value": "This engine was used to make tartan at Durn Mill. Durn Mill was operated by A. & J. Law. Durn Mill was an integrated mill which both spun and wove wool.\n\nRemarkably this engine only ever had one part replaced during its 80-year working life - the governor, which was replaced with the current Lumb governor in 1921.\n\nHorizontal condensing engines like this were much more efficient than earlier beam engines, and could withstand higher pressure, making them more powerful. The wooden cladding on the cylinder provides insulation, stopping the heat from escaping."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "Y1975.2"
+      },
+      {
+        "type": "SHIC code",
+        "value": "SHIC: 4.4422"
+      }
+    ],
+    "inscription": [
+      {
+        "details": [
+          {
+            "transcription": "Inscription embossed: side of engine, near piston casing: \"Earnshaw & Holt Boilermakers & Engineers Rochdale 1864\""
+          }
+        ],
+        "type": "inscription"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Gift of H. & A. Winterburn"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 3.4 m x 8.5 m,"
+        },
+        {
+          "dimension": "depth",
+          "units": "ft",
+          "value": "27 7/8"
+        },
+        {
+          "dimension": "depth",
+          "units": "m",
+          "value": "8.5"
+        },
+        {
+          "dimension": "width",
+          "units": "ft",
+          "value": "11 1/8"
+        },
+        {
+          "dimension": "width",
+          "units": "m",
+          "value": "3.4"
+        }
+      ],
+      "display": "overall: 3.4 m x 8.5 m,"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-254789",
+          "source": "smgi",
+          "uid": "i254789",
+          "uuid": "53e05338-7fac-3eb0-a265-86041071c31f"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/789/large_y1975_0002__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 369751
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/254/789/large_thumbnail_y1975_0002__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 69213
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/789/medium_y1975_0002__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 163633
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/789/medium_thumbnail_y1975_0002__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54984
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/789/small_thumbnail_y1975_0002__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 46729
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/789/Single_cylinder_slide_valve_horizontal_condensing_engine_from.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9666914
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-22 09:12:39"
+      },
+      {
+        "@admin": {
+          "id": "media-254790",
+          "source": "smgi",
+          "uid": "i254790",
+          "uuid": "6b1f4be9-2174-374a-9004-cbe4fc588f95"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/790/large_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 369538
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/790/large_thumbnail_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 68118
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/790/medium_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 162001
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/790/medium_thumbnail_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53978
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/790/small_thumbnail_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 45834
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/790/Single_cylinder_slide_valve_horizontal_condensing_engine_from.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9675716
+              }
+            },
+            "modified": 1731603900000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-22 09:12:47"
+      },
+      {
+        "@admin": {
+          "id": "media-251697",
+          "source": "smgi",
+          "uid": "i251697",
+          "uuid": "3cee07ad-4828-3e74-93c7-1fd6ba72c8db"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "251/697/large_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 322739
+              }
+            },
+            "modified": 1731603896000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "251/697/large_thumbnail_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26729
+              }
+            },
+            "modified": 1731603896000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "251/697/medium_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 108238
+              }
+            },
+            "modified": 1731603896000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "251/697/medium_thumbnail_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16333
+              }
+            },
+            "modified": 1731603896000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "251/697/small_thumbnail_y1975_0002__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 10470
+              }
+            },
+            "modified": 1731603896000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "251/697/Single_cylinder_slide_valve_horizontal_condensing_engine_from.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 32992872
+              }
+            },
+            "modified": 1731603896000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-11-14 10:12:18"
+      },
+      {
+        "@admin": {
+          "id": "media-181740",
+          "source": "smgi",
+          "uid": "i181740",
+          "uuid": "1ed3a801-3df4-3014-836e-1bb9a10b6fe8"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/740/large_cd0636_068_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1024
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 326302
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/740/large_thumbnail_cd0636_068_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 480
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 60188
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/740/medium_cd0636_068_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 384
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 73721
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/740/medium_thumbnail_cd0636_068_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 288
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 39550
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/740/small_thumbnail_cd0636_068_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27095
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "181/740/Single_cylinder_slide_valve_horizontal_condensing_engine_from.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4096
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 75552162
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-09-08 12:18:00"
+      },
+      {
+        "@admin": {
+          "id": "media-181734",
+          "source": "smgi",
+          "uid": "i181734",
+          "uuid": "80d489e9-2c1c-3e82-85cb-d5e74dbc7083"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/734/large_cd0636_067_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1024
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 360240
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/734/large_thumbnail_cd0636_067_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 360
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 49221
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/734/medium_cd0636_067_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 864
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 142554
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/734/medium_thumbnail_cd0636_067_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35162
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/734/small_thumbnail_cd0636_067_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27204
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "181/734/Single_cylinder_slide_valve_horizontal_condensing_engine_from.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4096
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 6144
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 75554878
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-09-08 12:17:44"
+      },
+      {
+        "@admin": {
+          "id": "media-181728",
+          "source": "smgi",
+          "uid": "i181728",
+          "uuid": "db2818a5-6363-388f-8b04-8bd43cc59979"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/728/large_cd0636_066_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1024
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 347903
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/728/large_thumbnail_cd0636_066_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 360
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 49212
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/728/medium_cd0636_066_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 864
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 138680
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/728/medium_thumbnail_cd0636_066_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35215
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/728/small_thumbnail_cd0636_066_101022_ph_1975_2_durn_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27169
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "181/728/Single_cylinder_slide_valve_horizontal_condensing_engine_from.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4096
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 6144
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 75555770
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-09-08 12:17:28"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "steam engine"
+      },
+      {
+        "type": "object name",
+        "value": "steam engine"
+      }
+    ],
+    "summary": {
+      "title": "Durn Mill Steam Engine"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Durn Mill Steam Engine"
+      }
+    ]
+  },
+  "id": "co8405258",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co8405258/durn-mill-steam-engine"
+  },
+  "relationships": {},
+  "type": "objects"
+}

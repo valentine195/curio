@@ -1,0 +1,54 @@
+{
+  "_score": 710811,
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/229393",
+  "artist_display": "Tanaka Atsuko\nJapanese, 1932-2005",
+  "artist_title": "Tanaka Atsuko",
+  "artist_titles": [
+    "Tanaka Atsuko"
+  ],
+  "artwork_type_title": "Painting",
+  "classification_title": "painting",
+  "classification_titles": [
+    "painting"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Through prior purchase from the Mary and Leigh Block Fund",
+  "date_display": "1964",
+  "date_end": 1964,
+  "date_start": 1964,
+  "department_title": "Contemporary Art",
+  "description": null,
+  "dimensions": "90.5 × 72.5 cm (35 5/8 × 28 1/2 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 90,
+      "width": 72
+    }
+  ],
+  "id": 229393,
+  "image_id": "e9611bae-b59f-02ce-276f-79fadca24b19",
+  "is_public_domain": false,
+  "material_titles": [],
+  "medium_display": "Enamel on canvas",
+  "place_of_origin": null,
+  "short_description": null,
+  "style_title": "Gutai group",
+  "subject_titles": [],
+  "technique_titles": [],
+  "term_titles": [
+    "Gutai group",
+    "painting"
+  ],
+  "thumbnail": {
+    "alt_text": "Abstract painting of several various-colored and overlapping rings and circles, looser brushstrokes drape across the circles like winding thread.",
+    "height": 6825,
+    "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAD8uK1QvIls/O1pBNmZEPGpKQ2pLRnZQUG5nV2pnW3xlXmtiYHRmZ3lza4NnWZl9daSHb5efmbqXhK+zrwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAUR4PQ4EnM0kAEMiBAUiUIsUQgAOw==",
+    "width": 5513
+  },
+  "title": "Untitled",
+  "updated_at": "2026-12-28T23:20:23-06:00"
+}

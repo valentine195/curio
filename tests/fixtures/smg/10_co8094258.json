@@ -1,0 +1,1392 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699638317580,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "d399820b-1501-3408-9dc1-bd242a48ae54",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-8094258",
+      "processed": 1790729186132,
+      "sequence": 29661620,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co8094258",
+      "uuid": "d399820b-1501-3408-9dc1-bd242a48ae54"
+    },
+    "category": [
+      {
+        "museum": "NSMM",
+        "name": "Photographic Technology",
+        "type": "category1",
+        "value": "NSMM - Photographic Technology"
+      }
+    ],
+    "component": [
+      {
+        "measurements": {
+          "dimensions": [
+            {
+              "dimension": "depth",
+              "units": "in",
+              "value": "2 3/4"
+            },
+            {
+              "dimension": "depth",
+              "units": "mm",
+              "value": "70"
+            },
+            {
+              "dimension": "height",
+              "units": "in",
+              "value": "7 11/16"
+            },
+            {
+              "dimension": "height",
+              "units": "mm",
+              "value": "196"
+            },
+            {
+              "dimension": "weight",
+              "units": "kg",
+              "value": "0.43"
+            },
+            {
+              "dimension": "weight",
+              "units": "lbs",
+              "value": "0.94799"
+            },
+            {
+              "dimension": "width",
+              "units": "in",
+              "value": "3 3/8"
+            },
+            {
+              "dimension": "width",
+              "units": "mm",
+              "value": "85"
+            }
+          ],
+          "display": "camera: 196 mm x 85 mm x 70 mm, .43 kg"
+        },
+        "name": {
+          "value": "camera"
+        }
+      },
+      {
+        "measurements": {
+          "dimensions": [
+            {
+              "dimension": "depth",
+              "units": "in",
+              "value": "3 3/8"
+            },
+            {
+              "dimension": "depth",
+              "units": "mm",
+              "value": "85"
+            },
+            {
+              "dimension": "height",
+              "units": "in",
+              "value": "4 7/16"
+            },
+            {
+              "dimension": "height",
+              "units": "mm",
+              "value": "112"
+            },
+            {
+              "dimension": "width",
+              "units": "in",
+              "value": "3 3/4"
+            },
+            {
+              "dimension": "width",
+              "units": "mm",
+              "value": "95"
+            }
+          ],
+          "display": "stand: 112 mm x 95 mm x 85 mm,"
+        },
+        "name": {
+          "value": "stand"
+        }
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1990",
+          "source": "catalogue",
+          "to": "1990",
+          "value": "1990"
+        },
+        {
+          "from": "1990",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1990",
+          "value": "1990"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Logitech; Dycam Inc"
+            }
+          ],
+          "summary": {
+            "title": "Logitech; Dycam Inc"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-133207",
+            "uid": "cp133207",
+            "uuid": "b7ef092d-adb5-3366-b909-aeeb92a53fbf"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2010",
+                  "primary": true,
+                  "to": "2010",
+                  "value": "2010-09-08"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "manufacturer"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Dycam Inc"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-132954",
+            "uid": "cp132954",
+            "uuid": "3b274f5a-cf80-3b7d-a8b8-6dc33101a7de"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2010",
+                  "primary": true,
+                  "to": "2010",
+                  "value": "2010-09-08"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "distributor"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Logitech"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Switzerland"
+            }
+          ],
+          "summary": {
+            "title": "Switzerland"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-666",
+            "uid": "cd666",
+            "uuid": "9f892c30-d28a-3a34-abbf-23622a95680c"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2010",
+                  "primary": true,
+                  "to": "2010",
+                  "value": "2010-09-15"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Switzerland"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Logitech FotoMan (Digitalkamera aus der Steinzeit) RA digital camera. Monochrome digital camera. First truly digital camera. 320x240 (later 376x284) resolution; 1Mb internal RAM; fixed focus f4.5 lens. Serial No FAL22921198. In recharging stand, built-in flash. Logitech, Switzerland, 1990"
+      },
+      {
+        "type": "web description",
+        "value": "Logitech FotoMan digital camera, made by Logitech in Switzerland, 1990. The FotoMan was the first digital camera to go on sale. Fuji had created a digital camera as early as 1988, but it was never commercially available. The FotoMan took monochrome pictures, 32 images could be stored in the camera, and images could be uploaded to a PC using the cable supplied with the camera, however the camera lost all of its photos if hte battery ran out. The price of the camera on its release in 1990 was £499."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "2007-5044"
+      },
+      {
+        "type": "File number",
+        "value": "6549"
+      },
+      {
+        "type": "File number",
+        "value": "6560"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "The National Media Museum, Bradford"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "camera: 196 mm x 85 mm x 70 mm, .43 kg; stand: 112 mm x 95 mm x 85 mm,"
+        }
+      ]
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-736074",
+          "source": "smgi",
+          "uid": "i736074",
+          "uuid": "a764944a-2885-35c4-9e64-e101edc19189"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/74/large_2007_5044__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1187
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 73052
+              }
+            },
+            "modified": 1731921042000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/736/74/large_thumbnail_2007_5044__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 414
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15585
+              }
+            },
+            "modified": 1731921042000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/74/medium_2007_5044__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 445
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20681
+              }
+            },
+            "modified": 1731921042000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/74/medium_thumbnail_2007_5044__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 248
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 11495
+              }
+            },
+            "modified": 1731921042000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/74/small_thumbnail_2007_5044__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 62
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8362
+              }
+            },
+            "modified": 1731921042000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "736/74/Logitech_FotoMan__Digitalkamera_aus_der_Steinzeit__RA_digital.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 12208
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 9433
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 143217476
+              }
+            },
+            "modified": 1731921042000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "1"
+        },
+        "upload_sort": "2024-11-18 09:10:35"
+      },
+      {
+        "@admin": {
+          "id": "media-736075",
+          "source": "smgi",
+          "uid": "i736075",
+          "uuid": "fff63138-ad05-3e0e-8ec3-7a683b5733b7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/75/large_2007_5044__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1187
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 69428
+              }
+            },
+            "modified": 1731921057000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/75/large_thumbnail_2007_5044__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 414
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 14846
+              }
+            },
+            "modified": 1731921057000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/75/medium_2007_5044__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 445
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19324
+              }
+            },
+            "modified": 1731921057000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/75/medium_thumbnail_2007_5044__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 248
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 11260
+              }
+            },
+            "modified": 1731921057000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/75/small_thumbnail_2007_5044__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 62
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8327
+              }
+            },
+            "modified": 1731921057000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "736/75/Logitech_FotoMan__Digitalkamera_aus_der_Steinzeit__RA_digital.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 12208
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 9433
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 141629112
+              }
+            },
+            "modified": 1731921057000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "2"
+        },
+        "upload_sort": "2024-11-18 09:10:56"
+      },
+      {
+        "@admin": {
+          "id": "media-736076",
+          "source": "smgi",
+          "uid": "i736076",
+          "uuid": "9b0ee090-5f7a-3b39-bb2e-c2880b3b5f06"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/76/large_2007_5044__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1152
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 78281
+              }
+            },
+            "modified": 1731921074000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/76/large_thumbnail_2007_5044__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16499
+              }
+            },
+            "modified": 1731921074000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/76/medium_2007_5044__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 432
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21233
+              }
+            },
+            "modified": 1731921074000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/76/medium_thumbnail_2007_5044__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 11818
+              }
+            },
+            "modified": 1731921074000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/76/small_thumbnail_2007_5044__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8461
+              }
+            },
+            "modified": 1731921074000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "736/76/Logitech_FotoMan__Digitalkamera_aus_der_Steinzeit__RA_digital.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 14204
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 10652
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 195646620
+              }
+            },
+            "modified": 1731921074000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "3"
+        },
+        "upload_sort": "2024-11-18 09:11:09"
+      },
+      {
+        "@admin": {
+          "id": "media-736077",
+          "source": "smgi",
+          "uid": "i736077",
+          "uuid": "4253628a-4eaf-3d3c-b152-b26adc30f1b8"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/77/large_2007_5044__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1152
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 73308
+              }
+            },
+            "modified": 1731921086000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/77/large_thumbnail_2007_5044__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16695
+              }
+            },
+            "modified": 1731921086000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/77/medium_2007_5044__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 432
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21572
+              }
+            },
+            "modified": 1731921086000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/77/medium_thumbnail_2007_5044__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 12093
+              }
+            },
+            "modified": 1731921086000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/77/small_thumbnail_2007_5044__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8471
+              }
+            },
+            "modified": 1731921086000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "736/77/Logitech_FotoMan__Digitalkamera_aus_der_Steinzeit__RA_digital.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 14204
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 10652
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 194298868
+              }
+            },
+            "modified": 1731921086000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "4"
+        },
+        "upload_sort": "2024-11-18 09:11:24"
+      },
+      {
+        "@admin": {
+          "id": "media-736078",
+          "source": "smgi",
+          "uid": "i736078",
+          "uuid": "55530659-360f-3c72-9157-0cbe7257ae47"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/78/large_2007_5044__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1152
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 148377
+              }
+            },
+            "modified": 1731921097000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/78/large_thumbnail_2007_5044__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19770
+              }
+            },
+            "modified": 1731921097000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/78/medium_2007_5044__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 432
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26748
+              }
+            },
+            "modified": 1731921097000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/78/medium_thumbnail_2007_5044__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 13313
+              }
+            },
+            "modified": 1731921097000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "736/78/small_thumbnail_2007_5044__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8600
+              }
+            },
+            "modified": 1731921097000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "736/78/Logitech_FotoMan__Digitalkamera_aus_der_Steinzeit__RA_digital.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 13836
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 10376
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 237406850
+              }
+            },
+            "modified": 1731921097000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "5"
+        },
+        "upload_sort": "2024-11-18 09:11:36"
+      },
+      {
+        "@admin": {
+          "id": "media-168569",
+          "source": "smgi",
+          "uid": "i168569",
+          "uuid": "6851e08b-ee5b-37c2-8a36-2bc97f4a83de"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "168/569/large_2007_5044.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1028
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 96911
+              }
+            },
+            "modified": 1441689934000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "168/569/large_thumbnail_2007_5044.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 478
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30722
+              }
+            },
+            "modified": 1441689934000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "168/569/medium_2007_5044.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 386
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34250
+              }
+            },
+            "modified": 1441689934000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "168/569/medium_thumbnail_2007_5044.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 287
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25243
+              }
+            },
+            "modified": 1441689934000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "168/569/small_thumbnail_2007_5044.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21375
+              }
+            },
+            "modified": 1441689934000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "168/569/Maker_INVENTORY_NO_OBJECT_NAME__MAKE___MODEL_.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3872
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2592
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30141744
+              }
+            },
+            "modified": 1441689934000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "legal": {
+          "rights": [
+            {
+              "copyright": "Science Museum Group Collection",
+              "licence": "CC BY-NC-ND 4.0"
+            }
+          ]
+        },
+        "position": {
+          "value": "6"
+        },
+        "upload_sort": "2015-09-08 05:25:34"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "digital camera"
+      },
+      {
+        "type": "object name",
+        "value": "digital camera"
+      }
+    ],
+    "summary": {
+      "title": "Logitech FotoMan digital camera"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Logitech FotoMan digital camera"
+      }
+    ]
+  },
+  "id": "co8094258",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co8094258/logitech-fotoman-digital-camera"
+  },
+  "relationships": {},
+  "type": "objects"
+}

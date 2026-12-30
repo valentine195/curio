@@ -1,0 +1,441 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv9b41000fb-14f1-4b96-b746-74e7648b4cf1",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05132",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf461179628-850a-496e-b027-256cc2c16941",
+            "height": 6121,
+            "id": "media:NASM-A19900256000-NASM2014-05132",
+            "idsId": "NASM-A19900256000-NASM2014-05132",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6600x6312",
+                "height": 6312,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05132.tif",
+                "width": 6600
+              },
+              {
+                "dimensions": "6600x6312",
+                "height": 6312,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05132.jpg",
+                "width": 6600
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05132_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05132_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05132",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05131",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf42b15a52c-3bd8-4176-8779-0eed7c7959c1",
+            "height": 6400,
+            "id": "media:NASM-A19900256000-NASM2014-05131",
+            "idsId": "NASM-A19900256000-NASM2014-05131",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4609x6600",
+                "height": 6600,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05131.tif",
+                "width": 4609
+              },
+              {
+                "dimensions": "4609x6600",
+                "height": 6600,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05131.jpg",
+                "width": 4609
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05131_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05131_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05131",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4469
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05129",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4ca6a9e92-3c61-4a41-b246-b8fd9db6d5ed",
+            "height": 6400,
+            "id": "media:NASM-A19900256000-NASM2014-05129",
+            "idsId": "NASM-A19900256000-NASM2014-05129",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4950x6600",
+                "height": 6600,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05129.tif",
+                "width": 4950
+              },
+              {
+                "dimensions": "4950x6600",
+                "height": 6600,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05129.jpg",
+                "width": 4950
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05129_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05129_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05129",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4800
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05128",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf43cdf3f60-2712-4e60-bcfe-95815111b135",
+            "height": 4800,
+            "id": "media:NASM-A19900256000-NASM2014-05128",
+            "idsId": "NASM-A19900256000-NASM2014-05128",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6600x4950",
+                "height": 4950,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05128.tif",
+                "width": 6600
+              },
+              {
+                "dimensions": "6600x4950",
+                "height": 4950,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05128.jpg",
+                "width": 6600
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05128_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05128_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05128",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05127",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4abda90a9-d112-40b0-859d-80c94d15b3a4",
+            "height": 4800,
+            "id": "media:NASM-A19900256000-NASM2014-05127",
+            "idsId": "NASM-A19900256000-NASM2014-05127",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6600x4950",
+                "height": 4950,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05127.tif",
+                "width": 6600
+              },
+              {
+                "dimensions": "6600x4950",
+                "height": 4950,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05127.jpg",
+                "width": 6600
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05127_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05127_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05127",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05130",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4f8f256c7-6348-4d11-9263-d812b87cd6af",
+            "height": 5306,
+            "id": "media:NASM-A19900256000-NASM2014-05130",
+            "idsId": "NASM-A19900256000-NASM2014-05130",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6600x5472",
+                "height": 5472,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05130.tif",
+                "width": 6600
+              },
+              {
+                "dimensions": "6600x5472",
+                "height": 5472,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05130.jpg",
+                "width": 6600
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05130_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05130_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05130",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05126",
+            "extDescrAccessibility": "Type:  Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\nPower:  89.5 kW (120 hp) at 2,100 rpm\nDisplacement:  5.47 L (333.98 cu in.)\nBore and Stroke:  114 mm (4.5 in.) x 133 mm (5.25 in.)\nWeight:  120 kg (265 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf45afafbff-06b2-4353-ba0c-39f8e794ffcc",
+            "height": 3678,
+            "id": "media:NASM-A19900256000-NASM2014-05126",
+            "idsId": "NASM-A19900256000-NASM2014-05126",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6600x3793",
+                "height": 3793,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05126.tif",
+                "width": 6600
+              },
+              {
+                "dimensions": "6600x3793",
+                "height": 3793,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05126.jpg",
+                "width": 6600
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05126_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19900256000-NASM2014-05126_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05126",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          }
+        ],
+        "mediaCount": 7
+      },
+      "record_ID": "nasm_A19900256000",
+      "record_link": "http://n2t.net/ark:/65665/nv9b41000fb-14f1-4b96-b746-74e7648b4cf1",
+      "title": {
+        "content": "Martin 4-333, Inverted In-line 4 Engine",
+        "label": "Object Name"
+      },
+      "title_sort": "MARTIN 4-333, INVERTED IN-LINE 4 ENGINE",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Exchange with the Airpower Museum, Ottumwa, Iowa",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "Circa 1930",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19900256000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Martin Motors Company",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Type: Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Power: 89.5 kW (120 hp) at 2,100 rpm",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Displacement: 5.47 L (333.98 cu in.)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Bore and Stroke: 114 mm (4.5 in.) x 133 mm (5.25 in.)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Weight: 120 kg (265 lb)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "The Chevrolet Brothers Aircraft Company, owned by Swiss immigrants Arthur and Louis Chevrolet, well known designers of automobile engines and drivers of race cars, designed this in-line, inverted four-cylinder aircraft engine. In advertisements, Louis Chevrolet was quoted as saying \"Upside down is right side up.\" For among the advantages of the design were improved pilot visibility and propeller ground clearance. Designated Model D-4, the engine was certificated in December 1929, and became known as the Chevrolair. A D-4 engine powered Travel Air low-wing aircraft won first place in its class at the September 1930 Cleveland National Air Races.",
+          "label": "Summary"
+        },
+        {
+          "content": "Subsequently, the Chevrolet Brothers Aircraft Company failed and the engine design sold to the Glenn L. Martin Company of Baltimore, Maryland. Uprated and renamed Martin 333, it was recertificated in July 1930, and powered the Martin 162A Tadpole Clipper and various Driggs aircraft.",
+          "label": "Summary"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "PROPULSION-Reciprocating & Rotary",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Aluminum, Steel, Paint, Phenolic, Rubber, Magnesium",
+          "label": "Materials"
+        },
+        {
+          "content": "Length 116. 2 cm (45.75 in.), Width 45.09 cm (17.75 in.), Height 87.00 cm (34.25 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States of America",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United States of America",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Martin Motors Company"
+      ],
+      "object_type": [
+        "Rotary engines",
+        "Reciprocating (piston) engines",
+        "Propulsion systems"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States of America"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Piston",
+        "Propulsion",
+        "Engines"
+      ]
+    }
+  },
+  "docSignature": "b06ecf09f711389eb74889b0061eee75",
+  "hash": "02478ee04b8e68e67bac627956ea7566bc1f446c",
+  "id": "ld1-1643400021979-1643400035991-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Martin 4-333, Inverted In-line 4 Engine",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19900256000",
+  "version": ""
+}

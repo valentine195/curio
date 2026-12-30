@@ -1,0 +1,192 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "",
+      "free": "",
+      "shelf": ""
+    },
+    "displayName": "In Store",
+    "id": "THES362474",
+    "onDisplay": false,
+    "site": "ES",
+    "type": "storage"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2019MK2911/",
+    "_iiif_presentation_url": null,
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2019MK2911/full/!100,100/0/default.jpg",
+    "imageResolution": "low"
+  },
+  "_primaryDate": "206 BC - 220",
+  "_primaryImageId": "2019MK2911",
+  "_primaryMaker": {},
+  "_primaryPlace": "China",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "C.626-1925",
+  "accessionNumberNum": "626",
+  "accessionNumberPrefix": "C",
+  "accessionYear": 1925,
+  "artistMakerOrganisations": [],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": true,
+  "bibliographicReferences": [],
+  "briefDescription": "Jar, painted earthenware, China, Han dynasty, 206 BC - 220",
+  "categories": [
+    {
+      "id": "THES48982",
+      "text": "Ceramics"
+    },
+    {
+      "id": "THES48964",
+      "text": "Earthenware"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48596",
+    "text": "EAS"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "25.4"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Diameter",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "17.8"
+    }
+  ],
+  "dimensionsNote": "Taken from the register",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "",
+      "current": {
+        "id": "THES362474",
+        "text": "001"
+      },
+      "free": "",
+      "shelf": ""
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2019MK2911",
+    "2017KB4884"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [
+    {
+      "id": "x29356",
+      "text": "earthenware"
+    }
+  ],
+  "materialsAndTechniques": "",
+  "objectHistory": "",
+  "objectType": "Jar",
+  "otherNumbers": [],
+  "partNumbers": [
+    "C.626-1925"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "Jar"
+      }
+    ]
+  ],
+  "physicalDescription": "Jar of earthenware with cylindrical body, painted with three rows of alternate red and white scrolls.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x29398",
+        "text": "China"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "-0206-01-01",
+        "latest": "0220-12-31",
+        "text": "206 BC - 220"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2009-06-25",
+  "recordModificationDate": "2025-10-22",
+  "styles": [],
+  "summaryDescription": "",
+  "systemNumber": "O498879",
+  "techniques": [
+    {
+      "id": "AAT54216",
+      "text": "painting"
+    }
+  ],
+  "titles": []
+}

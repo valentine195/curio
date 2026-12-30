@@ -1,0 +1,100 @@
+{
+  "_score": 15400.494,
+  "alt_image_ids": [
+    "7afd5045-3b42-1902-1253-36ffe9a2307d",
+    "e3e81567-dd88-6277-dcaf-cec53b453f2c",
+    "2e074049-ba1e-5ca2-ace5-ffaf02316f43"
+  ],
+  "api_link": "https://api.artic.edu/api/v1/artworks/64339",
+  "artist_display": "Egyptian; Thebes (now Luxor), Egypt",
+  "artist_title": "Ancient Egyptian",
+  "artist_titles": [
+    "Ancient Egyptian"
+  ],
+  "artwork_type_title": "Funerary Object",
+  "classification_title": "coffin",
+  "classification_titles": [
+    "coffin",
+    "mummy goods",
+    "ancient art"
+  ],
+  "copyright_notice": null,
+  "credit_line": "W. Moses Willner Fund",
+  "date_display": "Third Intermediate Period, Dynasty 22, reign of Osorkon I (about 924–889 BCE)",
+  "date_end": -889,
+  "date_start": -924,
+  "department_title": "Arts of Africa",
+  "description": "<p>Mummification is the ancient Egyptian funerary practice of drying out a corpse for preservation. Anointed with oils and spices and protected with amulets, this linen-wrapped body was placed in a series of nesting coffins; the vividly painted cartonnage was the innermost shell. Across the surface of the mummy case, inscriptions and painted scenes and symbols identify the deceased—Paankhaenamun—and proclaim his wish to live well in the afterlife. Another inscription records that he was the doorkeeper of the temple of Amun. The names and titles on the coffin suggest that he lived at Thebes. The central scene depicts the presentation of the deceased by the falcon-headed deity Horus to Osiris, the ruler of eternity (shown, as was common, as a mummy). Other divinities help the deceased in his journey to the afterlife. Despite the youthful features of the gilt face, X-rays reveal that Paankhaenamun was middle-aged.</p>\n",
+  "dimensions": "170.2 × 43.2 × 31.7 cm (67 × 17 × 12 1/2 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": 31,
+      "diameter": null,
+      "height": 170,
+      "width": 43
+    }
+  ],
+  "id": 64339,
+  "image_id": "93270aaf-16a5-1604-c6c8-0f3c003eb7a1",
+  "is_public_domain": true,
+  "material_titles": [
+    "cartonnage",
+    "gold leaf",
+    "leaf (metal)",
+    "metal",
+    "inorganic material",
+    "pigment",
+    "colorant",
+    "human remains"
+  ],
+  "medium_display": "Cartonnage, gold leaf, pigment, and mummified human remains",
+  "place_of_origin": "Thebes",
+  "short_description": null,
+  "style_title": "twenty-second dynasty",
+  "subject_titles": [
+    "mummies",
+    "funerary art",
+    "Hieroglyphs",
+    "gods (deities)",
+    "goddesses"
+  ],
+  "technique_titles": [
+    "painting (image making)",
+    "plastering",
+    "carving"
+  ],
+  "term_titles": [
+    "cartonnage",
+    "twenty-second dynasty",
+    "painting (image making)",
+    "mummies",
+    "coffin",
+    "mummy goods",
+    "gold leaf",
+    "leaf (metal)",
+    "metal",
+    "inorganic material",
+    "pigment",
+    "colorant",
+    "third intermediate period",
+    "funerary art",
+    "ancient art",
+    "ancient",
+    "egyptian",
+    "plastering",
+    "human remains",
+    "carving",
+    "Hieroglyphs",
+    "gods (deities)",
+    "goddesses"
+  ],
+  "thumbnail": {
+    "alt_text": "The outer hard case of an Egyptian mummy is painted with a gold face, a blue geometric wig, a colorful bird across the chest, and various scenes across the lower portion featuring figures of gods and goddesses.",
+    "height": 11799,
+    "lqip": "data:image/gif;base64,R0lGODlhAgAFAPMAAH1tV35uWHlvYHdwZnxxYXpzaHhza3lza4t7aYx9agAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAACAAUAAAQIcJQAUBLEnAgAOw==",
+    "width": 3933
+  },
+  "title": "Coffin and Mummy of Paankhaenamun",
+  "updated_at": "2026-12-28T23:23:55-06:00"
+}

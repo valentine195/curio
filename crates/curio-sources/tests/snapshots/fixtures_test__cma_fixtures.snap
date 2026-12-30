@@ -1,0 +1,1667 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "cma",
+    "external_id": "155665",
+    "source_url": "https://clevelandart.org/art/1991.1",
+    "title": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+    "object_type": "ceramic",
+    "display_date": "c. 400 BCE",
+    "year_start": -405,
+    "year_end": -395,
+    "summary": "The remarkable scene on the front of this vase relates to the famous tragedy <em>Medea</em>, written by Euripides and first produced in Athens in 431 BC. Framed in the center by a halo (recalling her sun god grandfather Helios), the sorceress Medea flies off in a dragon-drawn chariot. Seeking revenge against her husband Jason, leader of the Argonauts, Medea has just slain their two children. Two Furies flank her, while Jason and a distraught nurse and teacher approach the bodies on the altar below. <br><br>A different tragedy unfolds on the other side of the vase, from Euripides’s <em>Telephos</em> (438 BC). The wounded warrior Telephos holds the baby Orestes hostage at an altar, with Agamemnon and Clytemnestra rushing to save their son.",
+    "medium": "ceramic",
+    "dimensions_display": "Diameter of mouth: 49.9 cm (19 5/8 in.); Overall: 50.5 cm (19 7/8 in.); Diameter of foot: 22 cm (8 11/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1991.1"
+      ],
+      "collection": [
+        "GR - South Italy"
+      ],
+      "credit_line": [
+        "Leonard C. Hanna Jr. Fund"
+      ],
+      "culture": [
+        "South Italian, Lucanian"
+      ],
+      "department": [
+        "Greek and Roman Art"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "102D Pre-Roman"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Policoro Painter",
+        "sort_name": "Policoro Painter",
+        "role": "artist",
+        "qualifier": "near the",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B), c. 400 BCE. Near the Policoro Painter (South Italian, Lucanian, active c. 400 BCE). Ceramic; diameter of mouth: 49.9 cm (19 5/8 in.); overall: 50.5 cm (19 7/8 in.); diameter of foot: 22 cm (8 11/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1991.1",
+        "width": 811,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 838,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 852,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 849,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 839,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt4_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 729,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt5_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 663,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt6_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 674,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt7_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+        "width": 674,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 8
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt8_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "2010 Photography, Remastered 2026",
+        "width": 768,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 9
+      }
+    ],
+    "tags": [
+      {
+        "tag": "south italian, lucanian",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "greek and roman art",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "122979",
+    "source_url": "https://clevelandart.org/art/1943.246",
+    "title": "Saluting Protective Spirit",
+    "object_type": "sculpture",
+    "display_date": "883–859 BCE",
+    "year_start": -883,
+    "year_end": -859,
+    "summary": "Striding forward with muscular arms and legs, this winged deity offers a gesture of salutation along with symbols of agricultural bounty. Inscribed with an account of the Assyrian king Ashurnasirpal II's military conquests and victories, this relief once stood alongside hundreds of similar ones that decorated the palace at Nimrud.",
+    "medium": "gypsum",
+    "dimensions_display": "Overall: 229.9 x 137 cm (90 1/2 x 53 15/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "1943.246"
+      ],
+      "collection": [
+        "Near Eastern Art"
+      ],
+      "credit_line": [
+        "Purchase from the J. H. Wade Fund"
+      ],
+      "culture": [
+        "Neo-Assyrian (911–609 BCE), Iraq, Nimrud, Northwest Palace, reign of Ashurnasirpal II (883–859 BCE)"
+      ],
+      "department": [
+        "Egyptian and Ancient Near Eastern Art"
+      ],
+      "find_spot": [
+        "palace of Ashur-nasirapal II in Calah (Nimrud)"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "102A Ancient Near East"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1943.246/1943.246_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Saluting Protective Spirit, 883–859 BCE. Neo-Assyrian (911–609 BCE), Iraq, Nimrud, Northwest Palace, reign of Ashurnasirpal II (883–859 BCE). Gypsum; overall: 229.9 x 137 cm (90 1/2 x 53 15/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1943.246",
+        "width": 548,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1943.246/1943.246_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Saluting Protective Spirit",
+        "width": 668,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "model3d",
+        "url": "https://sketchfab.com/models/e059aaa709694929abcd87c2411c1a06/embed",
+        "iiif_base_url": null,
+        "alt_text": "Interactive 3D model",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "neo-assyrian (911–609 bce), iraq, nimrud, northwest palace, reign of ashurnasirpal ii (883–859 bce)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "egyptian and ancient near eastern art",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "152017",
+    "source_url": "https://clevelandart.org/art/1984.68",
+    "title": "Fire-flame Cooking Vessel (Ka'en Doki)",
+    "object_type": "ceramic",
+    "display_date": "c. 2500 BCE",
+    "year_start": -2750,
+    "year_end": -2250,
+    "summary": "Archaeologists call this kind of vessel “fire flame,” <em>ka’en</em> in Japanese, because its top resembles flames. No one knows why the design was made or what it actually represents. This example is remarkable for the amount that is original. It was recently determined that a bottom from a different vessel was used during its reconstruction in the 1900s, creating a false impression of its intended scale; it would have initially been about four inches shorter. Since their lower portions were set into holes in the ground during use, bases of pots like this one often deteriorate and may be missing when they are excavated.",
+    "medium": "Earthenware with carved and applied decoration",
+    "dimensions_display": "height: 61 cm (24 in.); Diameter: 55.8 cm (21 15/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "accession_number": [
+        "1984.68"
+      ],
+      "collection": [
+        "Japanese Art"
+      ],
+      "credit_line": [
+        "John L. Severance Fund"
+      ],
+      "culture": [
+        "Japan, Jōmon period (c. 10,500–300 BCE)"
+      ],
+      "department": [
+        "Japanese Art"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "235B Japanese"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Fire-flame Cooking Vessel (Ka'en Doki) (火焔土器), c. 2500 BCE. Japan, Jōmon period (c. 10,500–300 BCE). Earthenware with carved and applied decoration; height: 61 cm (24 in.); diameter: 55.8 cm (21 15/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1984.68",
+        "width": 784,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Fire-flame Cooking Vessel (Ka'en Doki)",
+        "width": 758,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Fire-flame Cooking Vessel (Ka'en Doki)",
+        "width": 732,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Fire-flame Cooking Vessel (Ka'en Doki)",
+        "width": 731,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Fire-flame Cooking Vessel (Ka'en Doki)",
+        "width": 736,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt4_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Fire-flame Cooking Vessel (Ka'en Doki)",
+        "width": 700,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "japan, jōmon period (c. 10,500–300 bce)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "japanese art",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "94979",
+    "source_url": "https://clevelandart.org/art/1915.534",
+    "title": "Nathaniel Hurd",
+    "object_type": "painting",
+    "display_date": "c. 1765",
+    "year_start": 1760,
+    "year_end": 1770,
+    "summary": "Hurd was a prominent silversmith and engraver in Boston, and the warm gaze and unforced smile in his portrait by Copley suggest the friendship between the two artists. Hurd's open-collared shirt, as well as the rakishly tilted turban that covers his shaved head in place of a ceremonial powdered wig, create an air of informality that is unusual for a portrait of this time.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 90.5 x 78 x 6.5 cm (35 5/8 x 30 11/16 x 2 9/16 in.); Unframed: 76.2 x 64.8 cm (30 x 25 1/2 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1915.534"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Gift of the John Huntington Art and Polytechnic Trust"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "204 Colonial American"
+      ]
+    },
+    "makers": [
+      {
+        "name": "John Singleton Copley",
+        "sort_name": "John Singleton Copley",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1915.534/1915.534_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Nathaniel Hurd, c. 1765. John Singleton Copley (American, born the thirteen colonies, 1738–1815). Oil on canvas; framed: 90.5 x 78 x 6.5 cm (35 5/8 x 30 11/16 x 2 9/16 in.); unframed: 76.2 x 64.8 cm (30 x 25 1/2 in.). The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust, 1915.534",
+        "width": 748,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1915.534/1915.534_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Nathaniel Hurd",
+        "width": 752,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "92937",
+    "source_url": "https://clevelandart.org/art/1922.1133",
+    "title": "Stag at Sharkey's",
+    "object_type": "painting",
+    "display_date": "1909",
+    "year_start": 1909,
+    "year_end": 1909,
+    "summary": "Bellows was no stranger to Sharkey’s Athletic Club, a raucous saloon with a backroom boxing ring, located near his studio. Founded by Tom “Sailor” Sharkey, an ex-fighter who had also served in the US Navy, the club attracted men seeking to watch or participate in matches. Because public boxing was illegal in New York at the time, a private event had to be arranged in order for a bout to take place. Participation was usually limited to members of a particular club, but whenever an outsider competed, he was given temporary membership and known as a “stag.” Although boxing had its share of detractors who considered it uncouth at best or barbaric at worst, its proponents—among them President Theodore Roosevelt—regarded it a healthy manifestation of manliness. Around the time Bellows painted <em>Stag at Sharkey’s, </em>boxing was moving from a predominantly working-class enterprise to one with greater genteel appeal. For some contemporaries, boxing was a powerful analogy for the notion that only the strongest and fittest would flourish in modern society.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 110 x 140.5 x 8.5 cm (43 5/16 x 55 5/16 x 3 3/8 in.); Unframed: 92 x 122.6 cm (36 1/4 x 48 1/4 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1922.1133"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Hinman B. Hurlbut Collection"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "208 American Gilded Age and Realism"
+      ]
+    },
+    "makers": [
+      {
+        "name": "George Bellows",
+        "sort_name": "George Bellows",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Stag at Sharkey's, 1909. George Bellows (American, 1882–1925). Oil on canvas; framed: 110 x 140.5 x 8.5 cm (43 5/16 x 55 5/16 x 3 3/8 in.); unframed: 92 x 122.6 cm (36 1/4 x 48 1/4 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1922.1133",
+        "width": 1194,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Stag at Sharkey's",
+        "width": 1196,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Stag at Sharkey's",
+        "width": 1130,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Stag at Sharkey's",
+        "width": 1199,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Stag at Sharkey's",
+        "width": 1130,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "141444",
+    "source_url": "https://clevelandart.org/art/1964.88",
+    "title": "Armor for Man and Horse with Völs-Colonna Arms",
+    "object_type": "arms and armor",
+    "display_date": "c. 1575",
+    "year_start": 1570,
+    "year_end": 1580,
+    "summary": "A knight depended on his horse both as a weapon and a means of defense. He therefore had to take great care to protect his charger. From the 1100s on, knights first covered their steeds in trappings of fabric and later of mail. By around 1400, full steel plate armor for horses was complete. It is possible that this armor made for both man and horse originally belonged to a \"garniture,\" an armor with multiple customized exchange elements that could convert the basic suit to various field and sporting uses. With different pieces of the garniture attached, this suit could have been worn either in battle or in various tournament games. The total combined weight of both the man's and horse's armor is 114 pounds. The etched decoration of this armor is of a type that became fashionable in northern Italy during the late 1500s. It consists of ornamental bands of etched figures, animals, portrait busts, and armor trophies. In addition, a coat of arms is represented seven times in different places—the center of the breastplate and blackplate, the front and back of each pauldron (shoulder defense), and the center of the peytral (horse's breastplate). The coat of arms is that of the Colonna family quartered with another, still unidentified family. It probably belonged to an unknown member of the Völs-Colonna family from the South Tyrol, now part of northern Italy.",
+    "medium": "steel",
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "1964.88"
+      ],
+      "collection": [
+        "MED - Arms & Armor"
+      ],
+      "credit_line": [
+        "John L. Severance Fund"
+      ],
+      "culture": [
+        "North Italy, 16th century"
+      ],
+      "department": [
+        "Medieval Art"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "210A Armor Court"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Armor for Man and Horse with Völs-Colonna Arms, c. 1575. North Italy, 16th century. Steel. The Cleveland Museum of Art, John L. Severance Fund, 1964.88",
+        "width": 600,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Armor for Man and Horse with Völs-Colonna Arms",
+        "width": 600,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Armor for Man and Horse with Völs-Colonna Arms",
+        "width": 900,
+        "height": 600,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Armor for Man and Horse with Völs-Colonna Arms",
+        "width": 1021,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Armor for Man and Horse with Völs-Colonna Arms",
+        "width": 1021,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "model3d",
+        "url": "https://sketchfab.com/models/faca2ad557f64809b598c3a646a8804f/embed",
+        "iiif_base_url": null,
+        "alt_text": "Interactive 3D model",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "north italy, 16th century",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "medieval art",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "102578",
+    "source_url": "https://clevelandart.org/art/1921.1239",
+    "title": "Portrait of Dora Wheeler",
+    "object_type": "painting",
+    "display_date": "1882–83",
+    "year_start": 1882,
+    "year_end": 1883,
+    "summary": "Dora Wheeler became Chase's first student when he returned from overseas study in Munich and set up a teaching studio in New York. At the time, few American artists accepted women as private pupils. After her course of study, Wheeler joined her mother in launching a successful decorating firm, one of the first businesses in the country to be operated entirely by women. For the firm, she designed luxurious textiles, and the embroidered silk tapestry that fills the background in her portrait references her occupational interest. Chase's portrait was awarded a gold medal at an international exhibition of contemporary art in Munich in 1883, and later that year was also shown in Paris. At some later point, the painting was acquired by the sitter, who subsequently donated it to the museum.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 180.6 x 188.6 x 11 cm (71 1/8 x 74 1/4 x 4 5/16 in.); Unframed: 159.8 x 166.4 cm (62 15/16 x 65 1/2 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1921.1239"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Gift of Mrs. Boudinot Keith in memory of Mr. and Mrs. J. H. Wade"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "208 American Gilded Age and Realism"
+      ]
+    },
+    "makers": [
+      {
+        "name": "William Merritt Chase",
+        "sort_name": "William Merritt Chase",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1921.1239/1921.1239_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of Dora Wheeler, 1882–83. William Merritt Chase (American, 1849–1916). Oil on canvas; framed: 180.6 x 188.6 x 11 cm (71 1/8 x 74 1/4 x 4 5/16 in.); unframed: 159.8 x 166.4 cm (62 15/16 x 65 1/2 in.). The Cleveland Museum of Art, Gift of Mrs. Boudinot Keith in memory of Mr. and Mrs. J. H. Wade, 1921.1239",
+        "width": 939,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "151904",
+    "source_url": "https://clevelandart.org/art/1927.1984",
+    "title": "The Biglin Brothers Turning the Stake",
+    "object_type": "painting",
+    "display_date": "1873",
+    "year_start": 1873,
+    "year_end": 1873,
+    "summary": "Eakins's painting celebrates athletic teamwork while commemorating an actual event, a famous rowing race that took place on the Schuylkill River in Philadelphia during May 1872. Throngs of spectators line the riverbank and watch as Barney and John Biglin negotiate the tricky turn around a stake marking the halfway point in the contest. Their competitors, seen in the middle distance at the right, lag behind. The Biglin brothers won the race, cementing their status as the most celebrated oarsmen of the era. Trained in the United States and France, Eakins spent almost his entire artistic career in his hometown of Philadelphia. He is renowned for the unsentimental realism in his paintings, whose compositions he developed through painstakingly prepared figure and perspective drawings.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 117 x 167 x 6.5 cm (46 1/16 x 65 3/4 x 2 9/16 in.); Unframed: 101.3 x 151.4 cm (39 7/8 x 59 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1927.1984"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Hinman B. Hurlbut Collection"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "207 American Realism"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Thomas Eakins",
+        "sort_name": "Thomas Eakins",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Biglin Brothers Turning the Stake, 1873. Thomas Eakins (American, 1844–1916). Oil on canvas; framed: 117 x 167 x 6.5 cm (46 1/16 x 65 3/4 x 2 9/16 in.); unframed: 101.3 x 151.4 cm (39 7/8 x 59 5/8 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1927.1984",
+        "width": 1263,
+        "height": 835,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Biglin Brothers Turning the Stake",
+        "width": 1193,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Biglin Brothers Turning the Stake",
+        "width": 1180,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Biglin Brothers Turning the Stake",
+        "width": 1193,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Biglin Brothers Turning the Stake",
+        "width": 1193,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_alt4_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Biglin Brothers Turning the Stake",
+        "width": 1240,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "110180",
+    "source_url": "https://clevelandart.org/art/1928.8",
+    "title": "The Race Track (Death on a Pale Horse)",
+    "object_type": "painting",
+    "display_date": "c. 1896–1908",
+    "year_start": 1896,
+    "year_end": 1908,
+    "summary": "Ryder’s subject was inspired by a horse race that took place in New York during 1888. One of the artist’s friends wagered $500 on the race and then died by suicide after the horse lost. Medieval symbolism infuses the composition: death appears as a skeleton on horseback holding a scythe with which it cuts down the living, while a snake—a sign of temptation and evil—slithers in the foreground. An intense man, Ryder worked on the painting for several years and was deeply reluctant to part with it.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 84.5 x 102 x 6.5 cm (33 1/4 x 40 3/16 x 2 9/16 in.); Unframed: 70.5 x 90 cm (27 3/4 x 35 7/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1928.8"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Purchase from the J. H. Wade Fund"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "207 American Realism"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Albert Pinkham Ryder",
+        "sort_name": "Albert Pinkham Ryder",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Race Track (Death on a Pale Horse), c. 1896–1908. Albert Pinkham Ryder (American, 1847–1917). Oil on canvas; framed: 84.5 x 102 x 6.5 cm (33 1/4 x 40 3/16 x 2 9/16 in.); unframed: 70.5 x 90 cm (27 3/4 x 35 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1928.8",
+        "width": 900,
+        "height": 711,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Race Track (Death on a Pale Horse)",
+        "width": 900,
+        "height": 743,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Race Track (Death on a Pale Horse)",
+        "width": 900,
+        "height": 781,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Race Track (Death on a Pale Horse)",
+        "width": 1074,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Race Track (Death on a Pale Horse)",
+        "width": 1136,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "141639",
+    "source_url": "https://clevelandart.org/art/1965.233",
+    "title": "Twilight in the Wilderness",
+    "object_type": "painting",
+    "display_date": "1860",
+    "year_start": 1860,
+    "year_end": 1860,
+    "summary": "In his New York studio, Church painted this spectacular view of a blazing sunset over wilderness near Mount Katahdin in Maine, which he had sketched during a visit nearly two years earlier. Although Church often extolled the grandeur of American landscape in his work, this painting appears to have additional overtones. Created on the eve of the Civil War, the painting's subject can be interpreted as symbolically evoking the coming conflagration. Church's considerable technical skills and clever showmanship contributed to his fame as the premier artist of his generation. Rather than debut this painting in an annual exhibition with works by other artists as was the custom, Church instead exhibited it by itself at a prestigious art gallery. Coaxed by advance publicity and highly favorable press reviews, several hundred spectators flocked to admire it during its seven-week run.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Unframed: 101.6 x 162.6 cm (40 x 64 in.); Framed: 124 x 185 x 13 cm (48 13/16 x 72 13/16 x 5 1/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1965.233"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Mr. and Mrs. William H. Marlatt Fund"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "206 American Landscape"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Frederic Edwin Church",
+        "sort_name": "Frederic Edwin Church",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Twilight in the Wilderness, 1860. Frederic Edwin Church (American, 1826–1900). Oil on canvas; unframed: 101.6 x 162.6 cm (40 x 64 in.); framed: 124 x 185 x 13 cm (48 13/16 x 72 13/16 x 5 1/8 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1965.233",
+        "width": 900,
+        "height": 562,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Twilight in the Wilderness",
+        "width": 900,
+        "height": 656,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "149112",
+    "source_url": "https://clevelandart.org/art/1977.43",
+    "title": "Church Street El",
+    "object_type": "painting",
+    "display_date": "1920",
+    "year_start": 1920,
+    "year_end": 1920,
+    "summary": "Capturing the soaring heights of New York City, this painting is a dramatic bird's-eye view of Broadway and Wall Street, showing a conglomeration of buildings at left and center, and the Church Street elevated train at right. Sheeler based his composition on an image from the short movie <em>Manhatta</em> (1920-21), which he made with the photographer Paul Strand. One of the first avant-garde American films, <em>Manhatta</em> celebrates the dynamic metropolis through a series of carefully composed shots of Lower Manhattan. As typical with Sheeler's work, the artist simplified forms and eliminated textures in <em>Church Street El</em> to concentrate on rhythmic interplay of shapes and color, and patterns of light and shadow.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 60 x 67.5 x 6 cm (23 5/8 x 26 9/16 x 2 3/8 in.); Unframed: 41 x 48.5 cm (16 1/8 x 19 1/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1977.43"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Mr. and Mrs. William H. Marlatt Fund"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "226A American Modern"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Charles Sheeler",
+        "sort_name": "Charles Sheeler",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1977.43/1977.43_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Church Street El, 1920. Charles Sheeler (American, 1883–1965). Oil on canvas; framed: 60 x 67.5 x 6 cm (23 5/8 x 26 9/16 x 2 3/8 in.); unframed: 41 x 48.5 cm (16 1/8 x 19 1/8 in.). The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1977.43",
+        "width": 1069,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1977.43/1977.43_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Church Street El",
+        "width": 900,
+        "height": 780,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1977.43/1977.43_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Church Street El",
+        "width": 1031,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "135299",
+    "source_url": "https://clevelandart.org/art/1958.31",
+    "title": "Adeline Ravoux",
+    "object_type": "painting",
+    "display_date": "1890",
+    "year_start": 1890,
+    "year_end": 1890,
+    "summary": "In May 1890, Vincent van Gogh arrived in Auvers, a small town north of Paris, where he rented a room at the inn of Arthur Ravoux. This portrait, completed during the last months of the artist’s life, depicts Ravoux’s 13-year-old daughter, Adeline. Van Gogh wrote that rather than photographic resemblance, he wanted his portraits to convey the “impassioned aspects” of contemporary life through the “modern taste for color.”",
+    "medium": "oil on fabric",
+    "dimensions_display": "Framed: 72.5 x 73.5 x 8.5 cm (28 9/16 x 28 15/16 x 3 3/8 in.); Unframed: 50.2 x 50.5 cm (19 3/4 x 19 7/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1958.31"
+      ],
+      "collection": [
+        "Mod Euro - Painting 1800-1960"
+      ],
+      "credit_line": [
+        "Bequest of Leonard C. Hanna Jr."
+      ],
+      "culture": [
+        "Netherlands"
+      ],
+      "department": [
+        "Modern European Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "222 Impressionism & Post-Impressionism"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Vincent van Gogh",
+        "sort_name": "Vincent van Gogh",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Adeline Ravoux, 1890. Vincent van Gogh (Dutch, 1853–1890). Oil on fabric; framed: 72.5 x 73.5 x 8.5 cm (28 9/16 x 28 15/16 x 3 3/8 in.); unframed: 50.2 x 50.5 cm (19 3/4 x 19 7/8 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.31",
+        "width": 900,
+        "height": 897,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Adeline Ravoux",
+        "width": 900,
+        "height": 715,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Adeline Ravoux",
+        "width": 888,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "netherlands",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "modern european painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "93014",
+    "source_url": "https://clevelandart.org/art/1917.1335",
+    "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+    "object_type": "painting",
+    "display_date": "1838",
+    "year_start": 1838,
+    "year_end": 1838,
+    "summary": "Championing the American wilderness, Cole declared, \"We are still in Eden,\" in his <em>Essay on American Scenery, </em>published two years before he painted this view of the Adirondacks. The artist sketched the scene in early summer, but when he created the painting in his studio, he rendered it in a dramatic blaze of fall colors. Such a choice likely had nationalistic overtones; he once proclaimed that autumn was \"one season where the American forest surpasses all the world in gorgeousness.\" <br><br>Cole included two Indigenous men in the painting’s right foreground foliage. At this time, the Adirondacks remained home to many Native Americans long after most had been forcibly removed from land east of the Mississippi River. While continuing to live, hunt, and fish in the area, these Algonquian and Iroquoian peoples were compelled to significantly adapt their existence amid increasing White settlement and its attendant lumber, mining, and tourist industries.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 132.5 x 193.5 x 13 cm (52 3/16 x 76 3/16 x 5 1/8 in.); Unframed: 99.8 x 160.6 cm (39 5/16 x 63 1/4 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1917.1335"
+      ],
+      "collection": [
+        "American - Painting"
+      ],
+      "credit_line": [
+        "Hinman B. Hurlbut Collection"
+      ],
+      "culture": [
+        "United States"
+      ],
+      "department": [
+        "American Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "206 American Landscape"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Thomas Cole",
+        "sort_name": "Thomas Cole",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "View of Schroon Mountain, Essex County, New York, After a Storm, 1838. Thomas Cole (American, born England,1801–1848). Oil on canvas; framed: 132.5 x 193.5 x 13 cm (52 3/16 x 76 3/16 x 5 1/8 in.); unframed: 99.8 x 160.6 cm (39 5/16 x 63 1/4 in.). The Cleveland Museum of Art, Hinman B. Hurlbut Collection, 1917.1335",
+        "width": 1263,
+        "height": 775,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "View of Schroon Mountain, Essex County, New York, After a Storm",
+        "width": 1263,
+        "height": 878,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "View of Schroon Mountain, Essex County, New York, After a Storm",
+        "width": 1263,
+        "height": 596,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "135382",
+    "source_url": "https://clevelandart.org/art/1958.39",
+    "title": "The Red Kerchief",
+    "object_type": "painting",
+    "display_date": "c. 1868–73",
+    "year_start": 1868,
+    "year_end": 1873,
+    "summary": "This painting depicts Monet's first wife, Camille, outside on a snowy day passing by the French doors of their home at Argenteuil. Her face is rendered in a radically bold Impressionist technique of mere daubs of paint quickly applied, just as the snow and trees are defined by broad, broken strokes of pure white and green.",
+    "medium": "oil on fabric",
+    "dimensions_display": "Framed: 128.3 x 105.7 x 14.6 cm (50 1/2 x 41 5/8 x 5 3/4 in.); Unframed: 99 x 79.8 cm (39 x 31 7/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1958.39"
+      ],
+      "collection": [
+        "Mod Euro - Painting 1800-1960"
+      ],
+      "credit_line": [
+        "Bequest of Leonard C. Hanna Jr."
+      ],
+      "culture": [
+        "France"
+      ],
+      "department": [
+        "Modern European Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "222 Impressionism & Post-Impressionism"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Claude Monet",
+        "sort_name": "Claude Monet",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Red Kerchief (Femme à la capeline rouge), c. 1868–73. Claude Monet (French, 1840–1926). Oil on fabric; framed: 128.3 x 105.7 x 14.6 cm (50 1/2 x 41 5/8 x 5 3/4 in.); unframed: 99 x 79.8 cm (39 x 31 7/16 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.39",
+        "width": 723,
+        "height": 900,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Red Kerchief",
+        "width": 720,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "The Red Kerchief",
+        "width": 717,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "france",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "modern european painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "cma",
+    "external_id": "128391",
+    "source_url": "https://clevelandart.org/art/1951.355",
+    "title": "Portrait of a Family Playing Music",
+    "object_type": "painting",
+    "display_date": "1663",
+    "year_start": 1663,
+    "year_end": 1663,
+    "summary": "The identity of the sitters remains unknown, although the marble floor and mantelpiece, the Transylvanian prayer rug on the table, and the silk clothes all point to the family’s considerable wealth. Furthermore, the richly carved chest at the right supports Chinese vases and Japanese lacquered boxes, a reference to the flourishing Dutch trade with Asia. Music making often took place at home, and its appearance here also signifies the harmoniousness of the family.",
+    "medium": "oil on canvas",
+    "dimensions_display": "Framed: 124.5 x 142.5 x 7 cm (49 x 56 1/8 x 2 3/4 in.); Unframed: 98.7 x 116.7 cm (38 7/8 x 45 15/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1951.355"
+      ],
+      "collection": [
+        "P - Netherlandish-Dutch"
+      ],
+      "credit_line": [
+        "Gift of the Hanna Fund"
+      ],
+      "culture": [
+        "Netherlands"
+      ],
+      "department": [
+        "European Painting and Sculpture"
+      ],
+      "legal_status": [
+        "accessioned"
+      ],
+      "location": [
+        "215 French, German, and Dutch"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Pieter de Hooch",
+        "sort_name": "Pieter de Hooch",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of a Family Playing Music, 1663. Pieter de Hooch (Dutch, 1629–1684). Oil on canvas; framed: 124.5 x 142.5 x 7 cm (49 x 56 1/8 x 2 3/4 in.); unframed: 98.7 x 116.7 cm (38 7/8 x 45 15/16 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1951.355",
+        "width": 900,
+        "height": 759,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt0_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of a Family Playing Music",
+        "width": 1063,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt1_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of a Family Playing Music",
+        "width": 1056,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt2_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of a Family Playing Music",
+        "width": 1056,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt3_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of a Family Playing Music",
+        "width": 718,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt4_web.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Portrait of a Family Playing Music",
+        "width": 595,
+        "height": 893,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "netherlands",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "male",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european painting and sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  }
+]

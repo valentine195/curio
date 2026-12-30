@@ -1,0 +1,70 @@
+{
+  "_score": 13301.414,
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/185963",
+  "artist_display": "China",
+  "artist_title": null,
+  "artist_titles": [],
+  "artwork_type_title": "Metalwork",
+  "classification_title": "vessel",
+  "classification_titles": [
+    "vessel",
+    "bronze"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Major Acquisitions Centennial Fund",
+  "date_display": "Western Zhou dynasty (1046–771 BC ), early 9th century BC",
+  "date_end": -771,
+  "date_start": -1050,
+  "department_title": "Arts of Asia",
+  "description": "<p>As this monumental cauldron demonstrates, the most distinctive bronze vessels of early China represent important historical documents as well as stunningly powerful works of art. Designed to contain offerings of meat in ritual ceremonies, this vessel was cast with a lengthy inscription on its interior bowl. The text commemorates a solemn ritual ceremony at the imperial court of the Zhou, the second dynasty recorded in Chinese texts, and explains that Captain Wang, a noble official who had been rewarded for his loyal service to the Zhou king, commissioned this vessel to honor his deceased father and record the occasion for succeeding generations. Together with the inscription, the vessel’s shallow profile and austere surface decor date it to the early ninth century BC. Although the monsterlike masks that project from each leg display animal imagery common on older bronzes, the two registers of hooked, ribbonlike bands that encircle the bowl preserve only traces of early dragon or bird patterns. The transition from zoomorphic to abstract surface designs marks a significant turning point in the art of early Chinese bronzes. Recent archaeological discoveries of similar bronze vessels in China indicate that this cauldron was most likely buried as part of a large hoard.</p>\n",
+  "dimensions": "49 × 43 cm (19 3/8 × 16 15/16 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 49,
+      "width": 43
+    }
+  ],
+  "id": 185963,
+  "image_id": "69f25cba-e78d-061b-4cc1-b8fe66b02f28",
+  "is_public_domain": true,
+  "material_titles": [
+    "bronze"
+  ],
+  "medium_display": "Bronze",
+  "place_of_origin": "China",
+  "short_description": "Designed to contain offerings of meat in rituals, this vessel was cast with a lengthy inscription on its interior commemorating a solemn ceremony at the imperial court. Although the monsterlike masks on each leg display animal imagery common on older bronzes, the bands that encircle the bowl are more abstracted, marking a turning point in the art of early Chinese bronzes.",
+  "style_title": "Chinese (culture or style)",
+  "subject_titles": [
+    "animals",
+    "swirl motifs",
+    "calligraphy"
+  ],
+  "technique_titles": [
+    "casting (process)",
+    "carving"
+  ],
+  "term_titles": [
+    "bronze",
+    "vessel",
+    "animals",
+    "casting (process)",
+    "Chinese (culture or style)",
+    "bronze",
+    "swirl motifs",
+    "calligraphy",
+    "zhou",
+    "carving"
+  ],
+  "thumbnail": {
+    "alt_text": "Medium sized cauldron with green patina, two handles, and three legs.",
+    "height": 4080,
+    "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAABwdFjQwJjw5KjU0MUA/PDw+QElJRVFQS19cVmNfV2hiSnRvWXZvWH95Xm9tZmpqaG5tbHNxa3RxaXVyaHNybXZ0b3JxcIN9ZJCGawAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUVoEM9VTRdSyMdDKYYRAAIg4UUCRQCADs=",
+    "width": 4080
+  },
+  "title": "Cauldron",
+  "updated_at": "2026-11-12T19:41:22-06:00"
+}

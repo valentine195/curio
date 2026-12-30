@@ -1,0 +1,492 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv938fcd705-2957-4285-ad9f-418708754876",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00594",
+            "extDescrAccessibility": "Open-cockpit, staggered wing biplane w/ tractor engine and fixed, tailwheel-type landing gear.",
+            "guid": "http://n2t.net/ark:/65665/gf497e4e16b-be4d-4424-af91-789964e9ffb3",
+            "height": 4800,
+            "id": "media:NASM-A19610020000-NASM2019-00594",
+            "idsId": "NASM-A19610020000-NASM2019-00594",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00594.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00594.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00594_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00594_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00594",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "White painted wings of a open-cockpit staggered wing aircraft ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00598",
+            "extDescrAccessibility": "Open-cockpit, staggered wing biplane w/ tractor engine and fixed, tailwheel-type landing gear.",
+            "guid": "http://n2t.net/ark:/65665/gf4ae5fca75-b254-46b1-8014-182045e5ba99",
+            "height": 4800,
+            "id": "media:NASM-A19610020000-NASM2019-00598",
+            "idsId": "NASM-A19610020000-NASM2019-00598",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00598.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00598.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00598_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00598_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00598",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "Wing of a red and white open-cockpit staggered wing aircraft ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00599",
+            "extDescrAccessibility": "Open-cockpit, staggered wing biplane w/ tractor engine and fixed, tailwheel-type landing gear.",
+            "guid": "http://n2t.net/ark:/65665/gf432437b2f-2c25-47c5-b388-b810bb3551a8",
+            "height": 3943,
+            "id": "media:NASM-A19610020000-NASM2019-00599",
+            "idsId": "NASM-A19610020000-NASM2019-00599",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6291x4080",
+                "height": 4080,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00599.tif",
+                "width": 6291
+              },
+              {
+                "dimensions": "6291x4080",
+                "height": 4080,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00599.jpg",
+                "width": 6291
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00599_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00599_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00599",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6080
+          },
+          {
+            "altTextAccessibility": "Wings and rudder tail of the aircraft ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00600",
+            "extDescrAccessibility": "Open-cockpit, staggered wing biplane w/ tractor engine and fixed, tailwheel-type landing gear.",
+            "guid": "http://n2t.net/ark:/65665/gf43a79b1fe-0dd1-4357-863c-a7f7f3e5edfa",
+            "height": 4800,
+            "id": "media:NASM-A19610020000-NASM2019-00600",
+            "idsId": "NASM-A19610020000-NASM2019-00600",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00600.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00600.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00600_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00600_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00600",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "Wing and propellers of a red and white open-cockpit staggered wing aircraft ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00604",
+            "extDescrAccessibility": "Open-cockpit, staggered wing biplane w/ tractor engine and fixed, tailwheel-type landing gear.",
+            "guid": "http://n2t.net/ark:/65665/gf4ae645ceb-83a1-42ea-888e-af6a0c07ada7",
+            "height": 4800,
+            "id": "media:NASM-A19610020000-NASM2019-00604",
+            "idsId": "NASM-A19610020000-NASM2019-00604",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00604.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00604.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00604_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-00604_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00604",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "Red and white open-cockpit staggered wing aircraft on display at the museum. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-05838",
+            "extDescrAccessibility": "Open-cockpit, staggered wing biplane w/ tractor engine and fixed, tailwheel-type landing gear.",
+            "guid": "http://n2t.net/ark:/65665/gf4f2d1db56-5b07-4bb3-9f5b-3e8ba6c95fe8",
+            "height": 4800,
+            "id": "media:NASM-A19610020000-NASM2019-05838",
+            "idsId": "NASM-A19610020000-NASM2019-05838",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-05838.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-05838.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-05838_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19610020000-NASM2019-05838_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-05838",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          }
+        ],
+        "mediaCount": 6
+      },
+      "record_ID": "nasm_A19610020000",
+      "record_link": "http://n2t.net/ark:/65665/nv938fcd705-2957-4285-ad9f-418708754876",
+      "title": {
+        "content": "Mignet HM.14 Pou du Ciel \"La Cucaracha\"",
+        "label": "Object Name"
+      },
+      "title_sort": "MIGNET HM.14 POU DU CIEL \"LA CUCARACHA\"",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Patrick H. Packard",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1935",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19610020000",
+          "label": "Inventory Number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Open-cockpit, staggered wing biplane with tractor engine and fixed, tail wheel-type landing gear. Engine: ABC Scorpion air-cooled, two-cylinder, 39 horsepower. Crew: 1",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Frenchman Henri Mignet designed the HM.14 Pou du Ciel (Flying Flea) in 1933. He envisioned a simple aircraft that amateurs could build and even teach themselves to fly. In an attempt to render the aircraft stall-proof and safe for amateur pilots to fly, Mignet staggered the two main wings. The HM.14 enjoyed a period of intense popularity in France and England but a series of accidents in 1935-36 permanently blackened the airplane's reputation.",
+          "label": "Summary"
+        },
+        {
+          "content": "Thise Mignet-Crosley Pou du Ciel is the first HM.14 made and flown in the United States. Edward Nirmaier and two other men built the airplane in November 1935 for Nirmaier's boss, Powel Crosley, Jr. Crosley was president of the Crosley Radio Corporation. He believed that the Flea might become a popular aircraft in the United States. After several flights, a crash at the Miami Air Races in December 1935 grounded the Crosley HM.14 for good. In 1960 Patrick H. \"Pat\" Packard donated this Pou du Ciel to the Smithsonian. In 1987 Packard and Patti Koppa finished restoring the aircraft. The original ABC Scorpion engine was missing, so these two artisans fabricated a wooden replica.",
+          "label": "Summary"
+        },
+        {
+          "content": "In the HM.14 Pou du Ciel, Frenchman Henri Mignet attempted to design an airplane that almost anyone could build and fly safely. He sought to give everyone access to the skies at a time when flying was the exclusive province of professional pilots. Pou du Ciel ('poo-do-say,' literally \"Sky Louse\" but the English coined the term \"Flying Flea\") is an appropriate name for this small, unusual aircraft. The novelty of the HM.14, along with Mignet's effective marketing, compelled hundreds of people to build and fly the Pou du Ciel in France and Britain during the 1930s.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Henri Mignet was born in France in 1893. He had the gift of understanding machines and technology and pursued a career in electricity. He became interested in aviation as a teenager and by age eighteen, he was corresponding with Gustav Lilienthal (brother to Otto, the famous German glider pioneer) about building aircraft. After World War I, Mignet began to experiment with powered aircraft. His first designs barely flew but in 1927 he built the HM.8, his first design capable of sustained flight.",
+          "label": "Long Description"
+        },
+        {
+          "content": "During the 1920s, the idea of constructing a homebuilt aircraft from published plans was popular in the United States but in Europe, the idea was unknown. In Britain and France, the established manufacturers dominated the production of powered aircraft. Mignet decided to publicize the HM. 8 in the French magazine \"Les Ailes.\" Interest in this aircraft began to grow, encouraging Mignet to write another article that appeared in \"Le Sport de l'Air\" in 1931.",
+          "label": "Long Description"
+        },
+        {
+          "content": "To make the airplane as simple to build and fly as possible, Mignet employed some unorthodox design elements in his next major design, the HM.14. He decided this airplane could fly without ailerons, elevator, and rudder pedals, and that he would use two main wings. He mounted one on struts above the fuselage and ahead of the pilot. To control pitch, the pilot pivoted this wing by moving a control stick fore and aft. Mignet mounted a second wing firmly fixed to the top of the fuselage behind the pilot. To turn, the pilot moved a rudder surface by swinging the control stick left or right. A generous amount of dihedral built into both wings caused the airplane to automatically bank when turning. Mignet claimed that any man who could nail shut a wooden crate could build his own HM. 14.",
+          "label": "Long Description"
+        },
+        {
+          "content": "The French press began to refer to the new aircraft as the \"Pou du Ciel,\" and the name stuck. After publishing a book in November 1934 that described in detail how to build this airplane, public interest skyrocketed. By March 1935, 500 HM.14s were under construction in France. In August, Mignet flew his HM.14 to Britain and soon gained widespread attention. Construction began on hundreds of HM.14 airplanes and builder/pilots received permits to fly more than 80. The Flea's performance appealed to many; the maximum speed of the average Flea was between 80 and 105 km/h (50-65 mph), depending on the engine, the flying weight, and the quality of construction. A pilot could fly from 80 to 161 km (50-100 miles) before needing to refuel and she could usually take off in less than about 180 m or 600 ft.",
+          "label": "Long Description"
+        },
+        {
+          "content": "During the same month that Mignet introduced the \"Pou du Ciel\" to Great Britain, the first fatal crash of a Flying Flea happened in Algeria. In April 1936 the first British fatality occurred. The authorities saw pilot incompetence as a leading factor in the crashes until May 1936 when Royal Air Force Squadron Leader C.R. Davidson died. Government officials in both France and Britain banned flights and subjected the HM.14 to wind tunnel tests. The results showed that under certain flight conditions, the pilot could not recover from a dive. Based on their findings, Mignet soon modified the design and solved most of the problems but the bubble of public infatuation with the Flea had burst. He continued his efforts to produce new aircraft and built a factory in the United States to make parts, but Mignet never recaptured the initial public interest first shown the HM.14.",
+          "label": "Long Description"
+        },
+        {
+          "content": "In 1935 when the Flea was near the peak of its popularity, an American entrepreneur and the president of the Crosley Radio Corporation, Powel Crosley, Junior, obtained a copy of Mignet's book \"Le Sport de l'Air.\" The airplane immediately appealed to Crosley and he ordered his personal pilot, Edward Nirmaier, to build one. With the help of Dan Boedeker and Herb Junkin, Nirmaier began construction on October 1, 1935. Funded by Crosley, he used materials readily available near the airport at Sharonville, Ohio. He even scrounged an ABC Scorpion engine. Nirmaier made the first test flight exactly one month later on November 1. This became the first HM.14 built in the United States. Nirmaier had adhered closely to Mignet's plans in constructing the aircraft, deviating only in the methods used to weld several parts. Powel's daughter, Page, christened the plane La Cucaracha (The Cockroach) using a bottle containing water from the Atlantic Ocean near Kitty Hawk, North Carolina. This was the site of the first successful flight of a powered, heavier-than-air flying machine, the 1903 Wright Flyer (see NASM collection). The U. S. Bureau of Air Commerce licensed the airplane as the experimental Crosley Flea.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Crosley never intended to produce the HM.14, but he was happy to promote it as the aircraft for the common man. In December 1935 Nirmaier took the Crosley Flea to the 8th annual All American Air Maneuvers airshow in Miami to show the airplane off. It flew well, but on the first day, a gust of wind flipped it over while taxiing. Nirmaier quickly repaired the damage and took the aircraft aloft for a short flight two days later. This became the Crosley Flea's last flight. Meet organizers awarded the HM.14 a trophy (see NASM collection) for efficient construction and operation, but the aircraft remained grounded for good.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Crosley's Flea remained stored in a hangar until 1939 when a fire forced workers to hastily move the airplane. They saved the Flea and placed the small aircraft in a barn owned by insurance adjuster Walter Paner. It remained there until 1957 when vintage aircraft enthusiast Patrick Packard tracked it down. He purchased the Flea minus its wheels and engine but Pat located Ed Nirmaier and reclaimed the original wheels that Nirmaier had installed on his lawnmower. Pat donated the aircraft to the Smithsonian in about 1960. In 1991 the Experimental Aircraft Association Museum in Oshkosh, Wisconsin, borrowed the Flea and Pat Packard and Patti Koppa undertook a full restoration. Pat reproduced an accurate wooden replica of the missing, original ABC Scorpion engine.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Wingspan: 5.8 m (19 ft)",
+          "label": "Long Description"
+        },
+        {
+          "content": "Length: 4.1 m (13 ft 6 in)",
+          "label": "Long Description"
+        },
+        {
+          "content": "Height: 1.7 m (5 ft 6 in)",
+          "label": "Long Description"
+        },
+        {
+          "content": "Weight: 158 kg (350 lb)",
+          "label": "Long Description"
+        },
+        {
+          "content": "Engine: ABC Scorpion air-cooled, two-cylinder, 39 horsepower",
+          "label": "Long Description"
+        },
+        {
+          "content": "Designer: Henri Mignet",
+          "label": "Long Description"
+        },
+        {
+          "content": "Builder: Edward Nirmaier",
+          "label": "Long Description"
+        },
+        {
+          "content": "References and Suggested Reading:",
+          "label": "Long Description"
+        },
+        {
+          "content": "Britain's Flea Craze webpage at http://au.geocities.com/ozflea29/index.html.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Mignet HM.14 Pou du Ciel \"Crosley Flea\" Curatorial File, Aeronautics Division, National Air and Space Museum.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Ellis, Ken & Geoff Jones \"Henri Mignet and his Flying Fleas,\" Haynes Publications Inc., Newbury Park, California, 1990.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Crosley Flea span and length from \"Cincinnati Times Star,\" 30 November 1935.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Christopher Moore, Russ Lee, 9-3-04",
+          "label": "Long Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "CRAFT-Aircraft",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Wood, Steel, Rubber, Aluminum and Cloth",
+          "label": "Materials"
+        },
+        {
+          "content": "Overall (Height = top of vert. stabilizer to bottom of wheels): 5 ft. 6 in. (167.6cm)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Other: 5 ft. 10 in. × 13 ft. 3 in. × 19 ft. 11 in. (177.8 × 403.9 × 607.1cm)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Rotor/Propeller (Propeller Length): 6 ft. 1 in., 113.4kg (185.4cm, 250lb.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "National Air and Space Museum in Washington, DC",
+          "label": "Location"
+        },
+        {
+          "content": "Barron Hilton Pioneers of Flight",
+          "label": "Exhibition"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1930s"
+      ],
+      "exhibition": [
+        {
+          "building": "NASM"
+        }
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "object_type": [
+        "Aircraft"
+      ],
+      "onPhysicalExhibit": [
+        "Yes"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ],
+      "topic": [
+        "Aeronautics"
+      ],
+      "usage_flag": [
+        "Homebuilt",
+        "Aviation",
+        "Private",
+        "Aircraft"
+      ]
+    }
+  },
+  "docSignature": "bb82d0e66a86ab7485ce39c91ef43564",
+  "hash": "017bfc7e598a96ae6b264246f1d52d3d30d49569",
+  "id": "ld1-1643400021979-1643400023618-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Mignet HM.14 Pou du Ciel \"La Cucaracha\"",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19610020000",
+  "version": ""
+}

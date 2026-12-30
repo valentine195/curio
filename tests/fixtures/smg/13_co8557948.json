@@ -1,0 +1,394 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699636753259,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "21e9e138-263e-3d99-a77b-102ca49095e9",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-8557948",
+      "processed": 1795542255551,
+      "sequence": 30122521,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co8557948",
+      "uuid": "21e9e138-263e-3d99-a77b-102ca49095e9"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Clockmakers",
+        "type": "category1",
+        "value": "SCM - Clockmakers"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1953",
+          "source": "catalogue",
+          "to": "1953",
+          "value": "1953"
+        },
+        {
+          "from": "1953",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1953",
+          "value": "1953"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Smiths English Clocks Limited"
+            }
+          ],
+          "summary": {
+            "title": "Smiths English Clocks Limited"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-31792",
+            "uid": "cp31792",
+            "uuid": "241d9484-c618-3349-a833-959a8380a69c"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2020",
+                  "primary": true,
+                  "to": "2020",
+                  "value": "2020-09-03"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Smiths English Clocks Limited"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Cheltenham, Gloucestershire, England, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "Cheltenham, Gloucestershire, England, United Kingdom"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-671",
+            "uid": "cd671",
+            "uuid": "2fffc10a-2deb-3faf-9b8e-b287c91c0d0d"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2020",
+                  "primary": true,
+                  "to": "2020",
+                  "value": "2020-09-03"
+                }
+              ]
+            }
+          },
+          "summary": {
+            "title": "Cheltenham"
+          }
+        }
+      ]
+    },
+    "cumulation": {
+      "@entity": "lifecycle",
+      "collector": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "The Worshipful Company of Clockmakers"
+            }
+          ],
+          "summary": {
+            "title": "The Worshipful Company of Clockmakers"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Wristwatch by Smiths English Clocks Ltd, Cheltenham, England, 1953. Steel waterproof case by the Dennison Watch Case Co, marked on the back 'AQUATITE, DENISTEEL BACK, 73359, CASE MADE IN ENGLAND'  around 'DQ' in the centre. Silvered dial with Arabic numerals in luminous paint, and a subsidiary seconds dial at six o'clock. Signed ‘Smiths De Luxe' below twelve o'clock, and 'made in England' below the subsidiary dial. 15 jewel lever-escapement movement."
+      },
+      {
+        "type": "web description",
+        "value": "Sir Edmund Hillary wore this watch during his successful climb to the summit of Mount Everest, May 29th 1953. He presented it in person to the Worshipful Company of Clockmakers in the same year, having reported back to Smiths that the watch had performed very well. This particular watch had been prepared by Smiths with a special lubricant to withstand low temperatures.\nClockmakers' Museum No. 515"
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "L2015-3409"
+      },
+      {
+        "type": "Clockmakers' Museum number",
+        "value": "515"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Lent by the Worshipful Company of Clockmakers"
+    },
+    "measurements": {
+      "count": "1"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-486889",
+          "source": "smgi",
+          "uid": "i486889",
+          "uuid": "b2233c40-b783-32c5-930a-2cb0685572f8"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "486/889/large_l2015_3409__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 797
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 98766
+              }
+            },
+            "modified": 1610121661000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/486/889/large_thumbnail_l2015_3409__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 617
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33776
+              }
+            },
+            "modified": 1610121661000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "486/889/medium_l2015_3409__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 299
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 32021
+              }
+            },
+            "modified": 1610121661000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "486/889/medium_thumbnail_l2015_3409__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 370
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24450
+              }
+            },
+            "modified": 1610121661000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "486/889/small_thumbnail_l2015_3409__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 92
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18486
+              }
+            },
+            "modified": 1610121661000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "486/889/Wristwatch_by_Smiths_English_Clocks_Ltd.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6416
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3330
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19189848
+              }
+            },
+            "modified": 1610121661000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "The Clockmakers' Museum/Clarissa Bruce"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Clockmakers’ Charity",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2021-01-08 16:00:51"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "wristwatch; lever movement"
+      },
+      {
+        "type": "object name",
+        "value": "wristwatch"
+      },
+      {
+        "type": "object name",
+        "value": "lever movement"
+      }
+    ],
+    "summary": {
+      "title": "Smiths De Luxe Wristwatch Worn by Sir Edmund Hillary on His Ascent of Mount Everest 1953"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Smiths De Luxe Wristwatch Worn by Sir Edmund Hillary on His Ascent of Mount Everest 1953"
+      }
+    ]
+  },
+  "id": "co8557948",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co8557948/smiths-de-luxe-wristwatch-worn-by-sir-edmund-hillary-on-his-ascent-of-mount-everest-1953"
+  },
+  "relationships": {},
+  "type": "objects"
+}

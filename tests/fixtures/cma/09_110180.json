@@ -1,0 +1,698 @@
+{
+  "accession_date": "1928-01-06T00:00:00",
+  "accession_number": "1928.8",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2015-05-11T12:28:52",
+      "full": {
+        "filesize": "127658884",
+        "height": "5926",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt0_full.tif",
+        "width": "7179"
+      },
+      "print": {
+        "filesize": "2426444",
+        "height": "2807",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt0_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "202756",
+        "height": "743",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt0_web.jpg",
+        "width": "900"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2015-05-11T12:47:13",
+      "full": {
+        "filesize": "102082984",
+        "height": "5435",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt1_full.tif",
+        "width": "6259"
+      },
+      "print": {
+        "filesize": "2685028",
+        "height": "2952",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt1_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "201007",
+        "height": "781",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt1_web.jpg",
+        "width": "900"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2008-08-13T14:38:31",
+      "full": {
+        "filesize": "36605784",
+        "height": "3183",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt2_full.tif",
+        "width": "3829"
+      },
+      "print": {
+        "filesize": "8179526",
+        "height": "2826",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt2_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "820469",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt2_web.jpg",
+        "width": "1074"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2004-08-23T19:15:20",
+      "full": {
+        "filesize": "123742276",
+        "height": "5694",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt3_full.tif",
+        "width": "7242"
+      },
+      "print": {
+        "filesize": "7530476",
+        "height": "2673",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt3_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "799109",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_alt3_web.jpg",
+        "width": "1136"
+      }
+    }
+  ],
+  "alternate_titles": [],
+  "artists_tags": [
+    "male"
+  ],
+  "artlens_description": null,
+  "athena_id": 110180,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "<em>The Art Digest</em> (Feb. 1, 1928):2.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "<em>The Art Digest</em> (Feb. 1, 1928): 2.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Zachary Ross, “Linked by Nervousness: Albert Pinkham Ryder and Dr. Albert T. Sanden,” <em>American Art</em> 17.2 (Summer 2003): 86-96.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Sophie G. Lehmaier, letter, June 26, 1947, Goodrich, Lloyd and Edith Havens Papers Relating to Albert Pinkham Ryder, #F32, Special Collections, University of Delaware Library.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Davis, John and Michael Leja, <em>Art of the United States 1750-2000: Primary Sources.</em> (Chicago: University of Chicago Press, 2020).",
+      "page_number": "Mentioned and reproduced, p. 219.",
+      "url": ""
+    },
+    {
+      "citation": "Blakelock, Ralph Albert, Sheldon Memorial Art Gallery, New Jersey State Museum, and Nebraska Art Association. Ralph Albert Blakelock, 1847-1919 : [Exhibition] January 14-February 9, 1975, Sheldon Memorial Art Gallery, University of Nebraska, Lincoln, Nebraska [and] May 4-June 7, 1975, New Jersey State Museum, Trenton, New Jersey. [Lincoln]: [Nebraska Art Association], 1974.",
+      "page_number": "Mentioned p. 13.",
+      "url": ""
+    },
+    {
+      "citation": "Vincent, Glyn, and Ralph Albert Blakelock. The Unknown Night : The Madness and Genius of R.A. Blakelock, an American Painter. 1st ed. New York: Grove Press, 2003.",
+      "page_number": "Mentioned p. 157.",
+      "url": ""
+    },
+    {
+      "citation": "Gibran, Kahlil, Suheil B. Bushrui, Tania Sammons, and Telfair Museum of Art. <em>The Art of Kahlil Gibran at Telfair Museums.</em> Savannah, Georgia: Telfair Museum of Art, 2010.",
+      "page_number": "Mentioned p. 14; reproduced p. 15.",
+      "url": ""
+    },
+    {
+      "citation": "Kazarian, Choghakate. \"Unquicken the Pace: Albert Pinkham Ryder's Ripening Paintings.\" Ph.D. dissertation, Courtald Institute of Art, London, 2024.",
+      "page_number": "Mentioned vol. 1, pp. 136-41, 155, 177, 179; illustrated, vol. 2, p. 49.",
+      "url": ""
+    },
+    {
+      "citation": "Anderson, Sherwood. <em>Les Chevaux de L’adolescence : Nouvelles. </em>Monaco: Rocher, 2006.",
+      "page_number": "Reproduced, cover (detail).",
+      "url": ""
+    },
+    {
+      "citation": "Novak, Barbara. <em>Voyages of the Self : Pairs, Parallels, and Patterns in American Art and Literature.</em> Oxford: Oxford University Press, 2007. Accessed December 29, 2025.",
+      "page_number": "Mentioned, pp. 114, 128; reproduced, p. 115.",
+      "url": ""
+    },
+    {
+      "citation": "Davis, John, Michael Leja. <em>Art of the United States, 1750-2000: Primary Sources. </em>Edited by Francesca Rose. Chicago, Illinois: Terra Foundation for American Art, 2020.",
+      "page_number": "Mentioned and reproduced, p. 219.",
+      "url": ""
+    },
+    {
+      "citation": "",
+      "page_number": "Mentioned, p. 65; reproduced, p. 64-65.",
+      "url": ""
+    },
+    {
+      "citation": "David Franklin, and C. Griffith Mann. <em>Treasures of the Cleveland Museum of Art. </em>Cleveland, OH, London: Cleveland Museum of Art ; in association with Scala Publishers, 2012.",
+      "page_number": "Mentioned, p. 282; reproduced, p. 283.",
+      "url": ""
+    },
+    {
+      "citation": "Grant, Simon, ed. <em>In My View: Personal Reflections on Art by Today’s Leading Artists.</em> London: Thames &amp; Hudson, 2012.",
+      "page_number": "Mentioned, p. 100-101; reproduced, p. 101",
+      "url": ""
+    },
+    {
+      "citation": "Milliken, William M., \"Superb Art Display Marks Cleveland Museum's 20th Anniversary,\" <em>Art Digest</em> 10 (July 1, 1936).",
+      "page_number": "Reproduced, p. 11.",
+      "url": ""
+    },
+    {
+      "citation": "W. M. M. “‘The Race Track,’ or ‘Death on a Pale Horse’ by Albert Pinkham Ryder.” <em>The Bulletin of the Cleveland Museum of Art</em> 15, no. 3 (March 1928): 65–71.",
+      "page_number": "Mentioned: P. 65-71; Reproduced: P. 67",
+      "url": "http://www.jstor.org/stable/25137113"
+    },
+    {
+      "citation": "Burroughs, Alan. <em>Limners and Likenesses; Three Centuries of American Painting.</em> Cambridge, Mass: Harvard University Press, 1936.",
+      "page_number": "Mentioned: P. 155-156",
+      "url": ""
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>Catalogue of an Exhibition of American Painting from 1860 until Today at the Cleveland Museum of Art.</em> [Cleveland]: [Printed by the Artcraft Printing Co.], 1937.",
+      "page_number": "Mentioned: p. 37-38, no. 164; Reproduced: pl. V",
+      "url": ""
+    },
+    {
+      "citation": "Milliken, William M. “American Painting from 1860 until Today.” <em>The Bulletin of the Cleveland Museum of Art</em> 24, no. 6 (June 1937): 96–98.",
+      "page_number": "Mentioned: P. 97",
+      "url": "http://www.jstor.org/stable/25137854"
+    },
+    {
+      "citation": "Kent, Rockwell, ed. <em>World-Famous Paintings.</em> New York: Wise &amp; Co., Inc, 1939.",
+      "page_number": "Reproduced: pl. 96",
+      "url": null
+    },
+    {
+      "citation": "Francis, Henry. \"Loans to Important Exhibitions.\" <em>The Bulletin of the Cleveland Museum of Art </em>26, no. 7 (July 1939): 123",
+      "page_number": "Mentioned: p. 123",
+      "url": "https://www.jstor.org/stable/25138029"
+    },
+    {
+      "citation": "Milliken, William. \"Silver Jubilee Exhibition.\" <em>The Bulletin of the Cleveland Museum of Art </em>28, no.6 (June 1941): 88-108",
+      "page_number": "Mentioned: p. 91",
+      "url": "https://www.jstor.org/stable/25140932"
+    },
+    {
+      "citation": "<em>Paintings in the Cleveland Museum of Art.</em> [Cleveland]: The Cleveland Museum of Art, 1945.",
+      "page_number": "Reproduced: p. 15",
+      "url": "https://archive.org/details/CMAPaintings1945/page/n23"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+      "page_number": "Mentioned and Reproduced: cat. no. 542",
+      "url": "https://archive.org/details/CMAHandbook1958/page/n100"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+      "page_number": "Reproduced: p. 188",
+      "url": "https://archive.org/details/CMAHandbook1966/page/n212"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+      "page_number": "Reproduced: p. 188",
+      "url": "https://archive.org/details/CMAHandbook1969/page/n212"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+      "page_number": "Reproduced: p. 233",
+      "url": "https://archive.org/details/CMAHandbook1978/page/n253"
+    },
+    {
+      "citation": "Kitaj, R. B., and Timothy Hyman. \"A Return to London\" IN <em>Kitaj Paintings, Drawings, Pastels.</em> John Ashebury, Joe Shannon, Jane Livingston, 41. New York, N.Y.: Thames and Hudson, 1983.",
+      "page_number": "Mentioned: p. 41",
+      "url": null
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>Interpretations: Sixty-Five Works from the Cleveland Museum of Art</em>. Cleveland, Ohio: Cleveland Museum of Art, 1991.",
+      "page_number": "Mentioned and Reproduced: no. 37",
+      "url": ""
+    },
+    {
+      "citation": "Gardner, Helen, Richard G. Tansey and Fred S. Kleiner.<em> Gardner's Art Through the Ages</em>. Fort Worth: Harcourt Brace College Publishers, 1996.",
+      "page_number": "Reproduced: p. 1009, fig. 26-87",
+      "url": null
+    },
+    {
+      "citation": "Dijkstra, Bram. <em>American Expressionism: Art and Social Change, 1920-1950. </em>New York: H.N. Abrams, in association with the Columbus Museum of Art, 2003.",
+      "page_number": "Mentioned and Reproduced: P. 67-68, fig. 18",
+      "url": ""
+    },
+    {
+      "citation": "Novak, Barbara. <em>American Painting of the Nineteenth Century: Realism, Idealism, and the American Experience</em>. Oxford; New York: Oxford University Press, 2007.",
+      "page_number": "Mentioned and Reproduced: P. 176-177, fig. 12.1",
+      "url": ""
+    },
+    {
+      "citation": "Adams, Henry. <em>What's American About American Art?: A Gallery Tour in the Cleveland Museum of Art. </em>Cleveland: Cleveland Museum of Art, 2008.",
+      "page_number": "Mentioned and reproduced: P. 10, fig. 4, 94-95",
+      "url": ""
+    },
+    {
+      "citation": "Wilson, Kristina. <em>The Modern Eye: Stieglitz, MoMA, and the Art of the Exhibition, 1925-1934</em>. New Haven: Yale University Press, 2009.",
+      "page_number": "Mentioned and Reproduced: P. 123",
+      "url": ""
+    },
+    {
+      "citation": "Cleveland Museum of Art, David Franklin, and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+      "page_number": "Mentioned and reproduced: P. 282-283",
+      "url": ""
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+      "page_number": "Mentioned and reproduced: P. 53",
+      "url": ""
+    },
+    {
+      "citation": "Kim, Miri. \"\"Right Matter in the Right Place\": The Paintings of Albert Pinkham Ryder.\" <em>Center 35: Record of Activities and Research Reports </em>(June 2014-May 2015): 112-115.",
+      "page_number": "Mentioned: p. 114; reproduced: p. 112",
+      "url": null
+    },
+    {
+      "citation": "Moore, John L., Esther Jun, Clodagh Keogh, William H. Robinson, Danni Shen, Enid Shomer, and Reto Thüring. Demise: Rina Banerjee, Esperanza Cortés, Jae Rhim Lee, Brian Maguire, Paolo Pelosini, Levent Tuncer. 2018, 4.",
+      "page_number": "Mentioned and reproduced: pp. 4-7.",
+      "url": ""
+    },
+    {
+      "citation": "Arendsee, M., and M. Steinman-Arendsee. \"Take the CAN disability aesthetics tour, at the Cleveland Museum of art.\" <em>CAN Journal</em> (Winter 2019/20): 76-87.",
+      "page_number": "Reproduced & mentioned: p. 80",
+      "url": null
+    },
+    {
+      "citation": "McCree, J. Woodrow. Washington Irving's Critique of American Culture: Sketching a Vision of World Citizenship. 2021.",
+      "page_number": "Mentioned and reproduced: p. 133, fig. 5.1",
+      "url": ""
+    },
+    {
+      "citation": "Cleveland Museum of Art, and David Franklin. <em>The Cleveland Museum of Art.</em> London: Scala Arts &amp; Heritage Publishers Ltd, 2012.",
+      "page_number": "Mentioned and Reproduced: P. 64-65",
+      "url": ""
+    },
+    {
+      "citation": "Kazarian, Choghakate. \"Unquicken the Pace: Albert Pinkham Ryder’s Ripening Paintings.\" PhD diss., Courtauld Institute of Art, 2024.",
+      "page_number": "Reproduced: p. 49, Vol. II; Mentioned: p. 136-140, fig. 36, Vol. I",
+      "url": ""
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "American - Painting",
+  "collection_mapped": "American Painting",
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "c. 1896–1908",
+  "creation_date_earliest": 1896,
+  "creation_date_latest": 1908,
+  "creators": [
+    {
+      "biography": null,
+      "birth_year": "1847",
+      "death_year": "1917",
+      "description": "Albert Pinkham Ryder (American, 1847–1917)",
+      "extent": null,
+      "gender": "male",
+      "id": 3267,
+      "include_extent": false,
+      "last_updated_in_athena": "2022-09-21T17:26:33.82",
+      "name": "Albert Pinkham Ryder",
+      "name_in_original_language": null,
+      "origin": "(American, 1847–1917)",
+      "qualifier": null,
+      "role": "artist",
+      "use_in_caption": true,
+      "weight": 1
+    }
+  ],
+  "creditline": "Purchase from the J. H. Wade Fund",
+  "culture": [
+    "United States"
+  ],
+  "current_loan": {},
+  "current_location": "207 American Realism",
+  "date_added_to_oa": null,
+  "date_text": "c. 1896–1908",
+  "department": "American Painting and Sculpture",
+  "description": "Ryder’s subject was inspired by a horse race that took place in New York during 1888. One of the artist’s friends wagered $500 on the race and then died by suicide after the horse lost. Medieval symbolism infuses the composition: death appears as a skeleton on horseback holding a scythe with which it cuts down the living, while a snake—a sign of temptation and evil—slithers in the foreground. An intense man, Ryder worked on the painting for several years and was deeply reluctant to part with it.",
+  "did_you_know": "Counterclockwise horse racing in the United States was not standardized until the 1920s.",
+  "dimensions": {
+    "framed": {
+      "depth": 0.065,
+      "depth_inch": 2,
+      "depth_inch_fraction": 0.5625,
+      "height": 0.845,
+      "height_inch": 33,
+      "height_inch_fraction": 0.25,
+      "width": 1.02,
+      "width_inch": 40,
+      "width_inch_fraction": 0.1875
+    },
+    "unframed": {
+      "height": 0.705,
+      "height_inch": 27,
+      "height_inch_fraction": 0.75,
+      "width": 0.9,
+      "width_inch": 35,
+      "width_inch_fraction": 0.4375
+    }
+  },
+  "dimensions_searchable": {
+    "depth": 6.5,
+    "extent": "Framed",
+    "height": 84.5,
+    "length": 0.0,
+    "width": 102.0
+  },
+  "early_education_description": null,
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-October 4, 1936).",
+        "id": 312517,
+        "opening_date": "1936-06-26T04:00:00",
+        "title": "The Twentieth Anniversary Exhibition: The Official Art Exhibit of the Great Lakes Exposition"
+      },
+      {
+        "description": "<i>Exhibition of American Painting from 1860 Until Today</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-October 4, 1937).",
+        "id": 312462,
+        "opening_date": "1937-06-23T04:00:00",
+        "title": "Exhibition of American Painting from 1860 Until Today"
+      },
+      {
+        "description": "<i>Expressionism and Related Movements</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 26-February 28, 1939).",
+        "id": 312428,
+        "opening_date": "1939-01-26T05:00:00",
+        "title": "Expressionism and Related Movements"
+      },
+      {
+        "description": "<i>The Silver Jubilee Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 23-September 28, 1941).",
+        "id": 312341,
+        "opening_date": "1941-06-23T04:00:00",
+        "title": "The Silver Jubilee Exhibition"
+      },
+      {
+        "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+        "id": 311898,
+        "opening_date": "1951-06-20T04:00:00",
+        "title": "35th Anniversary Exhibition"
+      },
+      {
+        "description": "<i>Art of the United States: 1670-1966</i>. Whitney Museum of American Art, New York, NY (organizer) (September 28-November 27, 1966).",
+        "id": 314043,
+        "opening_date": "1966-09-28T04:00:00",
+        "title": "Art of the United States: 1670-1966"
+      },
+      {
+        "description": "<i>Heritage and Horizon: American Painting 1776 - 1976</i>. Buffalo AKG Art Museum, Buffalo, NY (organizer) (March 7-April 11, 1976); The Detroit Institute of Arts, Detroit, MI (May 2-June 13, 1976); The Toledo Museum of Art, Toledo, OH (July 4-August 15, 1976); The Cleveland Museum of Art, Cleveland, OH (September 8-October 10, 1976).",
+        "id": 302330,
+        "opening_date": "1976-03-07T05:00:00",
+        "title": "Heritage and Horizon: American Painting 1776 - 1976"
+      },
+      {
+        "description": "<i>Kaleidoscope of American Painting, Eighteenth and Nineteenth Centuries</i>. William Rockhill Nelson Gallery, Kansas City, MO (organizer) (December 1, 1977-January 22, 1978).",
+        "id": 443572,
+        "opening_date": "1977-12-01T05:00:00",
+        "title": "Kaleidoscope of American Painting, Eighteenth and Nineteenth Centuries"
+      },
+      {
+        "description": "<i>Conserving the Past for the Future</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-May 6, 2001).",
+        "id": 188842,
+        "opening_date": "2001-03-04T00:00:00",
+        "title": "Conserving the Past for the Future"
+      },
+      {
+        "description": "<i>Cleveland Collects American Art of the Gilded Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 23-May 18, 2003).",
+        "id": 184052,
+        "opening_date": "2003-02-23T00:00:00",
+        "title": "Cleveland Collects American Art of the Gilded Age"
+      }
+    ],
+    "legacy": [
+      {
+        "description": "New York, Metropolitan Museum of Art, Loan Exhibition of the Works of Albert P. Ryder (11 March - 14 April 1918), cat. no. 48, pl. 48.",
+        "opening_date": "1918-03-11T00:00:00"
+      },
+      {
+        "description": "New York, The Metropolitan Museum of Art (1918–1924).",
+        "opening_date": "1918-01-01T00:00:00"
+      },
+      {
+        "description": "New York, Anderson Galleries, American Art from the Collections of Members of the Associated Dealers in American Painting (8 - 26 February 1927).",
+        "opening_date": "1927-02-08T00:00:00"
+      },
+      {
+        "description": "Cleveland, Ohio, Cleveland Museum of Art, Memorial Exhibition of Paintings by Thomas Eakins, Albert P. Ryder, and J. Alden Weir (1928).",
+        "opening_date": "1928-01-01T00:00:00"
+      },
+      {
+        "description": "New York, The Museum of Modern Art, Sixth Loan Exhibition: Winslow Homer, Albert P. Ryder, Thomas Eakins (May 1930), no. 61, p. 61.",
+        "opening_date": "1930-05-01T00:00:00"
+      },
+      {
+        "description": "New York, The Metropolitan Museum of Art, The Taste of Today in Masterpieces of Painting Before 1900 (10 July - 2 October 1932).",
+        "opening_date": "1932-07-10T00:00:00"
+      },
+      {
+        "description": "Chicago, Art Institute of Chicago, The Century of Progress Exhibition (1 June - 1 November 1933), no. 475.",
+        "opening_date": "1933-06-01T00:00:00"
+      },
+      {
+        "description": "Paris, Musée du Jeu de Paume, Trois Siècles d'Art aux États-Unis (May - July 1938), no. 144.",
+        "opening_date": "1938-05-01T00:00:00"
+      },
+      {
+        "description": "New York, The Museum of Modern Art, Art in Our Time: The Tenth Anniversary Exhibition of The Museum of Modern Art (April - October 1939), cat. no. 26, pl. 26.",
+        "opening_date": "1939-04-01T00:00:00"
+      },
+      {
+        "description": "New York, M. Knoedler &amp; Co., Two American Romantics of the Nineteenth Century: Robert Loftin Newman 1827-1912, Albert Pinkham Ryder 1847 - 1917 (13 November - 2 December 1939), no. 9.",
+        "opening_date": "1939-11-13T00:00:00"
+      },
+      {
+        "description": "Hartford, Connecticut, Wadsworth Atheneum, Night Scenes (15 February - 7 March 1940), no. 56.",
+        "opening_date": "1940-02-15T00:00:00"
+      },
+      {
+        "description": "Pittsburgh, Carnegie Institute, Survey of American Painting (24 October - 15 December 1940), cat. no. 205 (not ill.)",
+        "opening_date": "1940-10-24T00:00:00"
+      },
+      {
+        "description": "London, The Tate Gallery, American Painting: from the Eighteenth Century to the Present Day (Summer 1946), cat. no. 178.",
+        "opening_date": "1946-01-01T00:00:00"
+      },
+      {
+        "description": "New York, Whitney Museum of American Art, Ryder Centenary Exhibition (18 October - 30 November 1947), no. 31, ill. p. 34.",
+        "opening_date": "1947-10-18T00:00:00"
+      },
+      {
+        "description": "Philadelphia, Philadelphia Museum of Art, Diamond Jubilee Exhibition: Masterpieces of American Painting (4 November 1950 - 11 February 51); no. 62.",
+        "opening_date": "1950-11-04T00:00:00"
+      },
+      {
+        "description": "New York, National Academy of Design, The American Tradition Exhibition of Paintings (3 December - 16 December1951), no. 120, ill. p. 44.",
+        "opening_date": "1951-01-01T00:00:00"
+      },
+      {
+        "description": "Buffalo, New York, Albright Art Gallery, Expressionism in American Painting (10 May - 29 June 1952), no. 4, ill. p. 13.",
+        "opening_date": "1952-05-10T00:00:00"
+      },
+      {
+        "description": "Frankfurt, Städelsches Kunstinstitut, Hundert Jahre Amerikanische Malerei 1800-1900, An Exhibition Circulated by the American Federation of Arts (14 March - 3 May 1953); traveled to München, Bayerische Staatsgemaldesammlungen (15 May - 28 June 1953); traveled to Hamburg, Kunstalle (18 July - 30 August 1953), cat. no. 78, p. 34, ill. p. 21.",
+        "opening_date": "1953-03-14T00:00:00"
+      },
+      {
+        "description": "Rome, Galleria Nazionale d'Arte Moderna, Mostra di Pittura Americana del XIX Secolo (19 January - 7 February 1954), cat. no. 53, pl. 19.",
+        "opening_date": "1954-01-19T00:00:00"
+      },
+      {
+        "description": "New York, Whitney Museum of American Art, American Painting in the Nineteenth Century (1954), cat. no. 53.",
+        "opening_date": "1954-01-01T00:00:00"
+      },
+      {
+        "description": "Washington, D. C., The Corcoran Gallery, The American Muse (1959), cat. no. 63.",
+        "opening_date": "1959-01-01T00:00:00"
+      },
+      {
+        "description": "Buffalo, New York, Albright-Knox Art Gallery, Heritage and Horizon: American Painting 1776 - 1976 (6 March - 11 April 1976), cat. no. 26; traveled to Detroit, Detroit Institute of Arts (5 May - 13 June 1976); traveled to Toledo, Toledo Museum of Art (4 July - 15 August 1976); traveled to Cleveland, Cleveland Museum of Art (8 September - 10 October 1976).",
+        "opening_date": "1976-03-06T00:00:00"
+      },
+      {
+        "description": "Kansas City, Missouri, William Rockhill Nelson Gallery of Art, Kaleidoscope of American Painting, Eighteenth and Nineteenth Centuries (2 December 1977 - 22 January 1978), no. 37, ill. p. 34.",
+        "opening_date": "1977-12-02T00:00:00"
+      },
+      {
+        "description": "Washington, D.C., National Museum of American Art, The Art of Albert Pinkham Ryder (6 April - 29 July 1990); traveled to Brooklyn, Brooklyn Museum of Art (14 September 1990 - 8 January 1991); exhibition catalog published for the NMAA by the Smithsonian Institution Press, Washington, 1989), p.l 98, fig 86, cat. no. 51, p. 275.",
+        "opening_date": "1990-04-06T00:00:00"
+      }
+    ]
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1928.8-the-race-track-death"
+    ],
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q60513294"
+    ]
+  },
+  "find_spot": null,
+  "former_accession_numbers": [
+    "1931.27"
+  ],
+  "gallery_donor_text": "The Payne Fund Gallery",
+  "has_conservation_images": false,
+  "id": 110180,
+  "image_credit": null,
+  "images": {
+    "annotation": null,
+    "full": {
+      "filename": "1928.8_full.tif",
+      "filesize": "503415724",
+      "height": "11511",
+      "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_full.tif",
+      "width": "14577"
+    },
+    "print": {
+      "filename": "1928.8_print.jpg",
+      "filesize": "3014421",
+      "height": "2685",
+      "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_print.jpg",
+      "width": "3400"
+    },
+    "web": {
+      "filename": "1928.8_web.jpg",
+      "filesize": "190928",
+      "height": "711",
+      "url": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_web.jpg",
+      "width": "900"
+    }
+  },
+  "impression": null,
+  "inscriptions": [
+    {
+      "inscription": "Signed lower left: \"A. P. Ryder\"",
+      "inscription_remark": null,
+      "inscription_translation": null,
+      "sortorder": null
+    }
+  ],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": true,
+  "is_nazi_era_provenance": false,
+  "last_updated_in_athena": "2026-10-16T14:06:33.91",
+  "legal_status": "accessioned",
+  "measurements": "Framed: 84.5 x 102 x 6.5 cm (33 1/4 x 40 3/16 x 2 9/16 in.); Unframed: 70.5 x 90 cm (27 3/4 x 35 7/16 in.)",
+  "medium_mapped": "oil on canvas",
+  "models": null,
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": "c. 1896–1906",
+      "description": "Albert Pinkham Ryder [1847-1914], New York, NY, sold to Louis Lehmeier",
+      "footnotes": null,
+      "sortorder": 1
+    },
+    {
+      "citations": [],
+      "date": "1906–by 1913",
+      "description": "Louis Lehmeier, returned to the artist",
+      "footnotes": [
+        "<div><!--block-->1It is unclear why Lehmeier, an acquaintance of Ryder, returned the painting to the artist.</div>"
+      ],
+      "sortorder": 2
+    },
+    {
+      "citations": [],
+      "date": "After 1906–by 1913",
+      "description": "Albert Pinkham Ryder, probably sold to Albert T. Sanden",
+      "footnotes": null,
+      "sortorder": 3
+    },
+    {
+      "citations": [],
+      "date": "By 1913–1924",
+      "description": "Albert T. Sanden, New York, NY",
+      "footnotes": [
+        "<div><!--block-->1Sanden, one of Ryder's closest friends, owned 11 paintings by the artist, most of which he purchased directly from the artist.&nbsp; Since Lehmeier returned this painting to Ryder, it is probable that this painting was one of them.</div>"
+      ],
+      "sortorder": 4
+    },
+    {
+      "citations": [],
+      "date": "1924",
+      "description": "(Ferargil Galleries, New York, NY, sold to the Cleveland Museum of Art)",
+      "footnotes": [
+        "<div><!--block-->1Thomas H. Russell of Ferargil Galleries wrote to Margaret Evans of the Butler Institute of American Art that they had just acquired a group of Ryder paintings, including \"The Race Track,\" known as the \"Sanden pictures.\"</div>"
+      ],
+      "sortorder": 5
+    },
+    {
+      "citations": [],
+      "date": "1928–",
+      "description": "The Cleveland Museum of Art, Cleveland, Ohio",
+      "footnotes": null,
+      "sortorder": 6
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "object",
+  "related_works": [],
+  "share_license_status": "CC0",
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "sortable_date": 1896,
+  "state_of_the_work": null,
+  "support_materials": [],
+  "technique": "oil on canvas",
+  "title": "The Race Track (Death on a Pale Horse)",
+  "tombstone": "The Race Track (Death on a Pale Horse), c. 1896–1908. Albert Pinkham Ryder (American, 1847–1917). Oil on canvas; framed: 84.5 x 102 x 6.5 cm (33 1/4 x 40 3/16 x 2 9/16 in.); unframed: 70.5 x 90 cm (27 3/4 x 35 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1928.8",
+  "type": "Painting",
+  "updated_at": "2026-10-16 18:36:03.057000",
+  "url": "https://clevelandart.org/art/1928.8",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "1995.199.25.k"
+      },
+      {
+        "accession_number": "1924.198"
+      },
+      {
+        "accession_number": "1967.18"
+      },
+      {
+        "accession_number": "1928.217"
+      },
+      {
+        "accession_number": "1994.325"
+      },
+      {
+        "accession_number": "1995.199.38.c"
+      }
+    ],
+    "updated_on": "2026-10-16T00:00:00"
+  }
+}

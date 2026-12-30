@@ -1,0 +1,59 @@
+{
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/104451",
+  "artist_display": "Lloyd Morgan Yost\nAmerican, 1908–1992",
+  "artist_title": "Lloyd Morgan Yost",
+  "artist_titles": [
+    "Lloyd Morgan Yost"
+  ],
+  "artwork_type_title": "Architectural Drawing",
+  "classification_title": "architectural fragment",
+  "classification_titles": [
+    "architectural fragment",
+    "architecture",
+    "architectural drawing"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Gift of Lloyd Morgan Yost",
+  "date_display": "1944",
+  "date_end": 1944,
+  "date_start": 1944,
+  "department_title": "Architecture and Design",
+  "description": null,
+  "dimensions": "30.2 × 45.7 cm (11 15/16 × 18 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 30,
+      "width": 45
+    }
+  ],
+  "id": 104451,
+  "image_id": "60d12022-3e7b-4230-758a-101b78e28a54",
+  "is_public_domain": false,
+  "material_titles": [
+    "paper (fiber product)"
+  ],
+  "medium_display": "Ink and colored pencil on tracing paper",
+  "place_of_origin": "Winnetka",
+  "short_description": null,
+  "style_title": null,
+  "subject_titles": [],
+  "technique_titles": [],
+  "term_titles": [
+    "architectural fragment",
+    "paper (fiber product)",
+    "architecture",
+    "architectural drawing"
+  ],
+  "thumbnail": {
+    "alt_text": "A work made of ink and colored pencil on tracing paper.",
+    "height": 3404,
+    "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAAD07Nnp0ZJiOe5mRfqGei6aijauhiqmkjLOvlru1m7i0or25pMC+psfDrsnHr87LsMzKs8/NttXQudjWv9zZv93Zv9rXwN7aw+HcwuLdw+LexePexeHfx+PexuTgx+TiyOfiyOfjyejjy+nky+jkzOnlze7p0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlQIxkEQJtMBmTAtDQiEaeSyEwEBAiEwuEgUgYDo8OqcT5UByVIAA7",
+    "width": 5592
+  },
+  "title": "The Zoned House, House Studies, Aerial Perspective",
+  "updated_at": "2026-12-29T19:55:13-06:00"
+}

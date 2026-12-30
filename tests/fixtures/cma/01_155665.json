@@ -1,0 +1,712 @@
+{
+  "accession_date": "1991-03-27T00:00:00",
+  "accession_number": "1991.1",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T14:11:34",
+      "full": {
+        "filesize": "80350748",
+        "height": "5363",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt0_full.tif",
+        "width": "4992"
+      },
+      "print": {
+        "filesize": "1906813",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt0_print.jpg",
+        "width": "3165"
+      },
+      "web": {
+        "filesize": "278182",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt0_web.jpg",
+        "width": "838"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T13:53:33",
+      "full": {
+        "filesize": "75339320",
+        "height": "5148",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt1_full.tif",
+        "width": "4876"
+      },
+      "print": {
+        "filesize": "1635480",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt1_print.jpg",
+        "width": "3220"
+      },
+      "web": {
+        "filesize": "248616",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt1_web.jpg",
+        "width": "852"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T14:58:25",
+      "full": {
+        "filesize": "68765032",
+        "height": "4928",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt2_full.tif",
+        "width": "4649"
+      },
+      "print": {
+        "filesize": "1762800",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt2_print.jpg",
+        "width": "3208"
+      },
+      "web": {
+        "filesize": "261033",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt2_web.jpg",
+        "width": "849"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T14:33:29",
+      "full": {
+        "filesize": "74973192",
+        "height": "5175",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt3_full.tif",
+        "width": "4827"
+      },
+      "print": {
+        "filesize": "1545700",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt3_print.jpg",
+        "width": "3171"
+      },
+      "web": {
+        "filesize": "236815",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt3_web.jpg",
+        "width": "839"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T13:28:31",
+      "full": {
+        "filesize": "92365688",
+        "height": "6165",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt4_full.tif",
+        "width": "4992"
+      },
+      "print": {
+        "filesize": "2572769",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt4_print.jpg",
+        "width": "2753"
+      },
+      "web": {
+        "filesize": "389729",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt4_web.jpg",
+        "width": "729"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T13:20:00",
+      "full": {
+        "filesize": "95326832",
+        "height": "6564",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt5_full.tif",
+        "width": "4839"
+      },
+      "print": {
+        "filesize": "2406345",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt5_print.jpg",
+        "width": "2506"
+      },
+      "web": {
+        "filesize": "358429",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt5_web.jpg",
+        "width": "663"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T13:17:02",
+      "full": {
+        "filesize": "99898132",
+        "height": "6668",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt6_full.tif",
+        "width": "4992"
+      },
+      "print": {
+        "filesize": "2891380",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt6_print.jpg",
+        "width": "2545"
+      },
+      "web": {
+        "filesize": "419915",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt6_web.jpg",
+        "width": "674"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-01-05T13:13:16",
+      "full": {
+        "filesize": "99894896",
+        "height": "6668",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt7_full.tif",
+        "width": "4992"
+      },
+      "print": {
+        "filesize": "1921269",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt7_print.jpg",
+        "width": "2545"
+      },
+      "web": {
+        "filesize": "273691",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt7_web.jpg",
+        "width": "674"
+      }
+    },
+    {
+      "annotation": "2010 Photography, Remastered 2026",
+      "full": {
+        "filesize": "83553204",
+        "height": "5710",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt8_full.tif",
+        "width": "4876"
+      },
+      "print": {
+        "filesize": "1448179",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt8_print.jpg",
+        "width": "2903"
+      },
+      "web": {
+        "filesize": "163592",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_alt8_web.jpg",
+        "width": "768"
+      }
+    }
+  ],
+  "alternate_titles": [],
+  "artists_tags": [
+    "male"
+  ],
+  "artlens_description": null,
+  "athena_id": 155665,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "Beazley Archive. n.d. <em>Beazley Archive Pottery Database</em>. Oxford: Beazley Archive.",
+      "page_number": "BAPD 1002926",
+      "url": "http://www.beazley.ox.ac.uk/record/90795AFA-989B-46F6-B947-6C1FCB873B49"
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae</em> (LIMC), vol. I. Zürich: Artemis, 1981.",
+      "page_number": "s.v. Agamemnon, p. 260, no. 14a (O. Touchefeu).",
+      "url": null
+    },
+    {
+      "citation": "Von Bothmer, Dietrich. <em>Wealth of the Ancient World: The Nelson Bunker Hunt and William Herbert Hunt Collections</em>. Fort Worth, Tex: Kimbell Art Museum, 1983.",
+      "page_number": "pp. 76-79 (cat. 14).",
+      "url": null
+    },
+    {
+      "citation": "<em>Apollo </em>117 (June 1983).",
+      "page_number": "pp. 493-95, fig. 7 a-b",
+      "url": null
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae</em>. 3.1, 3.1. Lexicon Iconographicum Mythologiae Classicae : LIMC / Publié Par La Fondation Pour Le Lexicon Iconographicum Mithologiae Classicae (LIMC). Zurich: Artemis, 1986.",
+      "page_number": "s.v. Erinyes, p. 837, no. 101 (H. Sarian).",
+      "url": null
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae </em>1. 1. Zürich: Artemis-Verl, 1990.",
+      "page_number": "635, no. 71",
+      "url": null
+    },
+    {
+      "citation": "Sotheby's (Firm).<em> The Nelson Bunker Hunt Collection: Highly Important Greek and Roman Coins</em>. 1990.",
+      "page_number": "no. 14",
+      "url": null
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae</em>, vol. V. Lexicon Iconographicum Mythologiae Classicae : LIMC / Publié Par La Fondation Pour Le Lexicon Iconographicum Mithologiae Classicae (LIMC). Zurich: Artemis, 1990.",
+      "page_number": "s.v. Iason, p. 635, no. 71 (J. Neils).",
+      "url": ""
+    },
+    {
+      "citation": "Turner, Evan H. \"Acquisitions: 1990.\" <em>The Bulletin of the Cleveland Museum of Art</em> 78, no. 2 (1991)",
+      "page_number": "p. 72",
+      "url": "https://www.jstor.org/stable/25161314"
+    },
+    {
+      "citation": "Carpenter, Thomas H. Art and <em>Myth in Ancient Greece: A Handbook</em>. London: Thames and Hudson, 1991.",
+      "page_number": "fig. 283",
+      "url": null
+    },
+    {
+      "citation": "Kozloff, Ariellé P. \"Notable Acquisitions.\" <em>The Bulletin of the Cleveland Museum of Art</em> 78, no. 3 (1991): 63-147.",
+      "page_number": "Reproduced and Mentioned: p. 72",
+      "url": "https://www.jstor.org/stable/25161319"
+    },
+    {
+      "citation": "Turner, Evan H. \"Selected 1991 Acquisitions.\" <em>The Bulletin of the Cleveland Museum of Art</em> 79, no. 2 (1992)",
+      "page_number": "p. 76, no. 1",
+      "url": "https://www.jstor.org/stable/25161350"
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae</em> 2. 2. Zürich: Artemis-Verl, 1992.",
+      "page_number": "no. 36, pl. 199",
+      "url": null
+    },
+    {
+      "citation": "Cleveland Museum of Art.<em> Masterpieces from East and West. </em>New York, NY: Rizzoli International, 1992.",
+      "page_number": "pp. 18-19",
+      "url": null
+    },
+    {
+      "citation": "Taplin, Oliver. <em>Comic Angels: And Other Approaches to Greek Drama Through Vase-Paintings</em>. Oxford: Clarendon Press, 1993.",
+      "page_number": "16-17, 22-23, 26, 37-38, 116-17, nos. 1.101 and 1.102",
+      "url": null
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae</em>, vol. VI. Lexicon Iconographicum Mythologiae Classicae : LIMC / Publié Par La Fondation Pour Le Lexicon Iconographicum Mithologiae Classicae (LIMC). Zurich: Artemis, 1992.",
+      "page_number": "s.v. Medeia, no. 36, pl. 199 (M. Schmidt).",
+      "url": ""
+    },
+    {
+      "citation": "Aellen, Christian. <em>A la recherche de l'ordre cosmique: forme et fonction des personnifications dans la céramique italiote</em>. Kilchberg/Zürich: Akanthus, 1994.",
+      "page_number": "p. 39, n. 39",
+      "url": null
+    },
+    {
+      "citation": "<em>Lexicon iconographicum mythologiae classicae.</em> 7.1, 7.1. Lexicon Iconographicum Mythologiae Classicae : LIMC / [Publié Par La Fondation Pour Le Lexicon Iconographicum Mithologiae Classicae (LIMC)]. Zurich: Artemis, 1994.",
+      "page_number": "s.v. Telephos, pp. 866-67, no. 59 (M. Strauss).",
+      "url": null
+    },
+    {
+      "citation": "Easterling, P. E. <em>The Cambridge Companion to Greek Tragedy.</em> 1997.",
+      "page_number": "p. 79, fig. 12",
+      "url": null
+    },
+    {
+      "citation": "Clauss, James Joseph, and Sarah Iles Johnston. <em>Medea: Essays on Medea in Myth, Literature, Philosophy, and Art. </em>Princeton, N.J.: Princeton University Press, 1997.",
+      "page_number": "pp. 269-71, fig. 3",
+      "url": null
+    },
+    {
+      "citation": "Matheson, Susan B. \"Hounded by Furies.\" <em>Yale University Art Gallery Bulletin</em>, 1997",
+      "page_number": "pp. 23-24, fig. 5",
+      "url": "https://www.jstor.org/stable/40514513"
+    },
+    {
+      "citation": "<em>Open University. An Introduction to the Humanities</em>. Milton Keynes: Open University, 1997.",
+      "page_number": "color plate 68",
+      "url": null
+    },
+    {
+      "citation": "Schulze, Harald. Ammen und <em>Pädagogen: Sklavinnen und Sklaven als Erzieher in der antiken Kunst und Gesellschaft.</em> Mainz: P. von Zabern, 1998.",
+      "page_number": "no. 1.2, plate 34",
+      "url": null
+    },
+    {
+      "citation": "March, Jennifer R. <em>Cassell Dictionary of Classical Mythology</em>. London: Cassell, 1998.",
+      "page_number": "p. 245, fig. 88",
+      "url": null
+    },
+    {
+      "citation": "F. de Angelis, \"Tragedie familiari. Mitigreci nell'arte sepolcrale etrusca,\" Palila 6 (1999).",
+      "page_number": "pp. 63-64, figs. 13-14",
+      "url": null
+    },
+    {
+      "citation": "De Angelis, Francesco, and Tonio Hölscher.<em> Im Spiegel des Mythos: Bilderwelt und Lebenswelt : Symposium, Rom 19. - 20. Februar 1998 = Lo specchio del mito. </em>Wiesbaden: Reichert, 1999.",
+      "page_number": "fig. 13-14, p. 64",
+      "url": null
+    },
+    {
+      "citation": "Young-Sanchez, Margaret, \"A Royal Plaque\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 39 no. 07, September 1999",
+      "page_number": "Mentioned & reproduced: p. 8-9",
+      "url": "https://archive.org/details/CMAMM1999-07/page/8"
+    },
+    {
+      "citation": "Hardwick, N. 1999. \"A Triglyph Altar of Corinthian Type in a Scene of Medea on a Lucanian Calyx-Krater in Cleveland,\" <em>Quaderni ticinesi di numismatica e antichita classiche, </em>vol. 28, pp. 179-201.",
+      "page_number": "",
+      "url": ""
+    },
+    {
+      "citation": "Euripides, and John Harrison. <em>Medea</em>. Cambridge, U.K.: Cambridge University Press, 2000.",
+      "page_number": "p. 90",
+      "url": null
+    },
+    {
+      "citation": "Neils, Jenifer, and Gisela Walberg. <em>Corpus Vasorum Antiquorum: The Cleveland Museum of Art</em>. [Cleveland, OH]: The Cleveland Museum of Art, 2000.",
+      "page_number": "p. 48-49, pl. 89-91",
+      "url": null
+    },
+    {
+      "citation": "Harris, Stephen L., and Gloria Platzner.<em> Classical Mythology: Images and Insights. </em>Mountain View, Calif: Mayfield Pub. Co, 2000.",
+      "page_number": "p. 801, fig. 17-2",
+      "url": null
+    },
+    {
+      "citation": "Foley, Helene P. <em>Female Acts in Greek Tragedy</em>. Princeton, N.J.: Princeton University Press, 2001.",
+      "page_number": "Book Jacket",
+      "url": null
+    },
+    {
+      "citation": "Kocur, Miros·law. <em>Teatr Antycznej Grecji</em>. Wroc·law: Wydawn. Uniw. Wroc·lawskiego, 2001.",
+      "page_number": "p. 306",
+      "url": null
+    },
+    {
+      "citation": "Cartledge, Paul.<em> The Cambridge Illustrated History of Ancient Greece. </em>Cambridge: Cambridge University Press, 2002.",
+      "page_number": "pp. 246-7",
+      "url": null
+    },
+    {
+      "citation": "Bertrand, Jean-Marie. L<em>a violence dans les mondes grec et romain: actes du colloque international, Paris, 2-4 mai 2002</em>. Paris: Publications de la Sorbonne, 2005.",
+      "page_number": "pp. 48-49, fig. 2A%B",
+      "url": null
+    },
+    {
+      "citation": "Neils, Jenifer, John Howard Oakley, Katherine Hart, and Lesley A. Beaumont. <em>Coming of Age in Ancient Greece: Images of Childhood from the Classical Past. </em>New Haven: Yale University Press in association with the Hood Museum of Art, Dartmouth College, Hanover, New Hampshire, 2003.",
+      "page_number": "fig. 17, pp. 23, 217-218",
+      "url": null
+    },
+    {
+      "citation": "Small, Jocelyn Penny. <em>The Parallel Worlds of Classical Art and Text.</em> Cambridge, UK: Cambridge University Press, 2003.",
+      "page_number": "cover",
+      "url": null
+    },
+    {
+      "citation": "Bianchi, Olivier, Olivier Thévenaz, and Philippe Mudry. <em>Conceptions et représentations de l'extraordinaire dans le monde antique: actes du colloque international, Lausanne, 20-22 mars 2003.</em> Bern: Lang, 2004.",
+      "page_number": "fig. 1, p. 24",
+      "url": null
+    },
+    {
+      "citation": "Neils, Jenifer, John Howard Oakley, Christine Kondoleon, and Katherine Hart. <em>Striving for Excellence: Ancient Greek Childhood and the Olympic Spirit. </em>2004.",
+      "page_number": "p. 29, fig. 20",
+      "url": null
+    },
+    {
+      "citation": "Pache, Corinne Ondine. <em>Baby and Child Heroes in Ancient Greece. </em>Urbana: University of Illinois Press, 2004.",
+      "page_number": "p. 27, fig. 2",
+      "url": null
+    },
+    {
+      "citation": "Brown, John Russell. <em>The Oxford Illustrated History of Theatre</em>. Oxford: Oxford University Press, 2005.",
+      "page_number": "p. 23",
+      "url": null
+    },
+    {
+      "citation": "Storey, Ian Christopher, and Arlene Allan. <em>A Guide to Ancient Greek Drama.</em> Malden, MA: Blackwell Pub, 2005.",
+      "page_number": "p. 152, fig. 2.4",
+      "url": null
+    },
+    {
+      "citation": "Revermann, M. 2005. \"The 'Cleveland Medea' Calyx Crater and the Iconography of Ancient Greek Theatre,\" <em>Theatre Research International</em>, vol. 30.1, pp. 3-18.",
+      "page_number": "",
+      "url": ""
+    },
+    {
+      "citation": "Taplin, Oliver. <em>Pots &amp; Plays: Interactions between Tragedy and Greek Vase-Painting of the Fourth Century B.C.</em> Los Angeles: J. Paul Getty Museum, 2007.",
+      "page_number": "pp. 122-123 (cat. 35), 207 (cat. 76).",
+      "url": null
+    },
+    {
+      "citation": "Ankarloo, Bengt. <em>Satans raseri: en sannfärdig berättelse om det stora häxoväsendet i Sverige och omgivande länder. </em>Stockholm: Ordfront, 2007.",
+      "page_number": "p. 161, color plate 1",
+      "url": null
+    },
+    {
+      "citation": "Goldhill, Simon. <em>How to Stage Greek Tragedy Today.</em> Chicago: University of Chicago Press, 2007.",
+      "page_number": "p. 22, fig. 4",
+      "url": null
+    },
+    {
+      "citation": "Billing, Christian M. \"Representations of Greek Tragedy in Ancient Pottery: a Theatrical Perspective.\" <em>New Theatre Quarterly </em>24 no. 3 (2008): 229-245.",
+      "page_number": "Mentioned p. 233-234, 236, 239-241, reproduced p. 233, fig. 6",
+      "url": ""
+    },
+    {
+      "citation": "Oakley, John H. \"Child Heroes in Greek Art,\" in Albersmeier, Sabine, and Michael J. Anderson (Eds.). <em>Heroes: Mortals and Myths in Ancient Greece.</em> (Baltimore: Walters Art Museum, 2009): 66-87.",
+      "page_number": "See pp. 73, 77-78, figs. 40, 47.",
+      "url": null
+    },
+    {
+      "citation": "Hart, Mary Louise, and J. Michael Walton. <em>The Art of Ancient Greek Theater. </em>Los Angeles, Calif: J. Paul Getty Museum, 2010.",
+      "page_number": "cat. no. 27, p. 72-73",
+      "url": null
+    },
+    {
+      "citation": "Buxton, Richard. <em>How Medea Moves: Versions of a Myth in Apollonius and Elsewhere. </em>London: Legenda, 2010.",
+      "page_number": "p. 34, fig. 2.6",
+      "url": null
+    },
+    {
+      "citation": "Todisco, Luigi, and Giuseppina Gadaleta. <em>La ceramica a figure rosse della Magna Grecia e della Sicilia. </em>Roma: \"L'Erma\" di Bretschneider, 2012.",
+      "page_number": "Tav 19, p. 299, 1 & 2",
+      "url": null
+    },
+    {
+      "citation": "Harris, Stephen L., and Gloria Platzner. C<em>lassical Mythology: Images and Insights. </em>2012.",
+      "page_number": "p. 776, fig. 17-3",
+      "url": null
+    },
+    {
+      "citation": "Buxton, R. G. A. <em>Myths and Tragedies in Their Ancient Greek Contexts</em>. 2013.",
+      "page_number": "p. 115, fig. 15",
+      "url": null
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>The CMA Companion: A Guide to the Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2014.",
+      "page_number": "Mentioned and reproduced: P. 82",
+      "url": ""
+    },
+    {
+      "citation": "Fortenberry, Diane and Rebecca Morrill. <em>Flying Too Close to the Sun: Myths in Art from Classical to Contemporary</em>. London: Phaidon Press Limited, 2018.",
+      "page_number": "Reproduced and mentioned: p. 189",
+      "url": null
+    },
+    {
+      "citation": "Dunand, Françoise. C<em>orps Vivants des Dieux: Les Statues Animées dans le Monde Méditerranéen Antique</em>. Paris: Éditions Picard, 2018.",
+      "page_number": "Reproduced: p. 139, fig. 96",
+      "url": null
+    },
+    {
+      "citation": "Hart, Mary Louise, \"Text and Image: Euripides and Iconography\" in Markantonatos, Andreas, ed. <em>Brill’s Companion to Euripides</em>. p. 663-697 Leiden: Brill, 2020",
+      "page_number": "Mentioned p. 670, 673-74",
+      "url": ""
+    },
+    {
+      "citation": "Craig Jendza. <em>Paracomedy: Appropriations of Comedy in Greek Tragedy.</em> 2020. New York: Oxford University Press.",
+      "page_number": "Cover image (side B).",
+      "url": ""
+    },
+    {
+      "citation": "Luckow, Almuth, and William Blake.<em> Die Gottesbilder des William Blake: Kunst und Philosophie. </em>Darmstadt : WBG Academic, 2021.",
+      "page_number": "Mentioned and reproduced: pp. 292-293, Abb. 63",
+      "url": ""
+    },
+    {
+      "citation": "Carpenter, Thomas H. <em>Art and Myth in Ancient Greece.</em> 2021. 238-239.",
+      "page_number": "Mentioned and reproduced; pp. 238-239, fig. 235.",
+      "url": ""
+    },
+    {
+      "citation": "Matheson, Susan B., and J. J. Pollitt. <em>Old Age in Greek and Roman Art.</em> New Haven : Yale University Art Gallery, 2022.",
+      "page_number": "Mentioned and reproduced: pp. 30-31, fig. 6",
+      "url": ""
+    },
+    {
+      "citation": "Dauvillier, Aline « Mise en scène d’un drame », <em>Frontière·s</em> [En ligne], Supplément 4(2026): 59-71",
+      "page_number": "Mentioned p. 62 reproduced p. 63 fig.1",
+      "url": "https://doi.org/10.4000/16llz"
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "GR - South Italy",
+  "collection_mapped": "South Italy",
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "c. 400 BCE",
+  "creation_date_earliest": -405,
+  "creation_date_latest": -395,
+  "creators": [
+    {
+      "biography": null,
+      "description": "Policoro Painter (South Italian, Lucanian, active c. 400 BCE)",
+      "extent": null,
+      "gender": "male",
+      "id": 10735,
+      "include_extent": false,
+      "last_updated_in_athena": "2024-01-08T12:39:56.483",
+      "name": "Policoro Painter",
+      "name_in_original_language": null,
+      "origin": "(South Italian, Lucanian, active c. 400 BCE)",
+      "qualifier": "near the",
+      "role": "artist",
+      "use_in_caption": true,
+      "weight": 1
+    }
+  ],
+  "creditline": "Leonard C. Hanna Jr. Fund",
+  "culture": [
+    "South Italian, Lucanian"
+  ],
+  "current_loan": {},
+  "current_location": "102D Pre-Roman",
+  "date_added_to_oa": null,
+  "date_text": "c. 400 BCE",
+  "department": "Greek and Roman Art",
+  "description": "The remarkable scene on the front of this vase relates to the famous tragedy <em>Medea</em>, written by Euripides and first produced in Athens in 431 BC. Framed in the center by a halo (recalling her sun god grandfather Helios), the sorceress Medea flies off in a dragon-drawn chariot. Seeking revenge against her husband Jason, leader of the Argonauts, Medea has just slain their two children. Two Furies flank her, while Jason and a distraught nurse and teacher approach the bodies on the altar below. <br><br>A different tragedy unfolds on the other side of the vase, from Euripides’s <em>Telephos</em> (438 BC). The wounded warrior Telephos holds the baby Orestes hostage at an altar, with Agamemnon and Clytemnestra rushing to save their son.",
+  "did_you_know": "This vase includes scenes connected to two Athenian tragedies dealing with children—<em>Medea</em> and <em>Telephos</em>.",
+  "dimensions": {
+    "diameter of foot": {
+      "width": 0.22,
+      "width_inch": 8,
+      "width_inch_fraction": 0.6875
+    },
+    "diameter of mouth": {
+      "width": 0.499,
+      "width_inch": 19,
+      "width_inch_fraction": 0.625
+    },
+    "overall": {
+      "height": 0.505,
+      "height_inch": 19,
+      "height_inch_fraction": 0.875
+    }
+  },
+  "dimensions_searchable": {
+    "depth": 0.0,
+    "extent": "Diameter of mouth",
+    "height": 0.0,
+    "length": 0.0,
+    "width": 49.9
+  },
+  "early_education_description": null,
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>Notable Acquisitions</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 7-September 15, 1991).",
+        "id": 311440,
+        "opening_date": "1991-06-07T04:00:00",
+        "title": "Notable Acquisitions"
+      },
+      {
+        "description": "<i>Coming of Age in Ancient Greece</i>. Hood Museum of Art, Hanover, NH (organizer) (August 23-December 5, 2003); Onassis Foundation Cultural Center (January 20-April 15, 2004); The Cincinnati Art Museum, Cincinnati, OH (May 21-August 1, 2004); J. Paul Getty Museum, Los Angeles, CA (September 14-December 5, 2004).",
+        "id": 215185,
+        "opening_date": "2003-08-23T00:00:00",
+        "title": "Coming of Age in Ancient Greece"
+      },
+      {
+        "description": "<i>The Art of Ancient Greek Theater</i>. Getty Villa, Pacific Palisades, CA (August 26, 2010-January 3, 2011).",
+        "id": 217092,
+        "opening_date": "2010-08-26T00:00:00",
+        "title": "The Art of Ancient Greek Theater"
+      }
+    ],
+    "legacy": [
+      {
+        "description": "<em>Wealth of the Ancient World</em>, Kimbell Art Museum, Fort Worth, (25 June-18 September 1983); Virginia Museum of Fine Arts, Richmond, (19 October-11 December 1983); Detroit Institute of Arts, (1 February-24 March 1984); and Dallas Museum of Art, (25 April-10 June 1984).",
+        "opening_date": "1983-06-25T00:00:00"
+      }
+    ]
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1991.1-red-figure-calyx-kra"
+    ],
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q60757809"
+    ]
+  },
+  "find_spot": null,
+  "former_accession_numbers": [],
+  "gallery_donor_text": null,
+  "has_conservation_images": false,
+  "id": 155665,
+  "image_credit": null,
+  "images": {
+    "annotation": "2010 Photography, Remastered 2026",
+    "full": {
+      "filename": "1991.1_full.tif",
+      "filesize": "82994884",
+      "height": "5540",
+      "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_full.tif",
+      "width": "4992"
+    },
+    "print": {
+      "filename": "1991.1_print.jpg",
+      "filesize": "1844410",
+      "height": "3400",
+      "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_print.jpg",
+      "width": "3064"
+    },
+    "web": {
+      "filename": "1991.1_web.jpg",
+      "filesize": "204272",
+      "height": "900",
+      "url": "https://openaccess-cdn.clevelandart.org/1991.1/1991.1_web.jpg",
+      "width": "811"
+    }
+  },
+  "impression": null,
+  "inscriptions": [],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": true,
+  "is_nazi_era_provenance": false,
+  "last_updated_in_athena": "2026-11-04T08:17:24.11",
+  "legal_status": "accessioned",
+  "measurements": "Diameter of mouth: 49.9 cm (19 5/8 in.); Overall: 50.5 cm (19 7/8 in.); Diameter of foot: 22 cm (8 11/16 in.)",
+  "medium_mapped": "ceramic",
+  "models": null,
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": "1991-",
+      "description": "The Cleveland Museum of Art, Cleveland, OH",
+      "footnotes": null,
+      "sortorder": 3
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "object",
+  "related_works": [],
+  "share_license_status": "CC0",
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "sortable_date": -405,
+  "state_of_the_work": null,
+  "support_materials": [],
+  "technique": "ceramic",
+  "title": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+  "tombstone": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B), c. 400 BCE. Near the Policoro Painter (South Italian, Lucanian, active c. 400 BCE). Ceramic; diameter of mouth: 49.9 cm (19 5/8 in.); overall: 50.5 cm (19 7/8 in.); diameter of foot: 22 cm (8 11/16 in.). The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1991.1",
+  "type": "Ceramic",
+  "updated_at": "2026-11-05 13:17:25.607000",
+  "url": "https://clevelandart.org/art/1991.1",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "1989.73"
+      },
+      {
+        "accession_number": "1949.15.a"
+      },
+      {
+        "accession_number": "1919.176"
+      },
+      {
+        "accession_number": "1914.812"
+      },
+      {
+        "accession_number": "1924.534"
+      },
+      {
+        "accession_number": "2003.250.2.a"
+      }
+    ],
+    "updated_on": "2026-11-04T00:00:00"
+  }
+}

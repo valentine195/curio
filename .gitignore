@@ -1,2 +1,12 @@
 
 .github/copilot-instructions.md
+/target
+.env
+web/node_modules
+web/.angular
+web/dist
+.impeccable/
+web/.impeccable/
+.DS_Store
+*.local
+deploy/k3s/secret.yaml

@@ -1,0 +1,957 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699638096832,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "d57747d5-1357-3451-8cac-57d359a4f537",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-25833",
+      "processed": 1796773687285,
+      "sequence": 30256746,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co25833",
+      "uuid": "d57747d5-1357-3451-8cac-57d359a4f537"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Road Transport",
+        "type": "category1",
+        "value": "SCM - Road Transport"
+      }
+    ],
+    "component": [
+      {
+        "measurements": {
+          "dimensions": [
+            {
+              "dimension": "depth",
+              "units": "in",
+              "value": "76 3/4"
+            },
+            {
+              "dimension": "depth",
+              "units": "mm",
+              "value": "1950"
+            },
+            {
+              "dimension": "height",
+              "units": "in",
+              "value": "43 5/16"
+            },
+            {
+              "dimension": "height",
+              "units": "mm",
+              "value": "1100"
+            },
+            {
+              "dimension": "weight",
+              "units": "kg",
+              "value": "16.8"
+            },
+            {
+              "dimension": "weight",
+              "units": "lbs",
+              "value": "37.03785"
+            },
+            {
+              "dimension": "width",
+              "units": "in",
+              "value": "25 9/16"
+            },
+            {
+              "dimension": "width",
+              "units": "mm",
+              "value": "650"
+            }
+          ],
+          "display": "overall (approximate): 1100 mm x 650 mm x 1950 mm, 16.8kg"
+        },
+        "name": {
+          "value": "overall (approximate)"
+        }
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1885",
+          "source": "catalogue",
+          "to": "1885",
+          "value": "1885"
+        },
+        {
+          "from": "1885",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1885",
+          "value": "1885"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Rover"
+            }
+          ],
+          "summary": {
+            "title": "Rover"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-696",
+            "uid": "cp696",
+            "uuid": "6fbe0213-f776-3683-a8df-602b4bfc0ba5"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2010",
+                  "primary": true,
+                  "to": "2010",
+                  "value": "2010-02-26"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Rover Company"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Coventry, Coventry, West Midlands, England, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "Coventry, Coventry, West Midlands, England, United Kingdom"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-317",
+            "uid": "cd317",
+            "uuid": "0bca5b1a-2dfa-3535-825e-a6905e068b8e"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2010",
+                  "primary": true,
+                  "to": "2010",
+                  "value": "2010-02-26"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Coventry"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "This Rover 'Safety' Bicycle was built in 1885 by Rover Company Limited in Coventry.\nThe bicycle has a diamond frame design. The sprung saddle (which was re-made by Brooks in 1961) is connected via a column tube to the rear wheel axle. The front wheel is similarly connected to the handlebars by a fixed front fork. \nThe front fork and rear saddle column are connected via two curved horizontal tubes, with the pedal and gears mounted on the lower tube. The Rover has a rear wheel chain drive. The spoked front and rear wheels both use solid rubber tyres."
+      },
+      {
+        "type": "web description",
+        "value": "In the late 1870s bicycle designers were exploring new designs that would allow the rider to be closer to the ground, and that would therefore be safer. The British inventor John Kemp Starley designed the first successful 'safety' bicycle in 1885. It has all the basic features of standard modern bicycles, including chain drive, which meant that both wheels could be the same size. With the introduction of the safety bicycle cycling became enormously popular, among both men and women."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1901-6"
+      },
+      {
+        "type": "file number",
+        "value": "5823"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Rover Cycle Co. Ltd."
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall (approximate): 1100 mm x 650 mm x 1950 mm, 16.8kg"
+        }
+      ]
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-241152",
+          "source": "smgi",
+          "uid": "i241152",
+          "uuid": "7caee9bb-796f-373c-a9c8-bd938ec5d340"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/152/large_1901_0006__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1008
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 202292
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/241/152/large_thumbnail_1901_0006__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 366
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35554
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/152/medium_1901_0006__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 878
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 89089
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/152/medium_thumbnail_1901_0006__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 219
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25303
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/152/small_thumbnail_1901_0006__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 73
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18825
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "241/152/Rover_safety_bicycle_of_1885.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3396
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5174
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27211952
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-06-22 11:55:04"
+      },
+      {
+        "@admin": {
+          "id": "media-241146",
+          "source": "smgi",
+          "uid": "i241146",
+          "uuid": "bfd3e91e-15b6-3804-969c-b6beccacde73"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/146/large_1901_0006__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1222
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 173340
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/146/large_thumbnail_1901_0006__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 255
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29312
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/146/medium_1901_0006__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 724
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63655
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/146/medium_thumbnail_1901_0006__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 153
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22538
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/146/small_thumbnail_1901_0006__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 60
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18412
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "241/146/Rover_safety_bicycle_of_1885.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3756
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4722
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34029180
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-06-22 11:54:01"
+      },
+      {
+        "@admin": {
+          "id": "media-241148",
+          "source": "smgi",
+          "uid": "i241148",
+          "uuid": "b03616d8-f16b-3021-bbb3-da4a25479090"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/148/large_1901_0006__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1051
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 176356
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/148/large_thumbnail_1901_0006__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 468
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 37469
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/148/medium_1901_0006__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 394
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 45922
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/148/medium_thumbnail_1901_0006__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 281
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25815
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/148/small_thumbnail_1901_0006__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 70
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18312
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "241/148/Rover_safety_bicycle_of_1885.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5060
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3462
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27284580
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-06-22 11:54:21"
+      },
+      {
+        "@admin": {
+          "id": "media-241150",
+          "source": "smgi",
+          "uid": "i241150",
+          "uuid": "d6f3b1a0-e6b4-3b79-89a3-25ef659a5414"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/150/large_1901_0006__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1092
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 163838
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/150/large_thumbnail_1901_0006__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 338
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29805
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/150/medium_1901_0006__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 810
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 68567
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/150/medium_thumbnail_1901_0006__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 203
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22740
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "241/150/small_thumbnail_1901_0006__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 68
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18491
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "241/150/Rover_safety_bicycle_of_1885.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3546
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4988
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25506460
+              }
+            },
+            "modified": 1720022462000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-06-22 11:54:43"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "bicycle"
+      },
+      {
+        "type": "object name",
+        "value": "bicycle"
+      }
+    ],
+    "summary": {
+      "title": "Rover 'Safety' Bicycle, 1885"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Rover 'Safety' Bicycle, 1885"
+      }
+    ]
+  },
+  "id": "co25833",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885"
+  },
+  "relationships": {},
+  "type": "objects"
+}

@@ -1,0 +1,64 @@
+{
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/212581",
+  "artist_display": "Bertrand Goldberg\nAmerican, 1913–1997",
+  "artist_title": "Bertrand Goldberg",
+  "artist_titles": [
+    "Bertrand Goldberg"
+  ],
+  "artwork_type_title": "Architectural Drawing",
+  "classification_title": "architectural drawing",
+  "classification_titles": [
+    "architectural drawing"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Gift of the Goldberg Family",
+  "date_display": "c. 1979",
+  "date_end": 1984,
+  "date_start": 1974,
+  "department_title": "Architecture and Design",
+  "description": null,
+  "dimensions": "76.1 × 106.8 cm (30 × 42 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 76,
+      "width": 106
+    }
+  ],
+  "id": 212581,
+  "image_id": "df73b3ea-71be-4ca9-4e5d-96d99e18f545",
+  "is_public_domain": false,
+  "material_titles": [
+    "paper (fiber product)"
+  ],
+  "medium_display": "Marker and Sepia print on paper",
+  "place_of_origin": "Chicago",
+  "short_description": null,
+  "style_title": null,
+  "subject_titles": [
+    "communities",
+    "Chicago",
+    "commerical",
+    "Bertrand Goldberg Archive"
+  ],
+  "technique_titles": [],
+  "term_titles": [
+    "architectural drawing",
+    "communities",
+    "paper (fiber product)",
+    "Chicago",
+    "commerical",
+    "Bertrand Goldberg Archive"
+  ],
+  "thumbnail": {
+    "alt_text": "A work made of marker and sepia print on paper.",
+    "height": 2183,
+    "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAHODc6iWXLSeWYKHbaGUY7yueXSZp3idp4GdqI2jq5iqsK+woaq3uOrKnMfFudrNudvNud3Pvt/Qvd/Rv+XKoebOpunNpe/QpufRs+DQtOjTtODSv+fXvvLYt/TYt/Pau/TZuOLVwvHcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhQE3HA/qIOA6GIoEwHBaAASEgKGAaFwulkoFMJJtQ5BEEADs=",
+    "width": 3000
+  },
+  "title": "Housing Park Level, River City II, Chicago, Site Plan",
+  "updated_at": "2026-12-29T19:55:11-06:00"
+}

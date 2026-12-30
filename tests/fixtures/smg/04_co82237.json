@@ -1,0 +1,447 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699633643239,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "32c94582-dcc6-32b1-ab31-26902971c90b",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-82237",
+      "processed": 1783374790250,
+      "sequence": 28882244,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co82237",
+      "uuid": "32c94582-dcc6-32b1-ab31-26902971c90b"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Classical & Medieval Medicine",
+        "type": "category1",
+        "value": "SCM - Classical & Medieval Medicine"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "100",
+          "source": "catalogue",
+          "to": "58",
+          "value": "100-500 CE"
+        },
+        {
+          "from": "100",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "500",
+          "value": "100-500 CE"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Unknown maker"
+            }
+          ],
+          "summary": {
+            "title": "Unknown maker"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-21665",
+            "uid": "cp21665",
+            "uuid": "2b819f5a-2e1d-3432-8d8a-a01bf2ab3f86"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-06-19"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Unknown maker"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Roman Republic and Empire"
+            }
+          ],
+          "summary": {
+            "title": "Roman Republic and Empire"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-1214",
+            "uid": "cd1214",
+            "uuid": "180b8191-c0ba-3da0-a794-7f1dcff152bf"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-06-19"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Roman Empire"
+          }
+        }
+      ]
+    },
+    "cumulation": {
+      "@entity": "lifecycle",
+      "collector": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Sir Henry Wellcome's Museum Collection"
+            }
+          ],
+          "summary": {
+            "title": "Sir Henry Wellcome's Museum Collection"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Teething charm, tooth set in bronze handle, Roman"
+      },
+      {
+        "type": "web description",
+        "value": "Teething, when the teeth are breaking through the gums, can be a painful process for some babies. A teething charm is used in the hope it will help them through this difficult time. Pliny, a Roman author writing in the first century CE, recommended that a wolf or horse’s tooth be placed on the child’s body to help with teething but not to let the tooth touch the floor. This charm has a tooth set into a bronze handle."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "A33500"
+      },
+      {
+        "value": "15181/1936"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Wellcome Trust (Purchased from Stevens)"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 25 mm x 153 mm x 36 mm, .03 kg"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "1 7/16"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "36"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "25"
+        },
+        {
+          "dimension": "weight",
+          "units": "kg",
+          "value": "0.03"
+        },
+        {
+          "dimension": "weight",
+          "units": "lbs",
+          "value": "0.06614"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "6"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "153"
+        },
+        {
+          "units": "mm",
+          "value": "155"
+        },
+        {
+          "units": "mm",
+          "value": "40"
+        }
+      ],
+      "display": "overall: 25 mm x 153 mm x 36 mm, .03 kg"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-1546",
+          "source": "smgi",
+          "uid": "i1546",
+          "uuid": "a8b224bc-2029-3b43-a241-1e48807decfe"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/546/large_a33500.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 172216
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/1/546/large_thumbnail_a33500.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21145
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/546/medium_a33500.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 61219
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/546/medium_thumbnail_a33500.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16752
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/546/small_thumbnail_a33500.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 14479
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "1/546/Teething_charm__tooth_set_in_bronze_handle__Roman.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2832
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4256
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 36185556
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 16:09:01"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "amulet"
+      },
+      {
+        "type": "object name",
+        "value": "amulet"
+      }
+    ],
+    "summary": {
+      "title": "Teething charm, Roman"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Teething charm, Roman"
+      }
+    ]
+  },
+  "id": "co82237",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co82237/teething-charm-roman"
+  },
+  "relationships": {},
+  "type": "objects"
+}

@@ -1,0 +1,441 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699633642981,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "e9939114-ac0d-33db-afde-30ef3b49bb92",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-82022",
+      "processed": 1783374790183,
+      "sequence": 28882058,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co82022",
+      "uuid": "e9939114-ac0d-33db-afde-30ef3b49bb92"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Classical & Medieval Medicine",
+        "type": "category1",
+        "value": "SCM - Classical & Medieval Medicine"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "source": "catalogue",
+          "value": "1-79 CE"
+        },
+        {
+          "from": "1",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "79",
+          "value": "1-79 CE"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Unknown maker"
+            }
+          ],
+          "summary": {
+            "title": "Unknown maker"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-21665",
+            "uid": "cp21665",
+            "uuid": "2b819f5a-2e1d-3432-8d8a-a01bf2ab3f86"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-06-10"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Unknown maker"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Pompeii, Naples, Campania, Italy"
+            }
+          ],
+          "summary": {
+            "title": "Pompeii, Naples, Campania, Italy"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-1326",
+            "uid": "cd1326",
+            "uuid": "db5d6841-3416-3810-b540-7597e9a5bfdf"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-06-10"
+                }
+              ],
+              "type": "S&H web project"
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Pompeii"
+          }
+        }
+      ]
+    },
+    "cumulation": {
+      "@entity": "lifecycle",
+      "collector": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Sir Henry Wellcome's Museum Collection"
+            }
+          ],
+          "summary": {
+            "title": "Sir Henry Wellcome's Museum Collection"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Bronze cupping vessel, from Pompeii, Roman, 1-79AD"
+      },
+      {
+        "type": "web description",
+        "value": "Cupping uses suction on the skin to bring blood to the area or away from parts of the body. It has been used across the globe for thousands of years with different theories as to its use for pain, fever and illness.\n\nDry cupping is where the skin remains unbroken and circular marks appear on the skin. Wet cupping is where a small amount of blood is taken. This blood letting may be done to remove inflammation or in some medical systems of thought to restore balance in the body.\n\nCupping is still used practiced widely today from professional atheletes to wellbeing practices in Finland."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "A608651"
+      },
+      {
+        "type": "Wellcome (WHMM) Old Registration (Old R) number",
+        "value": "4211"
+      },
+      {
+        "type": "Wellcome (WHMM) New Registration (New R) number",
+        "value": "1384/1937"
+      },
+      {
+        "type": "Science Museum A assigned number",
+        "value": "A608651"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Loan, Wellcome Trust"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 123 mm x 90 mm, 0.096 kg"
+        },
+        {
+          "dimension": "diameter",
+          "units": "in",
+          "value": "3 9/16"
+        },
+        {
+          "dimension": "diameter",
+          "units": "mm",
+          "value": "90"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "4 13/16"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "123"
+        },
+        {
+          "dimension": "weight",
+          "units": "kg",
+          "value": "0.096"
+        },
+        {
+          "dimension": "weight",
+          "units": "lbs",
+          "value": "0.21164"
+        }
+      ],
+      "display": "overall: 123 mm x 90 mm, 0.096 kg"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-1967",
+          "source": "smgi",
+          "uid": "i1967",
+          "uuid": "9c591ded-e0b3-3ac4-95a1-a2de4aec87db"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/967/large_a608651.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1022
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 153081
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/1/967/large_thumbnail_a608651.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 481
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27644
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/967/medium_a608651.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 383
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33550
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/967/medium_thumbnail_a608651.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 289
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19109
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "1/967/small_thumbnail_a608651.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 14432
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "1/967/Bronze_cupping_vessel__from_Pompeii__Roman__1_79AD.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2832
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 36185778
+              }
+            },
+            "modified": 1731667238000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 16:16:21"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "cupping vessel"
+      },
+      {
+        "type": "object name",
+        "value": "cupping vessel"
+      }
+    ],
+    "summary": {
+      "title": "Roman cupping vessel"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Roman cupping vessel"
+      }
+    ]
+  },
+  "id": "co82022",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co82022/roman-cupping-vessel"
+  },
+  "relationships": {},
+  "type": "objects"
+}

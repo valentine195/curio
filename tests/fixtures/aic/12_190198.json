@@ -1,0 +1,82 @@
+{
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/190198",
+  "artist_display": "Bertrand Goldberg\nAmerican, 1913–1997",
+  "artist_title": "Bertrand Goldberg",
+  "artist_titles": [
+    "Bertrand Goldberg"
+  ],
+  "artwork_type_title": "Architectural Drawing",
+  "classification_title": "architectural drawing",
+  "classification_titles": [
+    "architectural drawing"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Gift of the Goldberg Family",
+  "date_display": "1979–86",
+  "date_end": 1986,
+  "date_start": 1979,
+  "department_title": "Architecture and Design",
+  "description": null,
+  "dimensions": "55.9 × 86.5 cm (22 1/16 × 34 1/16 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 55,
+      "width": 86
+    }
+  ],
+  "id": 190198,
+  "image_id": "670e813d-158b-f1c7-95db-64ce2c32ff91",
+  "is_public_domain": false,
+  "material_titles": [
+    "pencil",
+    "vellum",
+    "zip-a-tone",
+    "ink"
+  ],
+  "medium_display": "Pencil, ink, and zip-a-tone on paper",
+  "place_of_origin": "Chicago",
+  "short_description": null,
+  "style_title": null,
+  "subject_titles": [
+    "Floor plans",
+    "Chicago",
+    "Bertrand Goldberg Archive",
+    "architectural drawing",
+    "architecture",
+    "city",
+    "drawing",
+    "Floor plan",
+    "illinois",
+    "plan"
+  ],
+  "technique_titles": [],
+  "term_titles": [
+    "architectural drawing",
+    "Floor plans",
+    "pencil",
+    "Chicago",
+    "Bertrand Goldberg Archive",
+    "vellum",
+    "zip-a-tone",
+    "ink",
+    "architectural drawing",
+    "architecture",
+    "city",
+    "drawing",
+    "Floor plan",
+    "illinois",
+    "plan"
+  ],
+  "thumbnail": {
+    "alt_text": "A drawing of six different apartment floor plans following a radial pattern that forms pie slice–shaped spaces.",
+    "height": 2007,
+    "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAAL+/v8PCvsPCwcbGxsjHxcjHxsrKycnKysvLys3Myc7NysrMzMvMzMvMzczMzMzMzczNzc7OzM7OzczNz87Ozs/Pz9DPy9HRztDQz9HRz9HR0NDR0dHS0dPT0tPT09HS1NLT1NXV1NXV1dbX19jZ2QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlwFCIBAFNFpqOZ/T4NBicDEaE2DgOlQShI6AMABKL4pKIGAqBIAA7",
+    "width": 3000
+  },
+  "title": "River City II, Chicago, Typical Floor Plans",
+  "updated_at": "2026-12-29T19:55:12-06:00"
+}

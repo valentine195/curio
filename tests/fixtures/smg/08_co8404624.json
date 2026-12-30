@@ -1,0 +1,1492 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699639397557,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "b2a5139f-33cc-38c1-93aa-bbb85725d41a",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-8404624",
+      "processed": 1795540133955,
+      "sequence": 30095718,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co8404624",
+      "uuid": "b2a5139f-33cc-38c1-93aa-bbb85725d41a"
+    },
+    "category": [
+      {
+        "museum": "SIM",
+        "name": "Motive Power",
+        "type": "category1",
+        "value": "SIM - Motive Power"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1830",
+          "source": "catalogue",
+          "to": "1830",
+          "value": "1830"
+        },
+        {
+          "from": "1830",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1830",
+          "value": "1830"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Unknown maker"
+            }
+          ],
+          "summary": {
+            "title": "Unknown maker"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-21665",
+            "uid": "cp21665",
+            "uuid": "2b819f5a-2e1d-3432-8d8a-a01bf2ab3f86"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2024",
+                  "primary": true,
+                  "to": "2024",
+                  "value": "2024-04-05"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Unknown maker"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "unknown place"
+            }
+          ],
+          "summary": {
+            "title": "unknown place"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-679",
+            "uid": "cd679",
+            "uuid": "dc0dc0dd-35c6-3166-972b-d7161bae0bd3"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2024",
+                  "primary": true,
+                  "to": "2024",
+                  "value": "2024-04-05"
+                }
+              ]
+            }
+          },
+          "summary": {
+            "title": "unknown place"
+          }
+        }
+      ]
+    },
+    "cumulation": {
+      "@entity": "lifecycle",
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "; Haydock, Lancashire, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "; Haydock, Lancashire, United Kingdom"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Single-cylinder condensing beam engine, made in about 1830 and latterly used at Haydock Colliery. 'D' shaped slide valves, parallel motion condenser, speed 20 rpm, power output 20 horsepower."
+      },
+      {
+        "type": "web description",
+        "value": "The beam engine was one of the earliest types of steam engine and set the standard from which all other steam engines were developed. This engine drove a joiners' shop at Haydock Colliery in Lancashire from about 1860 until the 1950s. \n\nThe beam engine was invented by Thomas Newcomen in 1712 to pump water from coal mines. It got its name from the large wooden beam, which rocked up and down in a see-saw motion. In 1781 James Watt devised a means of converting the vertical pumping action to rotary action to drive a flywheel. \n\nMost of the engines powering Greater Manchester’s textile mills between 1790 and 1860 were of a similar type to this. In 1783 Richard Arkwright installed a steam engine to power his textile mill machinery for the first time at his textile mill on Miller Street in Manchester. His idea to power machinery using steam produced by burning coal put Greater Manchester at the heart of the Industrial Revolution. Mills no longer had to be placed by sources of natural waterpower – industrialists could build their mills and factories in urban centres where there was a plentiful supply of human machine operators."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "Y1968.4"
+      },
+      {
+        "type": "SHIC code",
+        "value": "SHIC: 4.4422"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Gift of National Coal Board"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 4572 mm, 4572 mm,"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "180"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "4572"
+        },
+        {
+          "dimension": "diameter",
+          "units": "in",
+          "value": "180"
+        },
+        {
+          "dimension": "diameter",
+          "units": "mm",
+          "value": "4572"
+        }
+      ],
+      "display": "overall: 4572 mm, 4572 mm,"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-254861",
+          "source": "smgi",
+          "uid": "i254861",
+          "uuid": "1f73fd37-97c0-3600-bb5b-13c38c76ce1f"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/861/large_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1022
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 270024
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/254/861/large_thumbnail_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 481
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 72817
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/861/medium_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 383
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 84202
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/861/medium_thumbnail_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 289
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54107
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/861/small_thumbnail_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 41808
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/861/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4064
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2704
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 7372957
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-29 11:27:13"
+      },
+      {
+        "@admin": {
+          "id": "media-254860",
+          "source": "smgi",
+          "uid": "i254860",
+          "uuid": "63c929d7-4dd4-31a8-bc26-e54ec934124c"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/860/large_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 279037
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/860/large_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 60728
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/860/medium_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 131169
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/860/medium_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 48921
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/860/small_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42213
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/860/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 7360838
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-29 11:27:05"
+      },
+      {
+        "@admin": {
+          "id": "media-253004",
+          "source": "smgi",
+          "uid": "i253004",
+          "uuid": "d4baf793-57c1-341d-abdd-1243fc24874f"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/4/large_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 318502
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/4/large_thumbnail_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 62316
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/4/medium_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 138271
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/4/medium_thumbnail_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 49913
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/4/small_thumbnail_y1968_0004__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42548
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "253/4/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9021794
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Single-cylinder condensing beam engine"
+          }
+        ],
+        "upload_sort": "2016-11-28 11:04:24"
+      },
+      {
+        "@admin": {
+          "id": "media-253003",
+          "source": "smgi",
+          "uid": "i253003",
+          "uuid": "e46f433f-eb3e-3fd0-9baa-ae562603beb4"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/3/large_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 314686
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/3/large_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63938
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/3/medium_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 139662
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/3/medium_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 51293
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/3/small_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 43773
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "253/3/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8824240
+              }
+            },
+            "modified": 1697223494000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Single-cylinder condensing beam engine"
+          }
+        ],
+        "upload_sort": "2016-11-28 11:04:16"
+      },
+      {
+        "@admin": {
+          "id": "media-252874",
+          "source": "smgi",
+          "uid": "i252874",
+          "uuid": "4cf105b1-544e-31ce-b2e8-4956a989f207"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "252/874/large_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1024
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 299307
+              }
+            },
+            "modified": 1697223493000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "252/874/large_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 360
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 48296
+              }
+            },
+            "modified": 1697223493000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "252/874/medium_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 864
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 126371
+              }
+            },
+            "modified": 1697223493000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "252/874/medium_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35631
+              }
+            },
+            "modified": 1697223493000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "252/874/small_thumbnail_y1968_0004__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 28386
+              }
+            },
+            "modified": 1697223493000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "252/874/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2048
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3072
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 4199050
+              }
+            },
+            "modified": 1697223493000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Single-cylinder condensing beam engine"
+          }
+        ],
+        "upload_sort": "2016-11-25 09:39:46"
+      },
+      {
+        "@admin": {
+          "id": "media-203195",
+          "source": "smgi",
+          "uid": "i203195",
+          "uuid": "3cce0158-3e8f-3ec2-9a78-996d4227a234"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/195/large_cd0026_027__040218_ph_haydock_beam_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1022
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 267967
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/195/large_thumbnail_cd0026_027__040218_ph_haydock_beam_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 481
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 72344
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/195/medium_cd0026_027__040218_ph_haydock_beam_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 866
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 127480
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/195/medium_thumbnail_cd0026_027__040218_ph_haydock_beam_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 289
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53485
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/195/small_thumbnail_cd0026_027__040218_ph_haydock_beam_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 41105
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "203/195/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4064
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2704
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 7372523
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Single-cylinder condensing beam engine"
+          }
+        ],
+        "upload_sort": "2015-09-30 10:52:37"
+      },
+      {
+        "@admin": {
+          "id": "media-203194",
+          "source": "smgi",
+          "uid": "i203194",
+          "uuid": "13ec6b29-f665-3794-996f-199cbc07541e"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/194/large_cd0026_026_040218_ph_haydock_beam_engine_straight_on.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 276850
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/194/large_thumbnail_cd0026_026_040218_ph_haydock_beam_engine_straight_on.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 60322
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/194/medium_cd0026_026_040218_ph_haydock_beam_engine_straight_on.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 130551
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/194/medium_thumbnail_cd0026_026_040218_ph_haydock_beam_engine_straight_on.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 48414
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "203/194/small_thumbnail_cd0026_026_040218_ph_haydock_beam_engine_straight_on.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 41699
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "203/194/Single_cylinder_condensing_beam_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 7360584
+              }
+            },
+            "modified": 1697093799000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Single-cylinder condensing beam engine"
+          }
+        ],
+        "upload_sort": "2015-09-30 10:52:21"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "steam engine"
+      },
+      {
+        "type": "object name",
+        "value": "steam engine"
+      }
+    ],
+    "summary": {
+      "title": "Haydock Colliery Steam Engine"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Haydock Colliery Steam Engine"
+      }
+    ]
+  },
+  "id": "co8404624",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co8404624/haydock-colliery-steam-engine"
+  },
+  "relationships": {},
+  "type": "objects"
+}

@@ -1,0 +1,1757 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "aic",
+    "external_id": "64339",
+    "source_url": "https://www.artic.edu/artworks/64339",
+    "title": "Coffin and Mummy of Paankhaenamun",
+    "object_type": "funerary object",
+    "display_date": "Third Intermediate Period, Dynasty 22, reign of Osorkon I (about 924–889 BCE)",
+    "year_start": -924,
+    "year_end": -889,
+    "summary": "<p>Mummification is the ancient Egyptian funerary practice of drying out a corpse for preservation. Anointed with oils and spices and protected with amulets, this linen-wrapped body was placed in a series of nesting coffins; the vividly painted cartonnage was the innermost shell. Across the surface of the mummy case, inscriptions and painted scenes and symbols identify the deceased—Paankhaenamun—and proclaim his wish to live well in the afterlife. Another inscription records that he was the doorkeeper of the temple of Amun. The names and titles on the coffin suggest that he lived at Thebes. The central scene depicts the presentation of the deceased by the falcon-headed deity Horus to Osiris, the ruler of eternity (shown, as was common, as a mummy). Other divinities help the deceased in his journey to the afterlife. Despite the youthful features of the gilt face, X-rays reveal that Paankhaenamun was middle-aged.</p>",
+    "medium": "Cartonnage, gold leaf, pigment, and mummified human remains",
+    "dimensions_display": "170.2 × 43.2 × 31.7 cm (67 × 17 × 12 1/2 in.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "W. Moses Willner Fund"
+      ],
+      "department": [
+        "Arts of Africa"
+      ],
+      "place_of_origin": [
+        "Thebes"
+      ],
+      "style": [
+        "twenty-second dynasty"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Ancient Egyptian",
+        "sort_name": "Ancient Egyptian",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/93270aaf-16a5-1604-c6c8-0f3c003eb7a1/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/93270aaf-16a5-1604-c6c8-0f3c003eb7a1",
+        "alt_text": "The outer hard case of an Egyptian mummy is painted with a gold face, a blue geometric wig, a colorful bird across the chest, and various scenes across the lower portion featuring figures of gods and goddesses.",
+        "width": 3933,
+        "height": 11799,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/7afd5045-3b42-1902-1253-36ffe9a2307d/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/7afd5045-3b42-1902-1253-36ffe9a2307d",
+        "alt_text": "Coffin and Mummy of Paankhaenamun",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/e3e81567-dd88-6277-dcaf-cec53b453f2c/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/e3e81567-dd88-6277-dcaf-cec53b453f2c",
+        "alt_text": "Coffin and Mummy of Paankhaenamun",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/2e074049-ba1e-5ca2-ace5-ffaf02316f43/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/2e074049-ba1e-5ca2-ace5-ffaf02316f43",
+        "alt_text": "Coffin and Mummy of Paankhaenamun",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "mummies",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "funerary art",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "hieroglyphs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "gods (deities)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "goddesses",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "coffin",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "mummy goods",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ancient art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "cartonnage",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "gold leaf",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "leaf (metal)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "metal",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "inorganic material",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "pigment",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "colorant",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "human remains",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "plastering",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "carving",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "127859",
+    "source_url": "https://www.artic.edu/artworks/127859",
+    "title": "Stela of Amenemhat and Hemet",
+    "object_type": "architectural fragment",
+    "display_date": "Middle Kingdom, early Dynasty 12, about 1956–1877 BCE",
+    "year_start": -1956,
+    "year_end": -1877,
+    "summary": "<p>This stela was colored with a mixture of pigment and tempera. First, however, it was sculpted in raised and sunken relief; only later were some of its surfaces embellished with black, brown, green, yellow, and white paint. It commemorates for all eternity a man named Amenemhat and his wife, Hemet. Before them are two offering tables stacked with food. Their son appears in the upper right at a smaller scale. In addition to the hieroglyphs in the field, a brief text also appears on the top and right border.</p> <p>Egyptian art is highly symbolic. The left side of the composition is the dominant position; the placement there of Amenemhat and Hemet conveys their importance. He stands in front of his wife, stressing that he is the head of the household. The social difference between them is indicated by the color of their skin. His is dark reddish brown and hers is yellow; he is active outdoors, while the home is her realm. They both wear traditional clothing and jewelry.</p> <p>The goal of the artist was to immortalize the essential elements of his subjects. This representation reflects conventions for portraying the human form as a composite diagram made up of different views. Amenemhat and Hemet are shown with their heads in profile, their shoulders frontal, and their chests, buttocks, and legs in profile. These positions offered the most characteristic and comprehensive views of the human form. Also, depth is represented by height, so the offerings at the top of the composition should be understood as the farthest away.</p> <p>The brightly colored, raised-relief hieroglyphs within the scene record the names of the subjects, their lineage, and voice offerings, which refer to the belief that offerings could consist of actual food, images of food, written references to it, or the recitation of prayers that call for provisions. Carved in sunken relief and painted blue, hieroglyphs along the top and right record a conventional prayer for food to sustain Amenemhat and Hemet in the afterlife.</p>",
+    "medium": "Limestone and pigment",
+    "dimensions_display": "31.1 × 41.7 × 6.7 cm (12 1/4 × 16 3/8 × 2 5/8 in.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "Museum Purchase Fund"
+      ],
+      "department": [
+        "Arts of Africa"
+      ],
+      "place_of_origin": [
+        "Egypt"
+      ],
+      "style": [
+        "twelfth dynasty"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Ancient Egyptian",
+        "sort_name": "Ancient Egyptian",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/9365a024-75ce-75e9-756f-1c2c96eadec9/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/9365a024-75ce-75e9-756f-1c2c96eadec9",
+        "alt_text": "A rectangular stone slab is painted with two large figures with medium-dark skin in profile, a man and a woman. Surrounding them are various food items, as well as a smaller male figure holding a large piece of meat. Across the top are hieroglyphics.",
+        "width": 10717,
+        "height": 8574,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/2e074049-ba1e-5ca2-ace5-ffaf02316f43/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/2e074049-ba1e-5ca2-ace5-ffaf02316f43",
+        "alt_text": "Stela of Amenemhat and Hemet",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "funerary art",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "priests",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "writing",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "vegetables",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "people",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "meat",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "food",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "fabric",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "egypt",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "death",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "bread",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "wordplay",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "women",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "men",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "offering",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "tables",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "hieroglyphs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "stelae",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "architectural fragment",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "stone",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "sculpture",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ancient art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "limestone",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "carbonate rock",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "sedimentary rock",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "rock",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "inorganic material",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "pigment",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "colorant",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "carving",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "185963",
+    "source_url": "https://www.artic.edu/artworks/185963",
+    "title": "Cauldron",
+    "object_type": "metalwork",
+    "display_date": "Western Zhou dynasty (1046–771 BC ), early 9th century BC",
+    "year_start": -1050,
+    "year_end": -771,
+    "summary": "<p>As this monumental cauldron demonstrates, the most distinctive bronze vessels of early China represent important historical documents as well as stunningly powerful works of art. Designed to contain offerings of meat in ritual ceremonies, this vessel was cast with a lengthy inscription on its interior bowl. The text commemorates a solemn ritual ceremony at the imperial court of the Zhou, the second dynasty recorded in Chinese texts, and explains that Captain Wang, a noble official who had been rewarded for his loyal service to the Zhou king, commissioned this vessel to honor his deceased father and record the occasion for succeeding generations. Together with the inscription, the vessel’s shallow profile and austere surface decor date it to the early ninth century BC. Although the monsterlike masks that project from each leg display animal imagery common on older bronzes, the two registers of hooked, ribbonlike bands that encircle the bowl preserve only traces of early dragon or bird patterns. The transition from zoomorphic to abstract surface designs marks a significant turning point in the art of early Chinese bronzes. Recent archaeological discoveries of similar bronze vessels in China indicate that this cauldron was most likely buried as part of a large hoard.</p>",
+    "medium": "Bronze",
+    "dimensions_display": "49 × 43 cm (19 3/8 × 16 15/16 in.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "credit_line": [
+        "Major Acquisitions Centennial Fund"
+      ],
+      "department": [
+        "Arts of Asia"
+      ],
+      "place_of_origin": [
+        "China"
+      ],
+      "style": [
+        "Chinese (culture or style)"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/69f25cba-e78d-061b-4cc1-b8fe66b02f28/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/69f25cba-e78d-061b-4cc1-b8fe66b02f28",
+        "alt_text": "Medium sized cauldron with green patina, two handles, and three legs.",
+        "width": 4080,
+        "height": 4080,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "animals",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "swirl motifs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "calligraphy",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "vessel",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "bronze",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "bronze",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "casting (process)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "carving",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "129884",
+    "source_url": "https://www.artic.edu/artworks/129884",
+    "title": "Starry Night and the Astronauts",
+    "object_type": "painting",
+    "display_date": "1972",
+    "year_start": 1972,
+    "year_end": 1972,
+    "summary": "<p>After decades as a representational painter, in her seventies Alma Thomas turned to abstraction, creating shimmering, mosaic-like fields of color with rhythmic dabs of paint that were often inspired by forms from nature. The artist had been fascinated with space exploration since the late 1960s, and her later paintings often referenced America’s manned Apollo missions to the moon. Although she had never flown, Thomas began to paint as if she were in an airplane, capturing what she described as shifting patterns of light and streaks of color. “You look down on things,” she explained. “You streak through the clouds so fast. . . . You see only streaks of color.”</p> <p><em>Starry Night and the Astronauts</em> evokes the open expanse and celestial patterns of a night sky, but despite its narrative title, the work could also be read as an aerial view of a watery surface, playing with our sense of immersion within an otherwise flat picture plane. The viewer is immersed not only in the sense of organic expanse that this painting achieves, however, but also in an encounter with Thomas’s process: the surface here is clearly constructed stroke by stroke. Meanwhile, the glimpses of raw canvas between each primary-colored mark seem as vivid as the applied paint itself—almost as if the composition were backlit. Thomas relied on the enlivening properties of color throughout her late-blooming career. “Color is life,” she once proclaimed, “and light is the mother of color.” This painting was created in 1972, when the artist was eighty. In the same year, she became the first African American woman to receive a solo exhibition at a major art museum, the Whitney Museum of American Art in New York City.</p>",
+    "medium": "Acrylic on canvas",
+    "dimensions_display": "152.4 × 134.6 cm (60 × 53 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "copyright_notice": [
+        "© Estate of Alma Thomas (Courtesy of the Hart Family) / Artists Rights Society (ARS), New York"
+      ],
+      "credit_line": [
+        "Purchased with funds provided by Mary P. Hines in memory of her mother, Frances W. Pick"
+      ],
+      "department": [
+        "Contemporary Art"
+      ],
+      "place_of_origin": [
+        "United States"
+      ],
+      "style": [
+        "contemporary"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Alma Thomas",
+        "sort_name": "Alma Thomas",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/e966799b-97ee-1cc6-bd2f-a94b4b8bb8f9/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/e966799b-97ee-1cc6-bd2f-a94b4b8bb8f9",
+        "alt_text": "Abstract painting composed of small vertical dabs of multiple shades of blue with a small area of similar strokes of red, orange, and yellow in the upper right.",
+        "width": 5376,
+        "height": 6112,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "patterns",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "blue (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "red (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "orange (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "yellow (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "modern and contemporary art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "acrylic paint",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "canvas",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "137125",
+    "source_url": "https://www.artic.edu/artworks/137125",
+    "title": "Many Mansions",
+    "object_type": "painting",
+    "display_date": "1994",
+    "year_start": 1994,
+    "year_end": 1994,
+    "summary": "<p><em>Many Mansions</em> is the first in Kerry James Marshall’s series of five large-scale paintings depicting public housing projects in Chicago and Los Angeles such as Rockwell Gardens, Wentworth Gardens, or, as in <em>Many Mansions</em>, Stateway Gardens. Struck by the absurdity of the term “garden” to describe these failed solutions to low-income housing, Marshall was inspired to represent the profound contradictions of living in such an environment. <em>Many Mansions</em> is filled with ironic and startling juxtapositions of the real and artificial—from the unnaturally cheerful landscape to the three haunting, ebony-skinned figures dressed in nostalgic Sunday best. The title of the painting, visible on the red ribbon above, is a variation on Christ’s oft-quoted remark found in John [14:2]: “In my Father’s house there are many mansions.”</p>",
+    "medium": "Acrylic on paper mounted on canvas",
+    "dimensions_display": "289.6 × 342.9 cm (114 × 135 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "Max V. Kohnstamm Fund"
+      ],
+      "department": [
+        "Contemporary Art"
+      ],
+      "place_of_origin": [
+        "United States"
+      ],
+      "style": [
+        "contemporary"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Kerry James Marshall",
+        "sort_name": "Kerry James Marshall",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/d94d0e3d-5d89-ce07-ee0f-7fa6d8def8ab/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/d94d0e3d-5d89-ce07-ee0f-7fa6d8def8ab",
+        "alt_text": "Painting of three black youths gardening, residential towers loom in the background.",
+        "width": 10256,
+        "height": 8754,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "public housing",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "projects",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "african american",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "black culture",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "gardens",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "birds",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "flowers",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "text",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "trees",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "chicago",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "modern and contemporary art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paper (fiber product)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "acrylic paint",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "229393",
+    "source_url": "https://www.artic.edu/artworks/229393",
+    "title": "painting",
+    "object_type": "painting",
+    "display_date": "1964",
+    "year_start": 1964,
+    "year_end": 1964,
+    "summary": null,
+    "medium": "Enamel on canvas",
+    "dimensions_display": "90.5 × 72.5 cm (35 5/8 × 28 1/2 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 60,
+    "attributes": {
+      "credit_line": [
+        "Through prior purchase from the Mary and Leigh Block Fund"
+      ],
+      "department": [
+        "Contemporary Art"
+      ],
+      "style": [
+        "Gutai group"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Tanaka Atsuko",
+        "sort_name": "Tanaka Atsuko",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/e9611bae-b59f-02ce-276f-79fadca24b19/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/e9611bae-b59f-02ce-276f-79fadca24b19",
+        "alt_text": "Abstract painting of several various-colored and overlapping rings and circles, looser brushstrokes drape across the circles like winding thread.",
+        "width": 5513,
+        "height": 6825,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "painting",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "110673",
+    "source_url": "https://www.artic.edu/artworks/110673",
+    "title": "Mater Dolorosa (Sorrowing Virgin)",
+    "object_type": "painting",
+    "display_date": "c. 1490",
+    "year_start": 1480,
+    "year_end": 1500,
+    "summary": "<p>This grieving Madonna likely originally faced another panel depicting a similarly sorrowful Christ crowned with thorns. Portable devotional diptychs such as these were extremely popular in Northern Europe, and workshops like that of artist Dieric Bouts had a system for meeting this demand. A master artist’s design book, a closely guarded tool of the workshop, contained drawings that could be transferred by assistants directly onto the surface of a panel. The assistants could use the same drawing multiple times, as they did for this panel and others of the same subject, allowing for efficient production while maintaining the quality of the master’s design.</p>",
+    "medium": "Oil on panel",
+    "dimensions_display": "38.7 × 30.3 cm (15 1/4 × 11 7/8 in.); Framed: 43.2 × 34 × 4.8 cm (17 × 13 3/8 × 1 7/8 in.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "Chester D. Tripp Fund; Chester D. Tripp Endowment; through prior acquisition of Max and Leola Epstein"
+      ],
+      "department": [
+        "Painting and Sculpture of Europe"
+      ],
+      "place_of_origin": [
+        "Netherlands"
+      ],
+      "style": [
+        "15th century"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Workshop of Dieric Bouts",
+        "sort_name": "Workshop of Dieric Bouts",
+        "role": "artist",
+        "qualifier": "Workshop of",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/66c1797f-b87e-8736-cdf6-c490bd34863b/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/66c1797f-b87e-8736-cdf6-c490bd34863b",
+        "alt_text": "Bust painting of a long-faced, light-skinned Virgin Mary crying, her bloodshot eyes looking downward. Draped white fabric surrounds her face below a blue black robe. The background is painted gold with black flecks.",
+        "width": 7023,
+        "height": 9250,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "virgin mary",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "woman",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "sadness",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "religious",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "religion",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "christianity",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "christian subjects",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "oil on panel",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "oil paintings (visual works)",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paint",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "european painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "oil paint (paint)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "oak",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "organic material",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "paint",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "panel (wood)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "wood (plant material)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "panel painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "oil painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting techniques",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "35229",
+    "source_url": "https://www.artic.edu/artworks/35229",
+    "title": "Saint Agatha",
+    "object_type": "painting",
+    "display_date": "c. 1500",
+    "year_start": 1495,
+    "year_end": 1505,
+    "summary": "<p>Saints Agatha and Lucy both carry palms to show their status as martyrs. These two virgin saints who lived in late Roman Sicily each hold an identifying attribute: Lucy carries eyes, a reference to her name, which means light; Agatha holds breasts, which allude to the particular torments that preceded her martyrdom.</p> <p>These panels would have flanked another large painting, probably depicting the Virgin and Child, to form the central field of an altarpiece. Bold color silhouetted against a patterned gold background gave the figures a strong presence in the subdued light of a church interior and are typical of the Vergós family workshop of Barcelona.</p>",
+    "medium": "Oil and gold on panel",
+    "dimensions_display": "175.8 × 93.3 cm (69 1/4 × 36 3/4 in.); Framed: 195 × 109.9 cm (76 3/4 × 43 1/4 in.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "Gift of James Deering Danielson"
+      ],
+      "department": [
+        "Painting and Sculpture of Europe"
+      ],
+      "place_of_origin": [
+        "Spain"
+      ],
+      "style": [
+        "15th century"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Vergós Workshop",
+        "sort_name": "Vergós Workshop",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/0aaa4cff-d1d8-8241-d230-0cecc9956f39/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/0aaa4cff-d1d8-8241-d230-0cecc9956f39",
+        "alt_text": "A work made of oil and gold on panel.",
+        "width": 1133,
+        "height": 2250,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "saints",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "woman",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "tile",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "religious figures",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "religious",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "religion",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "red (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "palms",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "martyrs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "interior",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "gold (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "christianity",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "christian subjects",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "breasts",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "blue (color)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "blue",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "spanish",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paint",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "oil on panel",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "oil paintings (visual works)",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "european painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "oil paint (paint)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "wood (plant material)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "plant material",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "panel (wood)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "paint",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "organic material",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "gold",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "oil painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting techniques",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "gilding",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "94840",
+    "source_url": "https://www.artic.edu/artworks/94840",
+    "title": "Young Woman at an Open Half-Door",
+    "object_type": "painting",
+    "display_date": "1645",
+    "year_start": 1645,
+    "year_end": 1645,
+    "summary": "<p>This young woman, with her sidelong glance and the ambiguous lift at the corner of her mouth, exemplifies the playful nature of Rembrandt van Rijn’s character studies, called <em>tronies</em>, as well as his use of doorways and windows as clever framing devices. However, the overall flatness of this composition argues against Rembrandt’s authorship. It may have been created by a member of his prolific workshop and then endorsed as a studio product with the artist’s signature and date.</p>",
+    "medium": "Oil on canvas",
+    "dimensions_display": "102.5 × 85.1 cm (40 3/8 × 33 1/2 in.); Framed: 121.6 × 104.4 × 5.7 cm (47 7/8 × 41 1/8 × 2 1/4 in.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "Mr. and Mrs. Martin A. Ryerson Collection"
+      ],
+      "department": [
+        "Painting and Sculpture of Europe"
+      ],
+      "place_of_origin": [
+        "Holland"
+      ],
+      "style": [
+        "17th Century"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Workshop of Rembrandt van Rijn",
+        "sort_name": "Workshop of Rembrandt van Rijn",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/91c51644-871f-cda9-82bb-94f4973ae339/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/91c51644-871f-cda9-82bb-94f4973ae339",
+        "alt_text": "A young woman peers out to the right from from a Dutch door whose bottom half is closed. She wears a brown dress with a corset and a red beaded necklace.",
+        "width": 11622,
+        "height": 13925,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "woman",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "portraits: female subject",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "doors",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "century of progress",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "world's fairs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "chicago world's fairs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "oil on canvas",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paint",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "portrait",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "european painting",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "oil paint (paint)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "canvas",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "paint",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "oil painting",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting (image making)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting techniques",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "104451",
+    "source_url": "https://www.artic.edu/artworks/104451",
+    "title": "The Zoned House, House Studies, Aerial Perspective",
+    "object_type": "architectural drawing",
+    "display_date": "1944",
+    "year_start": 1944,
+    "year_end": 1944,
+    "summary": null,
+    "medium": "Ink and colored pencil on tracing paper",
+    "dimensions_display": "30.2 × 45.7 cm (11 15/16 × 18 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "credit_line": [
+        "Gift of Lloyd Morgan Yost"
+      ],
+      "department": [
+        "Architecture and Design"
+      ],
+      "place_of_origin": [
+        "Winnetka"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Lloyd Morgan Yost",
+        "sort_name": "Lloyd Morgan Yost",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/60d12022-3e7b-4230-758a-101b78e28a54/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/60d12022-3e7b-4230-758a-101b78e28a54",
+        "alt_text": "A work made of ink and colored pencil on tracing paper.",
+        "width": 5592,
+        "height": 3404,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "architectural fragment",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "architecture",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "architectural drawing",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paper (fiber product)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "212582",
+    "source_url": "https://www.artic.edu/artworks/212582",
+    "title": "River City II, Market Perspective, Chicago, Perspective",
+    "object_type": "architectural drawing",
+    "display_date": "1985",
+    "year_start": 1985,
+    "year_end": 1985,
+    "summary": null,
+    "medium": "Ink and colored pencil on tracing paper",
+    "dimensions_display": "43.2 × 61 cm (17 × 24 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "credit_line": [
+        "Gift of the Goldberg Family"
+      ],
+      "department": [
+        "Architecture and Design"
+      ],
+      "place_of_origin": [
+        "Chicago"
+      ],
+      "style": [
+        "20th Century"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bertrand Goldberg",
+        "sort_name": "Bertrand Goldberg",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/82a1f748-0707-315e-1310-3a38344cd384/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/82a1f748-0707-315e-1310-3a38344cd384",
+        "alt_text": "A work made of ink and colored pencil on tracing paper.",
+        "width": 2649,
+        "height": 2250,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "commercial",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "chicago",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "communities",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "presentation",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "buildings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "bertrand goldberg archive",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "architectural drawing",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "colored pencil",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "tracing paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "ink",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "paper (fiber product)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "190198",
+    "source_url": "https://www.artic.edu/artworks/190198",
+    "title": "River City II, Chicago, Typical Floor Plans",
+    "object_type": "architectural drawing",
+    "display_date": "1979–86",
+    "year_start": 1979,
+    "year_end": 1986,
+    "summary": null,
+    "medium": "Pencil, ink, and zip-a-tone on paper",
+    "dimensions_display": "55.9 × 86.5 cm (22 1/16 × 34 1/16 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "credit_line": [
+        "Gift of the Goldberg Family"
+      ],
+      "department": [
+        "Architecture and Design"
+      ],
+      "place_of_origin": [
+        "Chicago"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bertrand Goldberg",
+        "sort_name": "Bertrand Goldberg",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/670e813d-158b-f1c7-95db-64ce2c32ff91/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/670e813d-158b-f1c7-95db-64ce2c32ff91",
+        "alt_text": "A drawing of six different apartment floor plans following a radial pattern that forms pie slice–shaped spaces.",
+        "width": 3000,
+        "height": 2007,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "floor plans",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "chicago",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "bertrand goldberg archive",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "architectural drawing",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "architecture",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "city",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "floor plan",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "illinois",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "plan",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "architectural drawing",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "pencil",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "vellum",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "zip-a-tone",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "ink",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "212581",
+    "source_url": "https://www.artic.edu/artworks/212581",
+    "title": "Housing Park Level, River City II, Chicago, Site Plan",
+    "object_type": "architectural drawing",
+    "display_date": "c. 1979",
+    "year_start": 1974,
+    "year_end": 1984,
+    "summary": null,
+    "medium": "Marker and Sepia print on paper",
+    "dimensions_display": "76.1 × 106.8 cm (30 × 42 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "credit_line": [
+        "Gift of the Goldberg Family"
+      ],
+      "department": [
+        "Architecture and Design"
+      ],
+      "place_of_origin": [
+        "Chicago"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bertrand Goldberg",
+        "sort_name": "Bertrand Goldberg",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/df73b3ea-71be-4ca9-4e5d-96d99e18f545/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/df73b3ea-71be-4ca9-4e5d-96d99e18f545",
+        "alt_text": "A work made of marker and sepia print on paper.",
+        "width": 3000,
+        "height": 2183,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "communities",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "chicago",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "commerical",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "bertrand goldberg archive",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "architectural drawing",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paper (fiber product)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "190224",
+    "source_url": "https://www.artic.edu/artworks/190224",
+    "title": "River City II, Chicago, Aerial Perspective",
+    "object_type": "architectural drawing",
+    "display_date": "1979",
+    "year_start": 1979,
+    "year_end": 1979,
+    "summary": "<p>In 1932 eighteen-year-old Bertrand Goldberg left his native Chicago to study at the Bauhaus in Germany, becoming one of the first Americans to work under the guidance of Ludwig Mies van der Rohe. The next year, he returned home and worked at various Chicago firms until he founded his own practice in 1937. He is best known for Chicago’s Marina Towers, America’s first mixed-use urban-housing complex, which he completed in 1967. Two decades later, Goldberg made plans for the even more ambitious River City. Conceived as part of a huge marina along the south branch of the Chicago River, the development was to consist of a vast complex of linked towers housing thousands of residents. Believing that architecture should address the needs of the many, Goldberg envisioned River City as a self-sufficient environment that would foster a sense of community. Six clusters of seventy-two-story buildings, featuring the architect’s now trademark curvilinear concrete shell construction and cantilevered balconies, would wind a serpentine path along the river’s edge. Although the full scope of River City was never realized, a scaled-back version was built in 1987. Despite its diminished proportions, River City drew high praise and was hailed by the <em>New York Times</em> as “a remarkable space, unusually lyrical and soft in feeling for a structure finished in harsh concrete.”</p>",
+    "medium": "Ink and graphite on tracing paper",
+    "dimensions_display": "45.6 × 57.9 cm (18 × 22 13/16 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "credit_line": [
+        "Gift of the Goldberg Family"
+      ],
+      "department": [
+        "Architecture and Design"
+      ],
+      "place_of_origin": [
+        "Chicago"
+      ],
+      "style": [
+        "20th Century"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bertrand Goldberg",
+        "sort_name": "Bertrand Goldberg",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/c0b8ab46-7111-d8a4-79e6-dcdd22bd034a/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/c0b8ab46-7111-d8a4-79e6-dcdd22bd034a",
+        "alt_text": "Ink sketch of curvy building from birdǳ eye view.",
+        "width": 2756,
+        "height": 2250,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "cityscapes",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "rivers",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "diagrams",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "chicago",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "buildings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "aerial perspective",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "presentation",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "design",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "exterior",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "bertrand goldberg archive",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "perspective",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "design",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "presentation drawing",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "architectural drawing",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "tracing paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "paper (fiber product)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "graphite",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "ink",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing (image-making)",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "aic",
+    "external_id": "185133",
+    "source_url": "https://www.artic.edu/artworks/185133",
+    "title": "Twelve Mexican Pieces. First round.",
+    "object_type": "sculpture",
+    "display_date": "1995/98",
+    "year_start": 1995,
+    "year_end": 1998,
+    "summary": null,
+    "medium": "Ceramic, epoxy, gold leaf and encre de Chine",
+    "dimensions_display": "Overall: 91.5 × 457.2 cm (36 × 180 in.)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "copyright_notice": [
+        "© 1995-1998 Andrew Lord"
+      ],
+      "credit_line": [
+        "Purchased with funds provided by Agnes Gund and Daniel Shapiro"
+      ],
+      "department": [
+        "Contemporary Art"
+      ],
+      "place_of_origin": [
+        "England"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Andrew Lord",
+        "sort_name": "Andrew Lord",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://www.artic.edu/iiif/2/8c4b70af-7377-03dc-3a4f-e195081e7c42/full/843,/0/default.jpg",
+        "iiif_base_url": "https://www.artic.edu/iiif/2/8c4b70af-7377-03dc-3a4f-e195081e7c42",
+        "alt_text": "A work made of ceramic, epoxy, gold leaf and encre de chine.",
+        "width": 3000,
+        "height": 1997,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "sculpture",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "installation",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ceramics",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ceramic",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "chinese ink",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "epoxy resin",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "gold leaf",
+        "vocabulary": "aat"
+      }
+    ]
+  }
+]

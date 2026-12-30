@@ -1,0 +1,526 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv9e317b60a-8e45-4563-aaa2-cd2c2e4528ec",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02550-000001",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4596cbc73-2aed-4f0e-a527-0c42074f8d7f",
+            "height": 4106,
+            "id": "media:NASM-A19710884000-NASM2014-02550-000001",
+            "idsId": "NASM-A19710884000-NASM2014-02550-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6159x4159",
+                "height": 4159,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02550-000001.tif",
+                "width": 6159
+              },
+              {
+                "dimensions": "6159x4159",
+                "height": 4159,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02550-000001.jpg",
+                "width": 6159
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02550-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02550-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02550-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6080
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02536",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4cc3a852c-1d94-4d12-a7c9-e6e9d8cbeda9",
+            "height": 6080,
+            "id": "media:NASM-A19710884000-NASM2014-02536",
+            "idsId": "NASM-A19710884000-NASM2014-02536",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4595x6309",
+                "height": 6309,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02536.tif",
+                "width": 4595
+              },
+              {
+                "dimensions": "4595x6309",
+                "height": 6309,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02536.jpg",
+                "width": 4595
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02536_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02536_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02536",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4428
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02537-000001",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4f65698b3-70c5-4ee9-a421-65f191a2506e",
+            "height": 6080,
+            "id": "media:NASM-A19710884000-NASM2014-02537-000001",
+            "idsId": "NASM-A19710884000-NASM2014-02537-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4608x6284",
+                "height": 6284,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02537-000001.tif",
+                "width": 4608
+              },
+              {
+                "dimensions": "4608x6284",
+                "height": 6284,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02537-000001.jpg",
+                "width": 4608
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02537-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02537-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02537-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4458
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02541-000001",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf49fa859b3-00e9-44fa-9a4e-1039443d937f",
+            "height": 4800,
+            "id": "media:NASM-A19710884000-NASM2014-02541-000001",
+            "idsId": "NASM-A19710884000-NASM2014-02541-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02541-000001.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02541-000001.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02541-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02541-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02541-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02542",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf488ad5ffb-0aa3-43a2-a1d9-4808dde927bc",
+            "height": 6400,
+            "id": "media:NASM-A19710884000-NASM2014-02542",
+            "idsId": "NASM-A19710884000-NASM2014-02542",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4835x6447",
+                "height": 6447,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02542.tif",
+                "width": 4835
+              },
+              {
+                "dimensions": "4835x6447",
+                "height": 6447,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02542.jpg",
+                "width": 4835
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02542_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02542_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02542",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4800
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02547",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4b5fca346-052b-4d6d-a660-4c3d66261252",
+            "height": 4800,
+            "id": "media:NASM-A19710884000-NASM2014-02547",
+            "idsId": "NASM-A19710884000-NASM2014-02547",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02547.tif",
+                "width": 6496
+              },
+              {
+                "dimensions": "6496x4872",
+                "height": 4872,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02547.jpg",
+                "width": 6496
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02547_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02547_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02547",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02543-000001",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf42af3189c-ac86-40d7-b9b0-88c05ea0aa2c",
+            "height": 4480,
+            "id": "media:NASM-A19710884000-NASM2014-02543-000001",
+            "idsId": "NASM-A19710884000-NASM2014-02543-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4221x4795",
+                "height": 4795,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02543-000001.tif",
+                "width": 4221
+              },
+              {
+                "dimensions": "4221x4795",
+                "height": 4795,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02543-000001.jpg",
+                "width": 4221
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02543-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02543-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02543-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3944
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02544-000001",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4f3b63412-6398-42bb-b6ab-f62facbd298c",
+            "height": 4480,
+            "id": "media:NASM-A19710884000-NASM2014-02544-000001",
+            "idsId": "NASM-A19710884000-NASM2014-02544-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4223x4752",
+                "height": 4752,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02544-000001.tif",
+                "width": 4223
+              },
+              {
+                "dimensions": "4223x4752",
+                "height": 4752,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02544-000001.jpg",
+                "width": 4223
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02544-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02544-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02544-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3981
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02538-000001",
+            "extDescrAccessibility": "Type:  Reciprocating, 8 cylinders, V-type, air cooled\nPower rating:  67 kW (88 hp) at 1,800 rpm\nDisplacement:  9.0 L (548 cu in.)\nBore and Stroke:  105 mm (4.13 in.) x 130 mm (5.12 in.)\nWeight:  210 kg (463 lb)",
+            "guid": "http://n2t.net/ark:/65665/gf4d7027dd7-d229-4d05-a58d-272926b6d734",
+            "height": 4658,
+            "id": "media:NASM-A19710884000-NASM2014-02538-000001",
+            "idsId": "NASM-A19710884000-NASM2014-02538-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6119x4688",
+                "height": 4688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02538-000001.tif",
+                "width": 6119
+              },
+              {
+                "dimensions": "6119x4688",
+                "height": 4688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02538-000001.jpg",
+                "width": 6119
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02538-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19710884000-NASM2014-02538-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02538-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6080
+          }
+        ],
+        "mediaCount": 9
+      },
+      "record_ID": "nasm_A19710884000",
+      "record_link": "http://n2t.net/ark:/65665/nv9e317b60a-8e45-4563-aaa2-cd2c2e4528ec",
+      "title": {
+        "content": "Renault 80 hp, V-8 Engine",
+        "label": "Object Name"
+      },
+      "title_sort": "RENAULT 80 HP, V-8 ENGINE",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the U.S. Navy",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "Circa 1913",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19710884000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Renault",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Type: Reciprocating, 8 cylinders, V-type, air cooled",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Power rating: 67 kW (88 hp) at 1,800 rpm",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Displacement: 9.0 L (548 cu in.)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Bore and Stroke: 105 mm (4.13 in.) x 130 mm (5.12 in.)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "Weight: 210 kg (463 lb)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "The first versions of this engine were built in 1908, and set an 8-hour endurance record in 1910. It continued to be used through World War I, especially in British training planes. A unique feature of the engine was that the propeller was driven at one-half engine speed by being driven off of the camshaft rather than the crankshaft in the conventional manner.",
+          "label": "Summary"
+        },
+        {
+          "content": "For cooling on tractor planes, a cowl was fitted to the engine to funnel the prop wash through the cylinders. On pusher planes, a fan was mounted opposite the propeller end to force air through a casing which partially surrounded the cylinders. Cooling the cylinders was augmented with fuel cooling.",
+          "label": "Summary"
+        },
+        {
+          "content": "The engine powered French aircraft including Farman, Voisin, and BE 2, and British aircraft including Airco D.H.6, Alliance P.1, Avro 548, Caudron G. III, Maurice Farman Serie VII Longhorn and Serie 11 Shorthorn, Royal Aircraft Factory S.E.5a, and Vickers F.B.7A.",
+          "label": "Summary"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "PROPULSION-Reciprocating & Rotary",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Aluminum, Steel, Paint, Brass",
+          "label": "Materials"
+        },
+        {
+          "content": "Length 134.6 cm (53.0 in.), Width 71.1 cm (28.0 in.), Height 76.2 cm (30.0 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Renault"
+      ],
+      "object_type": [
+        "Rotary engines",
+        "Reciprocating (piston) engines",
+        "Propulsion systems"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Piston",
+        "Propulsion",
+        "World War I",
+        "Engines"
+      ]
+    }
+  },
+  "docSignature": "75b9681096a0da62b382accb001c1718",
+  "hash": "014c79637b92dd9243e37a03697e32e01b1366d1",
+  "id": "ld1-1643400021979-1643400025482-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Renault 80 hp, V-8 Engine",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19710884000",
+  "version": ""
+}

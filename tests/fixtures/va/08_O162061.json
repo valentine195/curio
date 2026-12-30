@@ -1,0 +1,291 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "R1",
+      "free": "",
+      "shelf": "2"
+    },
+    "displayName": "Ceramics, Room 137, The Curtain Foundation Gallery",
+    "id": "THES49876",
+    "onDisplay": true,
+    "site": "VA",
+    "type": "display"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2007BM7598/",
+    "_iiif_presentation_url": "https://iiif.vam.ac.uk/collections/O162061/manifest.json",
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2007BM7598/full/!100,100/0/default.jpg",
+    "imageResolution": "high"
+  },
+  "_primaryDate": "1570-1580",
+  "_primaryImageId": "2007BM7598",
+  "_primaryMaker": {
+    "association": "maker",
+    "name": "Fontana Workshop"
+  },
+  "_primaryPlace": "Urbino",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "C.2259-1910",
+  "accessionNumberNum": "2259",
+  "accessionNumberPrefix": "C",
+  "accessionYear": 1910,
+  "artistMakerOrganisations": [
+    {
+      "association": {
+        "id": "AAT251917",
+        "text": "maker"
+      },
+      "name": {
+        "id": "A9626",
+        "text": "Workshop of the Patanazzi family"
+      },
+      "note": "possibly"
+    }
+  ],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [
+    {
+      "association": {
+        "id": "AAT251917",
+        "text": "maker"
+      },
+      "name": {
+        "id": "A2153",
+        "text": "Fontana Workshop"
+      },
+      "note": "possibly"
+    }
+  ],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [
+    {
+      "details": "",
+      "free": "Gere, J. A .  Taddeo Zuccaro as a designer for maiolica.   <u>The Burlington Magazine</u>.  July 1963. 314 p.,  note 42.",
+      "reference": {
+        "id": "",
+        "text": ""
+      }
+    },
+    {
+      "details": "",
+      "free": "Rackham, Bernard.  Re. J. A. Gere's article. [Letter].  <u>The Burlington Magazine</u>.  Sept. 1963.",
+      "reference": {
+        "id": "",
+        "text": ""
+      }
+    },
+    {
+      "details": "",
+      "free": "",
+      "reference": {
+        "id": "AUTH355306",
+        "text": "Rackham, Bernard. <i>Catalogue of Italian Maiolica</i>, London : H.M.S.O., 1977"
+      }
+    }
+  ],
+  "briefDescription": "Dish on high foot, painted with grotesques and subject from Caesar' Gallic Wars, made in Patanazzi or Fontana workshops, Urbino, 1570-80, tin-glazed earthenware",
+  "categories": [
+    {
+      "id": "THES48982",
+      "text": "Ceramics"
+    },
+    {
+      "id": "THES49023",
+      "text": "Maiolica"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48594",
+    "text": "CER"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "Bequeathed by George Salting, Esq.",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "8.5"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Diameter",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "24.5"
+    }
+  ],
+  "dimensionsNote": "",
+  "galleryLabels": [
+    {
+      "date": {
+        "earliest": "2008-07-16",
+        "latest": "2008-07-16",
+        "text": "16/07/2008"
+      },
+      "text": "Dish\nMade in Patanazzi or Fontana workshops, Urbino, Italy 1570-80 \nTin-glazed earthenware\n\nC.2259-1910 Salting Bequest"
+    }
+  ],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "R1",
+      "current": {
+        "id": "THES49876",
+        "text": "137"
+      },
+      "free": "",
+      "shelf": "2"
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2007BM7598",
+    "2012FG1343",
+    "2017JW1670"
+  ],
+  "marksAndInscriptions": [
+    {
+      "content": "'SOTTOMETTONSI A CESARE I MERAPI'",
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "description": "",
+      "inscriber": {
+        "association": {
+          "id": "",
+          "text": ""
+        },
+        "name": {
+          "id": "",
+          "text": ""
+        }
+      },
+      "interpretation": "",
+      "language": "",
+      "medium": "",
+      "method": "",
+      "note": "Painted on the bottom of the dish.",
+      "position": "",
+      "script": "",
+      "translation": "The Menapians surrender to Caesar'",
+      "transliteration": "",
+      "type": ""
+    }
+  ],
+  "materials": [
+    {
+      "id": "x29356",
+      "text": "earthenware"
+    },
+    {
+      "id": "AAT233436",
+      "text": "tin glaze"
+    }
+  ],
+  "materialsAndTechniques": "Tin-glazed earthenware",
+  "objectHistory": "Debruge Duménil Collection; Salting Collection.",
+  "objectType": "Dish",
+  "otherNumbers": [
+    {
+      "number": "875\u001d\u001d",
+      "type": {
+        "id": "THES56972",
+        "text": "Rackham (1977)"
+      }
+    }
+  ],
+  "partNumbers": [
+    "C.2259-1910"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "Tazza"
+      }
+    ]
+  ],
+  "physicalDescription": "Dish painted with grotesques and the enthroned Caesar attended by two Roman soldiers, receiving five bearded gauls.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x33375",
+        "text": "Urbino"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "1570-01-01",
+        "latest": "1580-12-31",
+        "text": "1570-1580"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2008-07-16",
+  "recordModificationDate": "2025-04-19",
+  "styles": [],
+  "summaryDescription": "",
+  "systemNumber": "O162061",
+  "techniques": [],
+  "titles": []
+}

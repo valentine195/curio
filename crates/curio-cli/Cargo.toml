@@ -1,0 +1,21 @@
+[package]
+name = "curio-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+curio-core = { path = "../curio-core" }
+curio-db = { path = "../curio-db" }
+curio-sources = { path = "../curio-sources" }
+curio-worker = { path = "../curio-worker" }
+futures.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+url.workspace = true

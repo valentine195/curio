@@ -1,0 +1,343 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv9a6534859-c902-4662-a72b-a47bf4417e31",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_001-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf43413511e-81e5-473f-b860-5742e3c71518",
+            "height": 3520,
+            "id": "media:NASM-6ED3F650ED452_001-000001",
+            "idsId": "NASM-6ED3F650ED452_001-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_001-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_001-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_001-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_001-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_002-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf4dc8e2232-91ae-4465-8434-137536f40f60",
+            "height": 3520,
+            "id": "media:NASM-6ED3F650ED452_002-000001",
+            "idsId": "NASM-6ED3F650ED452_002-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_002-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_002-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_002-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_002-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_003-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf4f7ba1602-65ed-4cd0-817e-77d3d2ae69bc",
+            "height": 3627,
+            "id": "media:NASM-6ED3F650ED452_003-000001",
+            "idsId": "NASM-6ED3F650ED452_003-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5472x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_003-000001.jpg",
+                "width": 5472
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_003-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_003-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_003-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_004-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf45516a859-c951-4a1e-8001-02d9cef1c5c8",
+            "height": 3520,
+            "id": "media:NASM-6ED3F650ED452_004-000001",
+            "idsId": "NASM-6ED3F650ED452_004-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_004-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_004-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_004-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_004-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_005-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf4124157b8-938c-4f72-abbb-143820b597ef",
+            "height": 3520,
+            "id": "media:NASM-6ED3F650ED452_005-000001",
+            "idsId": "NASM-6ED3F650ED452_005-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_005-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_005-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_005-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_005-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_006-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf480ee166c-7973-4072-9d7d-db25d39dd2fc",
+            "height": 3520,
+            "id": "media:NASM-6ED3F650ED452_006-000001",
+            "idsId": "NASM-6ED3F650ED452_006-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_006-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_006-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_006-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_006-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_007-000001",
+            "extDescrAccessibility": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+            "guid": "http://n2t.net/ark:/65665/gf474b515dc-eefc-42ba-b799-0d9819c7abd0",
+            "height": 3520,
+            "id": "media:NASM-6ED3F650ED452_007-000001",
+            "idsId": "NASM-6ED3F650ED452_007-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_007-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_007-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-6ED3F650ED452_007-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_007-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          }
+        ],
+        "mediaCount": 7
+      },
+      "record_ID": "nasm_A19880363000",
+      "record_link": "http://n2t.net/ark:/65665/nv9a6534859-c902-4662-a72b-a47bf4417e31",
+      "title": {
+        "content": "Indicator, Cylinder Head Temperature, Japanese",
+        "label": "Object Name"
+      },
+      "title_sort": "INDICATOR, CYLINDER HEAD TEMPERATURE, JAPANESE",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19880363000",
+          "label": "Inventory Number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+          "label": "Physical Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "INSTRUMENTS-Engine & Fuel",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Steel, Glass, Non-Magnetic White Metal Alloy, Copper Alloy, Paint, Plastic",
+          "label": "Materials"
+        },
+        {
+          "content": "3-D (Diameter x Depth): 8.6 × 6.7cm (3 3/8 × 2 5/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Japan",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "Japan",
+            "type": "Country"
+          }
+        }
+      ],
+      "object_type": [
+        "Engines"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Japan"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Instruments"
+      ]
+    }
+  },
+  "docSignature": "306563c35784d7b534eb22e21a04f196",
+  "hash": "0083e5f912c17d48c1d49cd66a8f7b20d522d84c",
+  "id": "ld1-1643400021979-1643400035809-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Indicator, Cylinder Head Temperature, Japanese",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19880363000",
+  "version": ""
+}

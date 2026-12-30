@@ -1,0 +1,100 @@
+{
+  "_score": 59.84732,
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/94840",
+  "artist_display": "Rembrandt van Rijn (Dutch, 1606–1669)\nWorkshop of Rembrandt van Rijn (Dutch, 1606–1669)",
+  "artist_title": "Workshop of Rembrandt van Rijn",
+  "artist_titles": [
+    "Workshop of Rembrandt van Rijn"
+  ],
+  "artwork_type_title": "Painting",
+  "classification_title": "oil on canvas",
+  "classification_titles": [
+    "oil on canvas",
+    "paint",
+    "portrait",
+    "painting",
+    "european painting"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Mr. and Mrs. Martin A. Ryerson Collection",
+  "date_display": "1645",
+  "date_end": 1645,
+  "date_start": 1645,
+  "department_title": "Painting and Sculpture of Europe",
+  "description": "<p>This young woman, with her sidelong glance and the ambiguous lift at the corner of her mouth, exemplifies the playful nature of Rembrandt van Rijn’s character studies, called <em>tronies</em>, as well as his use of doorways and windows as clever framing devices. However, the overall flatness of this composition argues against Rembrandt’s authorship. It may have been created by a member of his prolific workshop and then endorsed as a studio product with the artist’s signature and date.</p>\n",
+  "dimensions": "102.5 × 85.1 cm (40 3/8 × 33 1/2 in.); Framed: 121.6 × 104.4 × 5.7 cm (47 7/8 × 41 1/8 × 2 1/4 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 102,
+      "width": 85
+    },
+    {
+      "clarification": "Framed",
+      "depth": 5,
+      "diameter": null,
+      "height": 121,
+      "width": 104
+    }
+  ],
+  "id": 94840,
+  "image_id": "91c51644-871f-cda9-82bb-94f4973ae339",
+  "is_public_domain": true,
+  "material_titles": [
+    "oil paint (paint)",
+    "canvas",
+    "paint",
+    "painting"
+  ],
+  "medium_display": "Oil on canvas",
+  "place_of_origin": "Holland",
+  "short_description": "This painting of a young woman, with her sidelong glance and the ambiguous lift at the corner of her mouth, exemplifies the playful nature of Rembrandt’s character studies, called tronies, as well as his clever use of doorways and windows as framing devices. However, the overall flatness of this work suggests that it might have been painted by a member of his workshop and then endorsed as a studio product with the artist’s signature and date.",
+  "style_title": "17th Century",
+  "subject_titles": [
+    "woman",
+    "portraits: female subject",
+    "doors",
+    "Century of Progress",
+    "world's fairs",
+    "Chicago World's Fairs"
+  ],
+  "technique_titles": [
+    "oil painting",
+    "painting",
+    "painting (image making)",
+    "painting techniques"
+  ],
+  "term_titles": [
+    "oil on canvas",
+    "woman",
+    "oil paint (paint)",
+    "oil painting",
+    "17th Century",
+    "portraits: female subject",
+    "doors",
+    "paint",
+    "portrait",
+    "canvas",
+    "paint",
+    "painting",
+    "painting",
+    "painting (image making)",
+    "painting techniques",
+    "painting",
+    "european painting",
+    "Century of Progress",
+    "world's fairs",
+    "Chicago World's Fairs"
+  ],
+  "thumbnail": {
+    "alt_text": "A young woman peers out to the right from from a Dutch door whose bottom half is closed. She wears a brown dress with a corset and a red beaded necklace.",
+    "height": 13925,
+    "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAACgiHiojHzAnHykkICslICslIS8mIC4nIS0oIjMqITQrITUqIjkvKDUwKj0yKT01LUM1J0U2KlJGOgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAEAAUAAAUQ4IAcQyM5ysMECRkIhxJBIQA7",
+    "width": 11622
+  },
+  "title": "Young Woman at an Open Half-Door",
+  "updated_at": "2026-12-28T23:29:02-06:00"
+}

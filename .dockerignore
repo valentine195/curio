@@ -1,0 +1,16 @@
+.git
+.github
+.agents
+.impeccable
+.vscode
+target
+web/node_modules
+web/dist
+web/.angular
+backend
+frontend
+db
+spec
+tests
+*.log
+.env

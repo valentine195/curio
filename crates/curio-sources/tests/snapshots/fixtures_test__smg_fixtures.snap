@@ -1,0 +1,1912 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "smg",
+    "external_id": "co182626",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co182626/box-for-trilene-tablets-europe-1801-1900",
+    "title": "Box for 'Trilene' tablets, Europe, 1801-1900",
+    "object_type": "box",
+    "display_date": "1801-1900",
+    "year_start": 1801,
+    "year_end": 1900,
+    "summary": "Carton for \"Trilene\" tablets\n\n‘Trilene’ tablets are advertised on this box as “the only cure for stoutness”. Stoutness is another, older word for being overweight. It was a so-called ‘patent medicine’ whose recipe was secret. It is unlikely to have been of much practical use.",
+    "medium": null,
+    "dimensions_display": "overall: 27 mm x 60 mm x 70 mm, .022 kg",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "A661213"
+      ],
+      "identifier": [
+        "63/1965"
+      ],
+      "making_the_modern_world_gallery_interpretation_number": [
+        "4"
+      ],
+      "place": [
+        "Europe"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown maker",
+        "sort_name": "Unknown maker",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/2/840/large_a661213.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Box for 'Trilene' tablets, Europe, 1801-1900",
+        "width": 1013,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "materia medica & pharmacology",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co25833",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885",
+    "title": "Rover 'Safety' Bicycle, 1885",
+    "object_type": "bicycle",
+    "display_date": "1885",
+    "year_start": 1885,
+    "year_end": 1885,
+    "summary": "This Rover 'Safety' Bicycle was built in 1885 by Rover Company Limited in Coventry. The bicycle has a diamond frame design. The sprung saddle (which was re-made by Brooks in 1961) is connected via a column tube to the rear wheel axle. The front wheel is similarly connected to the handlebars by a fixed front fork. The front fork and rear saddle column are connected via two curved horizontal tubes, with the pedal and gears mounted on the lower tube. The Rover has a rear wheel chain drive. The spoked front and rear wheels both use solid rubber tyres.\n\nIn the late 1870s bicycle designers were exploring new designs that would allow the rider to be closer to the ground, and that would therefore be safer. The British inventor John Kemp Starley designed the first successful 'safety' bicycle in 1885. It has all the basic features of standard modern bicycles, including chain drive, which meant that both wheels could be the same size. With the introduction of the safety bicycle cycling became enormously popular, among both men and women.",
+    "medium": null,
+    "dimensions_display": "overall (approximate): 1100 mm x 650 mm x 1950 mm, 16.8kg",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1901-6"
+      ],
+      "file_number": [
+        "5823"
+      ],
+      "place": [
+        "Coventry, Coventry, West Midlands, England, United Kingdom",
+        "Coventry"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Rover",
+        "sort_name": "Rover",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Rover Company",
+        "sort_name": "Rover Company",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/241/152/large_1901_0006__0004_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Rover 'Safety' Bicycle, 1885",
+        "width": 1536,
+        "height": 1008,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/241/146/large_1901_0006__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Rover 'Safety' Bicycle, 1885",
+        "width": 1536,
+        "height": 1222,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/241/148/large_1901_0006__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Rover 'Safety' Bicycle, 1885",
+        "width": 1051,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/241/150/large_1901_0006__0003_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Rover 'Safety' Bicycle, 1885",
+        "width": 1536,
+        "height": 1092,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "road transport",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co82022",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co82022/roman-cupping-vessel",
+    "title": "Roman cupping vessel",
+    "object_type": "cupping vessel",
+    "display_date": "1-79 CE",
+    "year_start": 1,
+    "year_end": 79,
+    "summary": "Bronze cupping vessel, from Pompeii, Roman, 1-79AD\n\nCupping uses suction on the skin to bring blood to the area or away from parts of the body. It has been used across the globe for thousands of years with different theories as to its use for pain, fever and illness. Dry cupping is where the skin remains unbroken and circular marks appear on the skin. Wet cupping is where a small amount of blood is taken. This blood letting may be done to remove inflammation or in some medical systems of thought to restore balance in the body. Cupping is still used practiced widely today from professional atheletes to wellbeing practices in Finland.",
+    "medium": null,
+    "dimensions_display": "overall: 123 mm x 90 mm, 0.096 kg",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "A608651"
+      ],
+      "place": [
+        "Pompeii, Naples, Campania, Italy",
+        "Pompeii"
+      ],
+      "science_museum_a_assigned_number": [
+        "A608651"
+      ],
+      "wellcome_whmm_new_registration_new_r_number": [
+        "1384/1937"
+      ],
+      "wellcome_whmm_old_registration_old_r_number": [
+        "4211"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown maker",
+        "sort_name": "Unknown maker",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/1/967/large_a608651.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Roman cupping vessel",
+        "width": 1022,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "classical & medieval medicine",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co82237",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co82237/teething-charm-roman",
+    "title": "Teething charm, Roman",
+    "object_type": "amulet",
+    "display_date": "100-500 CE",
+    "year_start": 58,
+    "year_end": 100,
+    "summary": "Teething charm, tooth set in bronze handle, Roman\n\nTeething, when the teeth are breaking through the gums, can be a painful process for some babies. A teething charm is used in the hope it will help them through this difficult time. Pliny, a Roman author writing in the first century CE, recommended that a wolf or horse’s tooth be placed on the child’s body to help with teething but not to let the tooth touch the floor. This charm has a tooth set into a bronze handle.",
+    "medium": null,
+    "dimensions_display": "overall: 25 mm x 153 mm x 36 mm, .03 kg",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "A33500"
+      ],
+      "identifier": [
+        "15181/1936"
+      ],
+      "place": [
+        "Roman Republic and Empire",
+        "Roman Empire"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown maker",
+        "sort_name": "Unknown maker",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/1/546/large_a33500.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Teething charm, Roman",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "classical & medieval medicine",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co59965",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co59965/roman-abacus",
+    "title": "Roman abacus",
+    "object_type": "abacus (roman)",
+    "display_date": "1974",
+    "year_start": 1974,
+    "year_end": 1974,
+    "summary": "A pair of replica Roman hand abacuses.\n\nReplica of Roman hand abacus",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1974-487"
+      ],
+      "file_number": [
+        "321/73"
+      ],
+      "place": [
+        "London",
+        "London, England"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Science Museum Workshops",
+        "sort_name": "Science Museum Workshops",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Science Museum",
+        "sort_name": "Science Museum",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      },
+      {
+        "name": "Science Museum, Workshops",
+        "sort_name": "Science Museum, Workshops",
+        "role": "maker",
+        "qualifier": null,
+        "position": 2
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/129/723/large_1974_0487_0001.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Roman abacus",
+        "width": 1536,
+        "height": 1052,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/129/724/large_1974_0487_0002.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Roman abacus",
+        "width": 1536,
+        "height": 1263,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "mathematics",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co8404994",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8404994/firgrove-mill-steam-engine",
+    "title": "Firgrove Mill Steam Engine",
+    "object_type": "steam engine",
+    "display_date": "1907",
+    "year_start": 1907,
+    "year_end": 1907,
+    "summary": "Tandem compound condensing engine, made by J. & W. McNaught, Rochdale, 1907 and used at Firgrove Mill in Rochdale. Corliss valve (high pressure cylinder) and slide valve (low pressure cylinder), speed 80 rpm, power output 500 horsepower.\n\nFrom 1907 to 1970, this engine drove the R. Barnes & Co. Firgrove Mill in Rochdale, which produced flannelette, also known as brushed cotton, a soft and fluffy cotton fabric most often used for bedding and children's clothes.",
+    "medium": null,
+    "dimensions_display": "overall: 3.6 m x 12 m",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "Y1972.29"
+      ],
+      "place": [
+        "Rochdale, Rochdale, Greater Manchester, England, United Kingdom",
+        "Rochdale"
+      ],
+      "shic_code": [
+        "SHIC: 4.4422"
+      ]
+    },
+    "makers": [
+      {
+        "name": "J & W McNaught Limited",
+        "sort_name": "J & W McNaught Limited",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "J. & W. McNaught Ltd",
+        "sort_name": "J. & W. McNaught Ltd",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/864/large_y1972_0029__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/865/large_y1972_0029__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/225/808/large_cd0246_010_061019_y1972_29_firgrove_mill_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1022,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/213/783/large_cd0377_003_080509_ph_firgrove_engine_detail.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/213/785/large_cd0377_005_080509_ph_firgrove_engine_detail.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/213/788/large_cd0377_008_080509_ph_firgrove_engine_detail.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/181/794/large_cd0637_005_101022_ph_governer_on_firgrove_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1024,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/181/787/large_cd0637_004_101022_ph_governer_on_firgrove_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1024,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/126/481/large_cd0705_056_130311_1972_29_ph_firgrove_mill_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Firgrove Mill Steam Engine",
+        "width": 1536,
+        "height": 1024,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 8
+      }
+    ],
+    "tags": [
+      {
+        "tag": "motive power",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co8405258",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405258/durn-mill-steam-engine",
+    "title": "Durn Mill Steam Engine",
+    "object_type": "steam engine",
+    "display_date": "1864",
+    "year_start": 1864,
+    "year_end": 1864,
+    "summary": "Horizontal single-cylinder condensing engine, made by Earnshaw and Holt, Rochdale, 1864. Slide valve, speed 63 rpm, power output 250 horsepower.\n\nThis engine was used to make tartan at Durn Mill. Durn Mill was operated by A. & J. Law. Durn Mill was an integrated mill which both spun and wove wool. Remarkably this engine only ever had one part replaced during its 80-year working life - the governor, which was replaced with the current Lumb governor in 1921. Horizontal condensing engines like this were much more efficient than earlier beam engines, and could withstand higher pressure, making them more powerful. The wooden cladding on the cylinder provides insulation, stopping the heat from escaping.",
+    "medium": null,
+    "dimensions_display": "overall: 3.4 m x 8.5 m",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "Y1975.2"
+      ],
+      "place": [
+        "Rochdale, Rochdale, Greater Manchester, England, United Kingdom",
+        "Rochdale"
+      ],
+      "shic_code": [
+        "SHIC: 4.4422"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Earnshaw & Holt",
+        "sort_name": "Earnshaw & Holt",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/789/large_y1975_0002__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Durn Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/790/large_y1975_0002__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Durn Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/251/697/large_y1975_0002__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Durn Mill Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/181/740/large_cd0636_068_101022_ph_1975_2_durn_mill_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Durn Mill Steam Engine",
+        "width": 1024,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/181/734/large_cd0636_067_101022_ph_1975_2_durn_mill_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Durn Mill Steam Engine",
+        "width": 1536,
+        "height": 1024,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/181/728/large_cd0636_066_101022_ph_1975_2_durn_mill_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Durn Mill Steam Engine",
+        "width": 1536,
+        "height": 1024,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "motive power",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co8404624",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8404624/haydock-colliery-steam-engine",
+    "title": "Haydock Colliery Steam Engine",
+    "object_type": "steam engine",
+    "display_date": "1830",
+    "year_start": 1830,
+    "year_end": 1830,
+    "summary": "Single-cylinder condensing beam engine, made in about 1830 and latterly used at Haydock Colliery. 'D' shaped slide valves, parallel motion condenser, speed 20 rpm, power output 20 horsepower.\n\nThe beam engine was one of the earliest types of steam engine and set the standard from which all other steam engines were developed. This engine drove a joiners' shop at Haydock Colliery in Lancashire from about 1860 until the 1950s. The beam engine was invented by Thomas Newcomen in 1712 to pump water from coal mines. It got its name from the large wooden beam, which rocked up and down in a see-saw motion. In 1781 James Watt devised a means of converting the vertical pumping action to rotary action to drive a flywheel. Most of the engines powering Greater Manchester’s textile mills between 1790 and 1860 were of a similar type to this. In 1783 Richard Arkwright installed a steam engine to power his textile mill machinery for the first time at his textile mill on Miller Street in Manchester. His idea to power machinery using steam produced by burning coal put Greater Manchester at the heart of the Industrial Revolution. Mills no longer had to be placed by sources of natural waterpower – industrialists could build their mills and factories in urban centres where there was a plentiful supply of human machine operators.",
+    "medium": null,
+    "dimensions_display": "overall: 4572 mm, 4572 mm",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "Y1968.4"
+      ],
+      "place": [
+        "unknown place"
+      ],
+      "shic_code": [
+        "SHIC: 4.4422"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown maker",
+        "sort_name": "Unknown maker",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/861/large_y1968_0004__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1022,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/860/large_y1968_0004__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/253/4/large_y1968_0004__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/253/3/large_y1968_0004__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/252/874/large_y1968_0004__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1536,
+        "height": 1024,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/203/195/large_cd0026_027__040218_ph_haydock_beam_engine.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1022,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/203/194/large_cd0026_026_040218_ph_haydock_beam_engine_straight_on.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Haydock Colliery Steam Engine",
+        "width": 1536,
+        "height": 1022,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": [
+      {
+        "tag": "motive power",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co15022",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co15022/mousetrap-camera",
+    "title": "Mousetrap Camera",
+    "object_type": "box camera",
+    "display_date": "1834-1836",
+    "year_start": 1834,
+    "year_end": 1836,
+    "summary": "Small experimental 'Mousetrap' camera with lens, 1834-1836, made by William Henry Fox Talbot\n\nThe Mousetrap camera was a simple wooden box camera with a brass barrel single lens. This camera was likely made by a local joiner, and eventually Talbot built up a set of cameras made from various components. Constance Talbot remarked that these little wooden boxes, scattered across the family home at Lacock Abbey, looked like 'mousetraps'. Talbot used these simple cameras during his first experiments in exposing light sensitive paper to create an image. It was through this process that he discovered how to make photographic negatives.",
+    "medium": null,
+    "dimensions_display": "overall: 77 mm x 55 mm x 100 mm, 0.1 kg",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1937-343"
+      ],
+      "file_number": [
+        "5067/1/9"
+      ],
+      "place": [
+        "United Kingdom"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Talbot, William Henry Fox",
+        "sort_name": "Talbot, William Henry Fox",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "William Henry Fox Talbot",
+        "sort_name": "William Henry Fox Talbot",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/727/447/large_1937_0343__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Mousetrap Camera",
+        "width": 1261,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/508/98/large_1937_0343__0003_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Mousetrap Camera",
+        "width": 1536,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/508/100/large_1937_0343__0004_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Mousetrap Camera",
+        "width": 1536,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/508/97/large_1937_0343__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Mousetrap Camera",
+        "width": 1536,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/286/27/large_1937_0343__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Mousetrap Camera",
+        "width": 1297,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/167/79/large_1937_343_1.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Mousetrap Camera",
+        "width": 1008,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "photographic technology",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co8094258",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8094258/logitech-fotoman-digital-camera",
+    "title": "Logitech FotoMan digital camera",
+    "object_type": "digital camera",
+    "display_date": "1990",
+    "year_start": 1990,
+    "year_end": 1990,
+    "summary": "Logitech FotoMan (Digitalkamera aus der Steinzeit) RA digital camera. Monochrome digital camera. First truly digital camera. 320x240 (later 376x284) resolution; 1Mb internal RAM; fixed focus f4.5 lens. Serial No FAL22921198. In recharging stand, built-in flash. Logitech, Switzerland, 1990\n\nLogitech FotoMan digital camera, made by Logitech in Switzerland, 1990. The FotoMan was the first digital camera to go on sale. Fuji had created a digital camera as early as 1988, but it was never commercially available. The FotoMan took monochrome pictures, 32 images could be stored in the camera, and images could be uploaded to a PC using the cable supplied with the camera, however the camera lost all of its photos if hte battery ran out. The price of the camera on its release in 1990 was £499.",
+    "medium": null,
+    "dimensions_display": "camera: 196 mm x 85 mm x 70 mm, .43 kg; stand: 112 mm x 95 mm x 85 mm",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "2007-5044"
+      ],
+      "file_number": [
+        "6549",
+        "6560"
+      ],
+      "place": [
+        "Switzerland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Logitech; Dycam Inc",
+        "sort_name": "Logitech; Dycam Inc",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Dycam Inc",
+        "sort_name": "Dycam Inc",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 1
+      },
+      {
+        "name": "Logitech",
+        "sort_name": "Logitech",
+        "role": "distributor",
+        "qualifier": null,
+        "position": 2
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/736/74/large_2007_5044__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Logitech FotoMan digital camera",
+        "width": 1187,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/736/75/large_2007_5044__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Logitech FotoMan digital camera",
+        "width": 1187,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/736/76/large_2007_5044__0003_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Logitech FotoMan digital camera",
+        "width": 1152,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/736/77/large_2007_5044__0004_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Logitech FotoMan digital camera",
+        "width": 1152,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/736/78/large_2007_5044__0005_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Logitech FotoMan digital camera",
+        "width": 1152,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/168/569/large_2007_5044.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Logitech FotoMan digital camera",
+        "width": 1028,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "photographic technology",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co2035",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co2035/camera-obscura",
+    "title": "Camera Obscura",
+    "object_type": "optical drawing aid - camera obscura",
+    "display_date": "1701-1752",
+    "year_start": 1701,
+    "year_end": 1752,
+    "summary": "Camera obscura, maker unknown, before 1753.\n\nCamera obscura made before 1753. The camera obscura was a popular sketching instrument during the eighteenth century. A lens in the draw tube and a mirror at 45 degrees to the horizontal focussed the image onto a ground glass screen on the top of the box. A piece of paper was put onto the screen and the image was copied directly. This camera obscura is thought to have once belonged to Stephen Demainbray who used it in his lectures on natural philosophy. Demainbray worked as superintendent at the King's observatory at Kew from 1768 and his collection of instruments and apparatus was absorbed into the King's own collection. A second camera obscura was itemised in the Queen's Catalogue and recorded as having been placed there by Her Majesty.",
+    "medium": null,
+    "dimensions_display": "overall: 265 mm x 435 mm x 215 mm, 1.62 kg",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1927-1139"
+      ],
+      "file_number": [
+        "996/1/5"
+      ],
+      "place": [
+        "Unknown place"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown maker",
+        "sort_name": "Unknown maker",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/340/279/large_1927_1139__0012_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1150,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/340/280/large_1927_1139__0013_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1150,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/289/327/large_1929_0120__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1338,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/626/large_1927_1139__0007_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1116,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/628/large_1927_1139__0009_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1170,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/630/large_1927_1139__0008_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1147,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/627/large_1927_1139__0006_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1205,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/629/large_1927_1139__0010_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1148,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/254/631/large_1927_1139__0011_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1169,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 8
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/253/641/large_1927_1139__0007_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1116,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 9
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/253/642/large_1927_1139__0006_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1205,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 10
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/74/943/large_1927_1139__0005_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 11
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/74/939/large_1927_1139__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1144,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 12
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/74/940/large_1927_1139__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1536,
+        "height": 1144,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 13
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/74/941/large_1927_1139__0003_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 14
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/74/942/large_1927_1139__0004_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Camera Obscura",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 15
+      }
+    ],
+    "tags": [
+      {
+        "tag": "king george iii",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co44832",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co44832/arkwrights-water-frame-1775",
+    "title": "Arkwright's Water Frame, 1775",
+    "object_type": "spinning machine",
+    "display_date": "1775",
+    "year_start": 1775,
+    "year_end": 1775,
+    "summary": "Improved spinning machine (water frame), by Sir Richard Arkwright, England, 1775.\n\nThese spinning machines were driven by water power at Arkwright's Cromford mill, hence the name of Water Frame. Compared to Arkwright's original prototype, the machine is capable of spinning eight threads at a time, rather than four. Subsequent machines were vastly enlarged, although the wooden (rather than iron) framing remained in use into the 1790s. Prepared cotton is passed through three pairs of drafting rollers at the top of the machine - these rotate progressively faster, straightening the cotton fibres out. The flyer below winds the thread on to the rotating bobbins, twisting the cotton fibres together as it does so. This is just one of a suite of machines, each covering part of the cotton spinning process, which revolutionised manufacturing processes in the cotton industry, which was seen as the leading mechanised industry during the early Industrial Revolution. Regarding this machine spefcifically: It is an improvement on Arkwright's first machine (inv. no. 1860-4) in having an arrangement for guiding the yarn over the bobbins evenly, and in containing more spindles. The driving arrangement is very similar to that used in 1860-4. The belt from an external main driving pulley, in addition to turning the spindles, drives two drums, placed on the vertical axes, which transmit motion to the drawing rollers above. Each of these vertical shafts drives four sets of rollers, and there is an arrangement for throwing either shaft out of gear. There are three pairs of rollers, the top ones covered with leather, and the lower ones fluted, their speeds being in the ratios 1 : 1.6: 18.4. The spindles, of which there are eight, are provided with fliers which carry the thread round the bobbins and at the same time twist it, just as in the earlier machine. Regular winding upon the bobbins was secured by the following mechanical means : at the back of the machine, near the ground, is a wooden shaft driven by a belt from the roller gear, and having a cam fixed at each end pressing against a roller fixed in a frame, which swings in trunnion bearings above, and has the lifting rail attached to it in front. This rail has eight plates projecting from it, through which eight spindles pass, and on these plates the bobbins rest. As the heart-shaped cam revolves, the swinging frame or bell- cranks move the rail and bobbins up and down, so that the thread is wound on at different parts of the bobbin in succession. This very important improvement is believed to have been first introduced by James Hargreaves. Machines of this kind driven by water power were used by Arkwright at Cromford, in Derbyshire, hence the name of water frames by which they were known. The throstle frame is the same in principle as this machine, the improvements being chiefly in its details and mechanical construction.",
+    "medium": null,
+    "dimensions_display": "overall: 1170 x 720 x 1400 mm (approximate)",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1860-5"
+      ],
+      "identifier": [
+        "M355"
+      ],
+      "making_the_modern_world_gallery_interpretation_number": [
+        "4"
+      ],
+      "place": [
+        "England"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Arkwright, Sir Richard",
+        "sort_name": "Arkwright, Sir Richard",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Richard Arkwright",
+        "sort_name": "Richard Arkwright",
+        "role": "designer",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/38/384/large_1860_0005.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Arkwright's Water Frame, 1775",
+        "width": 1536,
+        "height": 1321,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles machinery",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co8557948",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557948/smiths-de-luxe-wristwatch-worn-by-sir-edmund-hillary-on-his-ascent-of-mount-everest-1953",
+    "title": "Smiths De Luxe Wristwatch Worn by Sir Edmund Hillary on His Ascent of Mount Everest 1953",
+    "object_type": "wristwatch; lever movement",
+    "display_date": "1953",
+    "year_start": 1953,
+    "year_end": 1953,
+    "summary": "Wristwatch by Smiths English Clocks Ltd, Cheltenham, England, 1953. Steel waterproof case by the Dennison Watch Case Co, marked on the back 'AQUATITE, DENISTEEL BACK, 73359, CASE MADE IN ENGLAND' around 'DQ' in the centre. Silvered dial with Arabic numerals in luminous paint, and a subsidiary seconds dial at six o'clock. Signed ‘Smiths De Luxe' below twelve o'clock, and 'made in England' below the subsidiary dial. 15 jewel lever-escapement movement.\n\nSir Edmund Hillary wore this watch during his successful climb to the summit of Mount Everest, May 29th 1953. He presented it in person to the Worshipful Company of Clockmakers in the same year, having reported back to Smiths that the watch had performed very well. This particular watch had been prepared by Smiths with a special lubricant to withstand low temperatures. Clockmakers' Museum No. 515",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "L2015-3409"
+      ],
+      "clockmakers_museum_number": [
+        "515"
+      ],
+      "place": [
+        "Cheltenham, Gloucestershire, England, United Kingdom",
+        "Cheltenham"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Smiths English Clocks Limited",
+        "sort_name": "Smiths English Clocks Limited",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/486/889/large_l2015_3409__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Smiths De Luxe Wristwatch Worn by Sir Edmund Hillary on His Ascent of Mount Everest 1953",
+        "width": 797,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "clockmakers",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co146411",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co146411/crick-and-watsons-dna-molecular-model",
+    "title": "Crick and Watson's DNA Molecular Model",
+    "object_type": "molecular model",
+    "display_date": "1953",
+    "year_start": 1953,
+    "year_end": 1953,
+    "summary": "Reconstruction of the double helix model of DNA, originally by Francis Crick and James Watson, 1953, using some of the original metal plates, made by Farooq Hussain at King's College London, 1977\n\nIn 1953, the British and American molecular biologists Francis Crick and James Watson pulled off one of the most profound scientific triumphs of the century. Using their knowledge of chemical bonds, along with X-ray crystallography results from the British chemist Rosalind Franklin, they worked out the double-helix structure of DNA (deoxyribonucleic acid), the molecule that acts as a blueprint for all living things. Within a decade, scientists had worked out how information is coded along the molecule. This reconstruction of Watson and Crick's model includes some of the original metal plates they used (Inv. No. 1977-300).",
+    "medium": null,
+    "dimensions_display": "overall: 1850 mm x 1230 mm x 1250 mm",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1977-310"
+      ],
+      "file_number": [
+        "996/45/3"
+      ],
+      "identifier": [
+        "T/1977-310"
+      ],
+      "place": [
+        "England, United Kingdom",
+        "England"
+      ],
+      "potential_piece": [
+        "TEMP1073977"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Crick, Francis; Watson, James Dewey",
+        "sort_name": "Crick, Francis; Watson, James Dewey",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "James Dewey Watson",
+        "sort_name": "James Dewey Watson",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      },
+      {
+        "name": "Francis Crick",
+        "sort_name": "Francis Crick",
+        "role": "maker; sac",
+        "qualifier": null,
+        "position": 2
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/774/large_1977_0310__0007_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/775/large_1977_0310__0008_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/772/large_1977_0310__0005_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/773/large_1977_0310__0006_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/770/large_1977_0310__0003_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/771/large_1977_0310__0004_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/768/large_1977_0310__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/769/large_1977_0310__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/800/large_1977_0310__0033_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1536,
+        "height": 1150,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 8
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/801/large_1977_0310__0034_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 9
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/798/large_1977_0310__0031_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1536,
+        "height": 1150,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 10
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/799/large_1977_0310__0032_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1265,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 11
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/796/large_1977_0310__0029_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 12
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/797/large_1977_0310__0030_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1536,
+        "height": 1150,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 13
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/794/large_1977_0310__0027_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 14
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/795/large_1977_0310__0028_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 15
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/792/large_1977_0310__0025_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 16
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/793/large_1977_0310__0026_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 17
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/790/large_1977_0310__0023_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 18
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/791/large_1977_0310__0024_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 19
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/788/large_1977_0310__0021_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 20
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/789/large_1977_0310__0022_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 21
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/786/large_1977_0310__0019_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 22
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/787/large_1977_0310__0020_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 23
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/784/large_1977_0310__0017_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 24
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/785/large_1977_0310__0018_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 25
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/782/large_1977_0310__0015_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 26
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/783/large_1977_0310__0016_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 27
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/780/large_1977_0310__0013_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 28
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/781/large_1977_0310__0014_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1150,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 29
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/778/large_1977_0310__0011_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 30
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/779/large_1977_0310__0012_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 31
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/776/large_1977_0310__0009_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 32
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/40/777/large_1977_0310__0010_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Crick and Watson's DNA Molecular Model",
+        "width": 1119,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 33
+      }
+    ],
+    "tags": [
+      {
+        "tag": "biochemistry",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "smg",
+    "external_id": "co62245",
+    "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model",
+    "title": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+    "object_type": "analytical engine, mill",
+    "display_date": "1871",
+    "year_start": 1871,
+    "year_end": 1871,
+    "summary": "Portion of the mill of the Analytical Engine with printing mechanism, designed by Charles Babbage and under construction at the time of his death, London, 1834-1871.\n\nThis analytical engine, the first fully-automatic calculating machine, was constructed by British computing pioneer Charles Babbage (1791-1871), who first conceived the idea of an advanced calculating machine to calculate and print mathematical tables in 1812. Conceived by him in 1834, this machine was designed to evaluate any mathematical formula and to have even higher powers of analysis than his original Difference engine of the 1820s. Only part of the machine as a trial piece was completed before Babbage's death in 1871.",
+    "medium": null,
+    "dimensions_display": "Overall: 1000 mm x 1250 mm x 600 mm",
+    "license": "unknown",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "1878-3"
+      ],
+      "place": [
+        "London",
+        "London, England, United Kingdom"
+      ],
+      "special_loan_collection_number": [
+        "E12-1905"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Babbage, Charles",
+        "sort_name": "Babbage, Charles",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Charles Babbage",
+        "sort_name": "Charles Babbage",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/53/125/large_1878_0003__0005_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+        "width": 1220,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/53/126/large_1878_0003__0006_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+        "width": 981,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/53/123/large_1878_0003__0003_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+        "width": 1217,
+        "height": 1536,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/53/122/large_1878_0003__0002_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+        "width": 1536,
+        "height": 1104,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/53/124/large_1878_0003__0004_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+        "width": 1536,
+        "height": 1248,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/53/121/large_1878_0003__0001_.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Babbage's Analytical Engine, 1834-1871. (Trial model)",
+        "width": 1536,
+        "height": 1202,
+        "license": "unknown",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "computing & data processing",
+        "vocabulary": "subject"
+      }
+    ]
+  }
+]

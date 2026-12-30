@@ -1,0 +1,97 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: curio-web
+  namespace: curio
+  labels:
+    app: curio-web
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: curio-web
+  template:
+    metadata:
+      labels:
+        app: curio-web
+    spec:
+      imagePullSecrets:
+        - name: registry-credentials
+      containers:
+        - name: curio-web
+          image: registry.javalent.com/curio-web:v2
+          imagePullPolicy: Always
+          ports:
+            - name: http
+              containerPort: 80
+          livenessProbe:
+            httpGet:
+              path: /
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 20
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 250m
+              memory: 128Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: curio-web
+  namespace: curio
+spec:
+  selector:
+    app: curio-web
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: curio-ingress
+  namespace: curio
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - curio.javalent.com
+      secretName: curio-javalent-com
+  rules:
+    - host: curio.javalent.com
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: curio-api
+                port:
+                  number: 8080
+          - path: /media
+            pathType: Prefix
+            backend:
+              service:
+                name: curio-api
+                port:
+                  number: 8080
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: curio-web
+                port:
+                  number: 80

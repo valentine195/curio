@@ -1,0 +1,340 @@
+{
+  "accession_date": "1964-05-06T00:00:00",
+  "accession_number": "1964.88",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2013-11-22T15:44:11.088000",
+      "full": {
+        "filesize": "63119816",
+        "height": "5616",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt0_full.tif",
+        "width": "3744"
+      },
+      "print": {
+        "filesize": "1724948",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt0_print.jpg",
+        "width": "2267"
+      },
+      "web": {
+        "filesize": "200444",
+        "height": "900",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt0_web.jpg",
+        "width": "600"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2013-08-05T14:21:25.056000",
+      "full": {
+        "filesize": "63119840",
+        "height": "3744",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt1_full.tif",
+        "width": "5616"
+      },
+      "print": {
+        "filesize": "1822085",
+        "height": "2267",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt1_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "208236",
+        "height": "600",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt1_web.jpg",
+        "width": "900"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2007-04-24T18:28:40",
+      "full": {
+        "filesize": "65636468",
+        "height": "4374",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt2_full.tif",
+        "width": "5000"
+      },
+      "print": {
+        "filesize": "6036129",
+        "height": "2974",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt2_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "609265",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt2_web.jpg",
+        "width": "1021"
+      }
+    },
+    {
+      "annotation": "",
+      "full": {
+        "filesize": "65645172",
+        "height": "4374",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt3_full.tif",
+        "width": "5000"
+      },
+      "print": {
+        "filesize": "5974892",
+        "height": "2974",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt3_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "625419",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_alt3_web.jpg",
+        "width": "1021"
+      }
+    }
+  ],
+  "alternate_titles": [],
+  "artists_tags": [],
+  "artlens_description": null,
+  "athena_id": 141444,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "Dean, Bashford. \"Mr. Riggs as a Collector of Armor.\" <em>The Metropolitan Museum of Art Bulletin</em> 9, no. 3 (1914).",
+      "page_number": "p. 72",
+      "url": "https://www.jstor.org/stable/3253584"
+    },
+    {
+      "citation": "Dean, Bashford. <em>Handbook of Arms and Armor European and Oriental: Including the William H. Riggs Collection. </em>New York: The Metropolitain Museum of Art, 1921.",
+      "page_number": "p. 72",
+      "url": null
+    },
+    {
+      "citation": "Stone, George Cameron. <em>A Glossary of the Construction, Decoration and Use of Arms and Armor in All Countries and in All Times,</em> Together with Some Closely Related Subjects. Portland, Me: Southworth Press, 1934.",
+      "page_number": "p. 96, fig. 123, no. 4",
+      "url": null
+    },
+    {
+      "citation": "Artley, A. S., M. Monroe, and H. M. Robinson. <em>Open Highways Book 6</em>. Book 6. Sacramento: California State Deparment of Education, 1966.",
+      "page_number": "p. 233",
+      "url": null
+    },
+    {
+      "citation": "Fliegel, Stephen N. <em>Arms and Armor: The Cleveland Museum of Art. </em>[Cleveland, Ohio]: The Museum, 1998.",
+      "page_number": "pp. 20, 57, 162; cat. no. 6",
+      "url": null
+    },
+    {
+      "citation": "Olsen, Kirstin. <em>All Things Shakespeare. An Encyclopedia of Shakespeare's World 2 </em>2. Westport, Conn: Greenwood Press, 2002.",
+      "page_number": "p. 44",
+      "url": null
+    },
+    {
+      "citation": "Bolzano (Trentino-Alto Adige, Italy). <em>Bolzano 1700-1800: la città e le arti. </em>Cinisello Balsamo, Milano: Silvana, 2004.",
+      "page_number": "p. 77,  fig. 9",
+      "url": null
+    },
+    {
+      "citation": "Fliegel, Stephen N. <em>Arms &amp; Armor: The Cleveland Museum of Art. </em>[Cleveland, Ohio]: Cleveland Museum of Art, 2007.",
+      "page_number": null,
+      "url": null
+    },
+    {
+      "citation": "Carrara, Elena. \"“Mon Cher Ami Et Frère D’armes”: Letters from Costantino Ressman to William Riggs, Collectors of Arms and Armor in Nineteenth-Century Paris.\" <em>Metropolitan Museum Journal</em> 47, no. 1 (2012).",
+      "page_number": "p. 169",
+      "url": "https://www.jstor.org/stable/10.1086/670146"
+    },
+    {
+      "citation": "Shafer, Jason. \"You Ask, We Answer.\" <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 59, no. 1 (January/February 2019): 22.",
+      "page_number": "Mentioned and reproduced: p. 22",
+      "url": "https://archive.org/details/CMAMM2019-01/page/n11/mode/2up"
+    },
+    {
+      "citation": "Gertsman, Elina, and Stephen N. Fliegel. Collectors, Commissioners, Curators: Studies in Medieval Art for Stephen N. Fliegel. Berlin ; Boston : De Gruyter ; [Kalamazoo, Michigan] : Medieval Institute Publications, 2023.",
+      "page_number": "Mentioned and reproduced: pp. 133-134, Fig. 7.1.",
+      "url": ""
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "MED - Arms & Armor",
+  "collection_mapped": null,
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "c. 1575",
+  "creation_date_earliest": 1570,
+  "creation_date_latest": 1580,
+  "creators": [],
+  "creditline": "John L. Severance Fund",
+  "culture": [
+    "North Italy, 16th century"
+  ],
+  "current_loan": {},
+  "current_location": "210A Armor Court",
+  "date_added_to_oa": null,
+  "date_text": "c. 1575",
+  "department": "Medieval Art",
+  "description": "A knight depended on his horse both as a weapon and a means of defense. He therefore had to take great care to protect his charger. From the 1100s on, knights first covered their steeds in trappings of fabric and later of mail. By around 1400, full steel plate armor for horses was complete. It is possible that this armor made for both man and horse originally belonged to a \"garniture,\" an armor with multiple customized exchange elements that could convert the basic suit to various field and sporting uses. With different pieces of the garniture attached, this suit could have been worn either in battle or in various tournament games. The total combined weight of both the man's and horse's armor is 114 pounds. The etched decoration of this armor is of a type that became fashionable in northern Italy during the late 1500s. It consists of ornamental bands of etched figures, animals, portrait busts, and armor trophies. In addition, a coat of arms is represented seven times in different places—the center of the breastplate and blackplate, the front and back of each pauldron (shoulder defense), and the center of the peytral (horse's breastplate). The coat of arms is that of the Colonna family quartered with another, still unidentified family. It probably belonged to an unknown member of the Völs-Colonna family from the South Tyrol, now part of northern Italy.",
+  "did_you_know": "The Vols-Colonna family crest is found seven times in prominent locations on this armor set for horse and rider.",
+  "dimensions": {},
+  "dimensions_searchable": {},
+  "early_education_description": "Think of your favorite animal. Imagine taking them with you into a fierce battle. How would you keep them safe?<br><br>In the 1500s, a horse was valuable to a knight like this one. Horses were used in games and in battle, so they needed protection. Armor protected the horse—just like the knight! Look closely at the animal, from its nose to its tail. See the designs on the metal. What different textures can you find?",
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>Year in Review (1964)</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 8, 1964-January 31, 1965).",
+        "id": 304723,
+        "opening_date": "1964-12-08T05:00:00",
+        "title": "Year in Review (1964)"
+      },
+      {
+        "description": "<i>Armor Court Reinstallation</i>. The Cleveland Museum of Art (organizer).",
+        "id": 190103,
+        "opening_date": "1998-09-10T00:00:00",
+        "title": "Armor Court Reinstallation"
+      }
+    ],
+    "legacy": []
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1964.88-armor-for-man-and-ho"
+    ],
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q60756886"
+    ]
+  },
+  "find_spot": null,
+  "former_accession_numbers": [],
+  "gallery_donor_text": "Jack, Joseph, and Morton Mandel Armor Court",
+  "has_conservation_images": false,
+  "id": 141444,
+  "image_credit": null,
+  "images": {
+    "annotation": null,
+    "full": {
+      "filename": "1964.88_full.tif",
+      "filesize": "63120884",
+      "height": "5616",
+      "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_full.tif",
+      "width": "3744"
+    },
+    "print": {
+      "filename": "1964.88_print.jpg",
+      "filesize": "1539703",
+      "height": "3400",
+      "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_print.jpg",
+      "width": "2267"
+    },
+    "web": {
+      "filename": "1964.88_web.jpg",
+      "filesize": "196251",
+      "height": "900",
+      "url": "https://openaccess-cdn.clevelandart.org/1964.88/1964.88_web.jpg",
+      "width": "600"
+    }
+  },
+  "impression": null,
+  "inscriptions": [],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": false,
+  "is_nazi_era_provenance": false,
+  "last_updated_in_athena": "2026-12-16T14:27:45.367",
+  "legal_status": "accessioned",
+  "medium_mapped": "steel",
+  "models": {
+    "mobile": {
+      "sha256": "2ee7c9ab78f422089e7e0ba97d8f309f7eb54d2cb8e9f648631df03d3d4ba832",
+      "updated_at": "2026-11-18T21:40:34",
+      "url": "https://3d.clevelandart.org/1964.88/mobile/1964.88.glb"
+    }
+  },
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": null,
+      "description": "Schloss Prösels, Fiè allo Sciliar, Italy",
+      "footnotes": [],
+      "sortorder": 1
+    },
+    {
+      "citations": [],
+      "date": "?-1832",
+      "description": "Town Hall, Bolzano, Italy",
+      "footnotes": [],
+      "sortorder": 2
+    },
+    {
+      "citations": [],
+      "date": "1832-",
+      "description": "Prince Peter Soltykoff (active 1840-1861), Paris, France",
+      "footnotes": [],
+      "sortorder": 3
+    },
+    {
+      "citations": [],
+      "date": "-1913",
+      "description": "William H. Rigs (1837-1928), Paris, France, donated to the Metropolitan Museum of Art",
+      "footnotes": [],
+      "sortorder": 4
+    },
+    {
+      "citations": [],
+      "date": "1913-1964",
+      "description": "The Metropolitan Museum of Art (1913-64), New York, NY, sold to the Cleveland Museum of Art",
+      "footnotes": [],
+      "sortorder": 5
+    },
+    {
+      "citations": [],
+      "date": "1964-",
+      "description": "The Cleveland Museum of Art, Cleveland, OH",
+      "footnotes": [],
+      "sortorder": 6
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "cover",
+  "related_works": [],
+  "share_license_status": "CC0",
+  "sketchfab_id": "faca2ad557f64809b598c3a646a8804f",
+  "sketchfab_url": "https://sketchfab.com/models/faca2ad557f64809b598c3a646a8804f",
+  "sortable_date": 1570,
+  "state_of_the_work": null,
+  "support_materials": [
+    {
+      "description": "etched bands (\"Pisan\" Style)",
+      "watermarks": []
+    }
+  ],
+  "technique": "steel",
+  "title": "Armor for Man and Horse with Völs-Colonna Arms",
+  "tombstone": "Armor for Man and Horse with Völs-Colonna Arms, c. 1575. North Italy, 16th century. Steel. The Cleveland Museum of Art, John L. Severance Fund, 1964.88",
+  "type": "Arms and Armor",
+  "updated_at": "2026-12-29 21:31:01.917000",
+  "url": "https://clevelandart.org/art/1964.88",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "2006.98"
+      },
+      {
+        "accession_number": "2006.102"
+      },
+      {
+        "accession_number": "2006.97"
+      },
+      {
+        "accession_number": "1975.79"
+      },
+      {
+        "accession_number": "2006.88"
+      },
+      {
+        "accession_number": "1968.188.1"
+      }
+    ],
+    "updated_on": "2026-12-16T00:00:00"
+  }
+}

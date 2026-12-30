@@ -1,0 +1,1356 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699639550713,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "d4af6000-f2ff-3130-9790-08ac8f0a37c5",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-15022",
+      "processed": 1790729144996,
+      "sequence": 29658375,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co15022",
+      "uuid": "d4af6000-f2ff-3130-9790-08ac8f0a37c5"
+    },
+    "category": [
+      {
+        "museum": "NSMM",
+        "name": "Photographic Technology",
+        "type": "category1",
+        "value": "NSMM - Photographic Technology"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1834",
+          "source": "catalogue",
+          "to": "1836",
+          "value": "1834-1836"
+        },
+        {
+          "from": "1834",
+          "to": "1836",
+          "value": "1834-1836"
+        },
+        {
+          "from": "1935",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1935",
+          "value": "1935 (replica)"
+        },
+        {
+          "from": "1834",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1836",
+          "value": "1834-1836 (original)"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Talbot, William Henry Fox"
+            }
+          ],
+          "summary": {
+            "title": "Talbot, William Henry Fox"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-37726",
+            "uid": "cp37726",
+            "uuid": "3119abf2-f290-3259-a631-c4e99a90567a"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2010",
+                  "primary": true,
+                  "to": "2010",
+                  "value": "2010-09-15"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "William Henry Fox Talbot"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "United Kingdom"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-84",
+            "uid": "cd84",
+            "uuid": "a92a7548-1d2f-39fc-8aa8-e4cad4553780"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2023",
+                  "primary": true,
+                  "to": "2023",
+                  "value": "2023-03-16"
+                }
+              ]
+            }
+          },
+          "summary": {
+            "title": "United Kingdom"
+          }
+        }
+      ]
+    },
+    "cumulation": {
+      "@entity": "lifecycle",
+      "collector": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "William Henry Fox Talbot Collection"
+            }
+          ],
+          "summary": {
+            "title": "William Henry Fox Talbot Collection"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Small experimental 'Mousetrap' camera with lens, 1834-1836, made by William Henry Fox Talbot"
+      },
+      {
+        "type": "web description",
+        "value": "The Mousetrap camera was a simple wooden box camera with a brass barrel single lens. This camera was likely made by a local joiner, and eventually Talbot built up a set of cameras made from various components.  Constance Talbot remarked that these little wooden boxes, scattered across the family home at Lacock Abbey, looked like 'mousetraps'.  \n\nTalbot used these simple cameras during his first experiments in exposing light sensitive paper to create an image. It was through this process that he discovered how to make photographic negatives."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1937-343"
+      },
+      {
+        "type": "file number",
+        "value": "5067/1/9"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Matilda Talbot"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 77 mm x 55 mm x 100 mm, 0.1 kg"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "3 15/16"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "100"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "3 1/16"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "77"
+        },
+        {
+          "dimension": "weight",
+          "units": "kg",
+          "value": "0.1"
+        },
+        {
+          "dimension": "weight",
+          "units": "lbs",
+          "value": "0.22046"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "2 3/16"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "55"
+        }
+      ],
+      "display": "overall: 77 mm x 55 mm x 100 mm, .1 kg"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-727447",
+          "source": "smgi",
+          "uid": "i727447",
+          "uuid": "33adcc5c-fed2-3807-9adc-0f56c26558af"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "727/447/large_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1261
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 182681
+              }
+            },
+            "modified": 1744120439000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/727/447/large_thumbnail_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 390
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20534
+              }
+            },
+            "modified": 1744120439000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "727/447/medium_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 473
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33505
+              }
+            },
+            "modified": 1744120439000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "727/447/medium_thumbnail_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 234
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 13323
+              }
+            },
+            "modified": 1744120439000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "727/447/small_thumbnail_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 58
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8827
+              }
+            },
+            "modified": 1744120439000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "727/447/Small_experimental__Mousetrap__camera_with_lens__1834_1836.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 13466
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 11055
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 263590465
+              }
+            },
+            "modified": 1744120439000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2024-09-12 13:16:29"
+      },
+      {
+        "@admin": {
+          "id": "media-508098",
+          "source": "smgi",
+          "uid": "i508098",
+          "uuid": "1ce3d9b1-7b9e-3e2f-8eb5-c901a0bb9eae"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/98/large_1937_0343__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 144398
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/98/large_thumbnail_1937_0343__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 320
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34297
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/98/medium_1937_0343__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47472
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/98/medium_thumbnail_1937_0343__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 192
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30016
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/98/small_thumbnail_1937_0343__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27075
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "508/98/Small_experimental__Mousetrap__camera_with_lens__1834_1836.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5418
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5419
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 44845744
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London",
+              "licence": "CC BY-NC-ND 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Small experimental 'Mousetrap' camera with lens, 1834-1836"
+          }
+        ],
+        "upload_sort": "2021-05-13 14:09:37"
+      },
+      {
+        "@admin": {
+          "id": "media-508100",
+          "source": "smgi",
+          "uid": "i508100",
+          "uuid": "13bc2a6c-03f1-39f7-906c-a3b3f510f15d"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/100/large_1937_0343__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 156041
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/100/large_thumbnail_1937_0343__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 320
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33924
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/100/medium_1937_0343__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 47071
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/100/medium_thumbnail_1937_0343__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 192
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29864
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/100/small_thumbnail_1937_0343__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27019
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "508/100/Small_experimental__Mousetrap__camera_with_lens__1834_1836.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6196
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 6196
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 69341520
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London",
+              "licence": "CC BY-NC-ND 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Small experimental 'Mousetrap' camera with lens, 1834-1836"
+          }
+        ],
+        "upload_sort": "2021-05-13 14:10:30"
+      },
+      {
+        "@admin": {
+          "id": "media-508097",
+          "source": "smgi",
+          "uid": "i508097",
+          "uuid": "a23cf663-6a9d-325c-bcae-08d199ae276e"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/97/large_1937_0343__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 181129
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/97/large_thumbnail_1937_0343__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 320
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35282
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/97/medium_1937_0343__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 51298
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/97/medium_thumbnail_1937_0343__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 192
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30278
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "508/97/small_thumbnail_1937_0343__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26992
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "508/97/Small_experimental__Mousetrap__camera_with_lens__1834_1836.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5601
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5601
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29922808
+              }
+            },
+            "modified": 1697050778000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London",
+              "licence": "CC BY-NC-ND 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Small experimental 'Mousetrap' camera with lens, 1834-1836"
+          }
+        ],
+        "upload_sort": "2021-05-13 14:09:21"
+      },
+      {
+        "@admin": {
+          "id": "media-286027",
+          "source": "smgi",
+          "uid": "i286027",
+          "uuid": "834885e7-bd68-365f-a335-e9975a6c93a2"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "286/27/large_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1297
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 131354
+              }
+            },
+            "modified": 1697050604000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "286/27/large_thumbnail_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 379
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 41096
+              }
+            },
+            "modified": 1697050604000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "286/27/medium_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 682
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 576
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 55883
+              }
+            },
+            "modified": 1697050604000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "286/27/medium_thumbnail_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 227
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 36409
+              }
+            },
+            "modified": 1697050604000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "286/27/small_thumbnail_1937_0343__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 57
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33067
+              }
+            },
+            "modified": 1697050604000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "286/27/Small_experimental__Mousetrap__camera_with_lens__1834_1836.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4209
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3555
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8961446
+              }
+            },
+            "modified": 1697050604000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London",
+              "licence": "CC BY-NC-ND 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Small experimental 'Mousetrap' camera with lens, 1834-1836"
+          }
+        ],
+        "upload_sort": "2017-11-20 16:46:26"
+      },
+      {
+        "@admin": {
+          "id": "media-167079",
+          "source": "smgi",
+          "uid": "i167079",
+          "uuid": "a31d8ded-1c82-3220-b7cd-4eaaec06e665"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "167/79/large_1937_343_1.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1008
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 114735
+              }
+            },
+            "modified": 1731668002000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "167/79/large_thumbnail_1937_343_1.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 488
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22482
+              }
+            },
+            "modified": 1731668002000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "167/79/medium_1937_343_1.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 378
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27046
+              }
+            },
+            "modified": 1731668002000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "167/79/medium_thumbnail_1937_343_1.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 293
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 14741
+              }
+            },
+            "modified": 1731668002000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "167/79/small_thumbnail_1937_343_1.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 73
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9920
+              }
+            },
+            "modified": 1731668002000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "167/79/_Mousetrap__camera.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3899
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2559
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 59879096
+              }
+            },
+            "modified": 1731668002000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Matilda Talbot"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "Science Museum Group Collection",
+              "licence": "CC BY-NC-ND 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-09-08 04:40:45"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "box camera"
+      },
+      {
+        "type": "object name",
+        "value": "box camera"
+      }
+    ],
+    "summary": {
+      "title": "Mousetrap Camera"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Mousetrap Camera"
+      }
+    ]
+  },
+  "id": "co15022",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co15022/mousetrap-camera"
+  },
+  "relationships": {
+    "people": {
+      "data": [
+        {
+          "id": "undefined",
+          "type": "people"
+        }
+      ]
+    }
+  },
+  "type": "objects"
+}

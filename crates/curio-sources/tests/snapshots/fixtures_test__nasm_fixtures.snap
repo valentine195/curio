@@ -1,0 +1,2412 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400033903-0",
+    "source_url": "http://n2t.net/ark:/65665/nv94c0f0ad1-9108-476e-b4d0-eeecff910345",
+    "title": "Missile, Cruise, Air-launched, Flight Test, AGM-86B ALCM",
+    "object_type": "missiles",
+    "display_date": null,
+    "year_start": null,
+    "year_end": null,
+    "summary": "Flight test model #2 of cruise missile designed to be air-launched from B-52 and B1B bombers.\n\nThis is the AGM-86B, the second version of the U.S. Air Force's air-launched cruise missile (ALCM) and built by Boeing. Launched from B-52 bombers, the missile had a nuclear warhead, a turbofan jet engine, a range of approximately 2,400 km (1,500 miles), and two navigation systems that enabled it to fly close to the ground making it difficult for enemy radars to pick up. First deployed in 1982, some of the missiles began to be converted in 1986 to the AGM-86C with a conventional warhead and a Global Positioning System-aided navigation system. This missile was the second flight model tested and was transferred to NASM by the U.S. Air Force in 1982.",
+    "medium": "Body: metal Umbillical connector: plastic",
+    "dimensions_display": "Overall: 4 ft. 6 in. tall x 20 ft. 10 in. long, 1100 lb. (137.1 x 635cm, 499kg)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Transferred from the United States Air Force"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Overall: 4 ft. 6 in. tall x 20 ft. 10 in. long, 1100 lb. (137.1 x 635cm, 499kg)"
+      ],
+      "inventory_number": [
+        "A19820121000"
+      ],
+      "materials": [
+        "Body: metal Umbillical connector: plastic"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Boeing Aerospace Company",
+        "sort_name": "Boeing Aerospace Company",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19820121000-NASM2019-00593",
+        "iiif_base_url": null,
+        "alt_text": "Metallic gray flight test model with US AIR FORCE inscription",
+        "width": 8000,
+        "height": 5996,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19820121000cp17",
+        "iiif_base_url": null,
+        "alt_text": "Missile, Cruise, Air-launched, Flight Test, AGM-86B ALCM",
+        "width": 2240,
+        "height": 1314,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "war",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400035809-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9a6534859-c902-4662-a72b-a47bf4417e31",
+    "title": "Indicator, Cylinder Head Temperature, Japanese",
+    "object_type": "engines",
+    "display_date": null,
+    "year_start": null,
+    "year_end": null,
+    "summary": "3 connections on back, 3 mounting holes; Shimizu collection; ra. 0-300 degree C.",
+    "medium": "Steel, Glass, Non-Magnetic White Metal Alloy, Copper Alloy, Paint, Plastic",
+    "dimensions_display": "3-D (Diameter x Depth): 8.6 × 6.7cm (3 3/8 × 2 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 65,
+    "attributes": {
+      "country_of_origin": [
+        "Japan"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D (Diameter x Depth): 8.6 × 6.7cm (3 3/8 × 2 5/8 in.)"
+      ],
+      "inventory_number": [
+        "A19880363000"
+      ],
+      "materials": [
+        "Steel, Glass, Non-Magnetic White Metal Alloy, Copper Alloy, Paint, Plastic"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_001-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_002-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_003-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 5440,
+        "height": 3627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_004-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_005-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_006-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-6ED3F650ED452_007-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Cylinder Head Temperature, Japanese",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400025490-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9b2813763-4d97-4043-ad22-6863d255551e",
+    "title": "Wright XR-2120, Radial 12 Engine, Cutaway",
+    "object_type": "rotary engines",
+    "display_date": "Circa 1933",
+    "year_start": 1933,
+    "year_end": 1933,
+    "summary": "Type: Reciprocating, 12 cylinders, 2 rows, radial, liquid cooled\n\nPower rating: 746 kW (1,000 hp) at 2,400 rpm",
+    "medium": "Steel, Aluminum, Rubber, Textile, Magnesium, Paint, Stainless Steel",
+    "dimensions_display": "Approximate: 160 × 167.6 × 147.3cm (63 × 66 × 58 in.); Approximate (Weighed with Stand): 694kg (1530lb.); Depth 160 cm (63 in.), Length 167.6 cm (66 in.), Width 147.3 cm (58 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Transferred from the U.S. Navy"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Approximate: 160 × 167.6 × 147.3cm (63 × 66 × 58 in.)",
+        "Approximate (Weighed with Stand): 694kg (1530lb.)",
+        "Depth 160 cm (63 in.), Length 167.6 cm (66 in.), Width 147.3 cm (58 in.)"
+      ],
+      "inventory_number": [
+        "A19710896000"
+      ],
+      "materials": [
+        "Steel, Aluminum, Rubber, Textile, Magnesium, Paint, Stainless Steel"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Wright Aeronautical",
+        "sort_name": "Wright Aeronautical",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710896000-NASM2015-02510-000001",
+        "iiif_base_url": null,
+        "alt_text": "Wright XR-2120, Radial 12 Engine, Cutaway",
+        "width": 6400,
+        "height": 5706,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400023345-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9fcbba9f8-7ce0-466f-93df-06f404ec6b30",
+    "title": "Generator, Tachometer, German,",
+    "object_type": "engines",
+    "display_date": null,
+    "year_start": null,
+    "year_end": null,
+    "summary": "58mm diameter; World War II; electric; split-shaft drive; 2-prong electric outlet.",
+    "medium": "Steel, Non-Magnetic Metal Alloy, Paint",
+    "dimensions_display": "3-D: 6 × 6 × 9.2cm (2 3/8 × 2 3/8 × 3 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 65,
+    "attributes": {
+      "country_of_origin": [
+        "Germany"
+      ],
+      "credit_line": [
+        "Transferred from the U.S. Air Force"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D: 6 × 6 × 9.2cm (2 3/8 × 2 3/8 × 3 5/8 in.)"
+      ],
+      "inventory_number": [
+        "A19601472000"
+      ],
+      "materials": [
+        "Steel, Non-Magnetic Metal Alloy, Paint"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_001-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_002-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_003-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 5440,
+        "height": 3627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_004-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_005-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_006-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-21470783E78E2_007-000001",
+        "iiif_base_url": null,
+        "alt_text": "Generator, Tachometer, German,",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400025482-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9e317b60a-8e45-4563-aaa2-cd2c2e4528ec",
+    "title": "Renault 80 hp, V-8 Engine",
+    "object_type": "rotary engines",
+    "display_date": "Circa 1913",
+    "year_start": 1913,
+    "year_end": 1913,
+    "summary": "Type: Reciprocating, 8 cylinders, V-type, air cooled\n\nPower rating: 67 kW (88 hp) at 1,800 rpm",
+    "medium": "Aluminum, Steel, Paint, Brass",
+    "dimensions_display": "Length 134.6 cm (53.0 in.), Width 71.1 cm (28.0 in.), Height 76.2 cm (30.0 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "country_of_origin": [
+        "France"
+      ],
+      "credit_line": [
+        "Transferred from the U.S. Navy"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Length 134.6 cm (53.0 in.), Width 71.1 cm (28.0 in.), Height 76.2 cm (30.0 in.)"
+      ],
+      "inventory_number": [
+        "A19710884000"
+      ],
+      "materials": [
+        "Aluminum, Steel, Paint, Brass"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Renault",
+        "sort_name": "Renault",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02550-000001",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 6080,
+        "height": 4106,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02536",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 4428,
+        "height": 6080,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02537-000001",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 4458,
+        "height": 6080,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02541-000001",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02542",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 4800,
+        "height": 6400,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02547",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02543-000001",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 3944,
+        "height": 4480,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02544-000001",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 3981,
+        "height": 4480,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19710884000-NASM2014-02538-000001",
+        "iiif_base_url": null,
+        "alt_text": "Renault 80 hp, V-8 Engine",
+        "width": 6080,
+        "height": 4658,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 8
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400023618-0",
+    "source_url": "http://n2t.net/ark:/65665/nv938fcd705-2957-4285-ad9f-418708754876",
+    "title": "Mignet HM.14 Pou du Ciel \"La Cucaracha\"",
+    "object_type": "aircraft",
+    "display_date": "1935",
+    "year_start": 1935,
+    "year_end": 1935,
+    "summary": "Open-cockpit, staggered wing biplane with tractor engine and fixed, tail wheel-type landing gear. Engine: ABC Scorpion air-cooled, two-cylinder, 39 horsepower. Crew: 1\n\nFrenchman Henri Mignet designed the HM.14 Pou du Ciel (Flying Flea) in 1933. He envisioned a simple aircraft that amateurs could build and even teach themselves to fly. In an attempt to render the aircraft stall-proof and safe for amateur pilots to fly, Mignet staggered the two main wings. The HM.14 enjoyed a period of intense popularity in France and England but a series of accidents in 1935-36 permanently blackened the airplane's reputation.",
+    "medium": "Wood, Steel, Rubber, Aluminum and Cloth",
+    "dimensions_display": "Overall (Height = top of vert. stabilizer to bottom of wheels): 5 ft. 6 in. (167.6cm); Other: 5 ft. 10 in. × 13 ft. 3 in. × 19 ft. 11 in. (177.8 × 403.9 × 607.1cm); Rotor/Propeller (Propeller Length): 6 ft. 1 in., 113.4kg (185.4cm, 250lb.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "country_of_origin": [
+        "France"
+      ],
+      "credit_line": [
+        "Gift of Patrick H. Packard"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Overall (Height = top of vert. stabilizer to bottom of wheels): 5 ft. 6 in. (167.6cm)",
+        "Other: 5 ft. 10 in. × 13 ft. 3 in. × 19 ft. 11 in. (177.8 × 403.9 × 607.1cm)",
+        "Rotor/Propeller (Propeller Length): 6 ft. 1 in., 113.4kg (185.4cm, 250lb.)"
+      ],
+      "inventory_number": [
+        "A19610020000"
+      ],
+      "materials": [
+        "Wood, Steel, Rubber, Aluminum and Cloth"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00594",
+        "iiif_base_url": null,
+        "alt_text": "Mignet HM.14 Pou du Ciel \"La Cucaracha\"",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00598",
+        "iiif_base_url": null,
+        "alt_text": "White painted wings of a open-cockpit staggered wing aircraft",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00599",
+        "iiif_base_url": null,
+        "alt_text": "Wing of a red and white open-cockpit staggered wing aircraft",
+        "width": 6080,
+        "height": 3943,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00600",
+        "iiif_base_url": null,
+        "alt_text": "Wings and rudder tail of the aircraft",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-00604",
+        "iiif_base_url": null,
+        "alt_text": "Wing and propellers of a red and white open-cockpit staggered wing aircraft",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19610020000-NASM2019-05838",
+        "iiif_base_url": null,
+        "alt_text": "Red and white open-cockpit staggered wing aircraft on display at the museum.",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      }
+    ],
+    "tags": [
+      {
+        "tag": "aeronautics",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400022737-0",
+    "source_url": "http://n2t.net/ark:/65665/nv90a260a5b-3aca-47fc-b7d4-57fad51f09f4",
+    "title": "Indicator, Bank",
+    "object_type": "flight instruments",
+    "display_date": "ca. 1917",
+    "year_start": 1917,
+    "year_end": 1917,
+    "summary": "220mm l,2mm w; curved metal; black; bubble type",
+    "medium": "Non-Magnetic White Metal Alloy, Ferrous Alloy, Paint, Unknown Liquid, Possible Plaster, Plastic",
+    "dimensions_display": "3-D: 21.6 × 5.7 × 2.1cm (8 1/2 × 2 1/4 × 13/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "country_of_origin": [
+        "United Kingdom"
+      ],
+      "credit_line": [
+        "Transferred from the Department of Commerce"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D: 21.6 × 5.7 × 2.1cm (8 1/2 × 2 1/4 × 13/16 in.)"
+      ],
+      "inventory_number": [
+        "A19570519000"
+      ],
+      "materials": [
+        "Non-Magnetic White Metal Alloy, Ferrous Alloy, Paint, Unknown Liquid, Possible Plaster, Plastic"
+      ]
+    },
+    "makers": [
+      {
+        "name": "H. Tinsley & Co.",
+        "sort_name": "H. Tinsley & Co.",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_001-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_002-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_003-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 5440,
+        "height": 3627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_004-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_005-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_006-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_007-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Bank",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": [
+      {
+        "tag": "navigation",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400044690-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9016a0e00-b00c-4b3d-833d-49d61ffe8ffd",
+    "title": "Drafting Pen, William J. Powell",
+    "object_type": "costume accessories",
+    "display_date": "c. 1920s-1930s",
+    "year_start": 1920,
+    "year_end": 1929,
+    "summary": "Metal drafting pen with dial used to control ink line thickness.\n\nDuring the 1920s William J. Powell led a small group of Black air enthusiasts in Los Angeles. He established the Bessie Coleman Flying Club in 1929 and sponsored the first all-Black air show on Labor Day 1931. As part of his effort to make aviation accessible to African American students, he taught classes on aeronautics at the Bessie Coleman Flying Club. This drafting pen was among the equipment he used while teaching.",
+    "medium": "Iron alloy, metal alloy, copper alloy",
+    "dimensions_display": "3-D: 12 × 0.7 × 0.3cm (4 3/4 × 1/4 × 1/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "country_of_origin": [
+        "Unknown"
+      ],
+      "credit_line": [
+        "Gift of William J. Powell, III"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D: 12 × 0.7 × 0.3cm (4 3/4 × 1/4 × 1/8 in.)"
+      ],
+      "inventory_number": [
+        "A20100223000"
+      ],
+      "materials": [
+        "Iron alloy, metal alloy, copper alloy"
+      ]
+    },
+    "makers": [
+      {
+        "name": "William J. Powell",
+        "sort_name": "William J. Powell",
+        "role": "pilot",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2011-00615",
+        "iiif_base_url": null,
+        "alt_text": "Drafting Pen, William J. Powell",
+        "width": 4800,
+        "height": 2861,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-3DFF8AF8329D2_01",
+        "iiif_base_url": null,
+        "alt_text": "Drafting Pen, William J. Powell",
+        "width": 6720,
+        "height": 3484,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-3DFF8AF8329D2_02",
+        "iiif_base_url": null,
+        "alt_text": "Drafting Pen, William J. Powell",
+        "width": 7360,
+        "height": 2541,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-3DFF8AF8329D2_03",
+        "iiif_base_url": null,
+        "alt_text": "Drafting Pen, William J. Powell",
+        "width": 7680,
+        "height": 3053,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-3DFF8AF8329D2_04",
+        "iiif_base_url": null,
+        "alt_text": "Drafting Pen, William J. Powell",
+        "width": 4800,
+        "height": 2871,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1730190611361-1730190634956-0",
+    "source_url": "http://n2t.net/ark:/65665/nv95a0c7cf6-50e9-451e-a7fe-c273253d609e",
+    "title": "Rear Horizontal Bolts and Spacers, Spad XIII \"Smith IV\"",
+    "object_type": "aircraft",
+    "display_date": "1917-1918",
+    "year_start": 1917,
+    "year_end": 1918,
+    "summary": "Two rear horizontal bolts, two 3 spacers, and two nuts from Spad XIII \"Smith IV\"\n\nThe fast and rugged Spad XIII was among the most successful fighters of the First World War , in a class with the legendary Fokker D.VII and Sopwith Camel. It was flown by some of the most famous air heroes of the war, such as Guynemer, Fonck, Nungesser, Lufbery, Luke, and Rickenbacker.",
+    "medium": "Ferrous metal",
+    "dimensions_display": "3-D (L x W x H) (Bolt, 2): 9.8 × 1.1cm (3 7/8 × 7/16 in.); 3-D (L x W x H) (Larger washer): 0.2 × 1.6cm (1/16 × 5/8 in.); 3-D (L x W x H) (Smaller washer, 2): 0.2 × 1.3cm (1/16 × 1/2 in.); 3-D (L x W x H) (Nut, 2): 0.5 × 1.3cm (3/16 × 1/2 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 45,
+    "attributes": {
+      "country_of_origin": [
+        "France"
+      ],
+      "credit_line": [
+        "Transferred from the U.S. War Department"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D (L x W x H) (Bolt, 2): 9.8 × 1.1cm (3 7/8 × 7/16 in.)",
+        "3-D (L x W x H) (Larger washer): 0.2 × 1.6cm (1/16 × 5/8 in.)",
+        "3-D (L x W x H) (Smaller washer, 2): 0.2 × 1.3cm (1/16 × 1/2 in.)",
+        "3-D (L x W x H) (Nut, 2): 0.5 × 1.3cm (3/16 × 1/2 in.)"
+      ],
+      "inventory_number": [
+        "A19200001016"
+      ],
+      "materials": [
+        "Ferrous metal"
+      ]
+    },
+    "makers": [
+      {
+        "name": "SPAD (Societe Anonyme Pour l'Aviation et ses Derives)",
+        "sort_name": "SPAD (Societe Anonyme Pour l'Aviation et ses Derives)",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "aeronautics",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400022376-0",
+    "source_url": "http://n2t.net/ark:/65665/nv99a205dd3-3969-43d2-971c-d3d3e6c6b1f2",
+    "title": "Bell X-1",
+    "object_type": "aircraft",
+    "display_date": "1946",
+    "year_start": 1946,
+    "year_end": 1946,
+    "summary": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.\n\nOn October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife.",
+    "medium": "Aluminum, steel, glass, paint, foam, fabric, rubber, asbestos, magnesium, radium paint, plexi glass, leather",
+    "dimensions_display": "Other: 10 ft. 8 1/2 in. × 30 ft. 9 in. × 28 ft., 2780.5kg (326.4 × 937.3 × 853.4cm, 6130lb.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 100,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Transferred from the Department of the Air Force"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Other: 10 ft. 8 1/2 in. × 30 ft. 9 in. × 28 ft., 2780.5kg (326.4 × 937.3 × 853.4cm, 6130lb.)"
+      ],
+      "inventory_number": [
+        "A19510007000"
+      ],
+      "materials": [
+        "Aluminum, steel, glass, paint, foam, fabric, rubber, asbestos, magnesium, radium paint, plexi glass, leather"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bell Aircraft Corp.",
+        "sort_name": "Bell Aircraft Corp.",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07319",
+        "iiif_base_url": null,
+        "alt_text": "Head-on view of orange, mid-wing rocket plane set against black background with dramatic backlighting.",
+        "width": 8320,
+        "height": 5391,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07301",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07310",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8320,
+        "height": 5647,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07244",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07306",
+        "iiif_base_url": null,
+        "alt_text": "Close up of vertical and horizontal stabilizer of an aircraft. The aircraft is painted orange.",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07309",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07324",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07303",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07304",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5671,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 8
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07328",
+        "iiif_base_url": null,
+        "alt_text": "View of a tire on an aircraft. The aircraft is painted orange.",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 9
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07345",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 10
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07344",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7680,
+        "height": 5132,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 11
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07360",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 12
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07326",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5743,
+        "height": 7680,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 13
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07330",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 14
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07331",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8000,
+        "height": 5605,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 15
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07339",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7680,
+        "height": 5694,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 16
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07341",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 17
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07342",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 18
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07357",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5595,
+        "height": 8000,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 19
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07349",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 20
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07347",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 21
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07351",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5655,
+        "height": 8000,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 22
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07354",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5630,
+        "height": 7360,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 23
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07355",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 24
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07356",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 25
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07359",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5731,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 26
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07361",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8320,
+        "height": 5219,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 27
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2014-02315",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5440,
+        "height": 3670,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 28
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2015-02934",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5440,
+        "height": 3627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 29
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-SI-2005-24516",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 4800,
+        "height": 3200,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 30
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2015-07065",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 3840,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 31
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-SI-79-14866",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 2880,
+        "height": 1993,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 32
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2023-00886B-000001",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 33
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07216",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 34
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07218",
+        "iiif_base_url": null,
+        "alt_text": "View of flight instrument panel in the cockpit of the Bell X-1",
+        "width": 8320,
+        "height": 5400,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 35
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07219",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 36
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07220",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7040,
+        "height": 4018,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 37
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07221",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 38
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07222",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 39
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07224",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 40
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07225",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 41
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07226",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 42
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07227",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 43
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07228",
+        "iiif_base_url": null,
+        "alt_text": "Interior view of enclosed cabin and flight instruments in the Bell X-1",
+        "width": 5663,
+        "height": 8000,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 44
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07229",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5783,
+        "height": 8000,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 45
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07230",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 6720,
+        "height": 4426,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 46
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07234",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 47
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07236",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 48
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07237",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 49
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07247",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 50
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07265",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 51
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07269",
+        "iiif_base_url": null,
+        "alt_text": "Partial view of flight instruments in the cockpit of the Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 52
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07278",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 4160,
+        "height": 2773,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 53
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07281",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7680,
+        "height": 5713,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 54
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07295",
+        "iiif_base_url": null,
+        "alt_text": "Side view of engine of an aircraft with three exhaust valves. The aircraft is painted orange.",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 55
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07239",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 56
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07240",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 57
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07314",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 58
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07318",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5688,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 59
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07322",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 60
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07223",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 61
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07256",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 62
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07257",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 63
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07262",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 64
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07270",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5568,
+        "height": 7680,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 65
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07271",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 5760,
+        "height": 8640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 66
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07274",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7680,
+        "height": 5604,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 67
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07277",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7360,
+        "height": 5350,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 68
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07280",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 7040,
+        "height": 5741,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 69
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07282",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 70
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07283",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 71
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07284",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 72
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07287",
+        "iiif_base_url": null,
+        "alt_text": "Top view of cockpit of an airplane. The airplane is painted orange and the cockpit window is closed.",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 73
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07288",
+        "iiif_base_url": null,
+        "alt_text": "Top view of cockpit of an airplane. The airplane is painted orange and the cockpit window is closed.",
+        "width": 7360,
+        "height": 5452,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 74
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07289",
+        "iiif_base_url": null,
+        "alt_text": "Top view of cockpit of an airplane. The airplane is painted orange and the cockpit window is closed.",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 75
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07290",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 76
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07291",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 77
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07292",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": 8640,
+        "height": 5760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 78
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07293",
+        "iiif_base_url": null,
+        "alt_text": "Front view of nose of an aircraft. The aircraft is painted orange.",
+        "width": 6317,
+        "height": 8320,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 79
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07294",
+        "iiif_base_url": null,
+        "alt_text": "Side view of nose of an aircraft. The aircraft is painted orange.",
+        "width": 8320,
+        "height": 5355,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 80
+      },
+      {
+        "kind": "model3d",
+        "url": "https://3d-api.si.edu/voyager/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652",
+        "iiif_base_url": null,
+        "alt_text": "Bell X-1",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 81
+      }
+    ],
+    "tags": [
+      {
+        "tag": "aeronautics",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1691224210344-1691224230616-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9172461c0-ddf5-48d2-806c-33104e1c8707",
+    "title": "AV Elbow Pipe Fitting",
+    "object_type": "aircraft",
+    "display_date": "1947-1981",
+    "year_start": 1947,
+    "year_end": 1981,
+    "summary": "The classic Beechcraft Bonanza was introduced in 1947 and is still built today by Textron Aviation. The four-place aircraft sported all-metal construction and retractable landing gear for the sophisticated or executive pilot. Initially designed with the distinctive butterfly or V tail--a conventional tail model was offered too--it was the basis for later Beech aircraft.\n\nOn March 7-8, 1949, William P. Odom set a light-plane, nonstop distance record from Honolulu, Hawaii, to Teterboro, New Jersey, in the Waikiki Beech (see markings on left side), the fourth Bonanza built. Congressman Peter F. Mack flew the renamed Friendship Flame on a goodwill world flight from October 7, 1951 to April 19, 1952 (see markings on right side).",
+    "medium": null,
+    "dimensions_display": "3-D: 1.9 × 0.6 × 0.3cm (3/4 in. × 1/4 in. × 1/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 45,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Gift of Beech Aircraft Corporation"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D: 1.9 × 0.6 × 0.3cm (3/4 in. × 1/4 in. × 1/8 in.)"
+      ],
+      "inventory_number": [
+        "A19500080023"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Beech Aircraft Corporation",
+        "sort_name": "Beech Aircraft Corporation",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "aeronautics",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400022554-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9eaad715f-42a3-4eca-981e-9d0b5be662aa",
+    "title": "Barograph",
+    "object_type": "scientific instruments",
+    "display_date": null,
+    "year_start": null,
+    "year_end": null,
+    "summary": "Range 10,000ft.; circa 1918; pocket model; duration use: 3 hrs.",
+    "medium": "Steel, Aluminum Alloy, Copper Alloy, Paper, Coated Leather, Synthetic Fabric, Plastic, Paint, Grease Pencil, Adhesive, Ink, Unknown Sealant",
+    "dimensions_display": "3-D: 12.4 × 8.6 × 4.1cm (4 7/8 × 3 3/8 × 1 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Transferred from the Department of Commerce"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D: 12.4 × 8.6 × 4.1cm (4 7/8 × 3 3/8 × 1 5/8 in.)"
+      ],
+      "inventory_number": [
+        "A19570099000"
+      ],
+      "materials": [
+        "Steel, Aluminum Alloy, Copper Alloy, Paper, Coated Leather, Synthetic Fabric, Plastic, Paint, Grease Pencil, Adhesive, Ink, Unknown Sealant"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Douglass Products Corp.",
+        "sort_name": "Douglass Products Corp.",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_001-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_002-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_003-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 5440,
+        "height": 3627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_004-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_005-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_006-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-4754D067E6662_007-000001",
+        "iiif_base_url": null,
+        "alt_text": "Barograph",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": [
+      {
+        "tag": "science",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400035991-0",
+    "source_url": "http://n2t.net/ark:/65665/nv9b41000fb-14f1-4b96-b746-74e7648b4cf1",
+    "title": "Martin 4-333, Inverted In-line 4 Engine",
+    "object_type": "rotary engines",
+    "display_date": "Circa 1930",
+    "year_start": 1930,
+    "year_end": 1930,
+    "summary": "Type: Reciprocating, In-line, Inverted, 4 cylinders, Air-cooled\n\nPower: 89.5 kW (120 hp) at 2,100 rpm",
+    "medium": "Aluminum, Steel, Paint, Phenolic, Rubber, Magnesium",
+    "dimensions_display": "Length 116. 2 cm (45.75 in.), Width 45.09 cm (17.75 in.), Height 87.00 cm (34.25 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Exchange with the Airpower Museum, Ottumwa, Iowa"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Length 116. 2 cm (45.75 in.), Width 45.09 cm (17.75 in.), Height 87.00 cm (34.25 in.)"
+      ],
+      "inventory_number": [
+        "A19900256000"
+      ],
+      "materials": [
+        "Aluminum, Steel, Paint, Phenolic, Rubber, Magnesium"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Martin Motors Company",
+        "sort_name": "Martin Motors Company",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05132",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 6400,
+        "height": 6121,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05131",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 4469,
+        "height": 6400,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05129",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 4800,
+        "height": 6400,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05128",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05127",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 6400,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05130",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 6400,
+        "height": 5306,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A19900256000-NASM2014-05126",
+        "iiif_base_url": null,
+        "alt_text": "Martin 4-333, Inverted In-line 4 Engine",
+        "width": 6400,
+        "height": 3678,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400022750-1",
+    "source_url": "http://n2t.net/ark:/65665/nv913bc9065-a10a-4972-abf1-81cc38d3eec8",
+    "title": "Indicator, Fuel Flow",
+    "object_type": "engines",
+    "display_date": "1930",
+    "year_start": 1930,
+    "year_end": 1930,
+    "summary": "Diam 82mm, l 78mm; experimental; silver on black; venturi oper.",
+    "medium": "Plastic, Glass, Copper Alloy, Rubber, Paint",
+    "dimensions_display": "3-D: 8.1 × 7.9 × 9.2cm (3 3/16 × 3 1/8 × 3 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Transferred from the Department of Commerce"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "3-D: 8.1 × 7.9 × 9.2cm (3 3/16 × 3 1/8 × 3 5/8 in.)"
+      ],
+      "inventory_number": [
+        "A19570561000"
+      ],
+      "materials": [
+        "Plastic, Glass, Copper Alloy, Rubber, Paint"
+      ]
+    },
+    "makers": [
+      {
+        "name": "National Bureau of Standards",
+        "sort_name": "National Bureau of Standards",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_001-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_002-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_003-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 5440,
+        "height": 3627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_004-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_005-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_006-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-E89DA833E1FF2_007-000001",
+        "iiif_base_url": null,
+        "alt_text": "Indicator, Fuel Flow",
+        "width": 3520,
+        "height": 3520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nasm",
+    "external_id": "ld1-1643400021979-1643400045465-0",
+    "source_url": "http://n2t.net/ark:/65665/nv98b1c1293-4e83-4df9-b9bc-6e648e6c9d56",
+    "title": "Medallion, Robbins, STS-7, Sally Ride",
+    "object_type": "memorabilia",
+    "display_date": null,
+    "year_start": null,
+    "year_end": null,
+    "summary": "This numbered STS-7 Robbins medallion was owned by Dr. Sally K. Ride. STS-7 was historic for making Ride the first American woman in space. The medallion's design incorporates the shuttle's large robotic \"arm\" bent in the shape of a seven, signifying the mission number. The starburst below the shuttle uses gender symbols, four male and one female, to create a five-pointed star representing the crew members. The first photograph of a shuttle in orbit was taken during STS-7, and Ride, along with another crew member specially trained to operate the robotic arm, arranged for the arm to be seen in the photograph in the shape of a seven, the same as it appears on the medallion.\n\nSally Ride became the first American woman in space when she flew aboard STS-7 in 1983. Her second and last space mission was STS-41G in 1984. A physicist with a Ph.D., she joined the astronaut corps in 1978 as a part of the first class of astronauts recruited specifically for the Space Shuttle Program. Viewed as a leader in the NASA community, she served on the Rogers Commission after the Challenger disaster in 1986 as well as the Columbia Accident Investigation Board (CAIB) in 2003. She also led the task force that produced a visionary strategic planning report in 1987 titled, “NASA Leadership and America’s Future in Space,” but known popularly as the Ride Report.",
+    "medium": "Silver Metal",
+    "dimensions_display": "Overall: 3.8 × 0.3cm (1 1/2 × 1/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "country_of_origin": [
+        "United States of America"
+      ],
+      "credit_line": [
+        "Gift of Tam O'Shaughnessy"
+      ],
+      "data_source": [
+        "National Air and Space Museum"
+      ],
+      "dimensions": [
+        "Overall: 3.8 × 0.3cm (1 1/2 × 1/8 in.)"
+      ],
+      "inventory_number": [
+        "A20140329000"
+      ],
+      "materials": [
+        "Silver Metal"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Robbins Co.",
+        "sort_name": "Robbins Co.",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Sally K. Ride",
+        "sort_name": "Sally K. Ride",
+        "role": "owner",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A20140329000-NASM2016-02451",
+        "iiif_base_url": null,
+        "alt_text": "Medallion, Robbins, STS-7, Sally Ride",
+        "width": 4063,
+        "height": 4480,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NASM-A20140329000-NASM2016-02452",
+        "iiif_base_url": null,
+        "alt_text": "Medallion, Robbins, STS-7, Sally Ride",
+        "width": 4063,
+        "height": 4480,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  }
+]

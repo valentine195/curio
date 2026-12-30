@@ -1,0 +1,75 @@
+{
+  "_score": 7108110,
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/129884",
+  "artist_display": "Alma Thomas\nAmerican, 1891–1978",
+  "artist_title": "Alma Thomas",
+  "artist_titles": [
+    "Alma Thomas"
+  ],
+  "artwork_type_title": "Painting",
+  "classification_title": "painting",
+  "classification_titles": [
+    "painting",
+    "modern and contemporary art"
+  ],
+  "copyright_notice": "© Estate of Alma Thomas (Courtesy of the Hart Family) / Artists Rights Society (ARS), New York",
+  "credit_line": "Purchased with funds provided by Mary P. Hines in memory of her mother, Frances W. Pick",
+  "date_display": "1972",
+  "date_end": 1972,
+  "date_start": 1972,
+  "department_title": "Contemporary Art",
+  "description": "<p>After decades as a representational painter, in her seventies Alma Thomas turned to abstraction, creating shimmering, mosaic-like fields of color with rhythmic dabs of paint that were often inspired by forms from nature. The artist had been fascinated with space exploration since the late 1960s, and her later paintings often referenced America’s manned Apollo missions to the moon. Although she had never flown, Thomas began to paint as if she were in an airplane, capturing what she described as shifting patterns of light and streaks of color. “You look down on things,” she explained. “You streak through the clouds so fast. . . . You see only streaks of color.”</p>\n<p><em>Starry Night and the Astronauts</em> evokes the open expanse and celestial patterns of a night sky, but despite its narrative title, the work could also be read as an aerial view of a watery surface, playing with our sense of immersion within an otherwise flat picture plane. The viewer is immersed not only in the sense of organic expanse that this painting achieves, however, but also in an encounter with Thomas’s process: the surface here is clearly constructed stroke by stroke. Meanwhile, the glimpses of raw canvas between each primary-colored mark seem as vivid as the applied paint itself—almost as if the composition were backlit. Thomas relied on the enlivening properties of color throughout her late-blooming career. “Color is life,” she once proclaimed, “and light is the mother of color.” This painting was created in 1972, when the artist was eighty. In the same year, she became the first African American woman to receive a solo exhibition at a major art museum, the Whitney Museum of American Art in New York City.</p>\n",
+  "dimensions": "152.4 × 134.6 cm (60 × 53 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 152,
+      "width": 134
+    }
+  ],
+  "id": 129884,
+  "image_id": "e966799b-97ee-1cc6-bd2f-a94b4b8bb8f9",
+  "is_public_domain": false,
+  "material_titles": [
+    "acrylic paint",
+    "canvas"
+  ],
+  "medium_display": "Acrylic on canvas",
+  "place_of_origin": "United States",
+  "short_description": "Alma Thomas was enthralled by astronauts and outer space. This painting, made when she was 81, showcases that fascination through her signature style of short, rhythmic strokes of paint. “Color is life, and light is the mother of color,” she once proclaimed. In 1972, she became the first African American woman to have a solo exhibition at the Whitney Museum of American Art in New York.",
+  "style_title": "contemporary",
+  "subject_titles": [
+    "patterns",
+    "blue (color)",
+    "red (color)",
+    "orange (color)",
+    "yellow (color)"
+  ],
+  "technique_titles": [
+    "painting (image making)"
+  ],
+  "term_titles": [
+    "painting",
+    "painting (image making)",
+    "acrylic paint",
+    "patterns",
+    "contemporary",
+    "canvas",
+    "blue (color)",
+    "red (color)",
+    "orange (color)",
+    "yellow (color)",
+    "modern and contemporary art"
+  ],
+  "thumbnail": {
+    "alt_text": "Abstract painting composed of small vertical dabs of multiple shades of blue with a small area of similar strokes of red, orange, and yellow in the upper right.",
+    "height": 6112,
+    "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAABw/Zhg/aBRBaBZBahRCaxxBahxEahNIchZJcR9LdB9OdiZIZSBEbShLbjxRZyBPeipRcSpReUpWaitXgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURoMJIDhJAywAcAlEkxhNNTQgAOw==",
+    "width": 5376
+  },
+  "title": "Starry Night and the Astronauts",
+  "updated_at": "2026-12-28T23:25:42-06:00"
+}

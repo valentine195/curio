@@ -1,0 +1,166 @@
+export interface ObjectSummary {
+  id: string;
+  source_id: string;
+  source_name: string;
+  external_id: string;
+  title: string;
+  object_type: string | null;
+  display_date: string | null;
+  year_start: number | null;
+  year_end: number | null;
+  license: string;
+  is_public_domain: boolean;
+  has_primary_image: boolean;
+  has_3d_model: boolean;
+  quality_score: number;
+  primary_maker: string | null;
+  primary_media_id: string | null;
+  primary_image_url: string | null;
+  primary_alt_text: string | null;
+}
+
+export interface MakerDto {
+  id: string;
+  name: string;
+  sort_name: string | null;
+  role: string;
+  qualifier: string | null;
+  position: number;
+}
+
+export interface MediaDto {
+  id: string;
+  kind: 'iiif' | 'direct_image' | 'model_3d' | string;
+  url: string;
+  proxy_url: string | null;
+  proxy_url_400: string | null;
+  proxy_url_800: string | null;
+  proxy_url_1600: string | null;
+  iiif_base_url: string | null;
+  alt_text: string | null;
+  width: number | null;
+  height: number | null;
+  license: string;
+  is_primary: boolean;
+  position: number;
+  status: string;
+}
+
+export interface TagDto {
+  tag: string;
+  vocabulary: string;
+}
+
+export interface ObjectDetail {
+  id: string;
+  source_id: string;
+  source_name: string;
+  external_id: string;
+  source_url: string;
+  title: string;
+  object_type: string | null;
+  display_date: string | null;
+  year_start: number | null;
+  year_end: number | null;
+  summary: string | null;
+  medium: string | null;
+  dimensions_display: string | null;
+  license: string;
+  is_public_domain: boolean;
+  has_primary_image: boolean;
+  has_3d_model: boolean;
+  quality_score: number;
+  attributes: Record<string, string[]>;
+  makers: MakerDto[];
+  media: MediaDto[];
+  tags: TagDto[];
+  attribution_text: string;
+}
+
+export interface FacetBucket {
+  value: string;
+  label: string | null;
+  count: number;
+}
+
+export interface SearchFacets {
+  sources: FacetBucket[];
+  object_types: FacetBucket[];
+  licenses: FacetBucket[];
+  has_3d_count: number;
+}
+
+export interface SearchResponse {
+  items: ObjectSummary[];
+  next_cursor: string | null;
+  facets: SearchFacets;
+}
+
+export interface RelatedObjectsResponse {
+  items: ObjectSummary[];
+  same_museum: ObjectSummary[];
+  other_museums: ObjectSummary[];
+}
+
+export interface SuggestItem {
+  kind: 'maker' | 'title' | 'tag' | string;
+  text: string;
+}
+
+export interface IngestionRunSummary {
+  id: string;
+  source_id: string;
+  mode: string;
+  status: string;
+  started_at: string;
+  finished_at: string | null;
+  fetched_count: number;
+  inserted_count: number;
+  updated_count: number;
+  unchanged_count: number;
+  failed_count: number;
+  archived_count: number;
+  error_summary: string | null;
+}
+
+export interface SourceIngestionStatus {
+  source_id: string;
+  display_name: string;
+  enabled: boolean;
+  object_count: number;
+  archived_count: number;
+  with_image_count: number;
+  with_3d_count: number;
+  total_media_count: number;
+  broken_media_count: number;
+  broken_media_pct: number;
+  latest_run: IngestionRunSummary | null;
+}
+
+export interface SearchParams {
+  q?: string;
+  source?: string;
+  object_type?: string;
+  license?: string;
+  public_domain?: boolean;
+  has_3d?: boolean;
+  year_min?: number | null;
+  year_max?: number | null;
+  maker?: string;
+  tag?: string;
+  sort?: string;
+  cursor?: string;
+  limit?: number;
+}
+
+export function licenseLabel(license: string): string {
+  switch (license) {
+    case 'cc0': return 'CC0';
+    case 'public_domain': return 'Public Domain';
+    case 'cc_by': return 'CC BY';
+    case 'cc_by_sa': return 'CC BY-SA';
+    case 'cc_by_nc': return 'CC BY-NC';
+    case 'restricted': return 'In Copyright';
+    default: return 'Rights Unknown';
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv94c0f0ad1-9108-476e-b4d0-eeecff910345",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "Metallic gray flight test model with US AIR FORCE inscription",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19820121000-NASM2019-00593",
+            "extDescrAccessibility": "Flight test model #2 of cruise missile designed to be air-launched from B-52 and B1B bombers.",
+            "guid": "http://n2t.net/ark:/65665/gf4d17398cf-a4e5-4082-95db-12476b1432ff",
+            "height": 5996,
+            "id": "media:NASM-A19820121000-NASM2019-00593",
+            "idsId": "NASM-A19820121000-NASM2019-00593",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8272x6200",
+                "height": 6200,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19820121000-NASM2019-00593.tif",
+                "width": 8272
+              },
+              {
+                "dimensions": "8272x6200",
+                "height": 6200,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19820121000-NASM2019-00593.jpg",
+                "width": 8272
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19820121000-NASM2019-00593_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19820121000-NASM2019-00593_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19820121000-NASM2019-00593",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8000
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19820121000cp17",
+            "extDescrAccessibility": "Flight test model #2 of cruise missile designed to be air-launched from B-52 and B1B bombers.",
+            "guid": "http://n2t.net/ark:/65665/gf4461d8a63-372d-477a-b8c5-e624f2659292",
+            "height": 1314,
+            "id": "media:NASM-A19820121000cp17",
+            "idsId": "NASM-A19820121000cp17",
+            "maxsize": 0,
+            "resources": [
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19820121000cp17_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19820121000cp17_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19820121000cp17",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2240
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nasm_A19820121000",
+      "record_link": "http://n2t.net/ark:/65665/nv94c0f0ad1-9108-476e-b4d0-eeecff910345",
+      "title": {
+        "content": "Missile, Cruise, Air-launched, Flight Test, AGM-86B ALCM",
+        "label": "Object Name"
+      },
+      "title_sort": "MISSILE, CRUISE, AIR-LAUNCHED, FLIGHT TEST, AGM-86B ALCM",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the United States Air Force",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19820121000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Boeing Aerospace Company",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Flight test model #2 of cruise missile designed to be air-launched from B-52 and B1B bombers.",
+          "label": "Physical Description"
+        },
+        {
+          "content": "This is the AGM-86B, the second version of the U.S. Air Force's air-launched cruise missile (ALCM) and built by Boeing. Launched from B-52 bombers, the missile had a nuclear warhead, a turbofan jet engine, a range of approximately 2,400 km (1,500 miles), and two navigation systems that enabled it to fly close to the ground making it difficult for enemy radars to pick up. First deployed in 1982, some of the missiles began to be converted in 1986 to the AGM-86C with a conventional warhead and a Global Positioning System-aided navigation system. This missile was the second flight model tested and was transferred to NASM by the U.S. Air Force in 1982.",
+          "label": "Summary"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "ARMAMENT-Missiles",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Body: metal Umbillical connector: plastic",
+          "label": "Materials"
+        },
+        {
+          "content": "Overall: 4 ft. 6 in. tall x 20 ft. 10 in. long, 1100 lb. (137.1 x 635cm, 499kg)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States of America",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Steven F. Udvar-Hazy Center in Chantilly, VA",
+          "label": "Location"
+        },
+        {
+          "content": "Rockets & Missiles",
+          "label": "Exhibit Station"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "exhibition": [
+        {
+          "building": "HAZY"
+        }
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United States of America",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Boeing Aerospace Company"
+      ],
+      "object_type": [
+        "Missiles",
+        "Weapons"
+      ],
+      "onPhysicalExhibit": [
+        "Yes"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States of America"
+      ],
+      "topic": [
+        "War"
+      ],
+      "usage_flag": [
+        "Space",
+        "Missiles",
+        "Military"
+      ]
+    }
+  },
+  "docSignature": "2d0cce14a02e1841b10dc565b8dc35c4",
+  "hash": "0063631ac6c7505b6bd1d81fe2e25a2c4943ceb6",
+  "id": "ld1-1643400021979-1643400033903-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Missile, Cruise, Air-launched, Flight Test, AGM-86B ALCM",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19820121000",
+  "version": ""
+}

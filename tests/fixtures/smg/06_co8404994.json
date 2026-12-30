@@ -1,0 +1,1796 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699639427234,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "d78ac24d-f135-3549-a133-fdbf43a52270",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-8404994",
+      "processed": 1795540142867,
+      "sequence": 30096131,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co8404994",
+      "uuid": "d78ac24d-f135-3549-a133-fdbf43a52270"
+    },
+    "category": [
+      {
+        "museum": "SIM",
+        "name": "Motive Power",
+        "type": "category1",
+        "value": "SIM - Motive Power"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1907",
+          "source": "catalogue",
+          "to": "1907",
+          "value": "1907"
+        },
+        {
+          "from": "1907",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1907",
+          "value": "1907"
+        }
+      ],
+      "maker": [
+        {
+          "@admin": {
+            "id": "agent-146385",
+            "uid": "cp146385",
+            "uuid": "fbe45f6b-70f0-3e84-96c5-d0ffc3ef8b8b"
+          },
+          "@entity": "reference",
+          "@link": {
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "J & W McNaught Limited"
+          }
+        },
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "J. & W. McNaught Ltd"
+            }
+          ],
+          "summary": {
+            "title": "J. & W. McNaught Ltd"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Rochdale, Rochdale, Greater Manchester, England, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "Rochdale, Rochdale, Greater Manchester, England, United Kingdom"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-820",
+            "uid": "cd820",
+            "uuid": "fd8f0a7c-7b9b-35cd-8a1a-f9238e9063d0"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2015",
+                  "primary": true,
+                  "to": "2015",
+                  "value": "2015-02-03"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Rochdale"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Tandem compound condensing engine, made by J. & W. McNaught, Rochdale, 1907 and used at Firgrove Mill in Rochdale. Corliss valve (high pressure cylinder) and slide valve (low pressure cylinder), speed 80 rpm, power output 500 horsepower."
+      },
+      {
+        "type": "web description",
+        "value": "From 1907 to 1970, this engine drove the R. Barnes & Co. Firgrove Mill in Rochdale, which produced flannelette, also known as brushed cotton, a soft and fluffy cotton fabric most often used for bedding and children's clothes."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "Y1972.29"
+      },
+      {
+        "type": "SHIC code",
+        "value": "SHIC: 4.4422"
+      }
+    ],
+    "inscription": [
+      {
+        "details": [
+          {
+            "transcription": "Label embossed on machinery next to flywheel: \"McNaughts Patent\"\r \r Inscription embossed on main steam valve: \"Hopkinson Huddersfield\""
+          }
+        ],
+        "type": "inscription"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Gift of Courtaulds Limited"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 3.6 m x 12 m,"
+        },
+        {
+          "dimension": "depth",
+          "units": "ft",
+          "value": "39 3/8"
+        },
+        {
+          "dimension": "depth",
+          "units": "m",
+          "value": "12"
+        },
+        {
+          "dimension": "width",
+          "units": "ft",
+          "value": "11 13/16"
+        },
+        {
+          "dimension": "width",
+          "units": "m",
+          "value": "3.6"
+        }
+      ],
+      "display": "overall: 3.6 m x 12 m,"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-254864",
+          "source": "smgi",
+          "uid": "i254864",
+          "uuid": "cdefd9bc-98fb-3e16-947f-929645128fd0"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/864/large_y1972_0029__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 290958
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/254/864/large_thumbnail_y1972_0029__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 62686
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/864/medium_y1972_0029__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 137001
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/864/medium_thumbnail_y1972_0029__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50149
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/864/small_thumbnail_y1972_0029__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42776
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/864/Firgrove_Mill_tandem_compound_condensing_engine__made_by_J.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 7368136
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-29 11:27:41"
+      },
+      {
+        "@admin": {
+          "id": "media-254865",
+          "source": "smgi",
+          "uid": "i254865",
+          "uuid": "6b990f9a-f3d0-341c-81a2-17fb670ed358"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/865/large_y1972_0029__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 297640
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/865/large_thumbnail_y1972_0029__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63366
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/865/medium_y1972_0029__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 138960
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/865/medium_thumbnail_y1972_0029__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50686
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/865/small_thumbnail_y1972_0029__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 43197
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/865/Firgrove_Mill_tandem_compound_condensing_engine__made_by_J.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 7752862
+              }
+            },
+            "modified": 1731603897000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-29 11:27:51"
+      },
+      {
+        "@admin": {
+          "id": "media-225808",
+          "source": "smgi",
+          "uid": "i225808",
+          "uuid": "95723493-741a-371c-8049-9b7d33470deb"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "225/808/large_cd0246_010_061019_y1972_29_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1022
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 312676
+              }
+            },
+            "modified": 1729257279000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "225/808/large_thumbnail_cd0246_010_061019_y1972_29_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 481
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 49171
+              }
+            },
+            "modified": 1729257279000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "225/808/medium_cd0246_010_061019_y1972_29_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 383
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 61153
+              }
+            },
+            "modified": 1729257279000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "225/808/medium_thumbnail_cd0246_010_061019_y1972_29_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 289
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31569
+              }
+            },
+            "modified": 1729257279000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "225/808/small_thumbnail_cd0246_010_061019_y1972_29_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21479
+              }
+            },
+            "modified": 1729257279000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "225/808/Starter_engine_on_the_Firgrove_Mill_tandem_compound_condensing.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4064
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 2704
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33010794
+              }
+            },
+            "modified": 1729257279000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-02-17 08:17:00"
+      },
+      {
+        "@admin": {
+          "id": "media-213783",
+          "source": "smgi",
+          "uid": "i213783",
+          "uuid": "d3492827-e0ef-30dc-b877-670747c5eb12"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/783/large_cd0377_003_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 232399
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/783/large_thumbnail_cd0377_003_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 44937
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/783/medium_cd0377_003_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 106460
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/783/medium_thumbnail_cd0377_003_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33480
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/783/small_thumbnail_cd0377_003_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26191
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "213/783/Firgrove_engine_detail_in_the_Power_Hall.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33012080
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-12-01 08:37:23"
+      },
+      {
+        "@admin": {
+          "id": "media-213785",
+          "source": "smgi",
+          "uid": "i213785",
+          "uuid": "165206b6-c46a-308b-accb-f74cb8993f50"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/785/large_cd0377_005_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 313958
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/785/large_thumbnail_cd0377_005_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 45522
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/785/medium_cd0377_005_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 125650
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/785/medium_thumbnail_cd0377_005_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33470
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/785/small_thumbnail_cd0377_005_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26130
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "213/785/Firgrove_engine_detail_in_the_Power_Hall.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33011658
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-12-01 08:37:46"
+      },
+      {
+        "@admin": {
+          "id": "media-213788",
+          "source": "smgi",
+          "uid": "i213788",
+          "uuid": "73f0fc85-1f45-3163-aac1-ecf5c648c3cf"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/788/large_cd0377_008_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1022
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 323668
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/788/large_thumbnail_cd0377_008_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 361
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 48091
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/788/medium_cd0377_008_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 866
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 131675
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/788/medium_thumbnail_cd0377_008_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34378
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "213/788/small_thumbnail_cd0377_008_080509_ph_firgrove_engine_detail.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26129
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "213/788/Firgrove_engine_detail_in_the_Power_Hall.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 2704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4064
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33013200
+              }
+            },
+            "modified": 1726071148000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-12-01 08:38:34"
+      },
+      {
+        "@admin": {
+          "id": "media-181794",
+          "source": "smgi",
+          "uid": "i181794",
+          "uuid": "efeb25ef-588e-31e3-97e8-c52a35804573"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/794/large_cd0637_005_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1024
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 178142
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/794/large_thumbnail_cd0637_005_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 360
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42446
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/794/medium_cd0637_005_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 864
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 88727
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/794/medium_thumbnail_cd0637_005_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33372
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/794/small_thumbnail_cd0637_005_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27199
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "181/794/Governer_on_Firgrove_Mill_tandem_compound_condensing_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4096
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 6144
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 75550770
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-09-08 12:20:18"
+      },
+      {
+        "@admin": {
+          "id": "media-181787",
+          "source": "smgi",
+          "uid": "i181787",
+          "uuid": "93f379d7-6b3b-3666-8b5e-8414d16733c8"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/787/large_cd0637_004_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1024
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 172034
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/787/large_thumbnail_cd0637_004_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 480
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 49665
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/787/medium_cd0637_004_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 384
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 57133
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/787/medium_thumbnail_cd0637_004_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 288
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 37036
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "181/787/small_thumbnail_cd0637_004_101022_ph_governer_on_firgrove_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 72
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27197
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "181/787/Governer_on_Firgrove_Mill_tandem_compound_condensing_engine.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4096
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 75549986
+              }
+            },
+            "modified": 1729182504000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-09-08 12:19:57"
+      },
+      {
+        "@admin": {
+          "id": "media-126481",
+          "source": "smgi",
+          "uid": "i126481",
+          "uuid": "d2b9adc8-de9b-3237-8522-0d10f9fb5b1e"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "126/481/large_cd0705_056_130311_1972_29_ph_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1024
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 318438
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "126/481/large_thumbnail_cd0705_056_130311_1972_29_ph_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 360
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50554
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "126/481/medium_cd0705_056_130311_1972_29_ph_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 864
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 129061
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "126/481/medium_thumbnail_cd0705_056_130311_1972_29_ph_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 216
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 37793
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "126/481/small_thumbnail_cd0705_056_130311_1972_29_ph_firgrove_mill_engine.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 72
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 30492
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "126/481/Firgrove_Mill_tandem_compound_condensing_engine__made_by_J.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3744
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5616
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63129294
+              }
+            },
+            "modified": 1726071146000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-07-24 11:10:37"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "steam engine"
+      },
+      {
+        "type": "object name",
+        "value": "steam engine"
+      }
+    ],
+    "summary": {
+      "title": "Firgrove Mill Steam Engine"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Firgrove Mill Steam Engine"
+      }
+    ]
+  },
+  "id": "co8404994",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co8404994/firgrove-mill-steam-engine"
+  },
+  "relationships": {},
+  "type": "objects"
+}

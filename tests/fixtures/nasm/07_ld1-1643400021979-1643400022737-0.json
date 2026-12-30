@@ -1,0 +1,370 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv90a260a5b-3aca-47fc-b7d4-57fad51f09f4",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_001-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf468226225-6c6d-4c04-a2a2-798dec21f0bd",
+            "height": 3520,
+            "id": "media:NASM-60AE43E98C262_001-000001",
+            "idsId": "NASM-60AE43E98C262_001-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_001-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_001-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_001-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_001-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_002-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf48c34e331-5f2d-4309-9d89-d8964c691041",
+            "height": 3520,
+            "id": "media:NASM-60AE43E98C262_002-000001",
+            "idsId": "NASM-60AE43E98C262_002-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_002-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_002-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_002-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_002-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_003-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf47eeac180-2438-4e49-87fc-a25181d5ab1a",
+            "height": 3627,
+            "id": "media:NASM-60AE43E98C262_003-000001",
+            "idsId": "NASM-60AE43E98C262_003-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5472x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_003-000001.jpg",
+                "width": 5472
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_003-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_003-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_003-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_004-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf46095b3fc-0c81-4fee-91a8-792618826b44",
+            "height": 3520,
+            "id": "media:NASM-60AE43E98C262_004-000001",
+            "idsId": "NASM-60AE43E98C262_004-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_004-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_004-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_004-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_004-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_005-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf41bb87cf6-de44-4445-b83d-8637f8db25bd",
+            "height": 3520,
+            "id": "media:NASM-60AE43E98C262_005-000001",
+            "idsId": "NASM-60AE43E98C262_005-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_005-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_005-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_005-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_005-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_006-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf4ec001f9e-ce07-4ebd-8d60-c07914dc3f82",
+            "height": 3520,
+            "id": "media:NASM-60AE43E98C262_006-000001",
+            "idsId": "NASM-60AE43E98C262_006-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_006-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_006-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_006-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_006-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_007-000001",
+            "extDescrAccessibility": "220mm l,2mm w; ca.1917; curved metal; black; bubble type",
+            "guid": "http://n2t.net/ark:/65665/gf44fb715b0-72c3-495f-bd40-b188a5185928",
+            "height": 3520,
+            "id": "media:NASM-60AE43E98C262_007-000001",
+            "idsId": "NASM-60AE43E98C262_007-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3648x3648",
+                "height": 3648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_007-000001.jpg",
+                "width": 3648
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_007-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-60AE43E98C262_007-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-60AE43E98C262_007-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          }
+        ],
+        "mediaCount": 7
+      },
+      "record_ID": "nasm_A19570519000",
+      "record_link": "http://n2t.net/ark:/65665/nv90a260a5b-3aca-47fc-b7d4-57fad51f09f4",
+      "title": {
+        "content": "Indicator, Bank",
+        "label": "Object Name"
+      },
+      "title_sort": "INDICATOR, BANK",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the Department of Commerce",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1917",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19570519000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "H. Tinsley & Co.",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "220mm l,2mm w; curved metal; black; bubble type",
+          "label": "Physical Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "INSTRUMENTS-Flight Management",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Non-Magnetic White Metal Alloy, Ferrous Alloy, Paint, Unknown Liquid, Possible Plaster, Plastic",
+          "label": "Materials"
+        },
+        {
+          "content": "3-D: 21.6 × 5.7 × 2.1cm (8 1/2 × 2 1/4 × 13/16 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United Kingdom",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1910s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United Kingdom",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "H. Tinsley & Co."
+      ],
+      "object_type": [
+        "Flight instruments"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United Kingdom"
+      ],
+      "topic": [
+        "Navigation"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Instruments"
+      ]
+    }
+  },
+  "docSignature": "e97bd5d6dbaa2ff5d910a6bbfce016f6",
+  "hash": "01835964ba6ec317636ffdb3f3cbbf77d83b80da",
+  "id": "ld1-1643400021979-1643400022737-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Indicator, Bank",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19570519000",
+  "version": ""
+}

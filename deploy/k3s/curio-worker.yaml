@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: curio-worker
+  namespace: curio
+  labels:
+    app: curio-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: curio-worker
+  template:
+    metadata:
+      labels:
+        app: curio-worker
+    spec:
+      imagePullSecrets:
+        - name: registry-credentials
+      containers:
+        - name: curio-worker
+          image: registry.javalent.com/curio-worker:v2
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: WORKER_ID
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          envFrom:
+            - configMapRef:
+                name: curio-config
+            - secretRef:
+                name: curio-secrets
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi

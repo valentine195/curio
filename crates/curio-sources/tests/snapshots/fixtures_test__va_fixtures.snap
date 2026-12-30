@@ -1,0 +1,1096 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "va",
+    "external_id": "O498879",
+    "source_url": "https://collections.vam.ac.uk/item/O498879/",
+    "title": "jar",
+    "object_type": "jar",
+    "display_date": "206 BC - 220",
+    "year_start": -206,
+    "year_end": -206,
+    "summary": "Jar, painted earthenware, China, Han dynasty, 206 BC - 220",
+    "medium": null,
+    "dimensions_display": "Height: 25.4 cm; Diameter: 17.8 cm",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 60,
+    "attributes": {
+      "accession_number": [
+        "C.626-1925"
+      ],
+      "location": [
+        "In Store"
+      ],
+      "physical_description": [
+        "Jar of earthenware with cylindrical body, painted with three rows of alternate red and white scrolls."
+      ],
+      "place": [
+        "China"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2019MK2911/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2019MK2911",
+        "alt_text": "Jar, painted earthenware, China, Han dynasty, 206 BC - 220",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "ceramics",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "earthenware",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "earthenware",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painting",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O498878",
+    "source_url": "https://collections.vam.ac.uk/item/O498878/",
+    "title": "jar",
+    "object_type": "jar",
+    "display_date": "206 BC-221 AD",
+    "year_start": -206,
+    "year_end": -206,
+    "summary": "Jar, earthenware painted in coloured slips, China, Han dynasty (206 BC-221 AD)",
+    "medium": "Earthenware painted in coloured slips",
+    "dimensions_display": "Height: 22.9 cm; Diameter: 17.1 cm",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "C.627-1925"
+      ],
+      "credit_line": [
+        "Given by Mr J. Ritchie"
+      ],
+      "location": [
+        "Ceramics, Room 137, The Curtain Foundation Gallery"
+      ],
+      "physical_description": [
+        "Jar of earthenware, painted with scrolls in red and white slips. Cylindrical body with sloping top."
+      ],
+      "place": [
+        "China"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown",
+        "sort_name": "Unknown",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2010EA5630/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2010EA5630",
+        "alt_text": "Jar, earthenware painted in coloured slips, China, Han dynasty (206 BC-221 AD)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "ceramics",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "earthenware",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "earthenware",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "painted",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "han",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O497050",
+    "source_url": "https://collections.vam.ac.uk/item/O497050/",
+    "title": "vase",
+    "object_type": "vase",
+    "display_date": "206 BC-220 AD",
+    "year_start": -206,
+    "year_end": -206,
+    "summary": "Vase, glazed stoneware, China, Han dynasty, 206 BC-220 AD",
+    "medium": "Lead glazed stoneware",
+    "dimensions_display": "Height: 15.2 cm; Diameter: 13.3 cm",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 60,
+    "attributes": {
+      "accession_number": [
+        "C.174-1909"
+      ],
+      "location": [
+        "In Store"
+      ],
+      "physical_description": [
+        "Vase of red stoneware, covered with a green red glaze. Bulbous body incised with horizontal bands round the body and shoulder."
+      ],
+      "place": [
+        "China"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2019MK3314/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2019MK3314",
+        "alt_text": "Vase, glazed stoneware, China, Han dynasty, 206 BC-220 AD",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "ceramics",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "vases",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "stoneware",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "glazing",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O507242",
+    "source_url": "https://collections.vam.ac.uk/item/O507242/",
+    "title": "textile design",
+    "object_type": "textile design",
+    "display_date": "mid 19th century",
+    "year_start": 1800,
+    "year_end": 1899,
+    "summary": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+    "medium": "drawing",
+    "dimensions_display": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "358:69"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Design for a damask cloth, one of a group of over 725 designs."
+      ],
+      "place": [
+        "Scotland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Neil Paton",
+        "sort_name": "Joseph Neil Paton",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2016JL6700/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2016JL6700",
+        "alt_text": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "scotland",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O507241",
+    "source_url": "https://collections.vam.ac.uk/item/O507241/",
+    "title": "textile design",
+    "object_type": "textile design",
+    "display_date": "mid 19th century",
+    "year_start": 1800,
+    "year_end": 1899,
+    "summary": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+    "medium": "drawing",
+    "dimensions_display": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "358:70"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Design for a damask cloth, one of a group of over 725 designs."
+      ],
+      "place": [
+        "Scotland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Neil Paton",
+        "sort_name": "Joseph Neil Paton",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2016JL6702/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2016JL6702",
+        "alt_text": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "scotland",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O160494",
+    "source_url": "https://collections.vam.ac.uk/item/O160494/",
+    "title": "vase",
+    "object_type": "vase",
+    "display_date": "ca. 1580-1590",
+    "year_start": 1580,
+    "year_end": 1590,
+    "summary": "Fluted vase with arched scroll handle, lions' masks and short spout, made in Fontana or Patanazzi workshops, Urbino, about 1580-90, tin-glazed earthenware",
+    "medium": "Tin-glazed earthenware",
+    "dimensions_display": "Height: 29.5 cm; Diameter: 14.5 cm",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "4291-1857"
+      ],
+      "location": [
+        "Ceramics, Room 137, The Curtain Foundation Gallery"
+      ],
+      "physical_description": [
+        "Vase, fluted, with arched scroll handle above the mouth springing from two applied moulded lions' masks, and short spout with grotesque mask in relief below it."
+      ],
+      "place": [
+        "Urbino"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Fontana Workshop",
+        "sort_name": "Fontana Workshop",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Workshop of the Patanazzi family",
+        "sort_name": "Workshop of the Patanazzi family",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2008BR9918/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2008BR9918",
+        "alt_text": "Fluted vase with arched scroll handle, lions' masks and short spout, made in Fontana or Patanazzi workshops, Urbino, about 1580-90, tin-glazed earthenware",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "ceramics",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "maiolica",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "earthenware",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "tin glaze",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O43961",
+    "source_url": "https://collections.vam.ac.uk/item/O43961/",
+    "title": "Design for a tile for the Omega Workshop",
+    "object_type": "design",
+    "display_date": "c. 1918",
+    "year_start": 1918,
+    "year_end": 1918,
+    "summary": "The Omega Workshops Ltd were founded in 1913 by Roger Fry. It was composed of a group of artists (including Vanessa Bell and Duncan Grant) who designed furniture, pottery, carpets, textiles, stained glass and whole schemes of interior decoration. The Omega designs were ahead of their time and set a fashion for abstract and geometric patterns",
+    "medium": "Watercolour on paper",
+    "dimensions_display": "Height: 22.7 cm; Width: 17.8 cm",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 45,
+    "attributes": {
+      "accession_number": [
+        "E.22-1987"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level D"
+      ],
+      "physical_description": [
+        "Watercolour design for an Omega Workshops tile"
+      ],
+      "place": [
+        "England"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Grant, Duncan",
+        "sort_name": "Grant, Duncan",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Omega Workshops",
+        "sort_name": "Omega Workshops",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "tiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "watercolour (paint)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "watercolour painting",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O162061",
+    "source_url": "https://collections.vam.ac.uk/item/O162061/",
+    "title": "dish",
+    "object_type": "dish",
+    "display_date": "1570-1580",
+    "year_start": 1570,
+    "year_end": 1580,
+    "summary": "Dish on high foot, painted with grotesques and subject from Caesar' Gallic Wars, made in Patanazzi or Fontana workshops, Urbino, 1570-80, tin-glazed earthenware",
+    "medium": "Tin-glazed earthenware",
+    "dimensions_display": "Height: 8.5 cm; Diameter: 24.5 cm",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "C.2259-1910"
+      ],
+      "credit_line": [
+        "Bequeathed by George Salting, Esq."
+      ],
+      "location": [
+        "Ceramics, Room 137, The Curtain Foundation Gallery"
+      ],
+      "physical_description": [
+        "Dish painted with grotesques and the enthroned Caesar attended by two Roman soldiers, receiving five bearded gauls."
+      ],
+      "place": [
+        "Urbino"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Fontana Workshop",
+        "sort_name": "Fontana Workshop",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Workshop of the Patanazzi family",
+        "sort_name": "Workshop of the Patanazzi family",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2007BM7598/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2007BM7598",
+        "alt_text": "Dish on high foot, painted with grotesques and subject from Caesar' Gallic Wars, made in Patanazzi or Fontana workshops, Urbino, 1570-80, tin-glazed earthenware",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "ceramics",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "maiolica",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "earthenware",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "tin glaze",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O499694",
+    "source_url": "https://collections.vam.ac.uk/item/O499694/",
+    "title": "Pearl Park Scriptures, Lao Tsu",
+    "object_type": "drawing",
+    "display_date": "2005",
+    "year_start": 2005,
+    "year_end": 2005,
+    "summary": "Roman Verostko (born 1929 USA) was one of the earliest artists experimenting with algorithmic art - work created using an algorithm or set of instructions written by the artist - and has been a key figure in its development. He was a member of the ‘The Algorists’, a term coined in 1995 to describe a set of artists, who, since the 1960s and 1970s, had been working with a shared interest in the use of bespoke software for generating art using the computer. Verostko developed his own software to control a pen plotter, a mechanical device that holds a pen or brush and is linked to a computer that controls its movement. The glyphs on the right of this image were created using a computer code that attributed a glyph, or written symbol, to each letter of the alphabet. Translated, the text is a quotation from a Chinese classic text the Tao Te Ching, which reads ‘So it is that existence and non-existence give birth the one to (the idea of) the other; that difficulty and ease produce the one the other - that height and lowness arise from the contrast of the one with the other; that musical notes and tones become harmonious through the relation of one with another’ (Tao Te Ching, by Lao-tzu, translated by J. Legge, Sacred Books of the East, Vol 39, [1891] ). Both the drawing and the glyphs were drawn using the pen plotter.",
+    "medium": "Pen and ink plotter drawing",
+    "dimensions_display": "Height: 50.6 cm; Width: 76.0 cm",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 85,
+    "attributes": {
+      "accession_number": [
+        "E.307-2009"
+      ],
+      "credit_line": [
+        "Given anonymously"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Blue and green pen and ink plotter drawing on paper, with two columns of glyphs on the right."
+      ],
+      "place": [
+        "USA"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Roman Verostko",
+        "sort_name": "Roman Verostko",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2009CD9437/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2009CD9437",
+        "alt_text": "Pen and ink plotter drawing on paper, 'Pearl Park Scriptures, Lao Tsu', by Roman Verostko, 2005.",
+        "width": null,
+        "height": null,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "computer art",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper (fiber product)",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "coloured ink",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "plotter drawing",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "computer-generated",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O499563",
+    "source_url": "https://collections.vam.ac.uk/item/O499563/",
+    "title": "print",
+    "object_type": "print",
+    "display_date": "2002",
+    "year_start": 2002,
+    "year_end": 2002,
+    "summary": "'blue skies, nothing but blue skies'; Christmas card by Howard Hodgkin; 2002",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 60,
+    "attributes": {
+      "accession_number": [
+        "E.284:2-2005"
+      ],
+      "credit_line": [
+        "Given by Momart Ltd"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level E"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2006AY5813/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2006AY5813",
+        "alt_text": "'blue skies, nothing but blue skies'; Christmas card by Howard Hodgkin; 2002",
+        "width": null,
+        "height": null,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "va",
+    "external_id": "O499562",
+    "source_url": "https://collections.vam.ac.uk/item/O499562/",
+    "title": "print",
+    "object_type": "print",
+    "display_date": "2002",
+    "year_start": 2002,
+    "year_end": 2002,
+    "summary": "'blue skies, nothing but blue skies'; Christmas card by Howard Hodgkin; 2002",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 60,
+    "attributes": {
+      "accession_number": [
+        "E.284:3-2005"
+      ],
+      "credit_line": [
+        "Given by Momart Ltd"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level E"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2006AY5813/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2006AY5813",
+        "alt_text": "'blue skies, nothing but blue skies'; Christmas card by Howard Hodgkin; 2002",
+        "width": null,
+        "height": null,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "va",
+    "external_id": "O507240",
+    "source_url": "https://collections.vam.ac.uk/item/O507240/",
+    "title": "textile design",
+    "object_type": "textile design",
+    "display_date": "mid 19th century",
+    "year_start": 1800,
+    "year_end": 1899,
+    "summary": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+    "medium": "drawing",
+    "dimensions_display": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "358:71"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Design for a damask cloth, one of a group of over 725 designs."
+      ],
+      "place": [
+        "Scotland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Neil Paton",
+        "sort_name": "Joseph Neil Paton",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2016JL6701/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2016JL6701",
+        "alt_text": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "scotland",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O507239",
+    "source_url": "https://collections.vam.ac.uk/item/O507239/",
+    "title": "textile design",
+    "object_type": "textile design",
+    "display_date": "mid 19th century",
+    "year_start": 1800,
+    "year_end": 1899,
+    "summary": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+    "medium": "drawing",
+    "dimensions_display": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "358:72"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Design for a damask cloth, one of a group of over 725 designs."
+      ],
+      "place": [
+        "Scotland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Neil Paton",
+        "sort_name": "Joseph Neil Paton",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2016JL6398/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2016JL6398",
+        "alt_text": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "scotland",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O507238",
+    "source_url": "https://collections.vam.ac.uk/item/O507238/",
+    "title": "textile design",
+    "object_type": "textile design",
+    "display_date": "mid 19th century",
+    "year_start": 1800,
+    "year_end": 1899,
+    "summary": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+    "medium": "drawing",
+    "dimensions_display": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "358:73"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Design for a damask cloth, one of a group of over 725 designs."
+      ],
+      "place": [
+        "Scotland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Neil Paton",
+        "sort_name": "Joseph Neil Paton",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2016JL6464/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2016JL6464",
+        "alt_text": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "scotland",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "aat"
+      }
+    ]
+  },
+  {
+    "source_id": "va",
+    "external_id": "O507237",
+    "source_url": "https://collections.vam.ac.uk/item/O507237/",
+    "title": "textile design",
+    "object_type": "textile design",
+    "display_date": "mid 19th century",
+    "year_start": 1800,
+    "year_end": 1899,
+    "summary": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+    "medium": "drawing",
+    "dimensions_display": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 70,
+    "attributes": {
+      "accession_number": [
+        "358:74"
+      ],
+      "location": [
+        "Prints & Drawings Study Room, level C"
+      ],
+      "physical_description": [
+        "Design for a damask cloth, one of a group of over 725 designs."
+      ],
+      "place": [
+        "Scotland"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Neil Paton",
+        "sort_name": "Joseph Neil Paton",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "iiif",
+        "url": "https://framemark.vam.ac.uk/collections/2016JL6463/full/800,/0/default.jpg",
+        "iiif_base_url": "https://framemark.vam.ac.uk/collections/2016JL6463",
+        "alt_text": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century. One of a group of over 725 designs, (356:1 to 371:2)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "textiles",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "designs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "drawings",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "scotland",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "paper",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "drawing",
+        "vocabulary": "aat"
+      }
+    ]
+  }
+]

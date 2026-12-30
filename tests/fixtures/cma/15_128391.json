@@ -1,0 +1,743 @@
+{
+  "accession_date": "1951-08-09T00:00:00",
+  "accession_number": "1951.355",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2010-02-01T19:39:12",
+      "full": {
+        "filesize": "76291416",
+        "height": "4622",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt0_full.tif",
+        "width": "5500"
+      },
+      "print": {
+        "filesize": "6943145",
+        "height": "2857",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt0_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "650925",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt0_web.jpg",
+        "width": "1063"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2010-02-01T19:51:10",
+      "full": {
+        "filesize": "82714576",
+        "height": "4827",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt1_full.tif",
+        "width": "5710"
+      },
+      "print": {
+        "filesize": "8068665",
+        "height": "2874",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt1_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "660034",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt1_web.jpg",
+        "width": "1056"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2007-01-22T19:25:53",
+      "full": {
+        "filesize": "49596288",
+        "height": "3737",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt2_full.tif",
+        "width": "4421"
+      },
+      "print": {
+        "filesize": "6468995",
+        "height": "2874",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt2_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "641652",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt2_web.jpg",
+        "width": "1056"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2007-01-22T19:36:28",
+      "full": {
+        "filesize": "59968968",
+        "height": "4986",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt3_full.tif",
+        "width": "4007"
+      },
+      "print": {
+        "filesize": "6285859",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt3_print.jpg",
+        "width": "2732"
+      },
+      "web": {
+        "filesize": "453074",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt3_web.jpg",
+        "width": "718"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2007-01-22T19:47:25",
+      "full": {
+        "filesize": "75528264",
+        "height": "6144",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt4_full.tif",
+        "width": "4096"
+      },
+      "print": {
+        "filesize": "5232293",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt4_print.jpg",
+        "width": "2267"
+      },
+      "web": {
+        "filesize": "350519",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_alt4_web.jpg",
+        "width": "595"
+      }
+    }
+  ],
+  "alternate_titles": [
+    "A Music Party"
+  ],
+  "artists_tags": [
+    "male"
+  ],
+  "artlens_description": null,
+  "athena_id": 128391,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "Smith, John. <em>A Catalogue Raisonné of the Works of the Most Eminent Dutch, Flemish and French Painters;</em> In Which Is Included a Short Biographical Notice of the Artists, with a Copious Description of Their Principal Pictures; a Statement of the Prices at Which Such Pictures Have Been Sold at Public Sales on the Continent and in England; a Reference to the Galleries and Private Collections, in Which a Large Portion Are at Present; and the Names of the Artists by Whom They Have Been Engraved; to Which Is Added, a Brief Notice of the Scholars &amp; Imitators of the Great Masters of the Above Schools. London: Smith and Son, 1829.",
+      "page_number": "Mentioned: v. IX, p. 571, no. 27",
+      "url": null
+    },
+    {
+      "citation": "Hofstede de Groot, C. Beschreibendes und kritisches verzeichnis der werke des hervorragendsten holländischen Maler des XVII. Jahrhunderts; nach dem muster. Esslingen, Germany: a. N.: P. Neff, 1907.",
+      "page_number": "Reproduced: p. 518, no. 157; vol. 1",
+      "url": null
+    },
+    {
+      "citation": "Rudder, Arthur de. <em>Pieter de Hooch et son œuvre.</em> Bruxelles, Belgium: G. van Oest &amp; cie, 1914.",
+      "page_number": "Reproduced: p. 101",
+      "url": null
+    },
+    {
+      "citation": "Burchfield, Louise H. \"The Music Party by de Hooch, \" The Bulletin of the Cleveland Museum of Art XXXIX, no. 6 (June, 1952): 121-123",
+      "page_number": "Reproduced: p. 118",
+      "url": null
+    },
+    {
+      "citation": "Newark Museum. <em>Old Masters from American Collections : [exhibition] the Newark Museum, November 22, 1955-January 2, 1956</em>. Newark, N.J.: Museum, 1955.",
+      "page_number": "Mentioned: cat. no. 13",
+      "url": null
+    },
+    {
+      "citation": "Staring, Adolph. <em>De Hollanders thuis, gezelschapstukken uit drie eeuwen</em>. 's-Gravenhage, Netherlands: M. Nijhoff, 1956.",
+      "page_number": "Reproduced: p. 86, pl. X",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+      "page_number": "Mentioned and Reproduced: cat. no. 447",
+      "url": "https://archive.org/details/CMAHandbook1958/page/n82"
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+      "page_number": "Reproduced: p. 126",
+      "url": "https://archive.org/details/CMAHandbook1966/page/n150"
+    },
+    {
+      "citation": "William Rockhill Nelson Gallery of Art and Mary Atkins Museum of Fine Arts, and Ralph T. Coe. <em>Paintings of 17th Century Dutch Interiors</em>. Kansas City: The Museum, 1967.",
+      "page_number": "Reproduced: cat. no. 5,  p. 13, Listed p. 22",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+      "page_number": "Reproduced: p. 126",
+      "url": "https://archive.org/details/CMAHandbook1969/page/n150"
+    },
+    {
+      "citation": "Praz, Mario. <em>Conversation Pieces; A Survey of the Informal Group Portrait in Europe and America</em>. University Park: Pennsylvania State University Press, 1971.",
+      "page_number": "Mentioned: p. 184; reproduced: pl. 151",
+      "url": null
+    },
+    {
+      "citation": "Eikemeier, Peter. \"Das Familienbildnis des Emanuel de Witte in der Alten Pinakothek.\" <em>Pantheon</em> XXXII (1974): 255-261.",
+      "page_number": "Mentioned: p. 260, n. 6",
+      "url": null
+    },
+    {
+      "citation": "Thornton, Peter. <em>Seventeenth-Century Interior Decoration in England, France, and Holland.</em> New Haven, CT: Published for the Paul Mellon Centre for Studies in British Art by Yale University Press, 1978.",
+      "page_number": "Reproduced: p. 42, fig. 48; mentioned: p. 405, n. 48",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+      "page_number": "Reproduced: p. 162",
+      "url": "https://archive.org/details/CMAHandbook1978/page/n182"
+    },
+    {
+      "citation": "Sutton, Peter C. <em>Pieter De Hooch (1629-1684)</em>. Thesis Yale University. 1979.",
+      "page_number": "Mentioned: v. 1, p. 51-54, 57; v. 2, p. 73-74, no. 54; reproduced: v. 3, p. 20, fig. 54",
+      "url": null
+    },
+    {
+      "citation": "Sutton, Peter C. <em>Pieter De Hooch: Complete Edition</em>. Oxford, UK: Phaidon, 1980.",
+      "page_number": "Mentioned: p. 28-30, 92, no. 53; reproduced: pl. XII, pl. 57",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Catalogue of Paintings, Part 3: European Paintings of the 16th, 17th, and 18th Centuries</em>. Cleveland, OH: The Cleveland Museum of Art, 1982.",
+      "page_number": "Reproduced: p. 246; Mentioned: p. 247-248",
+      "url": null
+    },
+    {
+      "citation": "Broos, B. P. J., Edwin Buijsen, and Rieke van Leeuwen. <em>Great Dutch Paintings from America</em>. The Hague: Mauritshuis, 1990.",
+      "page_number": "Mentioned and Reproduced: cat. no. 36, p. 305-309",
+      "url": null
+    },
+    {
+      "citation": "Seaton, Douglass. <em>Ideas and Styles in the Western Musical Tradition. </em>Mountain View, CA: Mayfield Pub. Co, 1991.",
+      "page_number": "Mentioned and reproduced: p. 172-173, fig. 13.1",
+      "url": null
+    },
+    {
+      "citation": "Ydema, Onno. <em>Carpets and Their Datings in Netherlandish Paintings 1540-1700.</em> Woodbridge, Suffolk, UK: Antique Collectors' Club, 1991.",
+      "page_number": "Reproduced: p. 52. fig. 45",
+      "url": null
+    },
+    {
+      "citation": "Fiero, Gloria K. <em>The Age of the Baroque and the European Enlightenment. </em>Dubuque, IA: Brown &amp; Benchmark, 1992.",
+      "page_number": "Reproduced: p. 53, fig. 22",
+      "url": null
+    },
+    {
+      "citation": "\"1993 Annual Report.\" <em>The Bulletin of the Cleveland Museum of Art</em> 81, no. 6 (1994): 143-218.",
+      "page_number": "Mentioned: p. 170",
+      "url": "https://www.jstor.org/stable/25161457"
+    },
+    {
+      "citation": "Thomson, John Mansfield, and Anthony Rowland-Jones. <em>The Cambridge Companion to the Recorder</em>. Cambridge, MA: Cambridge University Press, 1995.",
+      "page_number": "Reproduced: p. 82; Mentioned: p. 83",
+      "url": null
+    },
+    {
+      "citation": "Kersten, Michiel, Daniëlle H. A. C. Lokin, and Michiel Plomp. <em>Delft masters</em>, <em>Vermeer's contemporaries: illusionism through the conquest of light and space.</em> Zwolle: Waanders Publishers, 1996.",
+      "page_number": "Reproduced: p. 157; plate 152",
+      "url": null
+    },
+    {
+      "citation": "Wilschut, Arie Herman Josephus. <em>Sporen: Geschiedenis Voor Havo 4/5.</em> Groningen: Wolters-Noordhoff, 1996.",
+      "page_number": "Reproduced: p. 106, no. 17",
+      "url": null
+    },
+    {
+      "citation": "Peeters, Jan. <em>The Royal Palace of Amsterdam in Paintings of the Golden Age.</em> Amsterdam,, NL: Royal Palace, 1997.",
+      "page_number": "Reproduced: pl. 18a",
+      "url": null
+    },
+    {
+      "citation": "Sutton, Peter C. <em>Pieter De Hooch, 1629-1684.</em> Hartford, Conn: Dulwich Picture Gallery, Wadsworth Atheneum, 1998.",
+      "page_number": "Mentioned: p. 142-145",
+      "url": null
+    },
+    {
+      "citation": "Fiero, Gloria K. Faith, <em>Reason, and Power in the Early Modern World.</em> 3rd edition, New York, NY: McGraw Hill, 1998.",
+      "page_number": "Reproduced: p. 6, fig. 22",
+      "url": null
+    },
+    {
+      "citation": "Connell, Timothy C., and Jackson J. Spielvogel.<em> World Art Transparencies</em>. Cincinnati, OH: West Educational Publishing, 1998.",
+      "page_number": "Reproduced: p. 37",
+      "url": null
+    },
+    {
+      "citation": "Vries, Jan de. \"Luxury and Calvinism/Luxury and Capitalism: Supply and Demand for Luxury Goods in the Seventeenth-Century Dutch Republic.\" <em>The Journal of the Walters Art Museum </em>57 (1999): 73-85.",
+      "page_number": "Reproduced: p. 79, fig. 5",
+      "url": null
+    },
+    {
+      "citation": "Alpers, Svetlana. \"De Hooch: A View with a Room.\" <em>Art in America: An Illustrated Magazine </em>87, no. 6 (June 1999): 92-99.",
+      "page_number": "Mentioned and reproduced: p. 97-98",
+      "url": null
+    },
+    {
+      "citation": "Kühlenthal, Michael. <em>Ostasiatische und europäische Lacktechniken: internationale Tagung des Bayerischen Landesamtes für Denkmalpflege und des Deutschen Nationalkomitees von ICOMOS in Zusammenarbeit mit dem Tokyo National Research Institute of Cultural Properties, München, 11.-13. März 1999 = East Asian and European lacquer techniques : international conference of the Bavarian State Department of Historical Monuments and the German National Committee of ICOMOS together with the Tokyo National Research Institute of Cultural Properties, Munich, 11-13 March 1999.</em> München: Lipp, 2000.",
+      "page_number": "Mentioned and reproduced: p. 27, fig. 1",
+      "url": null
+    },
+    {
+      "citation": "Westermann, Mariët, C. Willemijn Fock, Eric Jan Sluijter, and H. Perry Chapman. <em>Art &amp; Home: Dutch Interiors in the Age of Rembrandt. </em>Denver, CO: Denver Art Museum, 2001.",
+      "page_number": "Reproduced: p. 142",
+      "url": null
+    },
+    {
+      "citation": "Hollander, Martha. <em>An Entrance for the Eyes: Space and Meaning in Seventeenth-Century Dutch Art.</em> Berkeley, CA: University of California Press, 2002.",
+      "page_number": "Mentioned: p. 156-157; Reproduced pl. XII",
+      "url": null
+    },
+    {
+      "citation": "Fiero, Gloria K. <em>Faith, Reason, and Power in the Early Modern World</em>. 4th edition, Boston, MA: McGraw-Hill, 2002.",
+      "page_number": "Reproduced: p. 7 fig. 23",
+      "url": null
+    },
+    {
+      "citation": "Giltaij, Jeroen, and Peter Hecht. <em>Senses and Sins: Dutch Painters of Daily Life in the Seventeenth Century. </em>Ostfildern-Ruit: Hatje Cantz, 2004.",
+      "page_number": "Reproduced: p. 67, fig. 60",
+      "url": null
+    },
+    {
+      "citation": "Franses, Michael, Rupert Waterhouse, and Christine Davis. <em>East to West: Textile-Art 2004.</em> London, UK: Textile &amp; Art Publications, 2004.",
+      "page_number": "Reproduced: p. 32, fig. 25",
+      "url": null
+    },
+    {
+      "citation": "Venturi, Robert, and Denise Scott Brown.<em> Architecture As Signs and Systems: For a Mannerist Time. </em>Cambridge,MA: Belknap Press of Harvard University Press, 2004.",
+      "page_number": "Reproduced: 9. 189, fig. 335 and 336",
+      "url": null
+    },
+    {
+      "citation": "Franses, Michael, Rupert Waterhouse, and Christine Davis. <em>East to West: Textile-Art 2004.</em> London, UK: Textile &amp; Art Publications, 2004.",
+      "page_number": "Reproduced: p.32, fig. 25",
+      "url": null
+    },
+    {
+      "citation": "Cunningham, Lawrence, and John J. Reich. <em>Culture and Values: A Survey of the Humanities.</em> Belmont, CA: Thomson/Wadsworth, 2006.",
+      "page_number": "Reproduced: p. 396, fig. 15.33",
+      "url": null
+    },
+    {
+      "citation": "Aynsley, Jeremy, and Charlotte Grant.<em> Imagined Interiors: Representing the Domestic Interior Since the Renaissance.</em> London, UK: V &amp; A Pub, 2006.",
+      "page_number": "Reproduced: p. 91, fig. 4.16",
+      "url": null
+    },
+    {
+      "citation": "Franits, Wayne E. <em>Pieter De Hooch: A Woman Preparing Bread and Butter for a Boy.</em> Los Angeles, CA: J. Paul Getty Museum, 2006.",
+      "page_number": "Reproduced: p. 23, fig. 18",
+      "url": null
+    },
+    {
+      "citation": "Shawe-Taylor, Desmond. <em>The Conversation Piece: Scenes of Fashionable Life.</em> London, UK: Royal Collection, 2009.",
+      "page_number": "Reproduced: p. 46, fig. 5",
+      "url": null
+    },
+    {
+      "citation": "Fiero, Gloria K. <em>Landmarks in Humanities.</em> Boston, Mass: McGraw-Hill Higher Education, 2009.",
+      "page_number": "Reproduced: p. 290, fig. 10.34",
+      "url": null
+    },
+    {
+      "citation": "Stevenson, Rachel. \"'At Home' with the Eameses.\" In <em>Camera Constructs: Photography, Architecture and the Modern City. </em>Andrew Higgott, and Timothy Wray, eds., 61-72. Burlington: Ashgate Pub. Co, 2012.",
+      "page_number": "Reproduced: p. 71, fig. 4.6",
+      "url": null
+    },
+    {
+      "citation": "Corrigan, Karina. \"Asia on the Heregracht: Furnishing Amsterdam with Asian Imports.\" In <em>Asia in Amsterdam: The Culture of Luxury in the Golden Age</em>. Jan van Campen, Femke Diercks, and Janet C. Blyberg, 123-132. New Haven, CT: Yale University Press, 2015.",
+      "page_number": "Mentioned: P. 127; reproduced: P. 125, fig. 2",
+      "url": null
+    },
+    {
+      "citation": "Brook, Timothy. \"Trading Places\" <em>Apollo: A Journal of the Arts </em>182, issue 636 (November 2015).",
+      "page_number": "Mentioned: p. 70-74; Reproduced: fig. 7",
+      "url": null
+    },
+    {
+      "citation": "Miller, Tony. \"17th Century Disruptors: The Dutch Rise to Dominance of the Chinese Porcelain Trade.\" <em>Arts of Asia</em> 47, no. 4 (July-August 2017): 103-117.",
+      "page_number": "Mentioned and reproduced: P. 103, fig. 1",
+      "url": null
+    },
+    {
+      "citation": "Amiel, Vincent. Naissances d'images: l'image dans l'image, des enluminures à la société des écrans. 2018.",
+      "page_number": "Mentioned: p. 60, footnote 13",
+      "url": ""
+    },
+    {
+      "citation": "Jansen, Anita, et. al. <em>Pieter De Hooch in Delft: From the Shadow of Vermeer. </em>Zwolle: WBOOKS, in cooperation with Museum Prinsenhof Delft, 2019.",
+      "page_number": "Reproduced: p. 188, fig. 24; Mentioned: p. 189",
+      "url": null
+    },
+    {
+      "citation": "Wolf, Norbert. <em>The Golden Age of Dutch and Flemish Painting</em>. Munich; London; New York: Prestel Verlag, 2019.",
+      "page_number": "Mentioned and reproduced: P. 207, fig. 168",
+      "url": ""
+    },
+    {
+      "citation": "Tillerot, Isabelle. Beautés arbitraires: essai sur l'imagination à l'époque moderne. 2021, 149.",
+      "page_number": "Mentioned and reproduced; pp. 148-149, fig. 51",
+      "url": ""
+    },
+    {
+      "citation": "<em>Paintings in the Cleveland Museum of Art: Picture Book No. 4 .</em> [Cleveland]: The Cleveland Museum of Art, 1952.",
+      "page_number": "Reproduced: p. 28",
+      "url": "https://archive.org/details/CMAPaintings1952/page/n29/mode/2up"
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "P - Netherlandish-Dutch",
+  "collection_mapped": "Dutch Painting",
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "1663",
+  "creation_date_earliest": 1663,
+  "creation_date_latest": 1663,
+  "creators": [
+    {
+      "biography": null,
+      "birth_year": "1629",
+      "creation_age": 34,
+      "death_year": "1684",
+      "description": "Pieter de Hooch (Dutch, 1629–1684)",
+      "extent": null,
+      "gender": "male",
+      "id": 2633,
+      "include_extent": false,
+      "last_updated_in_athena": "2022-09-21T17:13:21.883",
+      "name": "Pieter de Hooch",
+      "name_in_original_language": null,
+      "origin": "(Dutch, 1629–1684)",
+      "qualifier": null,
+      "role": "artist",
+      "use_in_caption": true,
+      "weight": 1
+    }
+  ],
+  "creditline": "Gift of the Hanna Fund",
+  "culture": [
+    "Netherlands"
+  ],
+  "current_loan": {},
+  "current_location": "215 French, German, and Dutch",
+  "date_added_to_oa": null,
+  "date_text": "1663",
+  "department": "European Painting and Sculpture",
+  "description": "The identity of the sitters remains unknown, although the marble floor and mantelpiece, the Transylvanian prayer rug on the table, and the silk clothes all point to the family’s considerable wealth. Furthermore, the richly carved chest at the right supports Chinese vases and Japanese lacquered boxes, a reference to the flourishing Dutch trade with Asia. Music making often took place at home, and its appearance here also signifies the harmoniousness of the family.",
+  "did_you_know": "During this period, the Dutch Republic was the richest, most urbanized nation.",
+  "dimensions": {
+    "framed": {
+      "depth": 0.07,
+      "depth_inch": 2,
+      "depth_inch_fraction": 0.75,
+      "height": 1.245,
+      "height_inch": 49,
+      "height_inch_fraction": 0.0,
+      "width": 1.425,
+      "width_inch": 56,
+      "width_inch_fraction": 0.125
+    },
+    "unframed": {
+      "height": 0.987,
+      "height_inch": 38,
+      "height_inch_fraction": 0.875,
+      "width": 1.167,
+      "width_inch": 45,
+      "width_inch_fraction": 0.9375
+    }
+  },
+  "dimensions_searchable": {
+    "depth": 7.0,
+    "extent": "Framed",
+    "height": 124.5,
+    "length": 0.0,
+    "width": 142.5
+  },
+  "early_education_description": null,
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>Dutch Painting, The Golden Age</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 5-February 27, 1955).",
+        "id": 300448,
+        "opening_date": "1955-01-05T05:00:00",
+        "title": "Dutch Painting, The Golden Age"
+      },
+      {
+        "description": "<i>Old Masters from American Collections</i>. Newark Museum, Newark, NJ (organizer) (November 20, 1955-January 2, 1956).",
+        "id": 335898,
+        "opening_date": "1955-11-20T05:00:00",
+        "title": "Old Masters from American Collections"
+      },
+      {
+        "description": "<i>25th Anniversary Exhibition</i>. Joslyn Art Museum, Omaha, NE (organizer) (November 29, 1956-January 2, 1957).",
+        "id": 335895,
+        "opening_date": "1956-11-29T05:00:00",
+        "title": "25th Anniversary Exhibition"
+      },
+      {
+        "description": "<i>In Memoriam: Leonard C. Hanna, Jr.</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 4-April 7, 1958).",
+        "id": 301477,
+        "opening_date": "1958-03-04T05:00:00",
+        "title": "In Memoriam: Leonard C. Hanna, Jr."
+      },
+      {
+        "description": "<i>Paintings of 17th Century Dutch Interiors</i>. The Nelson-Atkins Museum of Art (organizer) (November 30, 1967-January 7, 1968).",
+        "id": 335901,
+        "opening_date": "1967-11-30T05:00:00",
+        "title": "Paintings of 17th Century Dutch Interiors"
+      },
+      {
+        "description": "<i>Dutch Art and Life in the Seventeenth Century</i>. The Cleveland Museum of Art, Cleveland, OH (July 10-September 2, 1973).",
+        "id": 301805,
+        "opening_date": "1973-07-10T04:00:00",
+        "title": "Dutch Art and Life in the Seventeenth Century"
+      },
+      {
+        "description": "<i>Lutes, Lovers, and Lyres: Musical Imagery in the Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (February 14-June 11, 1989).",
+        "id": 310235,
+        "opening_date": "1989-02-14T05:00:00",
+        "title": "Lutes, Lovers, and Lyres: Musical Imagery in the Collection"
+      },
+      {
+        "description": "<i>Hollandse Meesters uit Ametrika (Great Dutch Paintings in America)</i>. Mauritshuis, The Hague, Netherlands (co-organizer) (September 25, 1990-January 13, 1991); The Fine Arts Museums of San Francisco, San Francisco, CA (organizer) (co-organizer) (February 16-May 5, 1991).",
+        "id": 335904,
+        "opening_date": "1990-09-25T04:00:00",
+        "title": "Hollandse Meesters uit Ametrika (Great Dutch Paintings in America)"
+      },
+      {
+        "description": "<i>Delft Masters: Vermeer's Contemporaries</i>. Museum Prinsenhof Delft (organizer) (March 1-June 2, 1996).",
+        "id": 380201,
+        "opening_date": "1996-03-01T05:00:00",
+        "title": "Delft Masters: Vermeer's Contemporaries"
+      },
+      {
+        "description": "<i>Pieter de Hooch</i>. Dulwich Picture Gallery, London , United Kingdom of Great Britain and Northern Ireland (August 26-November 15, 1998); Wadsworth Atheneum Museum of Art, Hartford, CT (organizer) (December 20, 1998-March 14, 1999).",
+        "id": 218067,
+        "opening_date": "1998-08-26T00:00:00",
+        "title": "Pieter de Hooch"
+      },
+      {
+        "description": "<i>Masterpieces of European Painting from the Cleveland Museum of Art</i>. Maltz Museum of Jewish Heritage, Beachwood, OH (March 29-July 8, 2007).",
+        "id": 179662,
+        "opening_date": "2007-03-29T00:00:00",
+        "title": "Masterpieces of European Painting from the Cleveland Museum of Art"
+      },
+      {
+        "description": "<i>Asia in Amsterdam</i>. Rijksmuseum, Amsterdam, Netherlands (organizer) (October 17, 2015-January 17, 2016).",
+        "id": 215380,
+        "opening_date": "2015-10-17T00:00:00",
+        "title": "Asia in Amsterdam"
+      },
+      {
+        "description": "<i>Pieter de Hooch in Delft: From the Shadow of Vermeer</i>. Museum Prinsenhof Delft, Delft, Netherlands (organizer) (October 11, 2019-February 16, 2020).",
+        "id": 312555,
+        "opening_date": "2019-10-11T04:00:00",
+        "title": "Pieter de Hooch in Delft: From the Shadow of Vermeer"
+      }
+    ],
+    "legacy": [
+      {
+        "description": "Delft Masters: Vermeer's Contemporaries, Delft, Municipal Museum Het Prinsenhof, March 1 - June 9, 1996: [ p. refs. in accompanying book, see under literature].",
+        "opening_date": "1996-03-01T00:00:00"
+      },
+      {
+        "description": "Giltaij, Jeroen. Senses and Sins: Dutch Painters of Daily Life in the Seventeenth Century (Ostfildern-Ruit, Germany: Hatje Cantz, c2004), p. 237, fig. 1.",
+        "opening_date": "2004-01-01T00:00:00"
+      },
+      {
+        "description": "Maltz Museum of Jewish Heritage (March 29, 2007 - July 8, 2007): \"Masterpieces of European Painting from the Cleveland Museum of Art\"",
+        "opening_date": "2007-03-29T00:00:00"
+      },
+      {
+        "description": "British Institution, London, United Kingdom (1829).",
+        "opening_date": null
+      }
+    ]
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1951.355-portrait-of-a-family"
+    ],
+    "wikidata": []
+  },
+  "find_spot": null,
+  "former_accession_numbers": [],
+  "gallery_donor_text": "Samuel Rosenthal Family Gallery",
+  "has_conservation_images": false,
+  "id": 128391,
+  "image_credit": null,
+  "images": {
+    "annotation": null,
+    "full": {
+      "filename": "1951.355_full.tif",
+      "filesize": "478282288",
+      "height": "11594",
+      "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_full.tif",
+      "width": "13750"
+    },
+    "print": {
+      "filename": "1951.355_print.jpg",
+      "filesize": "2369926",
+      "height": "2867",
+      "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_print.jpg",
+      "width": "3400"
+    },
+    "web": {
+      "filename": "1951.355_web.jpg",
+      "filesize": "188537",
+      "height": "759",
+      "url": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_web.jpg",
+      "width": "900"
+    }
+  },
+  "impression": null,
+  "inscriptions": [
+    {
+      "inscription": "Signed lower left: \"P D HOOCH/ 63\"",
+      "inscription_remark": null,
+      "inscription_translation": null,
+      "sortorder": null
+    }
+  ],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": false,
+  "is_nazi_era_provenance": true,
+  "last_updated_in_athena": "2025-12-18T06:28:06.75",
+  "legal_status": "accessioned",
+  "measurements": "Framed: 124.5 x 142.5 x 7 cm (49 x 56 1/8 x 2 3/4 in.); Unframed: 98.7 x 116.7 cm (38 7/8 x 45 15/16 in.)",
+  "medium_mapped": "oil on canvas",
+  "models": null,
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": null,
+      "description": "James A. Stuart-Wortley-Mackenzie, First Baron Wharncliffe (1776-1845), 1833;",
+      "footnotes": null,
+      "sortorder": 1
+    },
+    {
+      "citations": [],
+      "date": null,
+      "description": "John Smith, London;",
+      "footnotes": null,
+      "sortorder": 2
+    },
+    {
+      "citations": [],
+      "date": null,
+      "description": "William Theobald, London, 1842 (sale: Christies’s, London, May 10, 1851, no. 76);",
+      "footnotes": null,
+      "sortorder": 3
+    },
+    {
+      "citations": [],
+      "date": null,
+      "description": "private collection, Yorkshire;",
+      "footnotes": null,
+      "sortorder": 4
+    },
+    {
+      "citations": [],
+      "date": null,
+      "description": "E. E. Cook, Bath;",
+      "footnotes": null,
+      "sortorder": 5
+    },
+    {
+      "citations": [],
+      "date": null,
+      "description": "[Scott & Fowles, New York], sold to the Cleveland Museum of Art, 1951.",
+      "footnotes": null,
+      "sortorder": 6
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "object",
+  "related_works": [],
+  "share_license_status": "CC0",
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "sortable_date": 1663,
+  "state_of_the_work": null,
+  "support_materials": [],
+  "technique": "oil on canvas",
+  "title": "Portrait of a Family Playing Music",
+  "tombstone": "Portrait of a Family Playing Music, 1663. Pieter de Hooch (Dutch, 1629–1684). Oil on canvas; framed: 124.5 x 142.5 x 7 cm (49 x 56 1/8 x 2 3/4 in.); unframed: 98.7 x 116.7 cm (38 7/8 x 45 15/16 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1951.355",
+  "type": "Painting",
+  "updated_at": "2026-05-29 06:37:49.737000",
+  "url": "https://clevelandart.org/art/1951.355",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "2011.227"
+      },
+      {
+        "accession_number": "2023.122"
+      },
+      {
+        "accession_number": "1998.107"
+      },
+      {
+        "accession_number": "2014.373"
+      },
+      {
+        "accession_number": "2017.65"
+      },
+      {
+        "accession_number": "2016.266.3"
+      },
+      {
+        "accession_number": "1960.117"
+      },
+      {
+        "accession_number": "1995.199.24.i"
+      },
+      {
+        "accession_number": "1933.27"
+      },
+      {
+        "accession_number": "1951.353"
+      },
+      {
+        "accession_number": "2013.335.a"
+      },
+      {
+        "accession_number": "2013.341.a"
+      },
+      {
+        "accession_number": "1915.682"
+      },
+      {
+        "accession_number": "1952.112"
+      },
+      {
+        "accession_number": "1939.170"
+      },
+      {
+        "accession_number": "1936.496"
+      },
+      {
+        "accession_number": "1935.267"
+      },
+      {
+        "accession_number": "2010.22"
+      },
+      {
+        "accession_number": "2016.266.6"
+      },
+      {
+        "accession_number": "2012.326"
+      }
+    ],
+    "updated_on": "2025-11-03T00:00:00"
+  }
+}

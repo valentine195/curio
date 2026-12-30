@@ -1,0 +1,22 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a routerLink="/" class="brand">Curio</a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a routerLink="/collections" routerLinkActive="active">Collections</a>
+      <a routerLink="/status" routerLinkActive="active">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="page-body">
+  <router-outlet />
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Curio v2 · Open Museum Discovery</span>
+    <span>NASM · Art Institute of Chicago · Cleveland Museum of Art · Victoria &amp; Albert · Science Museum Group</span>
+  </div>
+</footer>

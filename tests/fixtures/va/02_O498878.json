@@ -1,0 +1,217 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "1",
+      "free": "",
+      "shelf": "4"
+    },
+    "displayName": "Ceramics, Room 137, The Curtain Foundation Gallery",
+    "id": "THES49876",
+    "onDisplay": true,
+    "site": "VA",
+    "type": "display"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2010EA5630/",
+    "_iiif_presentation_url": "https://iiif.vam.ac.uk/collections/O498878/manifest.json",
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2010EA5630/full/!100,100/0/default.jpg",
+    "imageResolution": "high"
+  },
+  "_primaryDate": "206 BC-221 AD",
+  "_primaryImageId": "2010EA5630",
+  "_primaryMaker": {
+    "association": "",
+    "name": "Unknown"
+  },
+  "_primaryPlace": "China",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "C.627-1925",
+  "accessionNumberNum": "627",
+  "accessionNumberPrefix": "C",
+  "accessionYear": 1925,
+  "artistMakerOrganisations": [],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [
+    {
+      "association": {
+        "id": "",
+        "text": ""
+      },
+      "name": {
+        "id": "A1848",
+        "text": "Unknown"
+      },
+      "note": ""
+    }
+  ],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [],
+  "briefDescription": "Jar, earthenware painted in coloured slips, China, Han dynasty (206 BC-221 AD)",
+  "categories": [
+    {
+      "id": "THES48982",
+      "text": "Ceramics"
+    },
+    {
+      "id": "THES48964",
+      "text": "Earthenware"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48596",
+    "text": "EAS"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [
+    {
+      "id": "AAT10094",
+      "text": "scrolls (motifs)"
+    }
+  ],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "Given by Mr J. Ritchie",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "22.9"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Diameter",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "17.1"
+    }
+  ],
+  "dimensionsNote": "",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "1",
+      "current": {
+        "id": "THES49876",
+        "text": "137 (VA)"
+      },
+      "free": "",
+      "shelf": "4"
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2010EA5630",
+    "2017KB4884"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [
+    {
+      "id": "x29356",
+      "text": "earthenware"
+    }
+  ],
+  "materialsAndTechniques": "Earthenware painted in coloured slips",
+  "objectHistory": "",
+  "objectType": "Jar",
+  "otherNumbers": [],
+  "partNumbers": [
+    "C.627-1925"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "JAR"
+      }
+    ]
+  ],
+  "physicalDescription": "Jar of earthenware, painted with scrolls in red and white slips. Cylindrical body with sloping top.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x29398",
+        "text": "China"
+      }
+    }
+  ],
+  "production": "Label",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "-0206-01-01",
+        "latest": "0221-12-31",
+        "text": "206 BC-221 AD"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2009-06-25",
+  "recordModificationDate": "2025-04-25",
+  "styles": [
+    {
+      "id": "AAT18385",
+      "text": "Han"
+    }
+  ],
+  "summaryDescription": "",
+  "systemNumber": "O498878",
+  "techniques": [
+    {
+      "id": "AAT54216",
+      "text": "painted"
+    }
+  ],
+  "titles": []
+}

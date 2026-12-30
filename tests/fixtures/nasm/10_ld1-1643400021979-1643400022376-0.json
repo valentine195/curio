@@ -1,0 +1,3580 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Air and Space Museum",
+      "guid": "http://n2t.net/ark:/65665/nv99a205dd3-3969-43d2-971c-d3d3e6c6b1f2",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "Head-on view of orange, mid-wing rocket plane set against black background with dramatic backlighting.",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07319",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4d9f8644e-b311-4d5b-b4b5-0ba26f8ab271",
+            "height": 5391,
+            "id": "media:NASM-A19510007000_NASM2015-07319",
+            "idsId": "NASM-A19510007000_NASM2015-07319",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8372x5425",
+                "height": 5425,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07319.tif",
+                "width": 8372
+              },
+              {
+                "dimensions": "8372x5425",
+                "height": 5425,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07319.jpg",
+                "width": 8372
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07319_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07319_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07319",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8320
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07301",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf43103b92f-c404-491d-84aa-10f8193fc00d",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07301",
+            "idsId": "NASM-A19510007000_NASM2015-07301",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07301.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07301.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07301_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07301_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07301",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07310",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf49f91b63d-2482-43c4-8370-0e408598fb20",
+            "height": 5647,
+            "id": "media:NASM-A19510007000_NASM2015-07310",
+            "idsId": "NASM-A19510007000_NASM2015-07310",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8533x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07310.tif",
+                "width": 8533
+              },
+              {
+                "dimensions": "8533x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07310.jpg",
+                "width": 8533
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07310_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07310_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07310",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8320
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07244",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4e29d3712-de1e-4eb7-9f13-2e025c2f58a8",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07244",
+            "idsId": "NASM-A19510007000_NASM2015-07244",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07244.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07244.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07244_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07244_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07244",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "Close up of vertical and horizontal stabilizer of an aircraft. The aircraft is painted orange. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07306",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image are the vertical and horizontal stabilizers of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf4729ef3df-2277-4fcc-8044-d8b0a20b1694",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07306",
+            "idsId": "NASM-A19510007000_NASM2015-07306",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07306.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07306.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07306_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07306_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07306",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07309",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf423b43338-200d-48fe-a659-a750c4fc5ba5",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07309",
+            "idsId": "NASM-A19510007000_NASM2015-07309",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07309.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07309.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07309_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07309_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07309",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07324",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf42e4bf951-4634-46b3-9aaf-4948bc36bb3d",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07324",
+            "idsId": "NASM-A19510007000_NASM2015-07324",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07324.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07324.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07324_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07324_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07324",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07303",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf47756adc9-51fd-4632-ad76-bb5955131d80",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07303",
+            "idsId": "NASM-A19510007000_NASM2015-07303",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07303.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07303.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07303_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07303_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07303",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07304",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4a03b2562-35dd-4224-8260-d8c9eb4055e9",
+            "height": 5671,
+            "id": "media:NASM-A19510007000_NASM2015-07304",
+            "idsId": "NASM-A19510007000_NASM2015-07304",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5703",
+                "height": 5703,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07304.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5703",
+                "height": 5703,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07304.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07304_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07304_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07304",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": " View of a tire on an aircraft. The aircraft is painted orange. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07328",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image is a tire of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf4cc3c3708-1315-4e95-ad32-5ea7048dca3d",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07328",
+            "idsId": "NASM-A19510007000_NASM2015-07328",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07328.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07328.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07328_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07328_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07328",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07345",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf476db7f21-710c-47c5-b4be-df1e2a4f0595",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07345",
+            "idsId": "NASM-A19510007000_NASM2015-07345",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07345.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07345.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07345_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07345_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07345",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07344",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf46ef7fb5f-1722-4b1e-beb2-06cdddeb7b2f",
+            "height": 5132,
+            "id": "media:NASM-A19510007000_NASM2015-07344",
+            "idsId": "NASM-A19510007000_NASM2015-07344",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7751x5179",
+                "height": 5179,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07344.tif",
+                "width": 7751
+              },
+              {
+                "dimensions": "7751x5179",
+                "height": 5179,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07344.jpg",
+                "width": 7751
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07344_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07344_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07344",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7680
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07360",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4f71a9b49-c7b5-42da-9fc3-9a4e07faa35f",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07360",
+            "idsId": "NASM-A19510007000_NASM2015-07360",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07360.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07360.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07360_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07360_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07360",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07326",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf40fc4981a-bb91-44b2-8bc4-957597358f27",
+            "height": 7680,
+            "id": "media:NASM-A19510007000_NASM2015-07326",
+            "idsId": "NASM-A19510007000_NASM2015-07326",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x7746",
+                "height": 7746,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07326.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x7746",
+                "height": 7746,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07326.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07326_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07326_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07326",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5743
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07330",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4c562f2d8-5dc0-4bbd-9a6b-4e6e5e8e537d",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07330",
+            "idsId": "NASM-A19510007000_NASM2015-07330",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07330.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07330.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07330_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07330_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07330",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07331",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4a9fe80fd-505e-4ef1-b837-f4a7085dee69",
+            "height": 5605,
+            "id": "media:NASM-A19510007000_NASM2015-07331",
+            "idsId": "NASM-A19510007000_NASM2015-07331",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8070x5654",
+                "height": 5654,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07331.tif",
+                "width": 8070
+              },
+              {
+                "dimensions": "8070x5654",
+                "height": 5654,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07331.jpg",
+                "width": 8070
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07331_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07331_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07331",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8000
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07339",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4b744f9e8-d351-4a6f-8bea-9e59da4d3ca8",
+            "height": 5694,
+            "id": "media:NASM-A19510007000_NASM2015-07339",
+            "idsId": "NASM-A19510007000_NASM2015-07339",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7796x5780",
+                "height": 5780,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07339.tif",
+                "width": 7796
+              },
+              {
+                "dimensions": "7796x5780",
+                "height": 5780,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07339.jpg",
+                "width": 7796
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07339_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07339_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07339",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7680
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07341",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4eaabce58-2338-4bf6-96d3-4c8a5702ee93",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07341",
+            "idsId": "NASM-A19510007000_NASM2015-07341",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07341.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07341.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07341_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07341_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07341",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07342",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4b1fb9ebd-b28b-4c17-a4f5-9a82e05dc085",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07342",
+            "idsId": "NASM-A19510007000_NASM2015-07342",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07342.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07342.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07342_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07342_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07342",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07357",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf49bc5c292-af5b-4e3d-9544-85c938221d74",
+            "height": 8000,
+            "id": "media:NASM-A19510007000_NASM2015-07357",
+            "idsId": "NASM-A19510007000_NASM2015-07357",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8281",
+                "height": 8281,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07357.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8281",
+                "height": 8281,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07357.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07357_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07357_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07357",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5595
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07349",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4d94c589b-2f25-4595-add1-060cb9eaae6a",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07349",
+            "idsId": "NASM-A19510007000_NASM2015-07349",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07349.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07349.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07349_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07349_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07349",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07347",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4b5b2d6a7-0ce3-4a04-bbf1-4391d012c9f4",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07347",
+            "idsId": "NASM-A19510007000_NASM2015-07347",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07347.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07347.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07347_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07347_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07347",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07351",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf41274b544-c71c-4beb-bc9f-1293bdf25ef8",
+            "height": 8000,
+            "id": "media:NASM-A19510007000_NASM2015-07351",
+            "idsId": "NASM-A19510007000_NASM2015-07351",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8194",
+                "height": 8194,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07351.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8194",
+                "height": 8194,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07351.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07351_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07351_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07351",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5655
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07354",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4a43868b2-3512-4bc0-998f-31a09afc34aa",
+            "height": 7360,
+            "id": "media:NASM-A19510007000_NASM2015-07354",
+            "idsId": "NASM-A19510007000_NASM2015-07354",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x7572",
+                "height": 7572,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07354.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x7572",
+                "height": 7572,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07354.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07354_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07354_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07354",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5630
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07355",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4d14ccd52-7b56-437f-abcf-7c7b04d59b37",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07355",
+            "idsId": "NASM-A19510007000_NASM2015-07355",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07355.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07355.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07355_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07355_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07355",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07356",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf403e0a552-5491-4301-ab9d-8fa70997eab7",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07356",
+            "idsId": "NASM-A19510007000_NASM2015-07356",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07356.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07356.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07356_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07356_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07356",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07359",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4914a0e48-a05f-496b-9ab1-560fc7fa9e6c",
+            "height": 5731,
+            "id": "media:NASM-A19510007000_NASM2015-07359",
+            "idsId": "NASM-A19510007000_NASM2015-07359",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5763",
+                "height": 5763,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07359.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5763",
+                "height": 5763,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07359.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07359_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07359_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07359",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07361",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf40ae3da30-6f1a-4e16-bc1e-cb732ac62f69",
+            "height": 5219,
+            "id": "media:NASM-A19510007000_NASM2015-07361",
+            "idsId": "NASM-A19510007000_NASM2015-07361",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8366x5248",
+                "height": 5248,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07361.tif",
+                "width": 8366
+              },
+              {
+                "dimensions": "8366x5248",
+                "height": 5248,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07361.jpg",
+                "width": 8366
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07361_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07361_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07361",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8320
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2014-02315",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4003b29f7-3b8c-44cb-ac39-fe81e8500645",
+            "height": 3670,
+            "id": "media:NASM-NASM2014-02315",
+            "idsId": "NASM-NASM2014-02315",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5550x3744",
+                "height": 3744,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2014-02315.tif",
+                "width": 5550
+              },
+              {
+                "dimensions": "5550x3744",
+                "height": 3744,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2014-02315.jpg",
+                "width": 5550
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2014-02315_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2014-02315_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2014-02315",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2015-02934",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4a4d8f480-3a91-4c94-b72c-d04df1e52d1e",
+            "height": 3627,
+            "id": "media:NASM-NASM2015-02934",
+            "idsId": "NASM-NASM2015-02934",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5616x3744",
+                "height": 3744,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-02934.tif",
+                "width": 5616
+              },
+              {
+                "dimensions": "5616x3744",
+                "height": 3744,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-02934.jpg",
+                "width": 5616
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-02934_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-02934_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2015-02934",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-SI-2005-24516",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4e93a38e5-0486-40e6-8acd-6c88ab14b2b4",
+            "height": 3200,
+            "id": "media:NASM-SI-2005-24516",
+            "idsId": "NASM-SI-2005-24516",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2000",
+                "height": 2000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-2005-24516.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2000",
+                "height": 2000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-2005-24516.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-2005-24516_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-2005-24516_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-SI-2005-24516",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4800
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2015-07065",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4515b0f4a-8c9f-4ed5-a40c-3cb003eb239c",
+            "height": 3840,
+            "id": "media:NASM-NASM2015-07065",
+            "idsId": "NASM-NASM2015-07065",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6048x4032",
+                "height": 4032,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-07065.tif",
+                "width": 6048
+              },
+              {
+                "dimensions": "6048x4032",
+                "height": 4032,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-07065.jpg",
+                "width": 6048
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-07065_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2015-07065_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2015-07065",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-SI-79-14866",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4395c73db-c40a-4874-8533-394c8c4792b1",
+            "height": 1993,
+            "id": "media:NASM-SI-79-14866",
+            "idsId": "NASM-SI-79-14866",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2076",
+                "height": 2076,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-79-14866.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2076",
+                "height": 2076,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-79-14866.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-79-14866_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-SI-79-14866_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-SI-79-14866",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2023-00886B-000001",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4121c4813-4c77-4edc-baf0-d2715e361a7e",
+            "height": 5760,
+            "id": "media:NASM-NASM2023-00886B-000001",
+            "idsId": "NASM-NASM2023-00886B-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2023-00886B-000001.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2023-00886B-000001.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2023-00886B-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-NASM2023-00886B-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-NASM2023-00886B-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07216",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4ef17469f-3188-417e-8e69-61baa0523b17",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07216",
+            "idsId": "NASM-A19510007000_NASM2015-07216",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07216.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07216.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07216_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07216_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07216",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "View of flight instrument panel in the cockpit of the Bell X-1 ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07218",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Highlighted in this image is the cockpit of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf4aa091a04-a9b2-48c1-bbfa-c6fa2bae094e",
+            "height": 5400,
+            "id": "media:NASM-A19510007000_NASM2015-07218",
+            "idsId": "NASM-A19510007000_NASM2015-07218",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8583x5571",
+                "height": 5571,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07218.tif",
+                "width": 8583
+              },
+              {
+                "dimensions": "8583x5571",
+                "height": 5571,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07218.jpg",
+                "width": 8583
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07218_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07218_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07218",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8320
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07219",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4f66449c2-e916-47e5-960d-c757162efa0a",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07219",
+            "idsId": "NASM-A19510007000_NASM2015-07219",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07219.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07219.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07219_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07219_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07219",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07220",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf460a6ae0f-ab17-419e-819c-951ba6594c69",
+            "height": 4018,
+            "id": "media:NASM-A19510007000_NASM2015-07220",
+            "idsId": "NASM-A19510007000_NASM2015-07220",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7348x4194",
+                "height": 4194,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07220.tif",
+                "width": 7348
+              },
+              {
+                "dimensions": "7348x4194",
+                "height": 4194,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07220.jpg",
+                "width": 7348
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07220_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07220_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07220",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7040
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07221",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4c3aceb92-0c71-4f4f-9ff0-d79df3ce9bf7",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07221",
+            "idsId": "NASM-A19510007000_NASM2015-07221",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07221.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07221.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07221_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07221_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07221",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07222",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf404afb954-9d71-4c39-8ad8-5f4fc29ef82c",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07222",
+            "idsId": "NASM-A19510007000_NASM2015-07222",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07222.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07222.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07222_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07222_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07222",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07224",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf49d0c2283-61fb-4525-8523-7c460c9209c6",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07224",
+            "idsId": "NASM-A19510007000_NASM2015-07224",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07224.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07224.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07224_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07224_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07224",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07225",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4db682b4a-974b-4a3e-8b66-d4b351a951de",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07225",
+            "idsId": "NASM-A19510007000_NASM2015-07225",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07225.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07225.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07225_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07225_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07225",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07226",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf426c50508-c294-43c6-ba6c-00acb9725f95",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07226",
+            "idsId": "NASM-A19510007000_NASM2015-07226",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07226.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07226.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07226_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07226_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07226",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07227",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf48d3daefd-3959-4532-a0eb-9605baa33c40",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07227",
+            "idsId": "NASM-A19510007000_NASM2015-07227",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07227.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07227.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07227_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07227_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07227",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "Interior view of enclosed cabin and flight instruments in the Bell X-1",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07228",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Highlighted in this image is the cockpit of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf43c8c1925-64c9-47ab-b11f-6e31a29f20c8",
+            "height": 8000,
+            "id": "media:NASM-A19510007000_NASM2015-07228",
+            "idsId": "NASM-A19510007000_NASM2015-07228",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8182",
+                "height": 8182,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07228.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8182",
+                "height": 8182,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07228.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07228_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07228_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07228",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5663
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07229",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf42f9b3fe4-8103-45b3-b66b-4fa25594c5d2",
+            "height": 8000,
+            "id": "media:NASM-A19510007000_NASM2015-07229",
+            "idsId": "NASM-A19510007000_NASM2015-07229",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8012",
+                "height": 8012,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07229.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8012",
+                "height": 8012,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07229.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07229_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07229_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07229",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5783
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07230",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf40aa44a46-90ed-4b11-8ade-f3c77b2e013b",
+            "height": 4426,
+            "id": "media:NASM-A19510007000_NASM2015-07230",
+            "idsId": "NASM-A19510007000_NASM2015-07230",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6810x4485",
+                "height": 4485,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07230.tif",
+                "width": 6810
+              },
+              {
+                "dimensions": "6810x4485",
+                "height": 4485,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07230.jpg",
+                "width": 6810
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07230_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07230_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07230",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6720
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07234",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4d2bf8f13-7351-4b2e-9b69-53f3758eff9e",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07234",
+            "idsId": "NASM-A19510007000_NASM2015-07234",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07234.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07234.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07234_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07234_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07234",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07236",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4398840cf-d3fc-4949-8b4e-15820d5f6a0b",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07236",
+            "idsId": "NASM-A19510007000_NASM2015-07236",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07236.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07236.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07236_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07236_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07236",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07237",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf461e72a44-95fe-458a-bb18-d0917787680c",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07237",
+            "idsId": "NASM-A19510007000_NASM2015-07237",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07237.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07237.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07237_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07237_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07237",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07247",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf433ba7f9f-cad0-4b43-84d1-fe91f9db93ac",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07247",
+            "idsId": "NASM-A19510007000_NASM2015-07247",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07247.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07247.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07247_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07247_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07247",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07265",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4eb36278b-37f6-4dbe-8c8b-71e836e6a774",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07265",
+            "idsId": "NASM-A19510007000_NASM2015-07265",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07265.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07265.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07265_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07265_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07265",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "Partial view of flight instruments in the cockpit of the Bell X-1",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07269",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Highlighted in this image is the cockpit of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf4b95d979c-9d19-4cbd-b99a-959563ebbe45",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07269",
+            "idsId": "NASM-A19510007000_NASM2015-07269",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07269.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07269.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07269_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07269_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07269",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07278",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4ea856c52-2618-446f-b1d0-d33dc84d8afa",
+            "height": 2773,
+            "id": "media:NASM-A19510007000_NASM2015-07278",
+            "idsId": "NASM-A19510007000_NASM2015-07278",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4368x2912",
+                "height": 2912,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07278.tif",
+                "width": 4368
+              },
+              {
+                "dimensions": "4368x2912",
+                "height": 2912,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07278.jpg",
+                "width": 4368
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07278_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07278_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07278",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4160
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07281",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4fd363ebb-cc90-425c-9e37-d66189bd2386",
+            "height": 5713,
+            "id": "media:NASM-A19510007000_NASM2015-07281",
+            "idsId": "NASM-A19510007000_NASM2015-07281",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7786x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07281.tif",
+                "width": 7786
+              },
+              {
+                "dimensions": "7786x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07281.jpg",
+                "width": 7786
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07281_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07281_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07281",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7680
+          },
+          {
+            "altTextAccessibility": "Side view of engine of an aircraft with three exhaust valves. The aircraft is painted orange. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07295",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image is the nose of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf411215c17-b3da-45df-97e0-32e13e2c8833",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07295",
+            "idsId": "NASM-A19510007000_NASM2015-07295",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07295.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07295.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07295_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07295_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07295",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07239",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4adbf8bd4-5233-4edb-a5be-a7bbd3d62b95",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07239",
+            "idsId": "NASM-A19510007000_NASM2015-07239",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07239.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07239.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07239_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07239_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07239",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07240",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf403b96576-c9db-453c-874f-e66939c33395",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07240",
+            "idsId": "NASM-A19510007000_NASM2015-07240",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07240.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07240.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07240_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07240_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07240",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07314",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4ca7fcc90-2a0e-414f-ae17-616797432212",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07314",
+            "idsId": "NASM-A19510007000_NASM2015-07314",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07314.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07314.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07314_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07314_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07314",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07318",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4129723e6-f2d0-46bd-b957-e8c9cfd4c770",
+            "height": 5688,
+            "id": "media:NASM-A19510007000_NASM2015-07318",
+            "idsId": "NASM-A19510007000_NASM2015-07318",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5720",
+                "height": 5720,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07318.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5720",
+                "height": 5720,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07318.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07318_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07318_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07318",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07322",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4ae4b7943-2881-458d-a54c-b623ecd2fbe3",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07322",
+            "idsId": "NASM-A19510007000_NASM2015-07322",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07322.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07322.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07322_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07322_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07322",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07223",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf49d32cd3c-4ec5-473f-bb08-5f255ec9fcf6",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07223",
+            "idsId": "NASM-A19510007000_NASM2015-07223",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07223.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07223.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07223_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07223_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07223",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07256",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4a91beeb3-3106-4d7d-ba23-458f24684043",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07256",
+            "idsId": "NASM-A19510007000_NASM2015-07256",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07256.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07256.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07256_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07256_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07256",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07257",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf47b146f2b-754a-4256-8bb7-774d5d60bf34",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07257",
+            "idsId": "NASM-A19510007000_NASM2015-07257",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07257.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07257.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07257_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07257_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07257",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07262",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4e675bd5e-ce26-4c8a-b3b5-305e1e0b66d7",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07262",
+            "idsId": "NASM-A19510007000_NASM2015-07262",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07262.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07262.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07262_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07262_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07262",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07270",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf44017a6a7-126c-48f1-854e-d00f9db70275",
+            "height": 7680,
+            "id": "media:NASM-A19510007000_NASM2015-07270",
+            "idsId": "NASM-A19510007000_NASM2015-07270",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x7989",
+                "height": 7989,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07270.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x7989",
+                "height": 7989,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07270.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07270_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07270_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07270",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5568
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07271",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf443924010-0e6f-4a60-b4f8-9518bede6371",
+            "height": 8640,
+            "id": "media:NASM-A19510007000_NASM2015-07271",
+            "idsId": "NASM-A19510007000_NASM2015-07271",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07271.tif",
+                "width": 5792
+              },
+              {
+                "dimensions": "5792x8688",
+                "height": 8688,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07271.jpg",
+                "width": 5792
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07271_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07271_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07271",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07274",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4674f6f8c-22e1-4684-86d5-d70fbaa6e052",
+            "height": 5604,
+            "id": "media:NASM-A19510007000_NASM2015-07274",
+            "idsId": "NASM-A19510007000_NASM2015-07274",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7937x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07274.tif",
+                "width": 7937
+              },
+              {
+                "dimensions": "7937x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07274.jpg",
+                "width": 7937
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07274_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07274_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07274",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7680
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07277",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4330a06e0-d9e5-4a70-b901-bf134179e402",
+            "height": 5350,
+            "id": "media:NASM-A19510007000_NASM2015-07277",
+            "idsId": "NASM-A19510007000_NASM2015-07277",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7602x5526",
+                "height": 5526,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07277.tif",
+                "width": 7602
+              },
+              {
+                "dimensions": "7602x5526",
+                "height": 5526,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07277.jpg",
+                "width": 7602
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07277_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07277_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07277",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7360
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07280",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf49cf2c86b-e850-42d3-9fea-4a2b914d0c18",
+            "height": 5741,
+            "id": "media:NASM-A19510007000_NASM2015-07280",
+            "idsId": "NASM-A19510007000_NASM2015-07280",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7102x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07280.tif",
+                "width": 7102
+              },
+              {
+                "dimensions": "7102x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07280.jpg",
+                "width": 7102
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07280_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07280_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07280",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7040
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07282",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf41fb12423-a69e-4c32-94eb-6cc2e1202426",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07282",
+            "idsId": "NASM-A19510007000_NASM2015-07282",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07282.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07282.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07282_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07282_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07282",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07283",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4dbe85f77-0d13-41bc-adc9-b3bbc238822c",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07283",
+            "idsId": "NASM-A19510007000_NASM2015-07283",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07283.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07283.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07283_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07283_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07283",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07284",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4cdb0da0b-8adf-493b-9d34-9444b80263f8",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07284",
+            "idsId": "NASM-A19510007000_NASM2015-07284",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07284.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07284.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07284_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07284_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07284",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "Top view of cockpit of an airplane. The airplane is painted orange and the cockpit window is closed. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07287",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife.",
+            "guid": "http://n2t.net/ark:/65665/gf458b0aea1-3023-4b30-b042-b30fc1d349f2",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07287",
+            "idsId": "NASM-A19510007000_NASM2015-07287",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07287.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07287.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07287_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07287_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07287",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "Top view of cockpit of an airplane. The airplane is painted orange and the cockpit window is closed. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07288",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image is the cockpit of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf482ab07fb-1575-4ac6-b9f0-b2ab6fc73de2",
+            "height": 5452,
+            "id": "media:NASM-A19510007000_NASM2015-07288",
+            "idsId": "NASM-A19510007000_NASM2015-07288",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7519x5570",
+                "height": 5570,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07288.tif",
+                "width": 7519
+              },
+              {
+                "dimensions": "7519x5570",
+                "height": 5570,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07288.jpg",
+                "width": 7519
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07288_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07288_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07288",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7360
+          },
+          {
+            "altTextAccessibility": "Top view of cockpit of an airplane. The airplane is painted orange and the cockpit window is closed. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07289",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image is the cockpit of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf425ba6f3c-aa05-43b7-b4ad-31ab11b150cf",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07289",
+            "idsId": "NASM-A19510007000_NASM2015-07289",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07289.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07289.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07289_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07289_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07289",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07290",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf45d359e27-9873-4241-82ef-01292466e637",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07290",
+            "idsId": "NASM-A19510007000_NASM2015-07290",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07290.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07290.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07290_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07290_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07290",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07291",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf46a3516d1-b8de-4df3-8b0b-047e1564b880",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07291",
+            "idsId": "NASM-A19510007000_NASM2015-07291",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07291.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07291.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07291_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07291_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07291",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07292",
+            "extDescrAccessibility": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+            "guid": "http://n2t.net/ark:/65665/gf4d56055a9-363b-4200-a9bc-7878254a46d2",
+            "height": 5760,
+            "id": "media:NASM-A19510007000_NASM2015-07292",
+            "idsId": "NASM-A19510007000_NASM2015-07292",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07292.tif",
+                "width": 8688
+              },
+              {
+                "dimensions": "8688x5792",
+                "height": 5792,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07292.jpg",
+                "width": 8688
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07292_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07292_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07292",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8640
+          },
+          {
+            "altTextAccessibility": "Front view of nose of an aircraft. The aircraft is painted orange. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07293",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image is the nose of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf4182f1a44-e446-4d86-ad89-d10f781d2117",
+            "height": 8320,
+            "id": "media:NASM-A19510007000_NASM2015-07293",
+            "idsId": "NASM-A19510007000_NASM2015-07293",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6440x8482",
+                "height": 8482,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07293.tif",
+                "width": 6440
+              },
+              {
+                "dimensions": "6440x8482",
+                "height": 8482,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07293.jpg",
+                "width": 6440
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07293_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07293_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07293",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6317
+          },
+          {
+            "altTextAccessibility": "Side view of nose of an aircraft. The aircraft is painted orange. ",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07294",
+            "extDescrAccessibility": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife. Highlighted in this image is the nose of the Bell X-1.",
+            "guid": "http://n2t.net/ark:/65665/gf416a245f9-ce4a-448f-9470-e59c5206478f",
+            "height": 5355,
+            "id": "media:NASM-A19510007000_NASM2015-07294",
+            "idsId": "NASM-A19510007000_NASM2015-07294",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8618x5547",
+                "height": 5547,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07294.tif",
+                "width": 8618
+              },
+              {
+                "dimensions": "8618x5547",
+                "height": 5547,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07294.jpg",
+                "width": 8618
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07294_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NASM-A19510007000_NASM2015-07294_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NASM-A19510007000_NASM2015-07294",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8320
+          },
+          {
+            "content": "https://3d-api.si.edu/voyager/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652",
+            "id": "3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652",
+            "resources": [
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 589090118
+                  }
+                ],
+                "category": "Full resolution",
+                "filename": "bell_x1_full_resolution-obj.zip",
+                "name": "Bell X-1",
+                "title": "Bell X-1 (Full resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/resources/bell_x1_full_resolution-obj.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "mm"
+                  },
+                  {
+                    "FILE_SIZE": 15845597
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "bell_x1-low_resolution-obj.zip",
+                "name": "Bell X-1",
+                "title": "Bell X-1 (Low resolution 3D mesh, obj, scale in mm)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/resources/bell_x1-low_resolution-obj.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "gltf",
+                    "UNITS": "mm"
+                  },
+                  {
+                    "FILE_SIZE": 17578323
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "bell_x1-low_resolution-gltf.zip",
+                "name": "Bell X-1",
+                "title": "Bell X-1 (Low resolution 3D mesh, gltf, scale in mm)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/resources/bell_x1-low_resolution-gltf.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "mm"
+                  },
+                  {
+                    "FILE_SIZE": 32752880
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "bell_x1_low_resolution.glb",
+                "name": "Bell X-1",
+                "title": "Bell X-1 (Low resolution 3D mesh, glb, scale in mm)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/resources/bell_x1_low_resolution.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": true,
+                    "FILE_TYPE": "draco compressed glb",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "draco compressed glb",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 953136
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "bell-x1-100k-2048_std_draco.glb",
+                "name": "Bell X-1",
+                "title": "Bell X-1 (Low resolution 3D mesh, draco compressed glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/resources/bell-x1-100k-2048_std_draco.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "usdz",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "usdz",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 3707512
+                  }
+                ],
+                "category": "iOS AR model",
+                "filename": "bell-x1-150k.usdz",
+                "name": "Bell X-1",
+                "title": "Bell X-1 (iOS AR model 3D mesh, usdz, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/resources/bell-x1-150k.usdz"
+              }
+            ],
+            "thumbnail": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/scene-image-thumb.jpg",
+            "type": "3d_voyager",
+            "usage": {
+              "access": "CC0",
+              "codes": "",
+              "text": ""
+            },
+            "voyagerId": "3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652"
+          }
+        ],
+        "mediaCount": 82
+      },
+      "record_ID": "nasm_A19510007000",
+      "record_link": "http://n2t.net/ark:/65665/nv99a205dd3-3969-43d2-971c-d3d3e6c6b1f2",
+      "title": {
+        "content": "Bell X-1",
+        "label": "Object Name"
+      },
+      "title_sort": "BELL X-1",
+      "unit_code": "NASM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Transferred from the Department of the Air Force",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Air and Space Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1946",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "A19510007000",
+          "label": "Inventory Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Bell Aircraft Corp.",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Single engine, single seat, mid-wing rocket plane with international orange paint scheme.",
+          "label": "Physical Description"
+        },
+        {
+          "content": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. Piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager, the X-1 reached a speed of 1,127 kilometers (700 miles) per hour, Mach 1.06, at an altitude of 13,000 meters (43,000 feet). Yeager named the airplane \"Glamorous Glennis\" in tribute to his wife.",
+          "label": "Summary"
+        },
+        {
+          "content": "Air-launched at an altitude of 7,000 meters (23,000 feet) from the bomb bay of a Boeing B-29, the X-1 used its rocket engine to climb to its test altitude. It flew a total of 78 times, and on March 26, 1948, with Yeager at the controls, it attained a speed of 1,540 kilometers (957 miles) per hour, Mach 1.45, at an altitude of 21,900 meters (71,900 feet). This was the highest velocity and altitude reached by a manned airplane up to that time.",
+          "label": "Summary"
+        },
+        {
+          "content": "On October 14, 1947, flying the Bell XS-1 #1, Capt. Charles 'Chuck’ Yeager, USAF, became the first pilot to fly faster than sound. The XS-1, later designated X-l, reached Mach 1.06, 700 mph, at an altitude of 43,000 feet, over the Mojave Desert near Muroc Dry Lake, California. The flight demonstrated that aircraft could be designed to fly faster than sound, and the concept of a ‘sound barrier\" crumbled into myth.",
+          "label": "Long Description"
+        },
+        {
+          "content": "The XS-1 was developed as part of a cooperative program initiated in 1944 by the National Advisory Committee for Aeronautics (NACA) and the U.S. Army Air Forces (later the U.S. Air Force) to develop special manned transonic and supersonic research aircraft. On March 16, 1945, the Army Air Technical Service Command awarded the Bell Aircraft Corporation of Buffalo, New York, a contract to develop three transonic and supersonic research aircraft under project designation MX-653. The Army assigned the designation XS-1 for Experimental Sonic-i. Bell Aircraft built three rocket-powered XS-1 aircraft.",
+          "label": "Long Description"
+        },
+        {
+          "content": "The National Air and Space Museum now owns the XS-1 #1, serial 46-062, named Glamorous Glennis by Captain Yeager in honor of his wife. The XS-1 #2 (46-063) was flight-tested by NACA and later was modified as the X-1 \"Mach 24\" research airplane. (The X-1 E is currently on exhibit outside the NASA Flight Research Center, Edwards, California.) The X-1 #3 (46-064) had a turbopump-driven, low-pressure fuel feed system. This aircraft, known popularly as the X-1-3 Queenie, was lost in a 1951 explosion on the ground that injured its pilot. Three additional X-1 aircraft, the X-1A, X-1B, and X-1D, were constructed and test-flown. Two of these. the X-1A and X-1D, were also lost, as a result of propulsion system explosions.",
+          "label": "Long Description"
+        },
+        {
+          "content": "The two XS-1 aircraft were constructed from high-strength aluminum, with propellant tanks fabricated from steel. The first two XS-1 aircraft did not utilize turbopumps for fuel feed to the rocket engine, relying instead on direct nitrogen pressurization of the fuel-feed system. The smooth contours of the XS-1, patterned on the lines of a .50-caliber machine gun bullet, masked an extremely crowded fuselage containing two propellant tanks, twelve nitrogen spheres for fuel and cabin pressurization, the pilot’s pressurized cockpit, three pressure regulators, a retractable landing gear, the wing carry-through structure, a Reaction Motors, Inc., 6.000-pound-thrust rocket engine, and more than five hundred pounds of special flight-test instrumentation.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Though originally designed for conventional ground takeoffs, all X-1 aircraft were air-launched from Boeing B-29 or B-50 Superfortress aircraft. The performance penalties and safety hazards associated with operating rocket-propelled aircraft from the ground caused mission planners to resort to air-launching instead. Nevertheless, on January 5,1949, the X-1 #1 Glamorous Glennis successfully completed a ground takeoff from Muroc Dry Lake, piloted by Chuck Yeager. The maximum speed attained by the X-1 #1 was Mach 1.45 at 40,130 feet, approximately 957 mph, during a flight by Yeager on March 26, 1948. On August 8,1949, Maj. Frank K. Everest, Jr., USAF, reached an altitude of 71,902 feet, the highest flight made by the little rocket airplane. It continued flight test operations until mid-1950, by which time it had completed a total of nineteen contractor demonstration flights and fifty-nine Air Force test flights.",
+          "label": "Long Description"
+        },
+        {
+          "content": "On August 26, 1950, Air Force Chief of Staff Gen. Hoyt Vandenberg presented the X-1 #1 to Alexander Wetmore, then Secretary of the Smithsonian Institution. The X-1, General Vandenberg stated, \"marked the end of the first great period of the air age, and the beginning of the second. In a few moments the subsonic period became history and the supersonic period was born.\" Earlier, Bell Aircraft President Lawrence D. Bell, NACA scientist John Stack, and Air Force test pilot Chuck Yeager had received the 1947 Robert J. Collier Trophy for their roles in first exceeding the speed of sound and opening the pathway to practical supersonic flight.",
+          "label": "Long Description"
+        },
+        {
+          "content": "Bell X-1 <i>Glamorous Glennis</i>",
+          "label": "Alternate Name"
+        },
+        {
+          "content": "Broke the Sound Barrier",
+          "label": "Key Accomplishment(s)"
+        },
+        {
+          "content": "The X-1 proved an aircraft could travel faster than sound and gathered transonic flight data that is still valuable.",
+          "label": "Impact or Innovation"
+        },
+        {
+          "content": "On October 14, 1947, the Bell X-1 became the first airplane to fly faster than the speed of sound. It was piloted by U.S. Air Force Capt. Charles E. \"Chuck\" Yeager who named the aircraft Glamorous Glennis in tribute to his wife.",
+          "label": "Brief Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "CRAFT-Aircraft",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Aluminum, steel, glass, paint, foam, fabric, rubber, asbestos, magnesium, radium paint, plexi glass, leather",
+          "label": "Materials"
+        },
+        {
+          "content": "Other: 10 ft. 8 1/2 in. × 30 ft. 9 in. × 28 ft., 2780.5kg (326.4 × 937.3 × 853.4cm, 6130lb.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States of America",
+          "label": "Country of Origin"
+        }
+      ],
+      "setName": [
+        {
+          "content": "National Air and Space Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "National Air and Space Museum in Washington, DC",
+          "label": "Location"
+        },
+        {
+          "content": "Boeing Milestones of Flight Hall",
+          "label": "Exhibition"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "exhibition": [
+        {
+          "building": "NASM"
+        }
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "United States of America",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Bell Aircraft Corp."
+      ],
+      "object_type": [
+        "Aircraft"
+      ],
+      "onPhysicalExhibit": [
+        "Yes"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States of America"
+      ],
+      "topic": [
+        "Aeronautics"
+      ],
+      "usage_flag": [
+        "Aviation",
+        "Experimental",
+        "People",
+        "Engineers",
+        "Records & Firsts",
+        "Research",
+        "Aviators",
+        "Aircraft"
+      ]
+    }
+  },
+  "docSignature": "bb7dbea63a0b8ff05ef45b4b7b2a7695",
+  "hash": "3107b57c046734d99a45a1de4ca7c281c0376897",
+  "id": "ld1-1643400021979-1643400022376-0",
+  "lastTimeUpdated": 1793262856,
+  "linkedId": "",
+  "timestamp": 1663784943,
+  "title": "Bell X-1",
+  "type": "edanmdm",
+  "unitCode": "NASM",
+  "url": "edanmdm:nasm_A19510007000",
+  "version": ""
+}

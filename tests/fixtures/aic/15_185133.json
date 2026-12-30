@@ -1,0 +1,65 @@
+{
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/185133",
+  "artist_display": "Andrew Lord\nEnglish, born 1950",
+  "artist_title": "Andrew Lord",
+  "artist_titles": [
+    "Andrew Lord"
+  ],
+  "artwork_type_title": "Sculpture",
+  "classification_title": "sculpture",
+  "classification_titles": [
+    "sculpture",
+    "installation",
+    "ceramics"
+  ],
+  "copyright_notice": "© 1995-1998 Andrew Lord",
+  "credit_line": "Purchased with funds provided by Agnes Gund and Daniel Shapiro",
+  "date_display": "1995/98",
+  "date_end": 1998,
+  "date_start": 1995,
+  "department_title": "Contemporary Art",
+  "description": null,
+  "dimensions": "Overall: 91.5 × 457.2 cm (36 × 180 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": "Overall",
+      "depth": null,
+      "diameter": null,
+      "height": 91,
+      "width": 457
+    }
+  ],
+  "id": 185133,
+  "image_id": "8c4b70af-7377-03dc-3a4f-e195081e7c42",
+  "is_public_domain": false,
+  "material_titles": [
+    "ceramic",
+    "chinese ink",
+    "epoxy resin",
+    "gold leaf"
+  ],
+  "medium_display": "Ceramic, epoxy, gold leaf and encre de Chine",
+  "place_of_origin": "England",
+  "short_description": null,
+  "style_title": null,
+  "subject_titles": [],
+  "technique_titles": [],
+  "term_titles": [
+    "ceramic",
+    "sculpture",
+    "installation",
+    "ceramics",
+    "chinese ink",
+    "epoxy resin",
+    "gold leaf"
+  ],
+  "thumbnail": {
+    "alt_text": "A work made of ceramic, epoxy, gold leaf and encre de chine.",
+    "height": 1997,
+    "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAAE49GF1HH1JCJFVFKFtJLVlIL1pJMGlSJ2BgS3BwWW12ZmVzaWV2bGp2a293aW93bG53bXd6ZnJ8a3l8a2V4c2p9c3eEdHmGdXKEeneHfHmGenuHenqGe4qPf4yPfouPgYGRho6ShIqbkoqgm5Kpo5espJetppatpwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlQInC8YA0FhXLZcPRZDAMkKhkOpFGlESk8wl5JohDgGAoDASAIAA7",
+    "width": 3000
+  },
+  "title": "Twelve Mexican Pieces. First round.",
+  "updated_at": "2026-12-29T19:55:10-06:00"
+}

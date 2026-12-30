@@ -1,0 +1,250 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "R1",
+      "free": "",
+      "shelf": "1"
+    },
+    "displayName": "Ceramics, Room 137, The Curtain Foundation Gallery",
+    "id": "THES49876",
+    "onDisplay": true,
+    "site": "VA",
+    "type": "display"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2008BR9918/",
+    "_iiif_presentation_url": "https://iiif.vam.ac.uk/collections/O160494/manifest.json",
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2008BR9918/full/!100,100/0/default.jpg",
+    "imageResolution": "high"
+  },
+  "_primaryDate": "ca. 1580-1590",
+  "_primaryImageId": "2008BR9918",
+  "_primaryMaker": {
+    "association": "maker",
+    "name": "Fontana Workshop"
+  },
+  "_primaryPlace": "Urbino",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "4291-1857",
+  "accessionNumberNum": "4291",
+  "accessionNumberPrefix": "",
+  "accessionYear": 1857,
+  "artistMakerOrganisations": [
+    {
+      "association": {
+        "id": "AAT251917",
+        "text": "maker"
+      },
+      "name": {
+        "id": "A9626",
+        "text": "Workshop of the Patanazzi family"
+      },
+      "note": "possibly"
+    }
+  ],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [
+    {
+      "association": {
+        "id": "AAT251917",
+        "text": "maker"
+      },
+      "name": {
+        "id": "A2153",
+        "text": "Fontana Workshop"
+      },
+      "note": "possibly"
+    }
+  ],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [
+    "2019LN1651",
+    "2019LP2432",
+    "2019LV2584",
+    "2019LW7066",
+    "2019LW6939"
+  ],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [
+    {
+      "details": "",
+      "free": "",
+      "reference": {
+        "id": "AUTH355306",
+        "text": "Rackham, Bernard. <i>Catalogue of Italian Maiolica</i>, London : H.M.S.O., 1977"
+      }
+    }
+  ],
+  "briefDescription": "Fluted vase with arched scroll handle, lions' masks and short spout, made in Fontana or Patanazzi workshops, Urbino, about 1580-90, tin-glazed earthenware",
+  "categories": [
+    {
+      "id": "THES48982",
+      "text": "Ceramics"
+    },
+    {
+      "id": "THES49023",
+      "text": "Maiolica"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48594",
+    "text": "CER"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "29.5"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Diameter",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "14.5"
+    }
+  ],
+  "dimensionsNote": "",
+  "galleryLabels": [
+    {
+      "date": {
+        "earliest": "2008-07-16",
+        "latest": "2008-07-16",
+        "text": "16/07/2008"
+      },
+      "text": "Vase\nMade in Fontana or Patanazzi workshops, Urbino, Italy About 1580-90\nTin-glazed earthenware\n\n4291-1857"
+    }
+  ],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "R1",
+      "current": {
+        "id": "THES49876",
+        "text": "137"
+      },
+      "free": "",
+      "shelf": "1"
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2008BR9918",
+    "2017JW5405"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [
+    {
+      "id": "x29356",
+      "text": "earthenware"
+    },
+    {
+      "id": "AAT233436",
+      "text": "tin glaze"
+    }
+  ],
+  "materialsAndTechniques": "Tin-glazed earthenware",
+  "objectHistory": "Purchase price note: Bought for £16 10s.",
+  "objectType": "Vase",
+  "otherNumbers": [
+    {
+      "number": "879\u001d\u001d",
+      "type": {
+        "id": "THES56972",
+        "text": "Rackham (1977)"
+      }
+    }
+  ],
+  "partNumbers": [
+    "4291-1857"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "AAT45666",
+        "text": "Ewer"
+      }
+    ]
+  ],
+  "physicalDescription": "Vase, fluted, with arched scroll handle above the mouth springing from two applied moulded lions' masks, and short spout with grotesque mask in relief below it.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x33375",
+        "text": "Urbino"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "1575-01-01",
+        "latest": "1590-12-31",
+        "text": "ca. 1580-1590"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2008-07-16",
+  "recordModificationDate": "2025-04-19",
+  "styles": [],
+  "summaryDescription": "",
+  "systemNumber": "O160494",
+  "techniques": [],
+  "titles": []
+}

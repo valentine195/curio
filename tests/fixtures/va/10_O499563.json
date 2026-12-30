@@ -1,0 +1,133 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "",
+      "free": "",
+      "shelf": ""
+    },
+    "displayName": "Prints & Drawings Study Room, level E",
+    "id": "THES49657",
+    "onDisplay": false,
+    "site": "VA",
+    "type": "request to view"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2006AY5813/",
+    "_iiif_presentation_url": null,
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2006AY5813/full/!100,100/0/default.jpg",
+    "imageResolution": "low"
+  },
+  "_primaryDate": "2002",
+  "_primaryImageId": "2006AY5813",
+  "_primaryMaker": {},
+  "_primaryPlace": "",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "E.284:2-2005",
+  "accessionNumberNum": "284",
+  "accessionNumberPrefix": "E",
+  "accessionYear": 2005,
+  "artistMakerOrganisations": [],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [],
+  "briefDescription": "'blue skies, nothing but blue skies'; Christmas card by Howard Hodgkin; 2002",
+  "categories": [],
+  "collectionCode": {
+    "id": "THES48595",
+    "text": "PDP"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "Given by Momart Ltd",
+  "dimensions": [],
+  "dimensionsNote": "",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "MP",
+      "current": {
+        "id": "THES49657",
+        "text": "LVLE"
+      },
+      "free": "",
+      "shelf": "212"
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2006AY5813"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [],
+  "materialsAndTechniques": "",
+  "objectHistory": "",
+  "objectType": "Print",
+  "otherNumbers": [],
+  "partNumbers": [
+    "E.284:2-2005"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "print"
+      }
+    ]
+  ],
+  "physicalDescription": "",
+  "placesOfOrigin": [],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "2002-01-01",
+        "latest": "2002-12-31",
+        "text": "2002"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2009-06-30",
+  "recordModificationDate": "2025-04-23",
+  "styles": [],
+  "summaryDescription": "",
+  "systemNumber": "O499563",
+  "techniques": [],
+  "titles": []
+}

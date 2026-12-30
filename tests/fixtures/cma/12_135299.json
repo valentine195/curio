@@ -1,0 +1,707 @@
+{
+  "accession_date": "1958-11-29T00:00:00",
+  "accession_number": "1958.31",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2017-08-03T09:24:09",
+      "full": {
+        "filesize": "543143224",
+        "height": "11990",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt0_full.tif",
+        "width": "15099"
+      },
+      "print": {
+        "filesize": "4977409",
+        "height": "2700",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt0_print.jpg",
+        "width": "3400"
+      },
+      "web": {
+        "filesize": "383680",
+        "height": "715",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt0_web.jpg",
+        "width": "900"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2005-09-26T18:41:07",
+      "full": {
+        "filesize": "44456268",
+        "height": "3858",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt1_full.tif",
+        "width": "3838"
+      },
+      "print": {
+        "filesize": "9069857",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt1_print.jpg",
+        "width": "3382"
+      },
+      "web": {
+        "filesize": "726316",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_alt1_web.jpg",
+        "width": "888"
+      }
+    }
+  ],
+  "alternate_titles": [
+    "Mademoiselle Ravoux"
+  ],
+  "artists_tags": [
+    "male"
+  ],
+  "artlens_description": null,
+  "athena_id": 135299,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "Louis Anfray, “Les souvenirs d’Adeline Ravoux sur le séjour de Vincent van Gogh à Auvers-sur-Oise,” <em>Les Cahiers de Van Gogh</em> no. 1 (Geneva: Pierre Cailler, 1956): p. 9.",
+      "page_number": "Mentioned: p. 9",
+      "url": null
+    },
+    {
+      "citation": "<em>Société Anonyme. Report 1920-1921.</em> [New York]: The Society, 1921.",
+      "page_number": "Reproduced: p. 6",
+      "url": null
+    },
+    {
+      "citation": "Dreier, Katherine S. <em>Western Art and the New Era; An Introduction to Modern Art.</em> New York: Brentano's, 1923.",
+      "page_number": "Mentioned and reproduced: p. 63-64, fig. 35",
+      "url": null
+    },
+    {
+      "citation": "de LaFaille, J. B. <em>L'oeuvre de Vincent van Gogh, </em>catalogue raisonné. Paris, FR et Bruxelles, BE: Les Éditions G. van Oest, 1928.",
+      "page_number": "Reproduced: no. 786, vol. 2",
+      "url": null
+    },
+    {
+      "citation": "Gogh, Vincent van. <em>Further Letters of Vincent Van Gogh to His Brother, 1886-1889.</em> London: Constable &amp; Co, 1929.",
+      "page_number": "Mentioned: p. 472, no. 644",
+      "url": null
+    },
+    {
+      "citation": "Scherjon, W., and W. Jos. de Gruyter. <em>Vincent Van Gogh's Great Period, Arles, St. Rémy and Auvers Sur Oise</em> <em>(Complete Catalogue)</em>. Amsterdam NL: \"De Spieghel\", Ltd, 1937.",
+      "page_number": "Reproduced: p. 375, no. 222",
+      "url": null
+    },
+    {
+      "citation": "La Faille, J. Bernard de , Charles Terrasse, Prudence Montagu-Pollock, and André Gloeckner. <em>Vincent Van Gogh</em>. New York, N.Y.: French and European Publications [etc.], 1939",
+      "page_number": "Reproduced: p. 776",
+      "url": null
+    },
+    {
+      "citation": "Venturi, Lionello. \"Notes on the Collection of Mrs. Cornelius J. Sullivan.\" <em>Parnassus</em> 11, no. 8 (1939): 32-33.",
+      "page_number": "Mentioned:p. 33",
+      "url": "https://www.jstor.org/stable/772018"
+    },
+    {
+      "citation": "\"The Sullivan Collection.\" <em>Magazine of Art </em>32, no. 12 (December 1939): 710-711.",
+      "page_number": "Mentioned: p. 711",
+      "url": null
+    },
+    {
+      "citation": "Leymarie, Jean. <em>Van Gogh.</em> [Paris]: Éditions P. Tisné, 1951.",
+      "page_number": "Mentioned and reproduced: no. 156",
+      "url": null
+    },
+    {
+      "citation": "Coe, Nancy. T<em>he History of the Collecting of European Paintings and Drawings in the City of Cleveland.</em> Thesis M.A. Oberlin College, 1955.",
+      "page_number": "Reproduced: vol. 2, p. 11",
+      "url": null
+    },
+    {
+      "citation": "Saarinen, Aline B. <em>The Proud Possessors: The Lives, Times, and Tastes of Some Adventurous American Art Collectors.</em> New York, NY: Random House, 1958.",
+      "page_number": "Reproduced: p. 241",
+      "url": null
+    },
+    {
+      "citation": "Elgar, Frank. <em>Van Gogh, A Study of His Life and Work</em>. New York: Praeger, 1958.",
+      "page_number": "Reproduced: fig. 210",
+      "url": null
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>In Memoriam: Leonard C. Hanna, Jr.</em> Cleveland: The Museum, 1958.",
+      "page_number": "Reproduced: no. 16",
+      "url": null
+    },
+    {
+      "citation": "Frankfurter, Alfred M. “Cleveland: Model Museum for a Modern Cosmopolis.” <em>ARTnews</em> 57 (March 1958): 24–37.",
+      "page_number": "Reproduced: p. 37, fig. 28",
+      "url": null
+    },
+    {
+      "citation": "<em>The Bulletin of The Cleveland Museum of Art LIX,</em> no.9 (September, 1959): 199.",
+      "page_number": "Reproduced: p. 199",
+      "url": null
+    },
+    {
+      "citation": "\"Bequest of Leonard C. Hannah, Jr.\" <em>The Bulletin of The Cleveland Museum of Art </em>XLVI,no.6 (June, 1959)<em>: </em>122.",
+      "page_number": "Mentioned: p. 122",
+      "url": null
+    },
+    {
+      "citation": "Munson-Williams-Proctor Institute. <em>1913 Armory Show; 50th Anniversary Exhibition, </em>Utica, NY:1963.",
+      "page_number": "Reproduced: p. 191, no. 1047",
+      "url": null
+    },
+    {
+      "citation": "Sachs II, Samuel. \"Reconstructing the Whirlwind of 26th Street.\" <em>ARTnews </em>61 (February 1963): 26.",
+      "page_number": "Reproduced: p. 26",
+      "url": null
+    },
+    {
+      "citation": "Henning, E. B. “Cleveland Museum of Art: From Turner to Guston.” <em>Apollo: The International Magazine for Collectors</em> 78 (December 1963): 481–88.",
+      "page_number": "Reproduced: p. 486",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+      "page_number": "Reproduced: p. 178",
+      "url": "https://archive.org/details/CMAHandbook1966/page/n202"
+    },
+    {
+      "citation": "Christie, Manson &amp; Woods. <em>Important Impressionist and Modern Drawings, Paintings and Sculpture. </em>1966.",
+      "page_number": "Mentioned & reproduced: lot no. 49",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+      "page_number": "Reproduced: p. 178",
+      "url": null
+    },
+    {
+      "citation": "De la Faille, J.-B. <em>The Works of Vincent Van Gogh; His Paintings and Drawings.</em> Amsterdam: Meulenhoff International, 1970.",
+      "page_number": "Mentioned and reproduced: no. 786",
+      "url": null
+    },
+    {
+      "citation": "Lecaldano, Paolo. <em>L'opera pittorica completa di Van Gogh e i suoi nessi grafici.</em> Milan, IT: Rizzoli, 1971.",
+      "page_number": "Reproduced: no. 841",
+      "url": null
+    },
+    {
+      "citation": "Lubin, Albert J.<em> Stranger on the Earth; A Psychological Biography of Vincent Van Gogh</em>. New York, NY: Holt, Rinehart Winston, 1972.",
+      "page_number": "Reproduced: p. 232, pl. 19",
+      "url": null
+    },
+    {
+      "citation": "Henning, Edward B. \"Pablo Picasso: Bouteille, Verre, et Fourchette.\" <em>The Bulletin of the Cleveland Museum of Art </em>LIX, no. 7 (September 1972): 194-203.",
+      "page_number": "Mentioned and reproduced: p. 199, fig. 12",
+      "url": null
+    },
+    {
+      "citation": "Henning, Edward. \"Reconstruction: A Painting by Jasper Johns.\" <em>The Bulletin of The Cleveland Museum of Art</em> LX, no. 8 (October, 1973): 235-241.",
+      "page_number": "Reproduced: p. 237",
+      "url": null
+    },
+    {
+      "citation": "Johnson, Mark. \"Portrait Painting: An Image of a Man.\" <em>Arts and Activities </em>82, no. 1 (September 1977): 32-38.",
+      "page_number": "Reproduced: p. 37, fig. 5",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+      "page_number": "Reproduced: p. 221",
+      "url": "https://archive.org/details/CMAHandbook1978/page/n241"
+    },
+    {
+      "citation": "Hulsker, Jan. <em>The Complete Van Gogh: Paintings, Drawings, Sketches.</em> New York, NY: H.N. Abrams, 1980.",
+      "page_number": "Reproduced: no. 2036; Detail: p. 485 no. 16",
+      "url": null
+    },
+    {
+      "citation": "Nemecaek, Alfred. \"Der Wirt Ravoux und Seine Tochter-Menschen in Auvers.\" <em>Art: Das Kunstmagazin </em>1 (February 1981): 28.",
+      "page_number": "Reproduced: p. 28",
+      "url": null
+    },
+    {
+      "citation": "Henning, Edward. \"Woman in the Waves by Paul Gauguin.\" <em>The Bulletin of The Cleveland Museum of Art </em>LXXI, no.10 (October, 1984): 280-289.",
+      "page_number": "Reproduced: p. 283",
+      "url": null
+    },
+    {
+      "citation": "Herbert, Robert L., Eleanor S. Apter, and Elise K. Kenney. <em>The Société Anonyme and the Dreier Bequest at Yale University: A Catalogue Raisonné</em>. New Haven, CT: Published for the Yale University Art Gallery by Yale University Press, 1984.",
+      "page_number": "Mentioned: p. 748, 776",
+      "url": null
+    },
+    {
+      "citation": "Van der Marck, Jan. <em>In Quest of Excellence: Civic Pride, Patronage, Connoisseurship</em>. Miami, Fla., U.S.A.: The Center, 1984.",
+      "page_number": "Mentioned: cat no. 124, p. 246, Reproduced: p. 73",
+      "url": null
+    },
+    {
+      "citation": "Ikegami, Chūji. <em>Gohho</em>. Tōkyō, Japan: Shūeisha, 1985.",
+      "page_number": "Reproduced: p. 72",
+      "url": null
+    },
+    {
+      "citation": "<em>Gohho ten</em>. Tokyo, Japan: Tōkyō Shinbun, 1985.",
+      "page_number": "Reproduced: p. 76",
+      "url": null
+    },
+    {
+      "citation": "Mothe, Alain. <em>Vincent van Gogh à Auvers-sur-Oise. </em>Paris, FR: Valhermeil, 1987.",
+      "page_number": "Reproduced: p. 89",
+      "url": null
+    },
+    {
+      "citation": "Henning, Edward B. <em>Creativity in Art and Science</em>, 1860-1960. [Cleveland, Ohio]: Published by the Cleveland Museum of Art in cooperation with Indiana University Press, 1987.",
+      "page_number": "Reproduced: p. 107",
+      "url": null
+    },
+    {
+      "citation": "Brown, Milton W. <em>The Story of the Armory Show.</em> New York, NY: Abbeville Press, 1988.",
+      "page_number": "Reproduced: p. 199; mentioned: p. 272, no. 1047",
+      "url": null
+    },
+    {
+      "citation": "Christie, Manson &amp; Woods International Inc. <em>Impressionist and Modern Paintings and Sculpture, Part I.</em> 1988.",
+      "page_number": "Mentioned and reproduced: p. 56-62, lot no. 22",
+      "url": null
+    },
+    {
+      "citation": "Mukōda, Naoki, and Hideo Takumi. Gohho junrei. Tōkyō: Shinchōsha, 1990.",
+      "page_number": "Reproduced: p. 76",
+      "url": null
+    },
+    {
+      "citation": "Madeline, Laurence. \"Auvers: La Symphonie Inachevee.\" In <em>Van Gogh, Auvers-sur-Oise: Mai-Juillet 1890., </em>8-27. [Paris]: Publié par Beaux-Arts Magazine, Publications, Nuit et jour, 1990.",
+      "page_number": "Reproduced: p. 17",
+      "url": null
+    },
+    {
+      "citation": "Heijbroek, Jan Frederik, and Ester Wouthuysen. <em>Kunst, kennis en commercie: de kunsthandelaar J.H. de Bois (1878-1946)</em>. Amsterdam, NL: Contact, 1993.",
+      "page_number": "Mentioned: p. 44, 200",
+      "url": null
+    },
+    {
+      "citation": "Walther, Ingo F. and Rainer Metzger. <em>Vincent Van Gogh: The Complete Paintings</em>. Köln, DE: Benedikt Taschen, 1993.",
+      "page_number": "Reproduced: p. 667, vol. 2",
+      "url": null
+    },
+    {
+      "citation": "Chong, Alan. <em>European &amp; American Painting in the Cleveland Museum of Art: A Summary Catalogue.</em> Cleveland, Ohio: Cleveland Museum of Art, 1993.",
+      "page_number": "Reproduced: p. 88",
+      "url": null
+    },
+    {
+      "citation": "Gachet, Paul, and Alain Mothe. <em>Les 70 jours de van Gogh à Auvers: essai d'éphéméride dans le décor de l'époque (20 mai-30 juillet 1890), d'après les lettres, documents, souvenirs et déductions, Auvers-sur-Oise, 1959.</em> [Saint-Ouen-l'Aumône]: Editions du Valhermeil, 1994.",
+      "page_number": "Reproduced: p. 154-155, pl. 26",
+      "url": null
+    },
+    {
+      "citation": "Hulsker, Jan. <em>The New Complete Van Gogh: Paintings, Drawings, Sketches: Revised and Enlarged Edition of the Catalogue Raisonné of the Works of Vincent Van Gogh.</em> Philadelphia: John Benjamins Pub. Co, 1996.",
+      "page_number": ":Mentioned and reproduced: p. 466-467",
+      "url": null
+    },
+    {
+      "citation": "D' Argencourt, Louise, and Roger Diederen. <em>Catalogue of Paintings. Pt. 4. European Paintings of the 19th Century. </em>Cleveland: Cleveland Museum of Art, 1974.",
+      "page_number": "Mentioned and reproduced: p. 310-313.",
+      "url": null
+    },
+    {
+      "citation": "Dorn, Roland. <em>Van Gogh Face to Face: The Portraits.</em> New York, NY: Thames &amp; Hudson, 2000.",
+      "page_number": "Reproduced: p. 197",
+      "url": null
+    },
+    {
+      "citation": "Shackelford, George T. M.. <em>Vincent Van Gogh: The Painter and the Portrait.</em> New York, NY: Universe, 2000.",
+      "page_number": "Reproduced: p. 66, no. 50",
+      "url": null
+    },
+    {
+      "citation": "Gogh, Vincent van, and Roland Dorn. <em>Van Gogh Face to Face: The Portraits</em>. New York: Thames &amp; Hudson, 2000.",
+      "page_number": "Mentioned and Reproduced: cat. no. 197",
+      "url": null
+    },
+    {
+      "citation": "Goldin, Marco. <em>Gauguin, Van Gogh: l'avventura del colore nuovo. </em>Conegliano, IT: Linea d'ombra libri, 2005.",
+      "page_number": "Reproduced: p. 26",
+      "url": null
+    },
+    {
+      "citation": "Gross, Jennifer R., and Ruth L. Bohan. <em>The Société Anonyme: Modernism for America</em>. New Haven, CT: Yale University Press in association with the Yale University Art Gallery, 2006.",
+      "page_number": "Reproduced: p. 174",
+      "url": null
+    },
+    {
+      "citation": "Veen, Wouter van der, and Peter Knapp. <em>Van Gogh in Auvers: his last days.</em> New York, NY: Monacelli Press, 2010.",
+      "page_number": "Reproduced: p. 163, fig. 83",
+      "url": null
+    },
+    {
+      "citation": "Franklin, David. <em>Director's Choice: The Cleveland Museum of Art</em>. Cleveland: Cleveland Museum of Art, 2012.",
+      "page_number": "Reproduced: p. 62-63",
+      "url": null
+    },
+    {
+      "citation": "Berman, Avis. 2013. “Forces for the New Collectors and the Armory.” <em>Magazine Antiques</em> 180, no. 1 (January/February 2013: 154-166.",
+      "page_number": "Mentioned: p. 159; reproduced: p. 162, fig. 11",
+      "url": null
+    },
+    {
+      "citation": "“A Walking Tour: The entire new museum wing by wing, with curators calling out a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 1 (January/February 2014): 8-33.",
+      "page_number": "Reproduced and Mentioned: p. 20",
+      "url": "https://archive.org/details/CMAMM2014-01"
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>Museum Masters: 2016-17 Companion Guide.</em> [Cleveland, Ohio]: Cleveland Museum of Art, 2016.",
+      "page_number": "Mentioned and Reproduced: P. 22",
+      "url": ""
+    },
+    {
+      "citation": "Kahng, Eik, ed. <em>Through Vincent's Eyes: Van Gogh and His Sources. </em>Santa Barbara, CA: Santa Barbara Museum of Art; New Haven, CT: in association with Yale University Press, 2021.",
+      "page_number": "Mentioned and reproduced: P. 198-201, no. 19",
+      "url": ""
+    },
+    {
+      "citation": "Stein, Susan Alyson. \"Van Gogh in New York: Picturing the First Years, 1912-29.\" In <em>Van Gogh in America.</em> Jill Shaw, ed., 56-91. Detroit, Michgan: Detroit Institute of Arts, 2022.",
+      "page_number": "Reproduced: P. 61, pl. 18, no. 65; Mentioned: P. 63",
+      "url": ""
+    },
+    {
+      "citation": "Bakker, Nienke. \"Timless Portraits: On Melancholy and Youth.\" In <em>Van Gogh in Auvers-Sur-Oise: His Final Months </em>edited by Nienke Bakker, Emmanuel Coquery, Teio Meedendorp, and Louis van Tilborgh, 116-133. London: Thames &amp; Hudson Ltd, 2023.",
+      "page_number": "Mentioned: p. 117, 120; Reproduced: p. 122, no. 120.",
+      "url": ""
+    },
+    {
+      "citation": "Bonafoux, Pascal. <em>Vincent van Gogh</em>. Roma: Istituto della Enciclopedia Italiana Fondato da Giovanni Treccani, 2023.",
+      "page_number": "Reproduced: p. 366",
+      "url": ""
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "Mod Euro - Painting 1800-1960",
+  "collection_mapped": null,
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "1890",
+  "creation_date_earliest": 1890,
+  "creation_date_latest": 1890,
+  "creators": [
+    {
+      "biography": "The son of a clergyman, Vincent van Gogh was sent to The Hague at the age of sixteen to become an apprentice at Goupil &amp; Co., an art dealer with whom his uncle was affiliated. In August 1872 van Gogh began his extensive correspondence with his younger brother Theo, who would join the Brussels branch of the firm the following year. Vincent was transferred to the London offices in 1873 and two years later to the Paris office, but he despised the art trade and was dismissed in 1876. He then taught briefly at a boarding school in Ramsgate and Isleworth, and, back in the Netherlands, worked in a bookshop in Dordrecht before moving to Amsterdam to study theology. In little more than a year he had left the university and entered missionary school, failing again. Still intent on entering the ministry, he moved to the Borinage in Belgium and became a lay evangelist to the miners. Van Gogh finally decided to become an artist in August 1880 and started copying works by Millet (q.v.), the painter of peasant life. With his brother's financial help, he briefly joined the Academy in Brussels. The following year he returned to The Hague, where he received some artistic training from his cousin by marriage, Anton Mauve (1838-1888). There van Gogh met Sien Hoornik, a pregnant prostitute with a five-year-old daughter, with whom he lived briefly. Unable to marry her because of his family's disapproval, he moved in November 1883 from The Hague to the province of Drenthe, a popular place for artists, where he painted and drew laborers and peasants. Feeling terribly lonely, he visited his parents in December 1884 in Nuenen, and it was there that he finally decided to become a painter of peasant life. Van Gogh completed The Potato Eaters (Van Gogh Museum, Amsterdam) in April 1885 and sent it to his brother in Paris. On 25 November he moved to Antwerp, where he reveled in the work of Rubens and first came to know Japanese prints. Van Gogh traveled to Paris in March 1886 and lived with Theo. Under the influence of the impressionists, and works by Monticelli (q.v.), his palette changed to more intense and vibrant colors. He began to associate with Émile Bernard (1868-1941), Henri de Toulouse-Lautrec (1864-1901), Degas (q.v.), Gauguin (q.v.), Pissarro (q.v.), and Seurat (q.v.) and started collecting some of their paintings as well as Japanese prints. He moved to Arles in February 1888. Apart from paintings, he also made some drawings because it was a cheaper medium. Theo encouraged him to submit to the Salon des Indépendants. In May Vincent rented a room in the Yellow House, even though he could hardly afford to do so, and continued to send his work to his brother. In June he became intrigued with the subject of the wheat harvest and painted The Sower (Kröller-Müller Museum, Otterlo). On 23 October 1888, Gauguin arrived in Arles, at a time when van Gogh was having trouble with his eyesight. Gauguin encouraged him to paint from memory, which resulted in Memory of the Garden in Etten (Hermitage, St. Petersburg). The artists, however, had many disagreements, and during a dramatic quarrel on 23 December van Gogh mutilated his ear. He was taken into a hospital in Arles, and Gauguin left for Paris. Van Gogh recovered rapidly and was dismissed on 7 January 1889. In February his neighbors objected to his presence in the Yellow House, and he had to return to the hospital. In April Theo married Johanna Gesina Bonger, who would eventually safeguard most of Vincent's oeuvre. Aware of his mental problems, at the end of April van Gogh checked himself into the asylum of Saint-Paul-de-Mausole in Saint-Rémy, where he was treated by Dr. Peyron. His condition was stable, and he was allowed to work in a makeshift studio. He worked in the garden (Irises, J. Paul Getty Museum, Los Angeles) and painted the fields he could see from his window. Under supervision he painted in the countryside, rendering cypresses and olive trees. Starry Night (Museum of Modern Art, New York) also stems from this period. From July through September he suffered from a severe depression that prevented him from working. He resumed his work from October through December, painting well-known Provençal works and adapting prints after Delacroix (q.v.), Millet, and Rembrandt (1606-1669). In January 1890 he exhibited five works with Les XX in Brussels, selling one of them. After a visit to Arles at the end of February, he became ill again but continued to work. He finally left the asylum, and visited Theo in Paris on his way to Auvers, where he arrived on 20 May. He became close friends with Dr. Gachet and rented a room at the inn of the Ravoux family. He painted the village, portraits, and the surrounding wheat fields. On 27 July 1890, during an episode of depression, van Gogh shot himself in the chest and died two days later.",
+      "birth_year": "1853",
+      "creation_age": 37,
+      "death_year": "1890",
+      "description": "Vincent van Gogh (Dutch, 1853–1890)",
+      "extent": null,
+      "gender": "male",
+      "id": 1779,
+      "include_extent": false,
+      "last_updated_in_athena": "2022-09-21T17:26:08.747",
+      "name": "Vincent van Gogh",
+      "name_in_original_language": null,
+      "origin": "(Dutch, 1853–1890)",
+      "qualifier": null,
+      "role": "artist",
+      "use_in_caption": true,
+      "weight": 1
+    }
+  ],
+  "creditline": "Bequest of Leonard C. Hanna Jr.",
+  "culture": [
+    "Netherlands"
+  ],
+  "current_loan": {},
+  "current_location": "222 Impressionism & Post-Impressionism",
+  "date_added_to_oa": null,
+  "date_text": "1890",
+  "department": "Modern European Painting and Sculpture",
+  "description": "In May 1890, Vincent van Gogh arrived in Auvers, a small town north of Paris, where he rented a room at the inn of Arthur Ravoux. This portrait, completed during the last months of the artist’s life, depicts Ravoux’s 13-year-old daughter, Adeline. Van Gogh wrote that rather than photographic resemblance, he wanted his portraits to convey the “impassioned aspects” of contemporary life through the “modern taste for color.”",
+  "did_you_know": "Adeline Ravoux, at age 13, was not pleased with her portrait and did not think the image resembled her. Today, a photograph exists of Adeline in her late seventies and the resemblance is truly remarkable.",
+  "dimensions": {
+    "framed": {
+      "depth": 0.085,
+      "depth_inch": 3,
+      "depth_inch_fraction": 0.375,
+      "height": 0.725,
+      "height_inch": 28,
+      "height_inch_fraction": 0.5625,
+      "width": 0.735,
+      "width_inch": 28,
+      "width_inch_fraction": 0.9375
+    },
+    "unframed": {
+      "height": 0.502,
+      "height_inch": 19,
+      "height_inch_fraction": 0.75,
+      "width": 0.505,
+      "width_inch": 19,
+      "width_inch_fraction": 0.875
+    }
+  },
+  "dimensions_searchable": {
+    "depth": 8.5,
+    "extent": "Framed",
+    "height": 72.5,
+    "length": 0.0,
+    "width": 73.5
+  },
+  "early_education_description": null,
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>The Armory Show, 50th Anniversary Exhibition</i>. Munson Museum of Art, Utica, NY (organizer) (February 17-April 28, 1963).",
+        "id": 519763,
+        "opening_date": "1963-02-17T05:00:00",
+        "title": "The Armory Show, 50th Anniversary Exhibition"
+      },
+      {
+        "description": "<i>Juxtapositions</i>. The Cleveland Museum of Art, Cleveland, OH (September 11-October 10, 1965).",
+        "id": 300779,
+        "opening_date": "1965-09-11T04:00:00",
+        "title": "Juxtapositions"
+      },
+      {
+        "description": "<i>In Quest of Excellence: Civic Pride, Patronage, Connoisseurship</i>. Pérez Art Museum Miami (organizer) (January 12-April 22, 1984).",
+        "id": 343566,
+        "opening_date": "1984-01-12T05:00:00",
+        "title": "In Quest of Excellence: Civic Pride, Patronage, Connoisseurship"
+      },
+      {
+        "description": "<i>ゴッホ (Van Gogh)</i>. National Museum of Western Art, Tokyo, Tokyo, Japan (organizer) (October 12-December 8, 1985); Nagoya City Art Museum, Nagoya, Japan (December 21, 1985-February 2, 1986).",
+        "id": 442139,
+        "opening_date": "1985-10-12T04:00:00",
+        "title": "ゴッホ (Van Gogh)"
+      },
+      {
+        "description": "<i>Creativity in Art and Science, 1860-1960</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 16-November 8, 1987).",
+        "id": 310025,
+        "opening_date": "1987-09-16T04:00:00",
+        "title": "Creativity in Art and Science, 1860-1960"
+      },
+      {
+        "description": "<i>Van Gogh Face to Face: The Portraits</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (March 12-June 4, 2000); Museum of Fine Arts, Boston, Boston, MA (July 2-September 24, 2000); Philadelphia Museum of Art, Philadelphia, PA (October 22, 2000-January 14, 2001).",
+        "id": 174820,
+        "opening_date": "2000-03-12T00:00:00",
+        "title": "Van Gogh Face to Face: The Portraits"
+      },
+      {
+        "description": "<i>The Société Anonyme: Modernism for America</i>. UCLA at Armand Hammer Museum of Art and Cultural Center (April 23-August 20, 2006).",
+        "id": 205456,
+        "opening_date": "2006-04-23T04:00:00",
+        "title": "The Société Anonyme: Modernism for America"
+      },
+      {
+        "description": "<i>Monet to Dalí: Modern Masters from the Cleveland Museum of Art</i>. Seoul Art Center, South Korea (December 22, 2006-March 28, 2007); Seoul Olympic Museum of Art, South Korea (April 7-May 20, 2007); Vancouver Art Gallery, Vancouver, Canada (June 9-September 16, 2007); The Cleveland Museum of Art, Cleveland, OH (organizer) (October 21, 2007-January 13, 2008); Frist Art Museum, Nashville, TN (February 15-June 1, 2008); Utah Museum of Fine Arts, Salt Lake City, UT (June 22-September 21, 2008); The Detroit Institute of Arts, Detroit, MI (October 12, 2008-January 18, 2009).",
+        "id": 182153,
+        "opening_date": "2006-05-27T00:00:00",
+        "title": "Monet to Dalí: Modern Masters from the Cleveland Museum of Art"
+      },
+      {
+        "description": "<i>Van Gogh Repetitions</i>. The Cleveland Museum of Art, Cleveland, OH (March 2-May 26, 2014).",
+        "id": 213656,
+        "opening_date": "2013-10-12T00:00:00",
+        "title": "Van Gogh Repetitions"
+      },
+      {
+        "description": "<i>Through Vincent's Eyes: Van Gogh and His Sources</i>. Columbus Museum of Art, Columbus, OH (organizer) (November 12, 2021-February 6, 2022) https://www.columbusmuseum.org/through-vincents-eyes-van-gogh-and-his-sources/.",
+        "id": 379202,
+        "opening_date": "2021-11-12T05:00:00",
+        "title": "Through Vincent's Eyes: Van Gogh and His Sources"
+      },
+      {
+        "description": "<i>Van Gogh in America</i>. The Detroit Institute of Arts, Detroit, MI (organizer) (October 2, 2022-January 22, 2023).",
+        "id": 308774,
+        "opening_date": "2022-10-02T04:00:00",
+        "title": "Van Gogh in America"
+      },
+      {
+        "description": "<i>Van Gogh in Auver-sur-Oise: His Final Months</i>. Van Gogh Museum, 1070 AJ Amsterdam, Netherlands (organizer) (May 12-September 3, 2023) https://www.vangoghmuseum.nl/nl/bezoek/tentoonstellingen/van-gogh-in-auvers-sur-oise; Musée d'Orsay, Paris, France (October 3, 2023-February 4, 2024).",
+        "id": 440610,
+        "opening_date": "2023-05-12T04:00:00",
+        "title": "Van Gogh in Auver-sur-Oise: His Final Months"
+      }
+    ],
+    "legacy": [
+      {
+        "description": "<em>International Exhibition of Modern Art</em> (Armory Show) New York. Armory of the 69th Regiment, New York, NY; Art Institute of Chicago, Chicago, IL; Copley Hall, Georgetown, MA; Copley Society, Boston, MA (1913).",
+        "opening_date": "1913-01-01T00:00:00"
+      },
+      {
+        "description": "<em>Opening Exhibition</em>. Galleries of the Société Anonyme, New York, NY (1920).",
+        "opening_date": "1920-01-01T00:00:00"
+      },
+      {
+        "description": "<em>An Exhibition of Modern French Art.</em> Baltimore Museum of Art, Baltimore, MD (1925).",
+        "opening_date": "1925-01-01T00:00:00"
+      },
+      {
+        "description": "<em>First Loan Exhibition: Cézanne, Gauguin, Seurat, Van Gogh</em>. Museum of Modern Art, New York, NY (1929).",
+        "opening_date": "1929-01-01T00:00:00"
+      },
+      {
+        "description": "<em>Opening Exhibition</em>. Museum of Fine Arts, Springfield, MA (1933).",
+        "opening_date": "1933-01-01T00:00:00"
+      },
+      {
+        "description": "<em>Paintings, Watercolors &amp; Drawings by Vincent van Gogh.</em> Museum of Modern Art, New York, NY; Philadelphia Museum of Art, Philadelphia, PA; Museum of Fine Arts, Boston, MA; Cleveland Museum of Art, Cleveland, OH; San Francisco Museum of Fine Arts, San Francisco, CA; Nelson Atkins Museum of Art, Kansas City, MO; Minneapolis Museum of Art, Minneapolis, MN; Art Institute of Chicago, Chicago, IL; Detroit Institute of Art, Detroit, MI; Art Gallery of Ontario, Toronto, Ontario (1935-36).The Hanna Collection of Modern Masterpieces. J.B. Speed Memorial Museum, Louisville, KY (1944).",
+        "opening_date": "1944-01-01T00:00:00"
+      },
+      {
+        "description": "<em>The Hanna Collection of Modern Masterpieces.</em> J.B. Speed Memorial Museum, Louisville, KY (1944).",
+        "opening_date": "1944-01-01T00:00:00"
+      },
+      {
+        "description": "<em>Pictures for Peace: A Retrospective Exhibition Organized from the Armory Show of 1913.</em> Cincinnati Art Museum, Cincinnati, OH (1944).",
+        "opening_date": "1944-01-01T00:00:00"
+      },
+      {
+        "description": "<em>Works by Vincent van Gogh.</em> The Cleveland Museum of Art, Cleveland, OH (1948).",
+        "opening_date": "1948-01-01T00:00:00"
+      },
+      {
+        "description": "<em>Summer Loan.</em>Metropolitan Museum of Art, New York, NY (June-September 1949).",
+        "opening_date": "1949-06-01T00:00:00"
+      }
+    ]
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1958.31-adeline-ravoux"
+    ],
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q26221230"
+    ]
+  },
+  "find_spot": null,
+  "former_accession_numbers": [
+    "1642.43"
+  ],
+  "gallery_donor_text": "Nancy F. and Joseph P. Keithley Gallery",
+  "has_conservation_images": false,
+  "id": 135299,
+  "image_credit": null,
+  "images": {
+    "annotation": null,
+    "full": {
+      "filename": "1958.31_full.tif",
+      "filesize": "396370084",
+      "height": "11476",
+      "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_full.tif",
+      "width": "11512"
+    },
+    "print": {
+      "filename": "1958.31_print.jpg",
+      "filesize": "6008242",
+      "height": "3389",
+      "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_print.jpg",
+      "width": "3400"
+    },
+    "web": {
+      "filename": "1958.31_web.jpg",
+      "filesize": "451143",
+      "height": "897",
+      "url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+      "width": "900"
+    }
+  },
+  "impression": null,
+  "inscriptions": [],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": false,
+  "is_nazi_era_provenance": false,
+  "last_updated_in_athena": "2026-08-21T09:29:37.527",
+  "legal_status": "accessioned",
+  "measurements": "Framed: 72.5 x 73.5 x 8.5 cm (28 9/16 x 28 15/16 x 3 3/8 in.); Unframed: 50.2 x 50.5 cm (19 3/4 x 19 7/8 in.)",
+  "medium_mapped": "oil on canvas",
+  "models": null,
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": null,
+      "description": "Johanna Van Gogh-Bonger [1862-1925], the wife of Theo van Gogh, Amsterdam, Netherlands.",
+      "footnotes": [],
+      "sortorder": 1
+    },
+    {
+      "citations": [],
+      "date": "1912",
+      "description": "(Artz and de Bois, The Hague, Netherlands)",
+      "footnotes": null,
+      "sortorder": 2
+    },
+    {
+      "citations": [],
+      "date": "1912-1929",
+      "description": "Katherine S. Dreier [1877-1952], New York, NY",
+      "footnotes": [],
+      "sortorder": 3
+    },
+    {
+      "citations": [],
+      "date": "-1939",
+      "description": "Mrs. Cornelius Sullivan [1877-1939], New York, NY",
+      "footnotes": [],
+      "sortorder": 4
+    },
+    {
+      "citations": [],
+      "date": "1939",
+      "description": "(Parke-Bernet Galleries, New York, NY, December 6-7, 1939, sold to Leonard C. Hanna Jr.)",
+      "footnotes": [],
+      "sortorder": 5
+    },
+    {
+      "citations": [],
+      "date": "1939-1958",
+      "description": "Leonard C. Hanna Jr. [1889-1957], Cleveland, OH, bequeathed to the Cleveland Museum of Art",
+      "footnotes": [],
+      "sortorder": 6
+    },
+    {
+      "citations": [],
+      "date": "1958-",
+      "description": "The Cleveland Museum of Art, Cleveland, OH",
+      "footnotes": [],
+      "sortorder": 7
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "object",
+  "related_works": [],
+  "share_license_status": "CC0",
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "sortable_date": 1890,
+  "state_of_the_work": null,
+  "support_materials": [],
+  "technique": "oil on fabric",
+  "title": "Adeline Ravoux",
+  "tombstone": "Adeline Ravoux, 1890. Vincent van Gogh (Dutch, 1853–1890). Oil on fabric; framed: 72.5 x 73.5 x 8.5 cm (28 9/16 x 28 15/16 x 3 3/8 in.); unframed: 50.2 x 50.5 cm (19 3/4 x 19 7/8 in.). The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.31",
+  "type": "Painting",
+  "updated_at": "2026-12-29 12:09:10.460000",
+  "url": "https://clevelandart.org/art/1958.31",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "1999.320"
+      },
+      {
+        "accession_number": "2023.209.1"
+      },
+      {
+        "accession_number": "1937.68"
+      },
+      {
+        "accession_number": "1952.534"
+      },
+      {
+        "accession_number": "1921.1484"
+      },
+      {
+        "accession_number": "1957.431"
+      }
+    ],
+    "updated_on": "2026-12-28T00:00:00"
+  }
+}

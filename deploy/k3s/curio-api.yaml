@@ -1,0 +1,70 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: curio-api
+  namespace: curio
+  labels:
+    app: curio-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: curio-api
+  template:
+    metadata:
+      labels:
+        app: curio-api
+    spec:
+      imagePullSecrets:
+        - name: registry-credentials
+      containers:
+        - name: curio-api
+          image: registry.javalent.com/curio-api:v2
+          imagePullPolicy: Always
+          ports:
+            - name: http
+              containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: curio-config
+            - secretRef:
+                name: curio-secrets
+          volumeMounts:
+            - name: media-cache
+              mountPath: /var/cache/curio/media
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 15
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+      volumes:
+        - name: media-cache
+          persistentVolumeClaim:
+            claimName: curio-media-cache
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: curio-api
+  namespace: curio
+spec:
+  selector:
+    app: curio-api
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http

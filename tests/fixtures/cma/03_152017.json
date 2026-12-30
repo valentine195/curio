@@ -1,0 +1,393 @@
+{
+  "accession_date": "1984-09-24T00:00:00",
+  "accession_number": "1984.68",
+  "alternate_images": [
+    {
+      "annotation": "",
+      "date_created": "2012-05-15T17:15:20",
+      "full": {
+        "filesize": "77994088",
+        "height": "5533",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt0_full.tif",
+        "width": "4697"
+      },
+      "print": {
+        "filesize": "1002078",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt0_print.jpg",
+        "width": "2886"
+      },
+      "web": {
+        "filesize": "81493",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt0_web.jpg",
+        "width": "758"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2012-05-15T17:22:16",
+      "full": {
+        "filesize": "74654976",
+        "height": "5507",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt1_full.tif",
+        "width": "4517"
+      },
+      "print": {
+        "filesize": "1043282",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt1_print.jpg",
+        "width": "2788"
+      },
+      "web": {
+        "filesize": "82706",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt1_web.jpg",
+        "width": "732"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2012-05-15T17:28:14",
+      "full": {
+        "filesize": "78077948",
+        "height": "5636",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt2_full.tif",
+        "width": "4616"
+      },
+      "print": {
+        "filesize": "996016",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt2_print.jpg",
+        "width": "2784"
+      },
+      "web": {
+        "filesize": "78185",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt2_web.jpg",
+        "width": "731"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2012-05-15T17:30:06",
+      "full": {
+        "filesize": "78386812",
+        "height": "5630",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt3_full.tif",
+        "width": "4639"
+      },
+      "print": {
+        "filesize": "1013223",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt3_print.jpg",
+        "width": "2801"
+      },
+      "web": {
+        "filesize": "79954",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt3_web.jpg",
+        "width": "736"
+      }
+    },
+    {
+      "annotation": "",
+      "date_created": "2002-02-13T21:05:44",
+      "full": {
+        "filesize": "46008964",
+        "height": "4422",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt4_full.tif",
+        "width": "3466"
+      },
+      "print": {
+        "filesize": "1426604",
+        "height": "3400",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt4_print.jpg",
+        "width": "2664"
+      },
+      "web": {
+        "filesize": "103589",
+        "height": "893",
+        "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_alt4_web.jpg",
+        "width": "700"
+      }
+    }
+  ],
+  "alternate_titles": [
+    "Flame-Style Storage Vessel"
+  ],
+  "artists_tags": [],
+  "artlens_description": null,
+  "athena_id": 152017,
+  "book_viewer_type": null,
+  "citations": [
+    {
+      "citation": "Turner, Evan H. \"The Year in Review for 1984.\" <em>The Bulletin of the Cleveland Museum of Art</em> 72, no. 2 (1985): 163–207.",
+      "page_number": "Reproduced: pp. 167 and 207, no. 176",
+      "url": null
+    },
+    {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+      "page_number": "Reproduced: p. 3",
+      "url": "https://archive.org/details/CMAHandbook1991/page/n19"
+    },
+    {
+      "citation": "Glaubinger, Jane, \"FILL THIS\", Cleveland Museum of Art. <em>Cleveland Art: The Cleveland Museum of Art Members Magazine</em>. Vol. 35 no. 08, October 1995",
+      "page_number": "Cover",
+      "url": "https://archive.org/details/CMAMM1995-08"
+    },
+    {
+      "citation": "Cunningham, Michael R., Stanislaw J. Czuma, Anne E. Wardwell, and J. Keith Wilson. <em>Masterworks of Asian Art.</em> Cleveland, OH: The Cleveland Museum of Art, 1998.",
+      "page_number": "Mentioned and Reproduced: pp. 178–179",
+      "url": null
+    },
+    {
+      "citation": "Munsterberg, Hugo, and Marjorie Munsterberg. <em>World Ceramics: From Prehistoric to Modern Times</em>. New York: Penguin Studio Books, 1998.",
+      "page_number": "Reproduced: pp. 18–19, no. 9",
+      "url": null
+    },
+    {
+      "citation": "May, Sally Ruth, Jane Takac, and Barbara J. Bradley. <em>Knockouts: A Pocket Guide</em>. Cleveland, OH: Cleveland Museum of Art, 2001.",
+      "page_number": "Reproduced: pp. 80 and 119, no. 85",
+      "url": null
+    },
+    {
+      "citation": "Mackey, Maureen. <em>Experience Clay</em>. Worcester, MA: Davis Publications, 2003.",
+      "page_number": "Reproduced: p. 58, Fig. 3-24",
+      "url": null
+    },
+    {
+      "citation": "Grossman, Nancy, James T. Ulak, Marjorie Williams, and Laurence Channing. <em>Art of Japan: Masterpieces from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2005.",
+      "page_number": "Mentioned and Reproduced: p. 13",
+      "url": null
+    },
+    {
+      "citation": "Schirokauer, Conrad. <em>A Brief History of Chinese and Japanese Civilizations</em>. Australia: Thomson/Wadsworth, 2006.",
+      "page_number": "Reproduced: p. 140, fig. 6.2",
+      "url": null
+    },
+    {
+      "citation": "<em>30,000 Years of Art: The Story of Human Creativity Across Time and Space</em>. London: Phaidon, 2007.",
+      "page_number": "p. 87",
+      "url": null
+    },
+    {
+      "citation": "Bell, Julian. <em>Mirror of the World: A New History of Art</em>. New York, NY: Thames &amp; Hudson, 2007.",
+      "page_number": "Reproduced: p. 26, plate 15",
+      "url": null
+    },
+    {
+      "citation": "Franklin, David and C. Griffith Mann. <em>Treasures from the Cleveland Museum of Art</em>. Cleveland, OH: Cleveland Museum of Art, 2012.",
+      "page_number": "Mentioned and Reproduced: pp. 16–17",
+      "url": null
+    },
+    {
+      "citation": "“A Walking Tour: The entire new museum wing by wing, with curators calling out a few favorite works in the collection.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 1 (January/February 2014): 8–33.",
+      "page_number": "Reproduced and Mentioned: p. 28",
+      "url": "https://archive.org/details/CMAMM2014-01"
+    },
+    {
+      "citation": "Cleveland Museum of Art. <em>Museum Masters: 2016-17 Companion Guide.</em> [Cleveland, OH]: The Cleveland Museum of Art, 2016.",
+      "page_number": "Mentioned and Reproduced: P. 30",
+      "url": ""
+    },
+    {
+      "citation": "Fortenberry, Diane, ed.<em> The Art Museum.</em> London; New York: Phaidon Press, 2017.",
+      "page_number": "Reproduced: p. 92, no. 1",
+      "url": null
+    },
+    {
+      "citation": "Vilbar, Sinéad. “Triumphant Returns: Treasured paintings on loan to Japanese museums and archaeological collections go back on display in Cleveland.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine </em>59, no. 1 (January/February 2019): 12–13.",
+      "page_number": "Reproduced and Mentioned: p. 13",
+      "url": "https://archive.org/details/CMAMM2019-01"
+    },
+    {
+      "citation": "Miyao, Toru 宮尾亨. \"Flame pot in the Cleveland Museum of Art collection\" [クリーブランド美術館収蔵の火焔型土器]. <em>Niigata Prefectural Museum of History Research Bulletin </em>[新潟県立歴史博物館研究紀要 = Niigata Kenritsu Rekishi Hakubutsukan kenkyū kiyō] no. 20 (March 2019), pp. 85–94.",
+      "page_number": "Mentioned: pp. 85–94; Reproduced: fig. 1–fig. 5",
+      "url": ""
+    }
+  ],
+  "collapse_artists": false,
+  "collection": "Japanese Art",
+  "collection_mapped": "Japanese",
+  "conservation_statement": null,
+  "copyright": null,
+  "cover_accession_number": null,
+  "creation_date": "c. 2500 BCE",
+  "creation_date_earliest": -2750,
+  "creation_date_latest": -2250,
+  "creators": [],
+  "creditline": "John L. Severance Fund",
+  "culture": [
+    "Japan, Jōmon period (c. 10,500–300 BCE)"
+  ],
+  "current_loan": {},
+  "current_location": "235B Japanese",
+  "date_added_to_oa": null,
+  "date_text": "c. 2500 BCE",
+  "department": "Japanese Art",
+  "description": "Archaeologists call this kind of vessel “fire flame,” <em>ka’en</em> in Japanese, because its top resembles flames. No one knows why the design was made or what it actually represents. This example is remarkable for the amount that is original. It was recently determined that a bottom from a different vessel was used during its reconstruction in the 1900s, creating a false impression of its intended scale; it would have initially been about four inches shorter. Since their lower portions were set into holes in the ground during use, bases of pots like this one often deteriorate and may be missing when they are excavated.",
+  "did_you_know": "Scientifically tested residues from Jōmon vessels reveal that their makers consumed detoxified acorns.",
+  "dimensions": {
+    "diameter": {
+      "width": 0.558,
+      "width_inch": 21,
+      "width_inch_fraction": 0.9375
+    },
+    "height": {
+      "height": 0.61,
+      "height_inch": 24,
+      "height_inch_fraction": 0.0
+    }
+  },
+  "dimensions_searchable": {
+    "depth": 0.0,
+    "extent": "Diameter",
+    "height": 0.0,
+    "length": 0.0,
+    "width": 55.8
+  },
+  "early_education_description": null,
+  "edition_of_the_work": null,
+  "exhibitions": {
+    "current": [
+      {
+        "description": "<i>Year in Review for 1984</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (April 3-May 5, 1985).",
+        "id": 309849,
+        "opening_date": "1985-04-03T05:00:00",
+        "title": "Year in Review for 1984"
+      },
+      {
+        "description": "<i>Asian Autumn: Early Ceramics from Japan and Korea</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (September 19-December 3, 1995).",
+        "id": 311640,
+        "opening_date": "1995-09-16T04:00:00",
+        "title": "Asian Autumn: Early Ceramics from Japan and Korea"
+      },
+      {
+        "description": "<i>Object in Focus:  Jomon Pots:  The World's Oldest Ceramic Tradition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 26-August 26, 2001).",
+        "id": 185532,
+        "opening_date": "2001-06-26T00:00:00",
+        "title": "Object in Focus:  Jomon Pots:  The World's Oldest Ceramic Tradition"
+      },
+      {
+        "description": "<i>Japanese Gallery 235 Rotation</i>. The Cleveland Museum of Art (organizer) (January 7-July 8, 2019).",
+        "id": 311658,
+        "opening_date": "2019-01-07T05:00:00",
+        "title": "Japanese Gallery 235 Rotation"
+      },
+      {
+        "description": "<i>Highlights of Japanese Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 7, 2025-June 14, 2026).",
+        "id": 698362,
+        "opening_date": "2025-12-07T05:00:00",
+        "title": "Highlights of Japanese Art"
+      }
+    ],
+    "legacy": []
+  },
+  "external_resources": {
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-1984.68-fire-flame-cooking-v"
+    ],
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q60762201"
+    ]
+  },
+  "find_spot": null,
+  "former_accession_numbers": [],
+  "gallery_donor_text": null,
+  "has_conservation_images": false,
+  "id": 152017,
+  "image_credit": null,
+  "images": {
+    "annotation": "2012 Photography, Remastered 2026",
+    "full": {
+      "filename": "1984.68_full.tif",
+      "filesize": "79376932",
+      "height": "5510",
+      "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_full.tif",
+      "width": "4800"
+    },
+    "print": {
+      "filename": "1984.68_print.jpg",
+      "filesize": "1830168",
+      "height": "3400",
+      "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_print.jpg",
+      "width": "2962"
+    },
+    "web": {
+      "filename": "1984.68_web.jpg",
+      "filesize": "185603",
+      "height": "900",
+      "url": "https://openaccess-cdn.clevelandart.org/1984.68/1984.68_web.jpg",
+      "width": "784"
+    }
+  },
+  "impression": null,
+  "inscriptions": [],
+  "inseparable_parts": false,
+  "is_book_viewer": false,
+  "is_highlight": true,
+  "is_nazi_era_provenance": false,
+  "last_updated_in_athena": "2026-11-04T08:17:34.027",
+  "legal_status": "accessioned",
+  "measurements": "height: 61 cm (24 in.); Diameter: 55.8 cm (21 15/16 in.)",
+  "medium_mapped": "earthenware",
+  "models": null,
+  "on_loan": false,
+  "part_visible": false,
+  "provenance": [
+    {
+      "citations": [],
+      "date": "?–1984",
+      "description": "(Gallery Kapitan, Tokyo, Japan, sold to the Cleveland Museum of Art)",
+      "footnotes": null,
+      "sortorder": 1
+    },
+    {
+      "citations": [],
+      "date": "1984–",
+      "description": "The Cleveland Museum of Art, Cleveland, OH",
+      "footnotes": null,
+      "sortorder": 2
+    }
+  ],
+  "recently_acquired": false,
+  "record_type": "object",
+  "related_works": [],
+  "share_license_status": "CC0",
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "sortable_date": -2750,
+  "state_of_the_work": null,
+  "support_materials": [],
+  "technique": "Earthenware with carved and applied decoration",
+  "title": "Fire-flame Cooking Vessel (Ka'en Doki)",
+  "title_in_original_language": "火焔土器",
+  "tombstone": "Fire-flame Cooking Vessel (Ka'en Doki) (火焔土器), c. 2500 BCE. Japan, Jōmon period (c. 10,500–300 BCE). Earthenware with carved and applied decoration; height: 61 cm (24 in.); diameter: 55.8 cm (21 15/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1984.68",
+  "type": "Ceramic",
+  "updated_at": "2026-11-05 13:17:25.398000",
+  "url": "https://clevelandart.org/art/1984.68",
+  "visually_similar_data": {
+    "similar_artworks": [
+      {
+        "accession_number": "1977.176.b"
+      },
+      {
+        "accession_number": "1951.320"
+      },
+      {
+        "accession_number": "1919.726"
+      },
+      {
+        "accession_number": "1957.23"
+      },
+      {
+        "accession_number": "1964.93"
+      },
+      {
+        "accession_number": "1919.726.a"
+      }
+    ],
+    "updated_on": "2026-11-04T00:00:00"
+  }
+}

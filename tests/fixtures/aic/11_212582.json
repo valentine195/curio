@@ -1,0 +1,75 @@
+{
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/212582",
+  "artist_display": "Bertrand Goldberg\nAmerican, 1913–1997",
+  "artist_title": "Bertrand Goldberg",
+  "artist_titles": [
+    "Bertrand Goldberg"
+  ],
+  "artwork_type_title": "Architectural Drawing",
+  "classification_title": "architectural drawing",
+  "classification_titles": [
+    "architectural drawing"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Gift of the Goldberg Family",
+  "date_display": "1985",
+  "date_end": 1985,
+  "date_start": 1985,
+  "department_title": "Architecture and Design",
+  "description": null,
+  "dimensions": "43.2 × 61 cm (17 × 24 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 43,
+      "width": 61
+    }
+  ],
+  "id": 212582,
+  "image_id": "82a1f748-0707-315e-1310-3a38344cd384",
+  "is_public_domain": false,
+  "material_titles": [
+    "colored pencil",
+    "tracing paper",
+    "ink",
+    "paper (fiber product)"
+  ],
+  "medium_display": "Ink and colored pencil on tracing paper",
+  "place_of_origin": "Chicago",
+  "short_description": null,
+  "style_title": "20th Century",
+  "subject_titles": [
+    "commercial",
+    "Chicago",
+    "communities",
+    "presentation",
+    "buildings",
+    "Bertrand Goldberg Archive"
+  ],
+  "technique_titles": [],
+  "term_titles": [
+    "architectural drawing",
+    "colored pencil",
+    "commercial",
+    "20th Century",
+    "Chicago",
+    "tracing paper",
+    "communities",
+    "ink",
+    "paper (fiber product)",
+    "presentation",
+    "buildings",
+    "Bertrand Goldberg Archive"
+  ],
+  "thumbnail": {
+    "alt_text": "A work made of ink and colored pencil on tracing paper.",
+    "height": 2250,
+    "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAAKaWl7aop7aoqLepqcCyscCzssGzssW3tse6uMm7ucm8usy+vM2/vNPFwtXJxePW0ePX0uvd2O3g2+7i3e/j3fHk3vHl3/Lm4PPm4PTn4fXp4vXp4/bq5AAAAAAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYIHZVVWZJRZM8WzQYCEFpBxAIEOcwizKFADs=",
+    "width": 2649
+  },
+  "title": "River City II, Market Perspective, Chicago, Perspective",
+  "updated_at": "2026-12-29T19:55:12-06:00"
+}

@@ -1,0 +1,3088 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699633608446,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "c1a9bc3d-c775-3789-b710-beda02d2d529",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-2035",
+      "processed": 1796118135255,
+      "sequence": 30174387,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co2035",
+      "uuid": "c1a9bc3d-c775-3789-b710-beda02d2d529"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "King George III",
+        "type": "category1",
+        "value": "SCM - King George III"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1701",
+          "source": "catalogue",
+          "to": "1752",
+          "value": "1701-1752"
+        },
+        {
+          "from": "1701",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1752",
+          "value": "1701-1752"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Unknown maker"
+            }
+          ],
+          "summary": {
+            "title": "Unknown maker"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-21665",
+            "uid": "cp21665",
+            "uuid": "2b819f5a-2e1d-3432-8d8a-a01bf2ab3f86"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2021",
+                  "primary": true,
+                  "to": "2021",
+                  "value": "2021-12-20"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Unknown maker"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Unknown place"
+            }
+          ],
+          "summary": {
+            "title": "Unknown place"
+          }
+        },
+        {
+          "@admin": {
+            "id": "place-679",
+            "uid": "cd679",
+            "uuid": "dc0dc0dd-35c6-3166-972b-d7161bae0bd3"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2021",
+                  "primary": true,
+                  "to": "2021",
+                  "value": "2021-12-20"
+                }
+              ]
+            }
+          },
+          "summary": {
+            "title": "unknown place"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Camera obscura, maker unknown, before 1753."
+      },
+      {
+        "type": "web description",
+        "value": "Camera obscura made before 1753. The camera obscura was a popular sketching instrument during the eighteenth century. A lens in the draw tube and a mirror at 45 degrees to the horizontal focussed the image onto a ground glass screen on the top of the box. A piece of paper was put onto the screen and the image was copied directly. This camera obscura is thought to have once belonged to Stephen Demainbray who used it in his lectures on natural philosophy. Demainbray worked as superintendent at the King's observatory at Kew from 1768 and his collection of instruments and apparatus was absorbed into the King's own collection. A second camera obscura was itemised in the Queen's Catalogue and recorded as having been placed there by Her Majesty."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1927-1139"
+      },
+      {
+        "type": "file number",
+        "value": "996/1/5"
+      }
+    ],
+    "inscription": [
+      {
+        "details": [
+          {
+            "transcription": "594"
+          }
+        ],
+        "method": "type 2",
+        "type": "label"
+      },
+      {
+        "location": "cover of box",
+        "method": "stamped",
+        "type": "mark"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "King’s College London",
+      "rights": [
+        {
+          "holder": "Unlinked Name",
+          "statement": "Can use image on NOF but commercial exploitation to be referred to King's College (file SCM/2002/1279)",
+          "type": "copyright"
+        }
+      ]
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 265 mm x 435 mm x 215 mm, 1.62 kg"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "8 7/16"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "215"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "10 7/16"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "265"
+        },
+        {
+          "dimension": "weight",
+          "units": "kg",
+          "value": "1.62"
+        },
+        {
+          "dimension": "weight",
+          "units": "lbs",
+          "value": "3.57151"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "17 1/8"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "435"
+        },
+        {
+          "units": "mm",
+          "value": "430"
+        },
+        {
+          "units": "mm",
+          "value": "195"
+        },
+        {
+          "units": "mm",
+          "value": "210"
+        }
+      ],
+      "display": "overall: 265 mm x 435 mm x 215 mm, 1.62 kg"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-340279",
+          "source": "smgi",
+          "uid": "i340279",
+          "uuid": "bb595d4c-01a0-306d-9b9a-1a979a06f6be"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/279/large_1927_1139__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1150
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 145768
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/340/279/large_thumbnail_1927_1139__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 321
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35962
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/279/medium_1927_1139__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 769
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 59446
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/279/medium_thumbnail_1927_1139__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 32292
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/279/small_thumbnail_1927_1139__0012_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29964
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "340/279/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5474
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7312
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 120108920
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Camera obscura, before 1753"
+          }
+        ],
+        "upload_sort": "2019-02-26 12:33:37"
+      },
+      {
+        "@admin": {
+          "id": "media-340280",
+          "source": "smgi",
+          "uid": "i340280",
+          "uuid": "324230e3-6c4f-3f22-80bc-e5f387600ed1"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/280/large_1927_1139__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1150
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 125065
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/280/large_thumbnail_1927_1139__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 321
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31153
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/280/medium_1927_1139__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 770
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 51673
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/280/medium_thumbnail_1927_1139__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 28100
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "340/280/small_thumbnail_1927_1139__0013_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26262
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "340/280/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5605
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7488
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 125938452
+              }
+            },
+            "modified": 1697049936000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "title": [
+          {
+            "type": "caption",
+            "value": "Camera obscura, before 1753"
+          }
+        ],
+        "upload_sort": "2019-02-26 12:33:50"
+      },
+      {
+        "@admin": {
+          "id": "media-289327",
+          "source": "smgi",
+          "uid": "i289327",
+          "uuid": "1fd5e897-44b9-31cc-85f4-7ed2f32be11e"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "289/327/large_1929_0120__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1338
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 140696
+              }
+            },
+            "modified": 1724946809000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "289/327/large_thumbnail_1929_0120__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 279
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25999
+              }
+            },
+            "modified": 1724946809000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "289/327/medium_1929_0120__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 661
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 46268
+              }
+            },
+            "modified": 1724946809000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "289/327/medium_thumbnail_1929_0120__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 167
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20940
+              }
+            },
+            "modified": 1724946809000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "289/327/small_thumbnail_1929_0120__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 55
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17308
+              }
+            },
+            "modified": 1724946809000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "289/327/Group_shot_of_Scioptric_ball__Camera_obscura__dated_before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5354
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 6148
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16598366
+              }
+            },
+            "modified": 1724946809000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum, London"
+            }
+          ]
+        },
+        "upload_sort": "2018-02-06 13:14:32"
+      },
+      {
+        "@admin": {
+          "id": "media-254626",
+          "source": "smgi",
+          "uid": "i254626",
+          "uuid": "f859bc34-5432-383b-84ed-f933bd74e7e7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/626/large_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1116
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 118904
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/626/large_thumbnail_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 330
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24882
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/626/medium_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 793
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 46850
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/626/medium_thumbnail_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 198
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21510
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/626/small_thumbnail_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 66
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19487
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/626/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3570
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4914
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 23994028
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-14 10:08:27"
+      },
+      {
+        "@admin": {
+          "id": "media-254628",
+          "source": "smgi",
+          "uid": "i254628",
+          "uuid": "c554a1f4-c47c-34ac-bf50-d29ca664067b"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/628/large_1927_1139__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1170
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 150888
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/628/large_thumbnail_1927_1139__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 420
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31722
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/628/medium_1927_1139__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 439
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 40641
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/628/medium_thumbnail_1927_1139__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 252
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25190
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/628/small_thumbnail_1927_1139__0009_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 63
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20898
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/628/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6858
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5226
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29938324
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-14 10:09:02"
+      },
+      {
+        "@admin": {
+          "id": "media-254630",
+          "source": "smgi",
+          "uid": "i254630",
+          "uuid": "694e0e93-1627-3ea4-98a8-cccbd3483375"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/630/large_1927_1139__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1147
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 193805
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/630/large_thumbnail_1927_1139__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 429
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35466
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/630/medium_1927_1139__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 430
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 46328
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/630/medium_thumbnail_1927_1139__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 257
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26817
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/630/small_thumbnail_1927_1139__0008_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21398
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/630/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7077
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5285
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 37001708
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-14 10:13:30"
+      },
+      {
+        "@admin": {
+          "id": "media-254627",
+          "source": "smgi",
+          "uid": "i254627",
+          "uuid": "d22d67cd-03d4-393b-a0d9-7cf42899b3f7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/627/large_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1205
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 179173
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/627/large_thumbnail_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 251
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26616
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/627/medium_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 734
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53656
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/627/medium_thumbnail_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 151
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22318
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/627/small_thumbnail_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 61
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19576
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/627/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3707
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4726
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 36053504
+              }
+            },
+            "modified": 1720022466000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-14 10:08:50"
+      },
+      {
+        "@admin": {
+          "id": "media-254629",
+          "source": "smgi",
+          "uid": "i254629",
+          "uuid": "e6e93fe5-9499-349b-a6c4-27accd8b89c7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/629/large_1927_1139__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1148
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 196261
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/629/large_thumbnail_1927_1139__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 321
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29395
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/629/medium_1927_1139__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 771
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 67609
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/629/medium_thumbnail_1927_1139__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 193
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 23961
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/629/small_thumbnail_1927_1139__0010_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20832
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/629/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5499
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7356
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 42124996
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-14 10:09:51"
+      },
+      {
+        "@admin": {
+          "id": "media-254631",
+          "source": "smgi",
+          "uid": "i254631",
+          "uuid": "fdc35f5c-1263-3e31-aa86-00d5c59e7191"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/631/large_1927_1139__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1169
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 253350
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/631/large_thumbnail_1927_1139__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 421
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 38647
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/631/medium_1927_1139__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 438
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54424
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/631/medium_thumbnail_1927_1139__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 252
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27526
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "254/631/small_thumbnail_1927_1139__0011_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 63
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20986
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "254/631/Camera_obscura__before_1753.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 6788
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5164
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 43430516
+              }
+            },
+            "modified": 1718110295000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-14 10:14:24"
+      },
+      {
+        "@admin": {
+          "id": "media-253641",
+          "source": "smgi",
+          "uid": "i253641",
+          "uuid": "112e7f3c-8346-30fa-9424-b044c18a2be7"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/641/large_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1116
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 118623
+              }
+            },
+            "modified": 1480954078000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/641/large_thumbnail_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 330
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24763
+              }
+            },
+            "modified": 1480954078000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/641/medium_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 793
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 46716
+              }
+            },
+            "modified": 1480954078000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/641/medium_thumbnail_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 198
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21397
+              }
+            },
+            "modified": 1480954078000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/641/small_thumbnail_1927_1139__0007_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 66
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19369
+              }
+            },
+            "modified": 1480954078000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "253/641/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3570
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4914
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 23993892
+              }
+            },
+            "modified": 1480954078000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-05 16:07:54"
+      },
+      {
+        "@admin": {
+          "id": "media-253642",
+          "source": "smgi",
+          "uid": "i253642",
+          "uuid": "1c2f9bdf-340b-342a-9a6e-631b2d33f3bb"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/642/large_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1205
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 179041
+              }
+            },
+            "modified": 1480954092000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/642/large_thumbnail_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 251
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26518
+              }
+            },
+            "modified": 1480954092000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/642/medium_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 734
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 53640
+              }
+            },
+            "modified": 1480954092000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/642/medium_thumbnail_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 151
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22202
+              }
+            },
+            "modified": 1480954092000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "253/642/small_thumbnail_1927_1139__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 61
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 19467
+              }
+            },
+            "modified": 1480954092000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "253/642/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3707
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4726
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 36053368
+              }
+            },
+            "modified": 1480954092000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2016-12-05 16:08:06"
+      },
+      {
+        "@admin": {
+          "id": "media-74943",
+          "source": "smgi",
+          "uid": "i74943",
+          "uuid": "623b21f6-98db-37d7-a7b6-4baebeef8ef3"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/943/large_1927_1139__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 120316
+              }
+            },
+            "modified": 1435060443000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/943/large_thumbnail_1927_1139__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27799
+              }
+            },
+            "modified": 1435060443000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/943/medium_1927_1139__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 431
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35045
+              }
+            },
+            "modified": 1435060443000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/943/medium_thumbnail_1927_1139__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21674
+              }
+            },
+            "modified": 1435060443000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/943/small_thumbnail_1927_1139__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17651
+              }
+            },
+            "modified": 1435060443000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "74/943/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 57025692
+              }
+            },
+            "modified": 1435060443000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-23 11:54:03"
+      },
+      {
+        "@admin": {
+          "id": "media-74939",
+          "source": "smgi",
+          "uid": "i74939",
+          "uuid": "35e9eb3a-2d2d-305b-b7af-cfcc0898843f"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/939/large_1927_1139__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 140115
+              }
+            },
+            "modified": 1435060336000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/939/large_thumbnail_1927_1139__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 322
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24183
+              }
+            },
+            "modified": 1435060336000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/939/medium_1927_1139__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 773
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50359
+              }
+            },
+            "modified": 1435060336000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/939/medium_thumbnail_1927_1139__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 193
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20142
+              }
+            },
+            "modified": 1435060336000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/939/small_thumbnail_1927_1139__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17616
+              }
+            },
+            "modified": 1435060336000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "74/939/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5279
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7087
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50372030
+              }
+            },
+            "modified": 1435060336000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-23 11:52:16"
+      },
+      {
+        "@admin": {
+          "id": "media-74940",
+          "source": "smgi",
+          "uid": "i74940",
+          "uuid": "d0a0e0b9-c8e6-3f93-8139-e9146ab70cdf"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/940/large_1927_1139__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 152218
+              }
+            },
+            "modified": 1435060363000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/940/large_thumbnail_1927_1139__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 322
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24172
+              }
+            },
+            "modified": 1435060363000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/940/medium_1927_1139__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 773
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 51848
+              }
+            },
+            "modified": 1435060363000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/940/medium_thumbnail_1927_1139__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 193
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 20043
+              }
+            },
+            "modified": 1435060363000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/940/small_thumbnail_1927_1139__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 64
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17626
+              }
+            },
+            "modified": 1435060363000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "74/940/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5279
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 7087
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 56894104
+              }
+            },
+            "modified": 1435060363000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-23 11:52:43"
+      },
+      {
+        "@admin": {
+          "id": "media-74941",
+          "source": "smgi",
+          "uid": "i74941",
+          "uuid": "83434d50-0abb-3431-a1ab-73535d754f76"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/941/large_1927_1139__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 124748
+              }
+            },
+            "modified": 1435060388000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/941/large_thumbnail_1927_1139__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26951
+              }
+            },
+            "modified": 1435060388000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/941/medium_1927_1139__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 431
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 33713
+              }
+            },
+            "modified": 1435060388000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/941/medium_thumbnail_1927_1139__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21262
+              }
+            },
+            "modified": 1435060388000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/941/small_thumbnail_1927_1139__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17576
+              }
+            },
+            "modified": 1435060388000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "74/941/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7312
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5474
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 51503932
+              }
+            },
+            "modified": 1435060388000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-23 11:53:08"
+      },
+      {
+        "@admin": {
+          "id": "media-74942",
+          "source": "smgi",
+          "uid": "i74942",
+          "uuid": "bf626e08-205b-3f1e-b4a7-c02200ae1e56"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/942/large_1927_1139__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1150
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 149233
+              }
+            },
+            "modified": 1435060416000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/942/large_thumbnail_1927_1139__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 427
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29071
+              }
+            },
+            "modified": 1435060416000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/942/medium_1927_1139__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 431
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 37585
+              }
+            },
+            "modified": 1435060416000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/942/medium_thumbnail_1927_1139__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 256
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22267
+              }
+            },
+            "modified": 1435060416000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "74/942/small_thumbnail_1927_1139__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 64
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17727
+              }
+            },
+            "modified": 1435060416000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "74/942/Camera_obscura.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 7170
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5368
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 50233070
+              }
+            },
+            "modified": 1435060416000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "King's College London"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-23 11:53:36"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "optical drawing aid - camera obscura"
+      },
+      {
+        "type": "object name",
+        "value": "optical drawing aid - camera obscura"
+      }
+    ],
+    "summary": {
+      "title": "Camera Obscura"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Camera Obscura"
+      }
+    ]
+  },
+  "id": "co2035",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co2035/camera-obscura"
+  },
+  "relationships": {
+    "people": {
+      "data": [
+        {
+          "id": "undefined",
+          "type": "people"
+        },
+        {
+          "id": "undefined",
+          "type": "people"
+        }
+      ]
+    }
+  },
+  "type": "objects"
+}

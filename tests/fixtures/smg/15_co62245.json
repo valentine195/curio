@@ -1,0 +1,1267 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699636837467,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "525018b4-a227-328a-8951-e9b3eea4d03f",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-62245",
+      "processed": 1791761825938,
+      "sequence": 29758643,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co62245",
+      "uuid": "525018b4-a227-328a-8951-e9b3eea4d03f"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Computing & Data Processing",
+        "type": "category1",
+        "value": "SCM - Computing & Data Processing"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1871",
+          "source": "catalogue",
+          "to": "1871",
+          "value": "1871"
+        },
+        {
+          "from": "1871",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1871",
+          "value": "1871"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Babbage, Charles"
+            }
+          ],
+          "summary": {
+            "title": "Babbage, Charles"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-36993",
+            "uid": "cp36993",
+            "uuid": "979b50db-1d7f-3285-9d01-f24c841e43d0"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "type": "SAC"
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Charles Babbage"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@admin": {
+            "id": "place-113",
+            "uid": "cd113",
+            "uuid": "570507c0-09d4-3e9a-85da-284abeba102f"
+          },
+          "@entity": "reference",
+          "@link": {
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "London"
+          }
+        },
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "London, England, United Kingdom"
+            }
+          ],
+          "summary": {
+            "title": "London, England, United Kingdom"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Portion of the mill of the Analytical Engine with printing mechanism, designed by Charles Babbage and under construction at the time of his death, London, 1834-1871."
+      },
+      {
+        "type": "web description",
+        "value": "This analytical engine, the first fully-automatic calculating machine, was constructed by British computing pioneer Charles Babbage (1791-1871), who first conceived the idea of an advanced calculating machine to calculate and print mathematical tables in 1812. Conceived by him in 1834, this machine was designed to evaluate any mathematical formula and to have even higher powers of analysis than his original Difference engine of the 1820s. Only part of the machine as a trial piece was completed before Babbage's death in 1871."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1878-3"
+      },
+      {
+        "type": "special loan collection number",
+        "value": "E12-1905"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Major-General Babbage"
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "Overall: 1000 mm x 1250 mm x 600 mm,"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "23 5/8"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "600"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "39 3/8"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "1000"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "49 3/16"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "1250"
+        }
+      ],
+      "display": "Overall: 1000 mm x 1250 mm x 600 mm,"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-53125",
+          "source": "smgi",
+          "uid": "i53125",
+          "uuid": "a78faeb7-2bb4-37d1-9b25-9b478e4d7143"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/125/large_1878_0003__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1220
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 296152
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/53/125/large_thumbnail_1878_0003__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 403
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 38771
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/125/medium_1878_0003__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 458
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 63501
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/125/medium_thumbnail_1878_0003__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 242
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21314
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/125/small_thumbnail_1878_0003__0005_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 60
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9949
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "53/125/Analytical_engine_constructed_by_the_late_Chas__Babbage__F_R.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4692
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3726
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29943240
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 22:53:45"
+      },
+      {
+        "@admin": {
+          "id": "media-53126",
+          "source": "smgi",
+          "uid": "i53126",
+          "uuid": "f88589d1-bdcd-3567-b220-78e156cc5e2b"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/126/large_1878_0003__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 981
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 192112
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/126/large_thumbnail_1878_0003__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 501
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 44268
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/126/medium_1878_0003__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 368
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 52819
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/126/medium_thumbnail_1878_0003__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 301
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25328
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/126/small_thumbnail_1878_0003__0006_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 75
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 10258
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "53/126/Analytical_engine_constructed_by_the_late_Chas__Babbage__F_R.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 5244
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3350
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 25825874
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 22:53:45"
+      },
+      {
+        "@admin": {
+          "id": "media-53123",
+          "source": "smgi",
+          "uid": "i53123",
+          "uuid": "2b2f0b7a-ddad-39ab-858f-0dfbaf8142de"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/123/large_1878_0003__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1536
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1217
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 365107
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/123/large_thumbnail_1878_0003__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 404
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 51306
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/123/medium_1878_0003__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 456
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 83625
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/123/medium_thumbnail_1878_0003__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 243
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 26922
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/123/small_thumbnail_1878_0003__0003_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 61
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 48
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 10249
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "53/123/Analytical_engine_constructed_by_the_late_Chas__Babbage__F_R.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 4704
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 3726
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 34427260
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 22:53:44"
+      },
+      {
+        "@admin": {
+          "id": "media-53122",
+          "source": "smgi",
+          "uid": "i53122",
+          "uuid": "72d206ed-8dfa-337e-803d-636f5c900b09"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/122/large_1878_0003__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1104
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 289123
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/122/large_thumbnail_1878_0003__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 334
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27558
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/122/medium_1878_0003__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 802
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 97424
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/122/medium_thumbnail_1878_0003__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 201
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16073
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/122/small_thumbnail_1878_0003__0002_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 67
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 10066
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "53/122/Analytical_engine_constructed_by_the_late_Chas__Babbage__F_R.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3542
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4928
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27888082
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 22:53:43"
+      },
+      {
+        "@admin": {
+          "id": "media-53124",
+          "source": "smgi",
+          "uid": "i53124",
+          "uuid": "48f169ce-aa0e-3e61-930b-3dc18f2c24ea"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/124/large_1878_0003__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1248
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 344013
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/124/large_thumbnail_1878_0003__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 260
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 27805
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/124/medium_1878_0003__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 709
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 90184
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/124/medium_thumbnail_1878_0003__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 156
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 16115
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/124/small_thumbnail_1878_0003__0004_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 59
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9756
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "53/124/Analytical_engine_constructed_by_the_late_Chas__Babbage__F_R.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3778
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4650
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31667622
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 22:53:44"
+      },
+      {
+        "@admin": {
+          "id": "media-53121",
+          "source": "smgi",
+          "uid": "i53121",
+          "uuid": "c7ab5b8c-9a2b-347a-8939-8a2802df9f1f"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/121/large_1878_0003__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1202
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 237664
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/121/large_thumbnail_1878_0003__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 251
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 24755
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/121/medium_1878_0003__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 736
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 74122
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/121/medium_thumbnail_1878_0003__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 151
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 15163
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "53/121/small_thumbnail_1878_0003__0001_.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 61
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 9964
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "53/121/Analytical_engine_constructed_by_the_late_Chas__Babbage__F_R.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3702
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4730
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 23800232
+              }
+            },
+            "modified": 1720022452000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 22:53:43"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "analytical engine, mill"
+      },
+      {
+        "type": "object name",
+        "value": "analytical engine, mill"
+      }
+    ],
+    "summary": {
+      "title": "Babbage's Analytical Engine, 1834-1871. (Trial model)"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Babbage's Analytical Engine, 1834-1871. (Trial model)"
+      }
+    ]
+  },
+  "id": "co62245",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model"
+  },
+  "relationships": {},
+  "type": "objects"
+}

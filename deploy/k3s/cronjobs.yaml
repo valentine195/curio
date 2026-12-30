@@ -1,0 +1,34 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: curio-delta-sync-all
+  namespace: curio
+spec:
+  schedule: "0 3 * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          imagePullSecrets:
+            - name: registry-credentials
+          restartPolicy: OnFailure
+          containers:
+            - name: enqueue-delta-sync
+              image: registry.javalent.com/curio-worker:v2
+              imagePullPolicy: IfNotPresent
+              command:
+                - /usr/local/bin/curio-cli
+                - sync
+                - --source
+                - all
+                - --mode
+                - delta
+                - --enqueue
+              envFrom:
+                - configMapRef:
+                    name: curio-config
+                - secretRef:
+                    name: curio-secrets

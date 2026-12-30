@@ -1,0 +1,85 @@
+{
+  "_score": 1777027.5,
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/137125",
+  "artist_display": "Kerry James Marshall\nAmerican, born 1955",
+  "artist_title": "Kerry James Marshall",
+  "artist_titles": [
+    "Kerry James Marshall"
+  ],
+  "artwork_type_title": "Painting",
+  "classification_title": "painting",
+  "classification_titles": [
+    "painting",
+    "modern and contemporary art"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Max V. Kohnstamm Fund",
+  "date_display": "1994",
+  "date_end": 1994,
+  "date_start": 1994,
+  "department_title": "Contemporary Art",
+  "description": "<p><em>Many Mansions</em> is the first in Kerry James Marshall’s series of five large-scale paintings depicting public housing projects in Chicago and Los Angeles such as Rockwell Gardens, Wentworth Gardens, or, as in <em>Many Mansions</em>, Stateway Gardens. Struck by the absurdity of the term “garden” to describe these failed solutions to low-income housing, Marshall was inspired to represent the profound contradictions of living in such an environment. <em>Many Mansions</em> is filled with ironic and startling juxtapositions of the real and artificial—from the unnaturally cheerful landscape to the three haunting, ebony-skinned figures dressed in nostalgic Sunday best. The title of the painting, visible on the red ribbon above, is a variation on Christ’s oft-quoted remark found in John [14:2]: “In my Father’s house there are many mansions.”</p>\n",
+  "dimensions": "289.6 × 342.9 cm (114 × 135 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 289,
+      "width": 342
+    }
+  ],
+  "id": 137125,
+  "image_id": "d94d0e3d-5d89-ce07-ee0f-7fa6d8def8ab",
+  "is_public_domain": false,
+  "material_titles": [
+    "paper (fiber product)",
+    "acrylic paint"
+  ],
+  "medium_display": "Acrylic on paper mounted on canvas",
+  "place_of_origin": "United States",
+  "short_description": null,
+  "style_title": "contemporary",
+  "subject_titles": [
+    "public housing",
+    "projects",
+    "African American",
+    "Black culture",
+    "gardens",
+    "birds",
+    "flowers",
+    "text",
+    "trees",
+    "Chicago"
+  ],
+  "technique_titles": [
+    "painting (image making)"
+  ],
+  "term_titles": [
+    "public housing",
+    "painting",
+    "painting (image making)",
+    "paper (fiber product)",
+    "contemporary",
+    "projects",
+    "African American",
+    "Black culture",
+    "gardens",
+    "birds",
+    "flowers",
+    "text",
+    "trees",
+    "acrylic paint",
+    "modern and contemporary art",
+    "Chicago"
+  ],
+  "thumbnail": {
+    "alt_text": "Painting of three black youths gardening, residential towers loom in the background.",
+    "height": 8754,
+    "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAAFJEOV9cVXRJQmBVUnNiQ2ltVmJiWWlrXGd6Zm9zanBzbnpwbHZ7cJF/YY6MfZV/gJaMjJGbiZWYj56Wl5KglZuUoKObo62go6yto7emqb+0ucW+s8q/tODo3QAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYYGVpE5cJVycRjbFgDEJFx1AAwaMkG+SEADs=",
+    "width": 10256
+  },
+  "title": "Many Mansions",
+  "updated_at": "2026-12-29T03:35:35-06:00"
+}

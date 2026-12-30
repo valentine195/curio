@@ -1,0 +1,111 @@
+{
+  "_score": 61.525894,
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/110673",
+  "artist_display": "Workshop of Dieric Bouts (Netherlandish, 1415–1475)",
+  "artist_title": "Workshop of Dieric Bouts",
+  "artist_titles": [
+    "Workshop of Dieric Bouts"
+  ],
+  "artwork_type_title": "Painting",
+  "classification_title": "oil on panel",
+  "classification_titles": [
+    "oil on panel",
+    "oil paintings (visual works)",
+    "paint",
+    "painting",
+    "european painting"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Chester D. Tripp Fund; Chester D. Tripp Endowment; through prior acquisition of Max and Leola Epstein",
+  "date_display": "c. 1490",
+  "date_end": 1500,
+  "date_start": 1480,
+  "department_title": "Painting and Sculpture of Europe",
+  "description": "<p>This grieving Madonna likely originally faced another panel depicting a similarly sorrowful Christ crowned with thorns. Portable devotional diptychs such as these were extremely popular in Northern Europe, and workshops like that of artist Dieric Bouts had a system for meeting this demand. A master artist’s design book, a closely guarded tool of the workshop, contained drawings that could be transferred by assistants directly onto the surface of a panel. The assistants could use the same drawing multiple times, as they did for this panel and others of the same subject, allowing for efficient production while maintaining the quality of the master’s design.</p>\n",
+  "dimensions": "38.7 × 30.3 cm (15 1/4 × 11 7/8 in.); Framed: 43.2 × 34 × 4.8 cm (17 × 13 3/8 × 1 7/8 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 38,
+      "width": 30
+    },
+    {
+      "clarification": "Framed",
+      "depth": 4,
+      "diameter": null,
+      "height": 43,
+      "width": 34
+    }
+  ],
+  "id": 110673,
+  "image_id": "66c1797f-b87e-8736-cdf6-c490bd34863b",
+  "is_public_domain": true,
+  "material_titles": [
+    "oil paint (paint)",
+    "oak",
+    "organic material",
+    "paint",
+    "painting",
+    "panel (wood)",
+    "wood (plant material)"
+  ],
+  "medium_display": "Oil on panel",
+  "place_of_origin": "Netherlands",
+  "short_description": null,
+  "style_title": "15th century",
+  "subject_titles": [
+    "Virgin Mary",
+    "woman",
+    "sadness",
+    "religious",
+    "religion",
+    "Christianity",
+    "Christian subjects"
+  ],
+  "technique_titles": [
+    "panel painting",
+    "oil painting",
+    "painting",
+    "painting (image making)",
+    "painting techniques"
+  ],
+  "term_titles": [
+    "oil on panel",
+    "Virgin Mary",
+    "oil paint (paint)",
+    "panel painting",
+    "15th century",
+    "woman",
+    "sadness",
+    "religious",
+    "religion",
+    "Christianity",
+    "Christian subjects",
+    "oil paintings (visual works)",
+    "paint",
+    "oak",
+    "organic material",
+    "paint",
+    "painting",
+    "panel (wood)",
+    "wood (plant material)",
+    "oil painting",
+    "painting",
+    "painting (image making)",
+    "painting techniques",
+    "northern renaissance",
+    "painting",
+    "european painting"
+  ],
+  "thumbnail": {
+    "alt_text": "Bust painting of a long-faced, light-skinned Virgin Mary crying, her bloodshot eyes looking downward. Draped white fabric surrounds her face below a blue black robe. The background is painted gold with black flecks.",
+    "height": 9250,
+    "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAA4PDBANByMcFSofEzAlBjsqEEMxAUc1EEs+GV5FEmhJA2pMDVlNPGFRQIVhPYlmRoRrUIp2UJl/XqyFYwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURoIJEi9FMCQE9R8BIBSA4QwgAOw==",
+    "width": 7023
+  },
+  "title": "Mater Dolorosa (Sorrowing Virgin)",
+  "updated_at": "2026-12-09T17:47:57-06:00"
+}

@@ -1,0 +1,191 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "",
+      "free": "",
+      "shelf": ""
+    },
+    "displayName": "In Store",
+    "id": "THES362475",
+    "onDisplay": false,
+    "site": "ES",
+    "type": "storage"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2019MK3314/",
+    "_iiif_presentation_url": "https://iiif.vam.ac.uk/collections/O497050/manifest.json",
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2019MK3314/full/!100,100/0/default.jpg",
+    "imageResolution": "high"
+  },
+  "_primaryDate": "206 BC-220 AD",
+  "_primaryImageId": "2019MK3314",
+  "_primaryMaker": {},
+  "_primaryPlace": "China",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "C.174-1909",
+  "accessionNumberNum": "174",
+  "accessionNumberPrefix": "C",
+  "accessionYear": 1909,
+  "artistMakerOrganisations": [],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": true,
+  "bibliographicReferences": [],
+  "briefDescription": "Vase, glazed stoneware, China, Han dynasty, 206 BC-220 AD",
+  "categories": [
+    {
+      "id": "THES48982",
+      "text": "Ceramics"
+    },
+    {
+      "id": "THES48879",
+      "text": "Vases"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48596",
+    "text": "EAS"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "15.2"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Diameter",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "13.3"
+    }
+  ],
+  "dimensionsNote": "Taken from the register",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "",
+      "current": {
+        "id": "THES362475",
+        "text": "002"
+      },
+      "free": "",
+      "shelf": ""
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2019MK3314"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [
+    {
+      "id": "x30197",
+      "text": "stoneware"
+    }
+  ],
+  "materialsAndTechniques": "Lead glazed stoneware",
+  "objectHistory": "Purchased from S. M. Franck & Co. (25 Camomile Street, EC.), accessioned in 1909. This acquisition information reflects that found in the Asia Department registers, as part of a 2022 provenance research project.",
+  "objectType": "Vase",
+  "otherNumbers": [],
+  "partNumbers": [
+    "C.174-1909"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "Vase"
+      }
+    ]
+  ],
+  "physicalDescription": "Vase of red stoneware, covered with a green red glaze. Bulbous body incised with horizontal bands round the body and shoulder.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x29398",
+        "text": "China"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "-0206-01-01",
+        "latest": "0220-12-31",
+        "text": "206 BC-220 AD"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2009-06-25",
+  "recordModificationDate": "2025-09-03",
+  "styles": [],
+  "summaryDescription": "",
+  "systemNumber": "O497050",
+  "techniques": [
+    {
+      "id": "AAT53914",
+      "text": "glazing"
+    }
+  ],
+  "titles": []
+}

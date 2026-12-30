@@ -1,0 +1,219 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "",
+      "free": "",
+      "shelf": ""
+    },
+    "displayName": "Prints & Drawings Study Room, level C",
+    "id": "THES49171",
+    "onDisplay": false,
+    "site": "VA",
+    "type": "request to view"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2009CD9437/",
+    "_iiif_presentation_url": null,
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2009CD9437/full/!100,100/0/default.jpg",
+    "imageResolution": "low"
+  },
+  "_primaryDate": "2005",
+  "_primaryImageId": "2009CD9437",
+  "_primaryMaker": {
+    "association": "artist",
+    "name": "Roman Verostko"
+  },
+  "_primaryPlace": "USA",
+  "_primaryTitle": "Pearl Park Scriptures, Lao Tsu",
+  "_warningTypes": [],
+  "accessionNumber": "E.307-2009",
+  "accessionNumberNum": "307",
+  "accessionNumberPrefix": "E",
+  "accessionYear": 2009,
+  "artistMakerOrganisations": [],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [
+    {
+      "association": {
+        "id": "AAT25103",
+        "text": "artist"
+      },
+      "name": {
+        "id": "A28000",
+        "text": "Roman Verostko"
+      },
+      "note": ""
+    }
+  ],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [],
+  "briefDescription": "Pen and ink plotter drawing on paper, 'Pearl Park Scriptures, Lao Tsu', by Roman Verostko, 2005.",
+  "categories": [
+    {
+      "id": "THES49037",
+      "text": "Computer Art"
+    },
+    {
+      "id": "THES48966",
+      "text": "Drawings"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48595",
+    "text": "PDP"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "Given anonymously",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "50.6"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Width",
+      "note": "",
+      "part": "",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "76.0"
+    }
+  ],
+  "dimensionsNote": "",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "MB2E",
+      "current": {
+        "id": "THES49171",
+        "text": "LVLC (VA)"
+      },
+      "free": "",
+      "shelf": "DR85"
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2009CD9437"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [
+    {
+      "id": "AAT14109",
+      "text": "paper (fiber product)"
+    },
+    {
+      "id": "AAT126356",
+      "text": "coloured ink"
+    }
+  ],
+  "materialsAndTechniques": "Pen and ink plotter drawing",
+  "objectHistory": "",
+  "objectType": "Drawing",
+  "otherNumbers": [],
+  "partNumbers": [
+    "E.307-2009"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "drawing"
+      }
+    ]
+  ],
+  "physicalDescription": "Blue and green pen and ink plotter drawing on paper, with two columns of glyphs on the right.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x29333",
+        "text": "USA"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "2005-01-01",
+        "latest": "2005-12-31",
+        "text": "2005"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2009-06-30",
+  "recordModificationDate": "2025-04-12",
+  "styles": [],
+  "summaryDescription": "Roman Verostko (born 1929 USA) was one of the earliest artists experimenting with algorithmic art - work created using an algorithm or set of instructions written by the artist - and has been a key figure in its development.  He was a member of the ‘The Algorists’, a term coined in 1995 to describe a set of artists, who, since the 1960s and 1970s, had been working with a shared interest in the use of bespoke software for generating art using the computer.\r\n\r\nVerostko developed his own software to control a pen plotter, a mechanical device that holds a pen or brush and is linked to a computer that controls its movement.  The glyphs on the right of this image were created using a computer code that attributed a glyph, or written symbol, to each letter of the alphabet.  Translated, the text is a quotation from a Chinese classic text the Tao Te Ching, which reads ‘So it is that existence and non-existence give birth the one to (the idea of) the other; that difficulty and ease produce the one the other - that height and lowness arise from the contrast of the one with the other; that musical notes and tones become harmonious through the relation of one with another’ (Tao Te Ching, by Lao-tzu, translated by J. Legge, Sacred Books of the East, Vol 39, [1891] ).  Both the drawing and the glyphs were drawn using the pen plotter.",
+  "systemNumber": "O499694",
+  "techniques": [
+    {
+      "id": "x43893",
+      "text": "plotter drawing"
+    },
+    {
+      "id": "x44521",
+      "text": "computer-generated"
+    }
+  ],
+  "titles": [
+    {
+      "title": "Pearl Park Scriptures, Lao Tsu",
+      "type": "assigned by artist"
+    }
+  ]
+}

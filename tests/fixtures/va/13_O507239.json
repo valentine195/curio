@@ -1,0 +1,193 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "",
+      "free": "",
+      "shelf": ""
+    },
+    "displayName": "Prints & Drawings Study Room, level C",
+    "id": "THES49171",
+    "onDisplay": false,
+    "site": "VA",
+    "type": "request to view"
+  },
+  "_images": {
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2016JL6398/",
+    "_iiif_presentation_url": "https://iiif.vam.ac.uk/collections/O507239/manifest.json",
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2016JL6398/full/!100,100/0/default.jpg",
+    "imageResolution": "high"
+  },
+  "_primaryDate": "mid 19th century",
+  "_primaryImageId": "2016JL6398",
+  "_primaryMaker": {
+    "association": "designer",
+    "name": "Joseph Neil Paton"
+  },
+  "_primaryPlace": "Scotland",
+  "_primaryTitle": "",
+  "_warningTypes": [],
+  "accessionNumber": "358:72",
+  "accessionNumberNum": "358",
+  "accessionNumberPrefix": "",
+  "accessionYear": null,
+  "artistMakerOrganisations": [],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [
+    {
+      "association": {
+        "id": "x36960",
+        "text": "designer"
+      },
+      "name": {
+        "id": "A34976",
+        "text": "Joseph Neil Paton"
+      },
+      "note": ""
+    }
+  ],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [],
+  "briefDescription": "Joseph Neil Paton. Design for a damask. Scottish, mid 19th century.\r\nOne of a group of over 725 designs, (356:1 to 371:2)",
+  "categories": [
+    {
+      "id": "THES48885",
+      "text": "Textiles"
+    },
+    {
+      "id": "THES48968",
+      "text": "Designs"
+    },
+    {
+      "id": "THES48966",
+      "text": "Drawings"
+    },
+    {
+      "id": "THES262877",
+      "text": "Scotland"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48595",
+    "text": "PDP"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "",
+  "dimensions": [],
+  "dimensionsNote": "Individual dimensions not on file, but this run of numbers ranges from 2 inches to 12 inches according to original registry.",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "B",
+      "case": "T",
+      "current": {
+        "id": "THES49171",
+        "text": "LVLC (VA)"
+      },
+      "free": "",
+      "shelf": "10"
+    }
+  ],
+  "historicalContext": "",
+  "images": [
+    "2016JL6398"
+  ],
+  "marksAndInscriptions": [],
+  "materials": [
+    {
+      "id": "x30308",
+      "text": "paper"
+    }
+  ],
+  "materialsAndTechniques": "drawing",
+  "objectHistory": "Joseph Neil Paton (1797-1874), the father of the painter Joseph Nöel Paton, was a Scottish textile designer specialising in damasks who sold many of his designs to the leading Scottish damask manufacturers. Many examples of the damask designs of \"Joseph Paton\" (presumably the father, although Joseph Nöel did also start out as a damask designer before becoming a fine artist) were shown at the Great Exhibition in 1851. Over 725 damask designs were purchased by the Museum in 1875 following Joseph Neil Paton's death.",
+  "objectType": "Textile design",
+  "otherNumbers": [],
+  "partNumbers": [
+    "358:72"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "",
+        "text": "print"
+      }
+    ],
+    [
+      {
+        "id": "",
+        "text": "drawing"
+      }
+    ]
+  ],
+  "physicalDescription": "Design for a damask cloth, one of a group of over 725 designs.",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x29130",
+        "text": "Scotland"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "1825-01-01",
+        "latest": "1875-12-31",
+        "text": "mid 19th century"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2009-06-30",
+  "recordModificationDate": "2025-04-23",
+  "styles": [],
+  "summaryDescription": "",
+  "systemNumber": "O507239",
+  "techniques": [
+    {
+      "id": "x32498",
+      "text": "drawing"
+    }
+  ],
+  "titles": []
+}

@@ -1,0 +1,551 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699630139621,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "def03626-1d0a-3d55-861e-698331f86a2f",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-59965",
+      "processed": 1790389461043,
+      "sequence": 29606080,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co59965",
+      "uuid": "def03626-1d0a-3d55-861e-698331f86a2f"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Mathematics",
+        "type": "category1",
+        "value": "SCM - Mathematics"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1974",
+          "source": "catalogue",
+          "to": "1974",
+          "value": "1974"
+        },
+        {
+          "from": "1974",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1974",
+          "value": "1974"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Science Museum Workshops"
+            }
+          ],
+          "summary": {
+            "title": "Science Museum Workshops"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-818",
+            "uid": "cp818",
+            "uuid": "5527d053-e8a5-3288-8679-472be38a9194"
+          },
+          "@entity": "reference",
+          "@link": {
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Science Museum"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-1068",
+            "uid": "cp1068",
+            "uuid": "cde6d95a-a71c-3327-ac7f-234706990777"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "type": "SAC"
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Science Museum, Workshops"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@admin": {
+            "id": "place-113",
+            "uid": "cd113",
+            "uuid": "570507c0-09d4-3e9a-85da-284abeba102f"
+          },
+          "@entity": "reference",
+          "@link": {
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "London"
+          }
+        },
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "London, England"
+            }
+          ],
+          "summary": {
+            "title": "London, England"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "A pair of replica Roman hand abacuses."
+      },
+      {
+        "type": "web description",
+        "value": "Replica of Roman hand abacus"
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1974-487"
+      },
+      {
+        "type": "file number",
+        "value": "321/73"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Science Museum (Great Britain)"
+    },
+    "measurements": {
+      "count": "1"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-129723",
+          "source": "smgi",
+          "uid": "i129723",
+          "uuid": "34396b96-8add-39ef-9956-bd5e97b8934f"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/723/large_1974_0487_0001.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1052
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 183272
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/129/723/large_thumbnail_1974_0487_0001.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 240
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 350
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29802
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/723/medium_1974_0487_0001.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 841
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 70685
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/723/medium_thumbnail_1974_0487_0001.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 144
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 210
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22941
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/723/small_thumbnail_1974_0487_0001.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 70
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 18175
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "129/723/One_of_two_replica_Roman_hand_abaci.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3476
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 5074
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 28362416
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-08-25 10:21:11"
+      },
+      {
+        "@admin": {
+          "id": "media-129724",
+          "source": "smgi",
+          "uid": "i129724",
+          "uuid": "15675b64-c060-38ce-b991-64e13bf15255"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/724/large_1974_0487_0002.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1263
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 273141
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/724/large_thumbnail_1974_0487_0002.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 263
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 29022
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/724/medium_1974_0487_0002.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 700
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 68850
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/724/medium_thumbnail_1974_0487_0002.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 158
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 22266
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "129/724/small_thumbnail_1974_0487_0002.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 59
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 17983
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "129/724/One_of_two_replica_Roman_hand_abaci.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3802
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4622
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 35208032
+              }
+            },
+            "modified": 1721382600000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-08-25 10:21:28"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "abacus (roman)"
+      },
+      {
+        "type": "object name",
+        "value": "abacus (roman)"
+      }
+    ],
+    "summary": {
+      "title": "Roman abacus"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Roman abacus"
+      }
+    ]
+  },
+  "id": "co59965",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co59965/roman-abacus"
+  },
+  "relationships": {},
+  "type": "objects"
+}

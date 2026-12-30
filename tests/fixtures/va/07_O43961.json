@@ -1,0 +1,250 @@
+{
+  "_currentLocation": {
+    "detail": {
+      "box": "",
+      "case": "",
+      "free": "",
+      "shelf": ""
+    },
+    "displayName": "Prints & Drawings Study Room, level D",
+    "id": "THES49658",
+    "onDisplay": false,
+    "site": "VA",
+    "type": "request to view"
+  },
+  "_images": {},
+  "_primaryDate": "c. 1918",
+  "_primaryImageId": null,
+  "_primaryMaker": {
+    "association": "designer",
+    "name": "Grant, Duncan"
+  },
+  "_primaryPlace": "England",
+  "_primaryTitle": "Design for a tile for the Omega Workshop",
+  "_warningTypes": [],
+  "accessionNumber": "E.22-1987",
+  "accessionNumberNum": "22",
+  "accessionNumberPrefix": "E",
+  "accessionYear": 1987,
+  "artistMakerOrganisations": [
+    {
+      "association": {
+        "id": "x40240",
+        "text": "maker"
+      },
+      "name": {
+        "id": "A7158",
+        "text": "Omega Workshops"
+      },
+      "note": ""
+    }
+  ],
+  "artistMakerPeople": [],
+  "artistMakerPerson": [
+    {
+      "association": {
+        "id": "x36960",
+        "text": "designer"
+      },
+      "name": {
+        "id": "A3128",
+        "text": "Grant, Duncan"
+      },
+      "note": ""
+    }
+  ],
+  "aspects": [
+    "WHOLE"
+  ],
+  "assets": [],
+  "associatedEvents": [],
+  "associatedObjects": [],
+  "associatedOrganisations": [],
+  "associatedPeople": [],
+  "associatedPerson": [],
+  "associatedPlaces": [],
+  "availableToBook": false,
+  "bibliographicReferences": [],
+  "briefDescription": "Design for a tile for the Omega Workshop, by Duncan Grant, watercolour on paper, ca. 1918",
+  "categories": [
+    {
+      "id": "THES48968",
+      "text": "Designs"
+    },
+    {
+      "id": "THES48884",
+      "text": "Tiles"
+    }
+  ],
+  "collectionCode": {
+    "id": "THES48595",
+    "text": "PDP"
+  },
+  "contentConcepts": [],
+  "contentDescription": "",
+  "contentEvents": [],
+  "contentLiteraryRefs": [],
+  "contentOrganisations": [],
+  "contentOthers": [],
+  "contentPeople": [],
+  "contentPerson": [],
+  "contentPlaces": [],
+  "contentWarnings": [
+    {
+      "apprise": "",
+      "note": ""
+    }
+  ],
+  "copyNumber": "",
+  "creditLine": "",
+  "dimensions": [
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Height",
+      "note": "",
+      "part": "Size of unfolded sheet",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "22.7"
+    },
+    {
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "dimension": "Width",
+      "note": "",
+      "part": "Size of unfolded sheet",
+      "qualifier": "",
+      "unit": "cm",
+      "value": "17.8"
+    }
+  ],
+  "dimensionsNote": "",
+  "galleryLabels": [],
+  "galleryLocations": [
+    {
+      "box": "",
+      "case": "CT",
+      "current": {
+        "id": "THES49658",
+        "text": "LVLD"
+      },
+      "free": "",
+      "shelf": "51"
+    }
+  ],
+  "historicalContext": "",
+  "images": [],
+  "marksAndInscriptions": [
+    {
+      "content": "On the back, rough scribbles in ink, on paper watermarked Audry Note FR.",
+      "date": {
+        "earliest": null,
+        "latest": null,
+        "text": ""
+      },
+      "description": "",
+      "inscriber": {
+        "association": {
+          "id": "",
+          "text": ""
+        },
+        "name": {
+          "id": "",
+          "text": ""
+        }
+      },
+      "interpretation": "",
+      "language": "",
+      "medium": "",
+      "method": "",
+      "note": "",
+      "position": "",
+      "script": "",
+      "translation": "",
+      "transliteration": "",
+      "type": ""
+    }
+  ],
+  "materials": [
+    {
+      "id": "AAT15045",
+      "text": "watercolour (paint)"
+    },
+    {
+      "id": "x30308",
+      "text": "paper"
+    }
+  ],
+  "materialsAndTechniques": "Watercolour on paper",
+  "objectHistory": "Given by the artist to Simon Watney",
+  "objectType": "Design",
+  "otherNumbers": [],
+  "partNumbers": [
+    "E.22-1987"
+  ],
+  "partTypes": [
+    [
+      {
+        "id": "AAT102051",
+        "text": "design"
+      }
+    ]
+  ],
+  "physicalDescription": "Watercolour design for an Omega Workshops tile",
+  "placesOfOrigin": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "note": "",
+      "place": {
+        "id": "x28826",
+        "text": "England"
+      }
+    }
+  ],
+  "production": "",
+  "productionDates": [
+    {
+      "association": {
+        "id": "x28654",
+        "text": "made"
+      },
+      "date": {
+        "earliest": "1913-01-01",
+        "latest": "1922-12-31",
+        "text": "c. 1918"
+      },
+      "note": ""
+    }
+  ],
+  "productionType": {
+    "id": "",
+    "text": ""
+  },
+  "recordCreationDate": "2000-07-27",
+  "recordModificationDate": "2025-04-23",
+  "styles": [],
+  "summaryDescription": "The Omega Workshops Ltd were founded in 1913 by Roger Fry. It was composed of a group of artists (including Vanessa Bell and Duncan Grant) who designed furniture, pottery, carpets, textiles, stained glass and whole schemes of interior decoration. The Omega designs were ahead of their time and set a fashion for abstract and geometric patterns",
+  "systemNumber": "O43961",
+  "techniques": [
+    {
+      "id": "THES250889",
+      "text": "watercolour painting"
+    }
+  ],
+  "titles": [
+    {
+      "title": "Design for a tile for the Omega Workshop",
+      "type": "generic title"
+    }
+  ]
+}

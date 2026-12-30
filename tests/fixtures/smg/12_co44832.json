@@ -1,0 +1,455 @@
+{
+  "attributes": {
+    "@admin": {
+      "added": 1699634098543,
+      "enhancement": {
+        "enhanced": true,
+        "enhancements": [
+          {
+            "id": "0fd327ed-0c87-35b0-8d7d-c54a8a9f0252",
+            "source": "ga4"
+          }
+        ]
+      },
+      "id": "object-44832",
+      "processed": 1795542265704,
+      "sequence": 30122867,
+      "source": "Mimsy XG",
+      "stream": "collections-online",
+      "uid": "co44832",
+      "uuid": "0fd327ed-0c87-35b0-8d7d-c54a8a9f0252"
+    },
+    "category": [
+      {
+        "museum": "SCM",
+        "name": "Textiles Machinery",
+        "type": "category1",
+        "value": "SCM - Textiles Machinery"
+      }
+    ],
+    "creation": {
+      "@entity": "lifecycle",
+      "date": [
+        {
+          "from": "1775",
+          "source": "catalogue",
+          "to": "1775",
+          "value": "1775"
+        },
+        {
+          "from": "1775",
+          "role": [
+            {
+              "value": "made"
+            }
+          ],
+          "to": "1775",
+          "value": "1775"
+        }
+      ],
+      "maker": [
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "Arkwright, Sir Richard"
+            }
+          ],
+          "summary": {
+            "title": "Arkwright, Sir Richard"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-36992",
+            "uid": "cp36992",
+            "uuid": "08276a0b-1ebd-38e3-9e70-2a152b36f4ab"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "type": "SAC"
+            },
+            "role": [
+              {
+                "value": "designer"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Richard Arkwright"
+          }
+        },
+        {
+          "@admin": {
+            "id": "agent-36992",
+            "uid": "cp36992",
+            "uuid": "08276a0b-1ebd-38e3-9e70-2a152b36f4ab"
+          },
+          "@entity": "reference",
+          "@link": {
+            "attribution": {
+              "date": [
+                {
+                  "from": "2008",
+                  "primary": true,
+                  "to": "2008",
+                  "value": "2008-03-02"
+                }
+              ]
+            },
+            "role": [
+              {
+                "value": "maker"
+              }
+            ]
+          },
+          "summary": {
+            "title": "Richard Arkwright"
+          }
+        }
+      ],
+      "place": [
+        {
+          "@admin": {
+            "id": "place-139",
+            "uid": "cd139",
+            "uuid": "9660ec71-ab89-3a8d-a4fa-31b90d197dc0"
+          },
+          "@entity": "reference",
+          "@link": {
+            "role": [
+              {
+                "value": "made"
+              }
+            ]
+          },
+          "summary": {
+            "title": "England"
+          }
+        },
+        {
+          "@entity": "literal",
+          "@link": {
+            "source": "catalogue"
+          },
+          "name": [
+            {
+              "value": "England"
+            }
+          ],
+          "summary": {
+            "title": "England"
+          }
+        }
+      ]
+    },
+    "description": [
+      {
+        "primary": true,
+        "type": "catalogue description",
+        "value": "Improved spinning machine (water frame), by Sir Richard Arkwright, England, 1775."
+      },
+      {
+        "type": "web description",
+        "value": "These spinning machines were driven by water power at Arkwright's Cromford mill, hence the name of Water Frame. Compared to Arkwright's original prototype, the machine is capable of spinning eight threads at a time, rather than four. Subsequent machines were vastly enlarged, although the wooden (rather than iron) framing remained in use into the 1790s. Prepared cotton is passed through three pairs of drafting rollers at the top of the machine - these rotate progressively faster, straightening the cotton fibres out. The flyer below winds the thread on to the rotating bobbins, twisting the cotton fibres together as it does so. This is just one of a suite of machines, each covering part of the cotton spinning process, which revolutionised manufacturing processes in the cotton industry, which was seen as the leading mechanised industry during the early Industrial Revolution.\n\nRegarding this machine spefcifically: It is an improvement on Arkwright's first machine (inv. no. 1860-4) in having an arrangement for guiding the yarn over the bobbins evenly, and in containing more spindles. The driving arrangement is very similar to that used in 1860-4. The belt from an external main driving pulley, in addition to turning the spindles, drives two drums, placed on the vertical axes, which transmit motion to the drawing rollers above. Each of these vertical shafts drives four sets of rollers, and there is an arrangement for throwing either shaft out of gear. There are three pairs of rollers, the top ones covered with leather, and the lower ones fluted, their speeds being in the ratios 1 : 1.6: 18.4. The spindles, of which there are eight, are provided with fliers which carry the thread round the bobbins and at the same time twist it, just as in the earlier machine. Regular winding upon the bobbins was secured by the following mechanical means : at the back of the machine, near the ground, is a wooden shaft driven by a belt from the roller gear, and having a cam fixed at each end pressing against a roller fixed in a frame, which swings in trunnion bearings above, and has the lifting rail attached to it in front. This rail has eight plates projecting from it, through which eight spindles pass, and on these plates the bobbins rest. As the heart-shaped cam revolves, the swinging frame or bell- cranks move the rail and bobbins up and down, so that the thread is wound on at different parts of the bobbin in succession. This very important improvement is believed to have been first introduced by James Hargreaves. Machines of this kind driven by water power were used by Arkwright at Cromford, in Derbyshire, hence the name of water frames by which they were known. The throstle frame is the same in principle as this machine, the improvements being chiefly in its details and mechanical construction."
+      }
+    ],
+    "identifier": [
+      {
+        "primary": true,
+        "type": "accession number",
+        "value": "1860-5"
+      },
+      {
+        "type": "Making the Modern World Gallery Interpretation Number",
+        "value": "4"
+      },
+      {
+        "value": "M355"
+      }
+    ],
+    "language": [
+      {
+        "value": "eng"
+      }
+    ],
+    "legal": {
+      "credit": "Fothergill, B."
+    },
+    "measurements": {
+      "count": "1",
+      "dimensions": [
+        {
+          "primary": true,
+          "type": "catalogue dimensions",
+          "value": "overall: 1170 x 720 x 1400 mm (approximate)"
+        },
+        {
+          "dimension": "depth",
+          "units": "in",
+          "value": "55 1/8"
+        },
+        {
+          "dimension": "depth",
+          "units": "mm",
+          "value": "1400"
+        },
+        {
+          "dimension": "height",
+          "units": "in",
+          "value": "46 1/16"
+        },
+        {
+          "dimension": "height",
+          "units": "mm",
+          "value": "1170"
+        },
+        {
+          "dimension": "weight",
+          "units": "kg",
+          "value": "90"
+        },
+        {
+          "dimension": "weight",
+          "units": "lbs",
+          "value": "198.41707"
+        },
+        {
+          "dimension": "width",
+          "units": "in",
+          "value": "28 3/8"
+        },
+        {
+          "dimension": "width",
+          "units": "mm",
+          "value": "720"
+        }
+      ],
+      "display": "overall: 1170 x 720 x 1400 mm (approximate)"
+    },
+    "multimedia": [
+      {
+        "@admin": {
+          "id": "media-38384",
+          "source": "smgi",
+          "uid": "i38384",
+          "uuid": "fbd0c999-1504-3999-9114-9e4887f98d52"
+        },
+        "@entity": "reference",
+        "@processed": {
+          "large": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "38/384/large_1860_0005.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 1321
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 1536
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 225677
+              }
+            },
+            "modified": 1720022451000,
+            "resizable": true
+          },
+          "large_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "https://coimages.sciencemuseumgroup.org.uk/38/384/large_thumbnail_1860_0005.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 275
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 320
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 21716
+              }
+            },
+            "modified": 1720022451000,
+            "resizable": true
+          },
+          "medium": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "38/384/medium_1860_0005.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 576
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 669
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 54402
+              }
+            },
+            "modified": 1720022451000,
+            "resizable": true
+          },
+          "medium_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "38/384/medium_thumbnail_1860_0005.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 165
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 192
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 13757
+              }
+            },
+            "modified": 1720022451000,
+            "resizable": true
+          },
+          "small_thumbnail": {
+            "@type": "image",
+            "format": "jpeg",
+            "location": "38/384/small_thumbnail_1860_0005.jpg",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 48
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 56
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 8368
+              }
+            },
+            "modified": 1720022451000,
+            "resizable": true
+          },
+          "zoom": {
+            "@type": "image",
+            "format": "pyramid tiff",
+            "location": "38/384/Improved_spinning_machine__water_frame_.ptif",
+            "measurements": {
+              "dimensions": [
+                {
+                  "dimension": "height",
+                  "units": "pixels",
+                  "value": 3880
+                },
+                {
+                  "dimension": "width",
+                  "units": "pixels",
+                  "value": 4510
+                }
+              ],
+              "filesize": {
+                "units": "bytes",
+                "value": 31212710
+              }
+            },
+            "modified": 1720022451000,
+            "resizable": true
+          }
+        },
+        "@type": "image",
+        "credit": {
+          "value": "Science Museum Group Collection"
+        },
+        "legal": {
+          "rights": [
+            {
+              "copyright": "© The Board of Trustees of the Science Museum",
+              "licence": "CC BY-NC-SA 4.0"
+            }
+          ]
+        },
+        "upload_sort": "2015-06-04 20:37:20"
+      }
+    ],
+    "name": [
+      {
+        "primary": true,
+        "type": "catalogue name",
+        "value": "spinning machine"
+      },
+      {
+        "type": "object name",
+        "value": "spinning machine"
+      }
+    ],
+    "summary": {
+      "title": "Arkwright's Water Frame, 1775"
+    },
+    "title": [
+      {
+        "primary": true,
+        "type": "catalogue title",
+        "value": "Arkwright's Water Frame, 1775"
+      }
+    ]
+  },
+  "id": "co44832",
+  "links": {
+    "self": "https://collection.sciencemuseumgroup.org.uk/objects/co44832/arkwrights-water-frame-1775"
+  },
+  "relationships": {
+    "people": {
+      "data": [
+        {
+          "id": "undefined",
+          "type": "people"
+        }
+      ]
+    },
+    "place": {
+      "data": [
+        {
+          "id": "undefined",
+          "type": "place"
+        }
+      ]
+    }
+  },
+  "type": "objects"
+}

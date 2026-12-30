@@ -1,0 +1,92 @@
+{
+  "alt_image_ids": [],
+  "api_link": "https://api.artic.edu/api/v1/artworks/190224",
+  "artist_display": "Bertrand Goldberg\nAmerican, 1913–1997",
+  "artist_title": "Bertrand Goldberg",
+  "artist_titles": [
+    "Bertrand Goldberg"
+  ],
+  "artwork_type_title": "Architectural Drawing",
+  "classification_title": "perspective",
+  "classification_titles": [
+    "perspective",
+    "design",
+    "presentation drawing",
+    "architectural drawing"
+  ],
+  "copyright_notice": null,
+  "credit_line": "Gift of the Goldberg Family",
+  "date_display": "1979",
+  "date_end": 1979,
+  "date_start": 1979,
+  "department_title": "Architecture and Design",
+  "description": "<p>In 1932 eighteen-year-old Bertrand Goldberg left his native Chicago to study at the Bauhaus in Germany, becoming one of the first Americans to work under the guidance of Ludwig Mies van der Rohe. The next year, he returned home and worked at various Chicago firms until he founded his own practice in 1937. He is best known for Chicago’s Marina Towers, America’s first mixed-use urban-housing complex, which he completed in 1967. Two decades later, Goldberg made plans for the even more ambitious River City. Conceived as part of a huge marina along the south branch of the Chicago River, the development was to consist of a vast complex of linked towers housing thousands of residents. Believing that architecture should address the needs of the many, Goldberg envisioned River City as a self-sufficient environment that would foster a sense of community. Six clusters of seventy-two-story buildings, featuring the architect’s now trademark curvilinear concrete shell construction and cantilevered balconies, would wind a serpentine path along the river’s edge. Although the full scope of River City was never realized, a scaled-back version was built in 1987. Despite its diminished proportions, River City drew high praise and was hailed by the <em>New York Times</em> as “a remarkable space, unusually lyrical and soft in feeling for a structure finished in harsh concrete.”</p>\n",
+  "dimensions": "45.6 × 57.9 cm (18 × 22 13/16 in.)",
+  "dimensions_detail": [
+    {
+      "clarification": null,
+      "depth": null,
+      "diameter": null,
+      "height": 45,
+      "width": 57
+    }
+  ],
+  "id": 190224,
+  "image_id": "c0b8ab46-7111-d8a4-79e6-dcdd22bd034a",
+  "is_public_domain": false,
+  "material_titles": [
+    "tracing paper",
+    "paper (fiber product)",
+    "graphite",
+    "ink"
+  ],
+  "medium_display": "Ink and graphite on tracing paper",
+  "place_of_origin": "Chicago",
+  "short_description": null,
+  "style_title": "20th Century",
+  "subject_titles": [
+    "cityscapes",
+    "rivers",
+    "diagrams",
+    "Chicago",
+    "buildings",
+    "aerial perspective",
+    "presentation",
+    "design",
+    "exterior",
+    "Bertrand Goldberg Archive"
+  ],
+  "technique_titles": [
+    "drawing (image-making)"
+  ],
+  "term_titles": [
+    "cityscapes",
+    "perspective",
+    "tracing paper",
+    "20th Century",
+    "drawing (image-making)",
+    "rivers",
+    "diagrams",
+    "Chicago",
+    "buildings",
+    "paper (fiber product)",
+    "aerial perspective",
+    "presentation",
+    "design",
+    "exterior",
+    "design",
+    "presentation drawing",
+    "graphite",
+    "ink",
+    "architectural drawing",
+    "Bertrand Goldberg Archive"
+  ],
+  "thumbnail": {
+    "alt_text": "Ink sketch of curvy building from birdǳ eye view.",
+    "height": 2250,
+    "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAAJeXmZybnZ+fobi3trm3tri3t7m3t7m4uLu6usfFw8/Myc7My9POytTPy9HOzdDPzdPQztXRzdbRzdbSztTR0NbT0tbU0tvW0tjW1dnX1drX1N3Y1NzZ197b2QAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYoNQw0bVNSjIQkHMIQKFRRoBkXPUsFtaFADs=",
+    "width": 2756
+  },
+  "title": "River City II, Chicago, Aerial Perspective",
+  "updated_at": "2026-12-29T19:55:11-06:00"
+}
