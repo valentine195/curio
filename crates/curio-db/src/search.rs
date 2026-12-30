@@ -57,9 +57,14 @@ fn apply_filters<'a>(qb: &mut QueryBuilder<'a, Postgres>, query: &'a SearchQuery
             if trimmed.chars().count() >= 3 {
                 qb.push(" OR o.title % ");
                 qb.push_bind(trimmed);
-                qb.push(" OR EXISTS (SELECT 1 FROM object_makers m WHERE m.object_id = o.id AND m.name % ");
+                qb.push(" OR word_similarity(");
                 qb.push_bind(trimmed);
-                qb.push(")");
+                qb.push(", o.title) >= 0.42");
+                qb.push(" OR EXISTS (SELECT 1 FROM object_makers m WHERE m.object_id = o.id AND (m.name % ");
+                qb.push_bind(trimmed);
+                qb.push(" OR word_similarity(");
+                qb.push_bind(trimmed);
+                qb.push(", m.name) >= 0.45))");
             }
             qb.push(")");
         }
@@ -190,9 +195,9 @@ pub async fn search_objects(
             qb.push_bind(q_trimmed);
             qb.push(") THEN 2.0 ELSE 0.0 END + ts_rank_cd(o.search_vector, websearch_to_tsquery('english', ");
             qb.push_bind(q_trimmed);
-            qb.push(")) + similarity(o.title, ");
+            qb.push(")) + word_similarity(");
             qb.push_bind(q_trimmed);
-            qb.push(")) DESC, o.has_primary_image DESC, o.quality_score DESC, o.id ASC");
+            qb.push(", o.title)) DESC, o.has_primary_image DESC, o.quality_score DESC, o.id ASC");
         }
         "date_asc" => {
             qb.push(" ORDER BY o.year_start ASC NULLS LAST, o.quality_score DESC, o.id ASC");

@@ -8,14 +8,19 @@ COPY Cargo.toml Cargo.lock ./
 COPY migrations ./migrations
 COPY crates ./crates
 
-RUN cargo build --release --bin curio-worker --bin curio-cli
+RUN --mount=type=cache,id=curio-cargo-registry,target=/usr/local/cargo/registry \
+    --mount=type=cache,id=curio-cargo-git,target=/usr/local/cargo/git \
+    --mount=type=cache,id=curio-cargo-target,target=/app/target \
+    cargo build --release --bin curio-worker --bin curio-cli && \
+    cp /app/target/release/curio-worker /usr/local/bin/curio-worker && \
+    cp /app/target/release/curio-cli /usr/local/bin/curio-cli
 
 FROM debian:bookworm-slim AS runtime
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -rf /var/lib/apt/lists/*
 RUN useradd -m -u 10001 curio
 
-COPY --from=builder /app/target/release/curio-worker /usr/local/bin/curio-worker
-COPY --from=builder /app/target/release/curio-cli /usr/local/bin/curio-cli
+COPY --from=builder /usr/local/bin/curio-worker /usr/local/bin/curio-worker
+COPY --from=builder /usr/local/bin/curio-cli /usr/local/bin/curio-cli
 
 USER curio
 ENV RUST_LOG=info

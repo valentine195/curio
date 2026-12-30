@@ -1,7 +1,7 @@
 use anyhow::Result;
 use clap::Parser;
 use curio_db::{connect, run_migrations};
-use curio_worker::run_worker_loop;
+use curio_worker::{run_worker_loop, warm_thumbnails};
 use tracing_subscriber::EnvFilter;
 
 #[derive(Parser, Debug)]
@@ -15,6 +15,9 @@ struct Args {
 
     #[arg(long, env = "POLL_INTERVAL_MS", default_value_t = 2000)]
     poll_interval_ms: u64,
+
+    #[arg(long, env = "API_INTERNAL_URL")]
+    api_internal_url: Option<String>,
 }
 
 #[tokio::main]
@@ -28,6 +31,17 @@ async fn main() -> Result<()> {
     let args = Args::parse();
     let pool = connect(&args.database_url).await?;
     run_migrations(&pool).await?;
+
+    if let Some(api_url) = args.api_internal_url.filter(|s| !s.trim().is_empty()) {
+        let warm_pool = pool.clone();
+        tokio::spawn(async move {
+            // Brief delay so curio-api is ready during simultaneous rollouts
+            tokio::time::sleep(std::time::Duration::from_secs(10)).await;
+            if let Err(e) = warm_thumbnails(&warm_pool, &api_url, 120).await {
+                tracing::warn!(error = %e, "Startup thumbnail warm-up failed");
+            }
+        });
+    }
 
     run_worker_loop(pool, args.worker_id, args.poll_interval_ms).await
 }

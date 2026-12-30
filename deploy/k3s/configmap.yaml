@@ -9,4 +9,5 @@ data:
   MEDIA_CACHE_MAX_BYTES: "16106127360"
   TRANSCODE_PERMITS: "4"
   POLL_INTERVAL_MS: "2000"
+  API_INTERNAL_URL: "http://curio-api:8080"
   RUST_LOG: "info,curio_api=info,curio_worker=info"

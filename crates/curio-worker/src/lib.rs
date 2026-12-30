@@ -263,6 +263,74 @@ pub async fn run_embed(
     Ok(total)
 }
 
+/// Pre-warms `w=400` WebP thumbnails via `curio-api` for top discovery objects
+/// so first-time visitors hit the disk LRU cache immediately.
+pub async fn warm_thumbnails(pool: &PgPool, api_base_url: &str, limit: i64) -> Result<usize> {
+    let limit = limit.clamp(1, 500);
+    let media_ids: Vec<Uuid> = sqlx::query_scalar(
+        r#"
+        SELECT pm.id
+        FROM objects o
+        JOIN LATERAL (
+            SELECT id
+            FROM object_media
+            WHERE object_id = o.id
+              AND kind IN ('iiif', 'direct_image')
+              AND status <> 'broken'
+            ORDER BY is_primary DESC, position ASC
+            LIMIT 1
+        ) pm ON true
+        WHERE o.is_archived = false AND o.has_primary_image = true
+        ORDER BY o.quality_score DESC, md5(o.id::text || current_date::text) ASC, o.id ASC
+        LIMIT $1
+        "#,
+    )
+    .bind(limit)
+    .fetch_all(pool)
+    .await?;
+
+    let client = reqwest::Client::builder()
+        .user_agent("Curio-Warmer/2.0")
+        .timeout(Duration::from_secs(20))
+        .build()?;
+    let base = api_base_url.trim_end_matches('/');
+
+    let mut warmed = 0usize;
+    let mut hits = 0usize;
+    for mid in &media_ids {
+        let url = format!("{base}/media/{mid}?w=400&fmt=webp");
+        match client.get(&url).send().await {
+            Ok(resp) if resp.status().is_success() => {
+                let is_hit = resp
+                    .headers()
+                    .get("x-curio-cache")
+                    .and_then(|v| v.to_str().ok())
+                    == Some("HIT");
+                let _ = resp.bytes().await;
+                warmed += 1;
+                if is_hit {
+                    hits += 1;
+                }
+            }
+            Ok(resp) => {
+                tracing::debug!(%mid, status = %resp.status(), "Thumbnail warm-up skipped non-200");
+            }
+            Err(e) => {
+                tracing::debug!(%mid, error = %e, "Thumbnail warm-up request failed");
+            }
+        }
+    }
+
+    tracing::info!(
+        total = media_ids.len(),
+        warmed,
+        cache_hits = hits,
+        newly_cached = warmed.saturating_sub(hits),
+        "Completed thumbnail warm-up"
+    );
+    Ok(warmed)
+}
+
 /// Main polling loop for the `curio-worker` background daemon.
 pub async fn run_worker_loop(pool: PgPool, worker_id: String, poll_interval_ms: u64) -> Result<()> {
     tracing::info!(%worker_id, "Starting curio-worker loop");
@@ -336,6 +404,19 @@ async fn execute_job(
                 .ok_or_else(|| anyhow!("mark_media_broken requires payload.media_id"))?;
             let media_id = Uuid::parse_str(media_id_str)?;
             mark_media_broken(pool, media_id).await?;
+        }
+        "warm_thumbnails" => {
+            let api_url = payload
+                .get("api_url")
+                .and_then(Value::as_str)
+                .map(str::to_string)
+                .or_else(|| std::env::var("API_INTERNAL_URL").ok())
+                .unwrap_or_else(|| "http://curio-api:8080".to_string());
+            let limit = payload
+                .get("limit")
+                .and_then(Value::as_i64)
+                .unwrap_or(120);
+            warm_thumbnails(pool, &api_url, limit).await?;
         }
         other => {
             anyhow::bail!("Unknown job_type '{other}'");

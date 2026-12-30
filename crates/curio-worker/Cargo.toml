@@ -10,6 +10,7 @@ clap.workspace = true
 curio-core = { path = "../curio-core" }
 curio-db = { path = "../curio-db" }
 curio-sources = { path = "../curio-sources" }
+reqwest.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 sqlx.workspace = true

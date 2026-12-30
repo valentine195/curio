@@ -624,6 +624,7 @@ dependencies = [
  "curio-core",
  "curio-db",
  "curio-sources",
+ "reqwest",
  "serde",
  "serde_json",
  "sqlx",
