@@ -25,6 +25,73 @@ pub struct EmbeddingInput<'a> {
     pub tags: &'a [String],
 }
 
+/// Formats a museum object's structured metadata into a concise natural-language
+/// passage suitable for dense semantic embedding models (e.g. BGE-small-en-v1.5).
+pub fn format_embedding_text(input: &EmbeddingInput<'_>) -> String {
+    let mut parts: Vec<String> = Vec::with_capacity(8);
+
+    let title = input.title.trim();
+    if !title.is_empty() {
+        parts.push(title.to_string());
+    }
+
+    if let Some(ot) = input.object_type.map(str::trim).filter(|s| !s.is_empty()) {
+        parts.push(format!("Type: {ot}"));
+    }
+
+    if let Some(med) = input.medium.map(str::trim).filter(|s| !s.is_empty()) {
+        parts.push(format!("Medium: {med}"));
+    }
+
+    if !input.makers.is_empty() {
+        let joined = input
+            .makers
+            .iter()
+            .map(|m| m.trim())
+            .filter(|m| !m.is_empty())
+            .take(5)
+            .collect::<Vec<_>>()
+            .join(", ");
+        if !joined.is_empty() {
+            parts.push(format!("Makers: {joined}"));
+        }
+    }
+
+    if let Some(y) = input.year_start.or(input.year_end) {
+        let era = if y < 0 {
+            format!("{} BCE", y.unsigned_abs())
+        } else {
+            format!("{y} CE")
+        };
+        parts.push(format!("Date: {era}"));
+    }
+
+    if !input.tags.is_empty() {
+        let joined = input
+            .tags
+            .iter()
+            .map(|t| t.trim())
+            .filter(|t| !t.is_empty())
+            .take(12)
+            .collect::<Vec<_>>()
+            .join(", ");
+        if !joined.is_empty() {
+            parts.push(format!("Subjects: {joined}"));
+        }
+    }
+
+    if let Some(summary) = input.summary {
+        let plain = strip_tags_fast(summary);
+        let collapsed: String = plain.split_whitespace().collect::<Vec<_>>().join(" ");
+        if !collapsed.is_empty() {
+            let truncated: String = collapsed.chars().take(600).collect();
+            parts.push(truncated);
+        }
+    }
+
+    parts.join(". ")
+}
+
 /// Computes a deterministic 256-dim L2-normalized semantic feature vector across
 /// title, object type, medium, tags, makers, summary terms, and historical era buckets.
 pub fn compute_object_embedding(input: &EmbeddingInput<'_>) -> Vec<f32> {

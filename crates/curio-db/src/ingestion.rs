@@ -1,8 +1,5 @@
 use crate::models::{IngestionRunRow, RawObjectRow, SourceRow};
-use curio_core::{
-    compute_object_embedding, format_pgvector, CanonicalObject, EmbeddingInput, IngestionMode,
-    RawRecord,
-};
+use curio_core::{CanonicalObject, IngestionMode, RawRecord};
 use serde_json::Value;
 use sqlx::{PgPool, Row};
 use uuid::Uuid;
@@ -261,20 +258,6 @@ async fn upsert_canonical_tx(
     let c_text = c_parts.join(" ");
     let d_text = obj.summary.as_deref().unwrap_or("");
 
-    let maker_names: Vec<String> = obj.makers.iter().map(|m| m.name.clone()).collect();
-    let tag_names: Vec<String> = obj.tags.iter().map(|t| t.tag.clone()).collect();
-    let embedding_vec = compute_object_embedding(&EmbeddingInput {
-        title: &obj.title,
-        object_type: obj.object_type.as_deref(),
-        medium: obj.medium.as_deref(),
-        summary: obj.summary.as_deref(),
-        year_start: obj.year_start,
-        year_end: obj.year_end,
-        makers: &maker_names,
-        tags: &tag_names,
-    });
-    let embedding_literal = format_pgvector(&embedding_vec);
-
     let object_id: Uuid = sqlx::query_scalar(
         r#"
         INSERT INTO objects (
@@ -294,8 +277,8 @@ async fn upsert_canonical_tx(
             || setweight(to_tsvector('english', coalesce($19, '')), 'B')
             || setweight(to_tsvector('english', coalesce($20, '')), 'C')
             || setweight(to_tsvector('english', coalesce($21, '')), 'D'),
-            $22::vector,
-            now(),
+            NULL,
+            NULL,
             now()
         )
         ON CONFLICT (source_id, external_id) DO UPDATE SET
@@ -317,8 +300,8 @@ async fn upsert_canonical_tx(
             attributes = EXCLUDED.attributes,
             is_archived = false,
             search_vector = EXCLUDED.search_vector,
-            embedding = EXCLUDED.embedding,
-            embedding_updated_at = now(),
+            embedding = NULL,
+            embedding_updated_at = NULL,
             updated_at = now()
         RETURNING id
         "#,
@@ -344,7 +327,6 @@ async fn upsert_canonical_tx(
     .bind(&makers_text)
     .bind(&c_text)
     .bind(d_text)
-    .bind(&embedding_literal)
     .fetch_one(&mut **tx)
     .await?;
 
@@ -510,14 +492,36 @@ pub async fn mark_media_broken(pool: &PgPool, media_id: Uuid) -> Result<(), sqlx
     Ok(())
 }
 
-/// Computes and updates embeddings for objects in keyset chunks (used by `curio-worker` / `curio-cli embed`).
-pub async fn backfill_embeddings_chunk(
+#[derive(Debug, Clone)]
+pub struct ObjectEmbeddingCandidate {
+    pub id: Uuid,
+    pub title: String,
+    pub object_type: Option<String>,
+    pub medium: Option<String>,
+    pub summary: Option<String>,
+    pub year_start: Option<i32>,
+    pub year_end: Option<i32>,
+    pub makers: Vec<String>,
+    pub tags: Vec<String>,
+}
+
+/// Counts active objects that do not yet have a semantic embedding.
+pub async fn count_missing_embeddings(pool: &PgPool) -> Result<i64, sqlx::Error> {
+    sqlx::query_scalar(
+        "SELECT COUNT(*)::bigint FROM objects WHERE is_archived = false AND embedding IS NULL",
+    )
+    .fetch_one(pool)
+    .await
+}
+
+/// Fetches a keyset chunk of objects needing semantic embeddings.
+pub async fn fetch_objects_needing_embeddings(
     pool: &PgPool,
     source_id: Option<&str>,
     after_id: Option<Uuid>,
     force_all: bool,
     limit: i64,
-) -> Result<(usize, Option<Uuid>), sqlx::Error> {
+) -> Result<Vec<ObjectEmbeddingCandidate>, sqlx::Error> {
     let rows = sqlx::query(
         r#"
         SELECT
@@ -552,44 +556,47 @@ pub async fn backfill_embeddings_chunk(
     .fetch_all(pool)
     .await?;
 
-    if rows.is_empty() {
-        return Ok((0, None));
+    Ok(rows
+        .into_iter()
+        .map(|r| ObjectEmbeddingCandidate {
+            id: r.get("id"),
+            title: r.get("title"),
+            object_type: r.get("object_type"),
+            medium: r.get("medium"),
+            summary: r.get("summary"),
+            year_start: r.get("year_start"),
+            year_end: r.get("year_end"),
+            makers: r.get("makers"),
+            tags: r.get("tags"),
+        })
+        .collect())
+}
+
+/// Batch-updates `objects.embedding` in a single round-trip using `UNNEST`.
+pub async fn update_object_embeddings_batch(
+    pool: &PgPool,
+    updates: &[(Uuid, String)],
+) -> Result<usize, sqlx::Error> {
+    if updates.is_empty() {
+        return Ok(0);
     }
+    let ids: Vec<Uuid> = updates.iter().map(|(id, _)| *id).collect();
+    let vecs: Vec<String> = updates.iter().map(|(_, v)| v.clone()).collect();
 
-    let mut last_id = None;
-    let mut updated = 0usize;
-    for r in rows {
-        let id: Uuid = r.get("id");
-        let title: String = r.get("title");
-        let object_type: Option<String> = r.get("object_type");
-        let medium: Option<String> = r.get("medium");
-        let summary: Option<String> = r.get("summary");
-        let year_start: Option<i32> = r.get("year_start");
-        let year_end: Option<i32> = r.get("year_end");
-        let makers: Vec<String> = r.get("makers");
-        let tags: Vec<String> = r.get("tags");
+    let affected = sqlx::query(
+        r#"
+        UPDATE objects AS o
+        SET embedding = u.vec::vector,
+            embedding_updated_at = now()
+        FROM UNNEST($1::uuid[], $2::text[]) AS u(id, vec)
+        WHERE o.id = u.id
+        "#,
+    )
+    .bind(&ids)
+    .bind(&vecs)
+    .execute(pool)
+    .await?
+    .rows_affected();
 
-        let emb = compute_object_embedding(&EmbeddingInput {
-            title: &title,
-            object_type: object_type.as_deref(),
-            medium: medium.as_deref(),
-            summary: summary.as_deref(),
-            year_start,
-            year_end,
-            makers: &makers,
-            tags: &tags,
-        });
-        let lit = format_pgvector(&emb);
-
-        sqlx::query("UPDATE objects SET embedding = $2::vector, embedding_updated_at = now() WHERE id = $1")
-            .bind(id)
-            .bind(&lit)
-            .execute(pool)
-            .await?;
-
-        last_id = Some(id);
-        updated += 1;
-    }
-
-    Ok((updated, last_id))
+    Ok(affected as usize)
 }

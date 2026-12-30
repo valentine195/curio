@@ -839,14 +839,14 @@ pub async fn find_related_grouped(
     other_limit: i64,
 ) -> Result<GroupedRelatedObjects, sqlx::Error> {
     let same_museum =
-        find_related_objects_scoped(pool, object_id, same_limit, RelatedScope::SameMuseum, 0.78)
+        find_related_objects_scoped(pool, object_id, same_limit, RelatedScope::SameMuseum, 0.42)
             .await?;
     let other_museums = find_related_objects_scoped(
         pool,
         object_id,
         other_limit,
         RelatedScope::OtherMuseums,
-        0.70,
+        0.36,
     )
     .await?;
     Ok(GroupedRelatedObjects {
@@ -863,9 +863,9 @@ pub async fn find_related_objects(
     cross_museum: bool,
 ) -> Result<Vec<ObjectSummary>, sqlx::Error> {
     let (scope, max_dist) = if cross_museum {
-        (RelatedScope::OtherMuseums, 0.70)
+        (RelatedScope::OtherMuseums, 0.36)
     } else {
-        (RelatedScope::All, 0.78)
+        (RelatedScope::All, 0.42)
     };
     find_related_objects_scoped(pool, object_id, limit, scope, max_dist).await
 }

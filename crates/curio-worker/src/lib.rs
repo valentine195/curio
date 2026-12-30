@@ -1,20 +1,28 @@
-//! Background ingestion worker, hash-gated sync runner, and offline re-projection engine.
+//! Background ingestion worker, hash-gated sync runner, local ONNX embedder, and offline re-projection engine.
+
+pub mod embedder;
 
 use anyhow::{anyhow, Context, Result};
-use curio_core::{canonical_json_sha256, IngestionMode, SourceConnector};
+use curio_core::{
+    canonical_json_sha256, format_embedding_text, format_pgvector, EmbeddingInput, IngestionMode,
+    SourceConnector,
+};
 use curio_db::{
     ingestion::{
-        backfill_embeddings_chunk, check_and_touch_raw_hash, checkpoint_ingestion_run,
-        create_ingestion_run, fetch_raw_objects_chunk, finish_ingestion_run, get_source,
-        list_sources, mark_media_broken, tombstone_missing_objects, upsert_canonical_from_raw,
+        check_and_touch_raw_hash, checkpoint_ingestion_run, count_missing_embeddings,
+        create_ingestion_run, fetch_objects_needing_embeddings, fetch_raw_objects_chunk,
+        finish_ingestion_run, get_source, list_sources, mark_media_broken,
+        tombstone_missing_objects, update_object_embeddings_batch, upsert_canonical_from_raw,
         upsert_raw_and_canonical, HashCheckResult, RunCountersDelta, UpsertOutcome,
     },
-    queue::{claim_next_job, complete_job, fail_job},
+    queue::{claim_next_job, complete_job, enqueue_job, fail_job},
     PgPool,
 };
 use curio_sources::build_connector;
-use serde_json::Value;
+use embedder::LocalEmbedder;
+use serde_json::{json, Value};
 use std::collections::HashMap;
+use std::sync::{Arc, Mutex};
 use std::time::Duration;
 use uuid::Uuid;
 
@@ -178,6 +186,19 @@ pub async fn run_sync(
                 summary.archived = archived;
             }
             finish_ingestion_run(pool, run_id, "completed", archived, None).await?;
+            if summary.inserted > 0 || summary.updated > 0 {
+                if let Err(e) = enqueue_job(
+                    pool,
+                    "compute_embeddings",
+                    Some(&source.id),
+                    json!({ "force": false }),
+                    None,
+                )
+                .await
+                {
+                    tracing::warn!(source = %source.id, error = %e, "Failed enqueueing compute_embeddings after sync");
+                }
+            }
             Ok(summary)
         }
         Err(e) => {
@@ -243,24 +264,108 @@ pub async fn run_reproject(pool: &PgPool, source_filter: Option<&str>) -> Result
     Ok(summary)
 }
 
-/// Computes pgvector embeddings for objects in chunks of 500.
+/// Computes 384-dim local ONNX (`BAAI/bge-small-en-v1.5` quantized) pgvector embeddings
+/// in batches of 64. The ONNX model is loaded lazily for the run and dropped immediately
+/// afterward so idle worker memory stays low.
 pub async fn run_embed(
     pool: &PgPool,
     source_filter: Option<&str>,
     force_all: bool,
 ) -> Result<usize> {
+    let first_chunk =
+        fetch_objects_needing_embeddings(pool, source_filter, None, force_all, 64).await?;
+    if first_chunk.is_empty() {
+        tracing::info!(source = ?source_filter, "No objects need semantic embeddings");
+        return Ok(0);
+    }
+
+    let embedder = tokio::task::spawn_blocking(LocalEmbedder::load)
+        .await
+        .context("joining embedder load task")??;
+    let embedder = Arc::new(Mutex::new(embedder));
+
     let mut total = 0usize;
-    let mut after_id: Option<Uuid> = None;
+    let mut chunk = first_chunk;
+
     loop {
-        let (count, last) =
-            backfill_embeddings_chunk(pool, source_filter, after_id, force_all, 500).await?;
-        total += count;
-        if count < 500 || last.is_none() {
+        let last_id = chunk.last().map(|c| c.id);
+        let ids: Vec<Uuid> = chunk.iter().map(|c| c.id).collect();
+        let texts: Vec<String> = chunk
+            .iter()
+            .map(|c| {
+                format_embedding_text(&EmbeddingInput {
+                    title: &c.title,
+                    object_type: c.object_type.as_deref(),
+                    medium: c.medium.as_deref(),
+                    summary: c.summary.as_deref(),
+                    year_start: c.year_start,
+                    year_end: c.year_end,
+                    makers: &c.makers,
+                    tags: &c.tags,
+                })
+            })
+            .collect();
+
+        let emb_handle = embedder.clone();
+        let vectors = tokio::task::spawn_blocking(move || {
+            let mut guard = emb_handle
+                .lock()
+                .map_err(|_| anyhow!("embedder mutex poisoned"))?;
+            guard.embed_batch(texts)
+        })
+        .await
+        .context("joining embed batch task")??;
+
+        let updates: Vec<(Uuid, String)> = ids
+            .into_iter()
+            .zip(vectors.into_iter())
+            .map(|(id, vec)| (id, format_pgvector(&vec)))
+            .collect();
+
+        let written = update_object_embeddings_batch(pool, &updates).await?;
+        total += written;
+
+        if total % 512 < written || written < 64 {
+            tracing::info!(
+                source = ?source_filter,
+                embedded_so_far = total,
+                "Embedded object batch"
+            );
+        }
+
+        if chunk.len() < 64 || last_id.is_none() {
             break;
         }
-        after_id = last;
+
+        chunk =
+            fetch_objects_needing_embeddings(pool, source_filter, last_id, force_all, 64).await?;
+        if chunk.is_empty() {
+            break;
+        }
     }
+
+    tracing::info!(source = ?source_filter, total, "Completed local ONNX embedding run");
     Ok(total)
+}
+
+/// Enqueues a `compute_embeddings` job if any active objects are missing embeddings
+/// and no `compute_embeddings` job is already queued or running.
+pub async fn ensure_embeddings_backfill_enqueued(pool: &PgPool) -> Result<bool> {
+    let missing = count_missing_embeddings(pool).await?;
+    if missing == 0 {
+        return Ok(false);
+    }
+    let already_pending: i64 = sqlx::query_scalar(
+        "SELECT COUNT(*)::bigint FROM ingestion_jobs WHERE job_type = 'compute_embeddings' AND status IN ('queued', 'running')",
+    )
+    .fetch_one(pool)
+    .await?;
+    if already_pending > 0 {
+        return Ok(false);
+    }
+    enqueue_job(pool, "compute_embeddings", None, json!({ "force": false }), None).await?;
+    tracing::info!(missing, "Enqueued compute_embeddings backfill job");
+    Ok(true)
 }
 
 /// Pre-warms `w=400` WebP thumbnails via `curio-api` for top discovery objects

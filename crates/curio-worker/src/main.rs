@@ -1,7 +1,7 @@
 use anyhow::Result;
 use clap::Parser;
 use curio_db::{connect, run_migrations};
-use curio_worker::{run_worker_loop, warm_thumbnails};
+use curio_worker::{ensure_embeddings_backfill_enqueued, run_worker_loop, warm_thumbnails};
 use tracing_subscriber::EnvFilter;
 
 #[derive(Parser, Debug)]
@@ -31,6 +31,10 @@ async fn main() -> Result<()> {
     let args = Args::parse();
     let pool = connect(&args.database_url).await?;
     run_migrations(&pool).await?;
+
+    if let Err(e) = ensure_embeddings_backfill_enqueued(&pool).await {
+        tracing::warn!(error = %e, "Failed checking for missing embeddings on startup");
+    }
 
     if let Some(api_url) = args.api_internal_url.filter(|s| !s.trim().is_empty()) {
         let warm_pool = pool.clone();
