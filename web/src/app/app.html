@@ -5,6 +5,11 @@
     <a routerLink="/" class="brand">Curio</a>
     <nav class="nav" aria-label="Primary navigation">
       <a routerLink="/collections" routerLinkActive="active">Collections</a>
+      @if (auth.user(); as u) {
+        <a routerLink="/saved" routerLinkActive="active">{{ u.display_name }}</a>
+      } @else {
+        <a routerLink="/signin" routerLinkActive="active">Sign in</a>
+      }
       <a routerLink="/status" routerLinkActive="active">Status</a>
     </nav>
   </div>
@@ -17,6 +22,6 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <span>Curio v2 · Open Museum Discovery</span>
-    <span>NASM · Art Institute of Chicago · Cleveland Museum of Art · Victoria &amp; Albert · Science Museum Group</span>
+    <span>NASM · NMAH · The Met · Art Institute of Chicago · Cleveland Museum of Art · Victoria &amp; Albert · Science Museum Group</span>
   </div>
 </footer>

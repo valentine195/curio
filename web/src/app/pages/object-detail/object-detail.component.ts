@@ -3,6 +3,7 @@ import { DomSanitizer, SafeResourceUrl, Title } from '@angular/platform-browser'
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { ObjectCardComponent } from '../../components/object-card.component';
 import { MediaDto, ObjectDetail, ObjectSummary, licenseLabel } from '../../models/curio.models';
+import { AuthService } from '../../services/auth.service';
 import { CurioApiService } from '../../services/curio-api.service';
 
 @Component({
@@ -134,7 +135,50 @@ import { CurioApiService } from '../../services/curio-api.service';
               <button
                 type="button"
                 class="btn"
-                [class.btn-primary]="!copied()"
+                [class.btn-primary]="!auth.isSaved(obj.id)"
+                [class.btn-success]="auth.isSaved(obj.id)"
+                (click)="toggleSave(obj.id)"
+              >
+                @if (auth.isSaved(obj.id)) {
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Saved
+                } @else {
+                  Save
+                }
+              </button>
+
+              @if (auth.isSignedIn() && auth.collections().length > 1) {
+                <div class="col-picker-wrap">
+                  <button
+                    type="button"
+                    class="btn"
+                    (click)="toggleCollectionPicker(obj.id)"
+                    [attr.aria-expanded]="pickerOpen()"
+                  >
+                    Collections
+                  </button>
+                  @if (pickerOpen()) {
+                    <div class="col-picker-menu">
+                      @for (col of auth.collections(); track col.id) {
+                        <label class="col-picker-item">
+                          <input
+                            type="checkbox"
+                            [checked]="objectCollectionIds().has(col.id)"
+                            (change)="toggleInCollection(col.id, obj.id, $any($event.target).checked)"
+                          />
+                          <span>{{ col.name }}</span>
+                        </label>
+                      }
+                    </div>
+                  }
+                </div>
+              }
+
+              <button
+                type="button"
+                class="btn"
                 [class.btn-success]="copied()"
                 (click)="copyAttribution(obj.attribution_text)"
               >
@@ -508,6 +552,40 @@ import { CurioApiService } from '../../services/curio-api.service';
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 32px;
+      align-items: center;
+    }
+
+    .col-picker-wrap {
+      position: relative;
+    }
+
+    .col-picker-menu {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 210px;
+      padding: 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      z-index: 25;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .col-picker-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 4px;
+      font-size: var(--text-meta);
+      cursor: pointer;
+
+      &:hover {
+        background: var(--surface-subtle);
+      }
     }
 
     .meta-table {
@@ -611,6 +689,7 @@ import { CurioApiService } from '../../services/curio-api.service';
 })
 export class ObjectDetailComponent implements OnInit {
   private readonly api = inject(CurioApiService);
+  readonly auth = inject(AuthService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly title = inject(Title);
@@ -629,6 +708,8 @@ export class ObjectDetailComponent implements OnInit {
   readonly viewMode = signal<'images' | '3d'>('images');
   readonly zoomOpen = signal(false);
   readonly copied = signal(false);
+  readonly pickerOpen = signal(false);
+  readonly objectCollectionIds = signal<Set<string>>(new Set());
 
   private touchStartX = 0;
   private touchStartY = 0;
@@ -690,7 +771,10 @@ export class ObjectDetailComponent implements OnInit {
         this.title.setTitle(`${res.title} — Curio`);
         const hasImages = res.media.some((m) => m.kind !== 'model_3d' && m.status !== 'broken');
         this.viewMode.set(hasImages ? 'images' : res.has_3d_model ? '3d' : 'images');
+        this.pickerOpen.set(false);
+        this.objectCollectionIds.set(new Set());
         this.loading.set(false);
+        this.auth.recordView(res.id);
         this.api.getRelatedObjects(res.id, 4, 4).subscribe({
           next: (rel) => {
             this.sameMuseumRelated.set(rel.same_museum ?? []);
@@ -788,6 +872,43 @@ export class ObjectDetailComponent implements OnInit {
     const len = this.imageMedia().length;
     if (len <= 1) return;
     this.selectedImageIndex.update((i) => (i + delta + len) % len);
+  }
+
+  toggleSave(objectId: string): void {
+    if (!this.auth.isSignedIn()) {
+      this.router.navigate(['/signin'], {
+        queryParams: { return_to: `/collections/${objectId}` },
+      });
+      return;
+    }
+    this.auth.toggleQuickSave(objectId).subscribe();
+  }
+
+  toggleCollectionPicker(objectId: string): void {
+    const next = !this.pickerOpen();
+    this.pickerOpen.set(next);
+    if (next) {
+      this.auth.getObjectCollectionIds(objectId).subscribe((ids) => {
+        this.objectCollectionIds.set(new Set(ids));
+      });
+    }
+  }
+
+  toggleInCollection(collectionId: string, objectId: string, checked: boolean): void {
+    const updateLocal = () => {
+      const next = new Set(this.objectCollectionIds());
+      if (checked) {
+        next.add(collectionId);
+      } else {
+        next.delete(collectionId);
+      }
+      this.objectCollectionIds.set(next);
+    };
+    if (checked) {
+      this.auth.addToCollection(collectionId, objectId).subscribe(updateLocal);
+    } else {
+      this.auth.removeFromCollection(collectionId, objectId).subscribe(updateLocal);
+    }
   }
 
   copyAttribution(text: string): void {

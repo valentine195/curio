@@ -4,6 +4,7 @@ pub mod ingestion;
 pub mod models;
 pub mod queue;
 pub mod search;
+pub mod users;
 
 use sqlx::postgres::PgPoolOptions;
 pub use sqlx::PgPool;

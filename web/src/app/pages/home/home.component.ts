@@ -1,9 +1,10 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
+import { Component, OnInit, effect, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Title } from '@angular/platform-browser';
 import { Router, RouterLink } from '@angular/router';
 import { ObjectCardComponent } from '../../components/object-card.component';
 import { ObjectSummary, SuggestItem } from '../../models/curio.models';
+import { AuthService } from '../../services/auth.service';
 import { CurioApiService } from '../../services/curio-api.service';
 
 @Component({
@@ -71,6 +72,26 @@ import { CurioApiService } from '../../services/curio-api.service';
         }
       </div>
     </section>
+
+    @if (recommended().length > 0) {
+      <section class="container featured" aria-label="Recommended for you">
+        <div class="section-header">
+          <h2>Recommended for You</h2>
+          <a class="view-all" routerLink="/saved">
+            Your collections
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="gallery-grid">
+          @for (item of recommended(); track item.id; let idx = $index) {
+            <app-object-card [item]="item" [eager]="idx < 4" />
+          }
+        </div>
+      </section>
+    }
 
     <section class="container featured">
       <div class="section-header">
@@ -348,17 +369,32 @@ import { CurioApiService } from '../../services/curio-api.service';
 })
 export class HomeComponent implements OnInit {
   private readonly api = inject(CurioApiService);
+  private readonly auth = inject(AuthService);
   private readonly router = inject(Router);
   private readonly title = inject(Title);
 
   query = '';
   readonly skeletons = [1, 2, 3, 4, 5, 6, 7, 8];
   readonly items = signal<ObjectSummary[]>([]);
+  readonly recommended = signal<ObjectSummary[]>([]);
   readonly highlights3d = signal<ObjectSummary[]>([]);
   readonly loading = signal(true);
   readonly wandering = signal(false);
   readonly suggestions = signal<SuggestItem[]>([]);
   private suggestTimer: ReturnType<typeof setTimeout> | null = null;
+
+  constructor() {
+    effect(() => {
+      if (this.auth.user()) {
+        this.auth.getRecommendations(4).subscribe({
+          next: (recs) => this.recommended.set(recs),
+          error: () => this.recommended.set([]),
+        });
+      } else {
+        this.recommended.set([]);
+      }
+    });
+  }
 
   readonly eras: { label: string; years: string; params: Record<string, number> }[] = [
     { label: 'Antiquity', years: 'Before 500 CE', params: { year_max: 499 } },

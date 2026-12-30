@@ -6,6 +6,7 @@ edition.workspace = true
 [dependencies]
 anyhow.workspace = true
 axum.workspace = true
+base64.workspace = true
 bytes.workspace = true
 chrono.workspace = true
 clap.workspace = true
@@ -14,7 +15,9 @@ curio-db = { path = "../curio-db" }
 fastembed = { version = "8", default-features = false, features = ["onnx", "ort-download-binaries-rustls-tls", "hf-hub-rustls-tls", "fancy-regex"] }
 hex.workspace = true
 image.workspace = true
+jsonwebtoken = { version = "12", default-features = false, features = ["rust_crypto", "use_pem"] }
 moka.workspace = true
+rand.workspace = true
 reqwest.workspace = true
 serde.workspace = true
 serde_json.workspace = true
@@ -28,6 +31,7 @@ tracing.workspace = true
 tracing-subscriber.workspace = true
 url.workspace = true
 uuid.workspace = true
+webauthn-rs = { version = "0.6", features = ["conditional-ui", "resident-key-support", "danger-allow-state-serialisation"] }
 
 [dev-dependencies]
 futures.workspace = true

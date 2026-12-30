@@ -102,6 +102,58 @@ export interface RelatedObjectsResponse {
   other_museums: ObjectSummary[];
 }
 
+export interface AuthProviders {
+  google: boolean;
+  apple: boolean;
+  passkeys: boolean;
+}
+
+export interface AuthUser {
+  id: string;
+  email: string | null;
+  display_name: string;
+  avatar_url: string | null;
+  created_at: string;
+}
+
+export interface AuthMeResponse {
+  user: AuthUser | null;
+  passkey_count: number;
+  saved_object_ids: string[];
+}
+
+export interface PasskeySummary {
+  id: string;
+  label: string;
+  created_at: string;
+  last_used_at: string | null;
+}
+
+export interface UserCollection {
+  id: string;
+  name: string;
+  slug: string;
+  is_default: boolean;
+  is_public: boolean;
+  item_count: number;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface PublicCollection {
+  id: string;
+  name: string;
+  slug: string;
+  owner_name: string;
+  item_count: number;
+  items: ObjectSummary[];
+}
+
+export interface HistoryItem extends ObjectSummary {
+  viewed_at: string;
+  view_count: number;
+}
+
 export interface SuggestItem {
   kind: 'maker' | 'title' | 'tag' | string;
   text: string;

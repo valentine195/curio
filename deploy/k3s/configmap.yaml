@@ -10,4 +10,7 @@ data:
   TRANSCODE_PERMITS: "4"
   POLL_INTERVAL_MS: "2000"
   API_INTERNAL_URL: "http://curio-api:8080"
+  PUBLIC_BASE_URL: "https://curio.javalent.com"
+  WEBAUTHN_RP_ID: "curio.javalent.com"
+  WEBAUTHN_RP_ORIGIN: "https://curio.javalent.com"
   RUST_LOG: "info,curio_api=info,curio_worker=info"
