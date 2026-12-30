@@ -1,8 +1,9 @@
-//! Museum source connectors (NASM, SMG, V&A, AIC) with rate limiting and retry handling.
+//! Museum source connectors (NASM, NMAH, Met, SMG, V&A, AIC, CMA) with rate limiting and retry handling.
 
 pub mod aic;
 pub mod cma;
 pub mod http;
+pub mod met;
 pub mod nasm;
 pub mod smg;
 pub mod va;
@@ -12,7 +13,9 @@ use curio_core::SourceConnector;
 
 pub fn build_connector(source_id: &str, rate_limit_rps: f64) -> Result<Box<dyn SourceConnector>> {
     match source_id {
-        "nasm" => Ok(Box::new(nasm::NasmConnector::new(rate_limit_rps)?)),
+        "nasm" => Ok(Box::new(nasm::NasmConnector::for_unit("nasm", rate_limit_rps)?)),
+        "nmah" => Ok(Box::new(nasm::NasmConnector::for_unit("nmah", rate_limit_rps)?)),
+        "met" => Ok(Box::new(met::MetConnector::new(rate_limit_rps)?)),
         "aic" => Ok(Box::new(aic::AicConnector::new(rate_limit_rps)?)),
         "va" => Ok(Box::new(va::VaConnector::new(rate_limit_rps)?)),
         "smg" => Ok(Box::new(smg::SmgConnector::new(rate_limit_rps)?)),

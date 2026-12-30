@@ -293,6 +293,8 @@ import { CurioApiService } from '../../services/curio-api.service';
       transition: color 140ms ease, border-color 140ms ease;
 
       &.nasm { --wing-rule: var(--museum-nasm); }
+      &.nmah { --wing-rule: var(--museum-nmah); }
+      &.met { --wing-rule: var(--museum-met); }
       &.aic { --wing-rule: var(--museum-aic); }
       &.va { --wing-rule: var(--museum-va); }
       &.smg { --wing-rule: var(--museum-smg); }
@@ -706,6 +708,8 @@ export class CollectionsComponent implements OnInit, OnDestroy {
   shortSource(id: string): string {
     switch (id) {
       case 'nasm': return 'Air & Space';
+      case 'nmah': return 'American History';
+      case 'met': return 'The Met';
       case 'aic': return 'Art Institute';
       case 'va': return 'V&A';
       case 'smg': return 'Science Museum';

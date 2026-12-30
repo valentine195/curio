@@ -11,8 +11,6 @@ use serde_json::Value;
 use std::collections::HashSet;
 use tokio::sync::OnceCell;
 
-const NASM_INDEX_URL: &str =
-    "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nasm/index.txt";
 const DEFAULT_BATCH_SIZE: usize = 200;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -21,14 +19,25 @@ struct NasmCursor {
     line_offset: usize,
 }
 
+/// Generic Smithsonian Open Access EDAN S3 NDJSON connector (supports `nasm`, `nmah`, etc.).
 pub struct NasmConnector {
+    source_id: &'static str,
+    index_url: String,
     http: RateLimitedClient,
     shard_urls: OnceCell<Vec<String>>,
 }
 
 impl NasmConnector {
     pub fn new(rate_limit_rps: f64) -> Result<Self, reqwest::Error> {
+        Self::for_unit("nasm", rate_limit_rps)
+    }
+
+    pub fn for_unit(source_id: &'static str, rate_limit_rps: f64) -> Result<Self, reqwest::Error> {
         Ok(Self {
+            source_id,
+            index_url: format!(
+                "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/{source_id}/index.txt"
+            ),
             http: RateLimitedClient::new(rate_limit_rps)?,
             shard_urls: OnceCell::new(),
         })
@@ -40,7 +49,7 @@ impl NasmConnector {
             .get_or_try_init(|| async {
                 let text = self
                     .http
-                    .get(NASM_INDEX_URL)
+                    .get(&self.index_url)
                     .await?
                     .text()
                     .await
@@ -52,7 +61,10 @@ impl NasmConnector {
                     .map(String::from)
                     .collect();
                 if list.is_empty() {
-                    return Err(SourceError::Parse("Empty NASM S3 index.txt".into()));
+                    return Err(SourceError::Parse(format!(
+                        "Empty Smithsonian {} S3 index.txt",
+                        self.source_id
+                    )));
                 }
                 Ok(list)
             })
@@ -64,7 +76,7 @@ impl NasmConnector {
 #[async_trait::async_trait]
 impl SourceConnector for NasmConnector {
     fn source_id(&self) -> &'static str {
-        "nasm"
+        self.source_id
     }
 
     async fn fetch_batch(
@@ -433,7 +445,7 @@ impl SourceConnector for NasmConnector {
         );
 
         Ok(CanonicalObject {
-            source_id: "nasm".into(),
+            source_id: self.source_id.into(),
             external_id,
             source_url,
             title,

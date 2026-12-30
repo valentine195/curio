@@ -195,6 +195,8 @@ export class ObjectCardComponent {
   shortSource(id: string): string {
     switch (id) {
       case 'nasm': return 'Air & Space';
+      case 'nmah': return 'American History';
+      case 'met': return 'The Met';
       case 'aic': return 'Art Institute';
       case 'va': return 'V&A';
       case 'smg': return 'Science Museum';

@@ -12,7 +12,7 @@ import { CurioApiService } from '../../services/curio-api.service';
   imports: [FormsModule, RouterLink, ObjectCardComponent],
   template: `
     <section class="container hero">
-      <h1 class="hero-title">Five museum collections, one quiet search.</h1>
+      <h1 class="hero-title">Seven museum collections, one quiet search.</h1>
 
       <form class="search-box" (ngSubmit)="submitSearch()" role="search">
         <input
