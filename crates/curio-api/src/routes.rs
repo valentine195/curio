@@ -224,3 +224,140 @@ pub async fn ingestion_status(State(state): State<AppState>) -> Response {
         }
     }
 }
+
+fn escape_html(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for ch in s.chars() {
+        match ch {
+            '&' => out.push_str("&amp;"),
+            '<' => out.push_str("&lt;"),
+            '>' => out.push_str("&gt;"),
+            '"' => out.push_str("&quot;"),
+            '\'' => out.push_str("&#39;"),
+            _ => out.push(ch),
+        }
+    }
+    out
+}
+
+fn strip_html_tags(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut in_tag = false;
+    for ch in s.chars() {
+        match ch {
+            '<' => {
+                in_tag = true;
+                out.push(' ');
+            }
+            '>' => in_tag = false,
+            _ if !in_tag => out.push(ch),
+            _ => {}
+        }
+    }
+    out.split_whitespace().collect::<Vec<_>>().join(" ")
+}
+
+/// Renders minimal OpenGraph / Twitter Card HTML for link-preview crawlers
+/// (iMessage, Slack, Discord, X, etc.) hitting `/collections/{id}`.
+pub async fn object_opengraph(
+    State(state): State<AppState>,
+    Path(id): Path<String>,
+) -> Response {
+    let lookup = match get_object_by_id_or_external(&state.pool, &id).await {
+        Ok(Some(ObjectLookupResult::Found(detail))) => Some(*detail),
+        Ok(Some(ObjectLookupResult::LegacyRedirect { canonical_id })) => {
+            match curio_db::search::fetch_object_detail_by_uuid(&state.pool, canonical_id).await {
+                Ok(detail) => detail,
+                Err(_) => None,
+            }
+        }
+        _ => None,
+    };
+
+    let Some(obj) = lookup else {
+        return (StatusCode::NOT_FOUND, "Not found").into_response();
+    };
+
+    let canonical_url = format!("https://curio.javalent.com/collections/{}", obj.id);
+    let page_title = format!("{} — Curio", obj.title);
+
+    let mut desc_parts: Vec<String> = Vec::new();
+    if let Some(m) = obj.makers.first() {
+        desc_parts.push(m.name.clone());
+    }
+    if let Some(ref d) = obj.display_date {
+        desc_parts.push(d.clone());
+    }
+    desc_parts.push(obj.source_name.clone());
+    if let Some(ref s) = obj.summary {
+        let plain = strip_html_tags(s);
+        if !plain.is_empty() {
+            let snippet: String = plain.chars().take(180).collect();
+            desc_parts.push(snippet);
+        }
+    }
+    let description = desc_parts.join(" · ");
+
+    let primary_img = obj
+        .media
+        .iter()
+        .find(|m| m.kind != "model_3d" && m.status != "broken");
+
+    let (image_meta, twitter_card) = if let Some(img) = primary_img {
+        let img_url = format!("https://curio.javalent.com/media/{}?w=800&fmt=jpeg", img.id);
+        let alt = escape_html(img.alt_text.as_deref().unwrap_or(&obj.title));
+        (
+            format!(
+                r#"  <meta property="og:image" content="{img_url}">
+  <meta property="og:image:alt" content="{alt}">
+  <meta name="twitter:image" content="{img_url}">"#
+            ),
+            "summary_large_image",
+        )
+    } else {
+        (String::new(), "summary")
+    };
+
+    let html = format!(
+        r#"<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{title_esc}</title>
+  <link rel="canonical" href="{url_esc}">
+  <meta name="description" content="{desc_esc}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Curio">
+  <meta property="og:title" content="{og_title_esc}">
+  <meta property="og:description" content="{desc_esc}">
+  <meta property="og:url" content="{url_esc}">
+{image_meta}
+  <meta name="twitter:card" content="{twitter_card}">
+  <meta name="twitter:title" content="{og_title_esc}">
+  <meta name="twitter:description" content="{desc_esc}">
+</head>
+<body>
+  <h1>{og_title_esc}</h1>
+  <p>{desc_esc}</p>
+  <p><a href="{url_esc}">View on Curio</a></p>
+</body>
+</html>"#,
+        title_esc = escape_html(&page_title),
+        og_title_esc = escape_html(&obj.title),
+        desc_esc = escape_html(&description),
+        url_esc = escape_html(&canonical_url),
+        image_meta = image_meta,
+        twitter_card = twitter_card,
+    );
+
+    let mut headers = HeaderMap::new();
+    headers.insert(
+        header::CONTENT_TYPE,
+        HeaderValue::from_static("text/html; charset=utf-8"),
+    );
+    headers.insert(
+        header::CACHE_CONTROL,
+        HeaderValue::from_static("public, max-age=3600"),
+    );
+    (StatusCode::OK, headers, html).into_response()
+}

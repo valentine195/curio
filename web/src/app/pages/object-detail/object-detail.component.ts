@@ -70,13 +70,20 @@ import { CurioApiService } from '../../services/curio-api.service';
                   #stageBtn
                   type="button"
                   class="stage"
-                  (click)="openZoom()"
+                  (click)="onStageClick()"
+                  (touchstart)="onTouchStart($event)"
+                  (touchend)="onTouchEnd($event)"
                   aria-label="Inspect high-resolution image"
                 >
                   <img
                     [src]="img.proxy_url_800 || img.url"
                     [alt]="img.alt_text || obj.title"
                   />
+                  @if (imageMedia().length > 1) {
+                    <span class="stage-counter tabular" aria-hidden="true">
+                      {{ selectedImageIndex() + 1 }} / {{ imageMedia().length }}
+                    </span>
+                  }
                 </button>
 
                 @if (imageMedia().length > 1) {
@@ -253,7 +260,9 @@ import { CurioApiService } from '../../services/curio-api.service';
           <div
             #zoomModalEl
             class="zoom-modal"
-            (click)="closeZoom()"
+            (click)="onZoomBackdropClick()"
+            (touchstart)="onTouchStart($event)"
+            (touchend)="onTouchEnd($event)"
             (keydown)="onModalKeydown($event)"
             role="dialog"
             aria-modal="true"
@@ -359,6 +368,7 @@ import { CurioApiService } from '../../services/curio-api.service';
     }
 
     .stage {
+      position: relative;
       width: 100%;
       max-width: 100%;
       padding: 0;
@@ -371,6 +381,7 @@ import { CurioApiService } from '../../services/curio-api.service';
       align-items: center;
       justify-content: center;
       min-height: 260px;
+      touch-action: pan-y;
 
       img {
         max-width: 100%;
@@ -381,6 +392,19 @@ import { CurioApiService } from '../../services/curio-api.service';
         object-fit: contain;
         display: block;
       }
+    }
+
+    .stage-counter {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--darkroom-scrim);
+      color: var(--darkroom-ink);
+      font-size: var(--text-label);
+      line-height: 1.3;
+      pointer-events: none;
     }
 
     .thumb-strip {
@@ -606,6 +630,10 @@ export class ObjectDetailComponent implements OnInit {
   readonly zoomOpen = signal(false);
   readonly copied = signal(false);
 
+  private touchStartX = 0;
+  private touchStartY = 0;
+  private lastSwipeAt = 0;
+
   readonly imageMedia = computed<MediaDto[]>(() => {
     const obj = this.object();
     if (!obj) return [];
@@ -684,6 +712,32 @@ export class ObjectDetailComponent implements OnInit {
   openZoom(): void {
     this.zoomOpen.set(true);
     setTimeout(() => this.closeZoomBtn?.nativeElement.focus(), 0);
+  }
+
+  onStageClick(): void {
+    if (Date.now() - this.lastSwipeAt < 350) return;
+    this.openZoom();
+  }
+
+  onZoomBackdropClick(): void {
+    if (Date.now() - this.lastSwipeAt < 350) return;
+    this.closeZoom();
+  }
+
+  onTouchStart(event: TouchEvent): void {
+    if (event.touches.length !== 1) return;
+    this.touchStartX = event.touches[0].clientX;
+    this.touchStartY = event.touches[0].clientY;
+  }
+
+  onTouchEnd(event: TouchEvent): void {
+    if (event.changedTouches.length !== 1 || this.imageMedia().length <= 1) return;
+    const dx = event.changedTouches[0].clientX - this.touchStartX;
+    const dy = event.changedTouches[0].clientY - this.touchStartY;
+    if (Math.abs(dx) >= 42 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      this.lastSwipeAt = Date.now();
+      this.stepImage(dx < 0 ? 1 : -1);
+    }
   }
 
   closeZoom(): void {

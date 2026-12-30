@@ -24,6 +24,7 @@ pub fn build_router(state: AppState) -> Router {
         .route("/api/v1/objects", get(routes::list_objects))
         .route("/api/v1/objects/{id}", get(routes::get_object))
         .route("/api/v1/objects/{id}/related", get(routes::related_objects))
+        .route("/api/v1/og/collections/{id}", get(routes::object_opengraph))
         .route("/api/v1/suggest", get(routes::suggest))
         .route("/api/v1/status/ingestion", get(routes::ingestion_status))
         .route("/media/{media_id}", get(media::proxy_media))

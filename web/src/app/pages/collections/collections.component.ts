@@ -12,6 +12,7 @@ import {
   licenseLabel,
 } from '../../models/curio.models';
 import { CurioApiService } from '../../services/curio-api.service';
+import { CollectionsStateService } from '../../services/collections-state.service';
 
 @Component({
   selector: 'app-collections',
@@ -486,6 +487,7 @@ import { CurioApiService } from '../../services/curio-api.service';
 })
 export class CollectionsComponent implements OnInit, OnDestroy {
   private readonly api = inject(CurioApiService);
+  private readonly collectionsState = inject(CollectionsStateService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly title = inject(Title);
@@ -496,6 +498,7 @@ export class CollectionsComponent implements OnInit, OnDestroy {
   readonly skeletons = [1, 2, 3, 4, 5, 6, 7, 8];
 
   private searchTimer: ReturnType<typeof setTimeout> | null = null;
+  private currentParamKey = '';
   private readonly fetchTrigger$ = new Subject<{ append: boolean }>();
   private readonly subs = new Subscription();
 
@@ -574,6 +577,29 @@ export class CollectionsComponent implements OnInit, OnDestroy {
     this.subs.add(
       this.route.queryParams.subscribe((params) => {
         this.syncSignalsFromParams(params);
+        const paramKey = JSON.stringify(
+          Object.keys(params)
+            .sort()
+            .reduce<Record<string, unknown>>((acc, k) => {
+              acc[k] = params[k];
+              return acc;
+            }, {})
+        );
+        this.currentParamKey = paramKey;
+
+        const saved = this.collectionsState.peek(paramKey);
+        if (saved && saved.items.length > 0 && this.items().length === 0) {
+          this.items.set(saved.items);
+          this.facets.set(saved.facets);
+          this.nextCursor.set(saved.nextCursor);
+          this.loading.set(false);
+          this.loadingMore.set(false);
+          const targetY = saved.scrollY;
+          requestAnimationFrame(() => {
+            window.scrollTo({ top: targetY, behavior: 'instant' as ScrollBehavior });
+          });
+          return;
+        }
         this.fetchTrigger$.next({ append: false });
       })
     );
@@ -581,6 +607,15 @@ export class CollectionsComponent implements OnInit, OnDestroy {
 
   ngOnDestroy(): void {
     if (this.searchTimer) clearTimeout(this.searchTimer);
+    if (this.items().length > 0) {
+      this.collectionsState.save({
+        key: this.currentParamKey,
+        items: this.items(),
+        facets: this.facets(),
+        nextCursor: this.nextCursor(),
+        scrollY: typeof window !== 'undefined' ? window.scrollY : 0,
+      });
+    }
     this.subs.unsubscribe();
   }
 
