@@ -13,6 +13,7 @@ import { Title } from '@angular/platform-browser';
 import { Router, RouterLink } from '@angular/router';
 import { ObjectCardComponent } from '../../components/object-card.component';
 import {
+  ExhibitionSummary,
   FacetBucket,
   ObjectSummary,
   SuggestItem,
@@ -49,7 +50,16 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
   template: `
     <section class="container hero">
       <div class="hero-copy">
-        <h1 class="hero-title">Ten museum collections, one quiet search.</h1>
+        <h1 class="hero-title">Open museum collections.</h1>
+        <p class="hero-lead">
+          @if (totalCatalogCount(); as total) {
+            <span class="tabular">{{ formatCount(total) }}</span> works spanning
+          } @else {
+            Thousands of works spanning
+          }
+          <span class="tabular">4000 BCE</span> to the present—from the Smithsonian, The Met,
+          Art Institute of Chicago, V&amp;A, and six more institutions.
+        </p>
 
         <form class="search-box" (ngSubmit)="submitSearch()" role="search">
           <div class="search-field">
@@ -116,7 +126,13 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
           }
         </form>
 
-        <div class="quick-links" aria-label="Quick filters">
+        <div class="quick-links" aria-label="Quick discovery">
+          <a routerLink="/timeline">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M2 8h12M5 5v6M11 4v8" stroke-linecap="round" />
+            </svg>
+            Timeline
+          </a>
           <a [routerLink]="['/collections']" [queryParams]="{ public_domain: 'true' }">
             <span class="pd-dot" aria-hidden="true"></span>
             Public Domain
@@ -153,6 +169,53 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
         }
       </div>
     </section>
+
+    @if (homeExhibitions().length > 0) {
+      <section class="container exhibitions-preview" aria-label="Curated exhibitions">
+        <div class="section-header">
+          <h2>Exhibitions</h2>
+          <a class="view-all" routerLink="/exhibitions">
+            All exhibitions
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="M6 3.5L10.5 8L6 12.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="ex-preview-grid">
+          @for (ex of homeExhibitions(); track ex.slug) {
+            <a class="ex-card" [routerLink]="['/exhibitions', ex.slug]">
+              <div class="ex-cover">
+                @if (ex.cover_items[0]?.primary_image_url && !failedExImages().has(ex.slug)) {
+                  <img
+                    [src]="ex.cover_items[0].primary_image_url"
+                    [alt]="ex.cover_items[0].primary_alt_text || ex.title"
+                    loading="lazy"
+                    decoding="async"
+                    (error)="onExImgError(ex.slug)"
+                  />
+                } @else {
+                  <div class="ex-cover-fallback">
+                    <span>{{ ex.title }}</span>
+                  </div>
+                }
+              </div>
+              <h3 class="ex-title">{{ ex.title }}</h3>
+              <p class="ex-sub">{{ ex.subtitle }}</p>
+              <span class="ex-meta tabular">
+                {{ ex.museum_count }} {{ ex.museum_count === 1 ? 'museum' : 'museums' }}
+              </span>
+            </a>
+          }
+        </div>
+      </section>
+    }
 
     <section class="container wings-section" aria-label="Browse by museum">
       <div class="directory-head">
@@ -288,14 +351,17 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
   `,
   styles: `
     .hero {
-      display: grid; grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
-      gap: 44px; align-items: center; padding-top: 44px; padding-bottom: 48px;
-      border-bottom: 1px solid var(--border);
+      display: grid; grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      gap: 48px; align-items: center; padding-top: 40px; padding-bottom: 44px;
     }
     .hero-copy { display: flex; flex-direction: column; align-items: flex-start; }
     .hero-title {
-      font-family: var(--font-serif); font-size: clamp(2.75rem, 6vw, 4.5rem); font-weight: 400;
-      line-height: 0.98; letter-spacing: -0.025em; margin: 0 0 28px; max-width: 14ch;
+      font-family: var(--font-serif); font-size: clamp(2.85rem, 6vw, 4.4rem); font-weight: 400;
+      line-height: 0.98; letter-spacing: -0.025em; margin: 0 0 14px; max-width: 11ch;
+    }
+    .hero-lead {
+      margin: 0 0 26px; font-size: var(--text-body); line-height: 1.55;
+      color: var(--ink-muted); max-width: 44ch;
     }
 
     .search-box { position: relative; display: flex; gap: 8px; width: 100%; max-width: 560px; margin-bottom: 14px; }
@@ -343,7 +409,32 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
     .wander-link { color: var(--accent); font-weight: 500; border-bottom-color: var(--accent-border); }
     .wander-link:hover:not(:disabled) { color: var(--accent-hover); border-bottom-color: var(--accent-hover); }
 
-    .hero-plate { width: 100%; padding-left: 44px; border-left: 1px solid var(--border); }
+    .hero-plate { width: 100%; }
+
+    .exhibitions-preview { padding-top: 24px; padding-bottom: 20px; }
+    .ex-preview-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .ex-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+    .ex-cover {
+      aspect-ratio: 4 / 3; background: var(--surface-subtle); border-radius: var(--radius-sm);
+      overflow: hidden; margin-bottom: 10px;
+      img {
+        width: 100%; height: 100%; object-fit: cover; display: block;
+        transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+    }
+    .ex-card:hover .ex-cover img { transform: scale(1.02); }
+    .ex-cover-fallback {
+      width: 100%; height: 100%; padding: 16px; display: flex; align-items: flex-end;
+      border: 1px solid var(--border); border-radius: var(--radius-sm);
+      font-family: var(--font-serif); font-size: 1.25rem; color: var(--ink);
+    }
+    .ex-title {
+      margin: 0 0 3px; font-family: var(--font-serif); font-size: 1.35rem;
+      font-weight: 400; line-height: 1.2; color: var(--ink);
+    }
+    .ex-card:hover .ex-title { text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
+    .ex-sub { margin: 0 0 4px; font-size: var(--text-meta); color: var(--ink-muted); line-height: 1.4; }
+    .ex-meta { font-size: var(--text-label); color: var(--ink-faint); }
 
     .wings-section { padding-top: 32px; padding-bottom: 12px; }
     .directory-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
@@ -379,7 +470,7 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
 
     .section-header {
       display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
-      margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
     }
     .section-header h2 {
       font-family: var(--font-serif); font-size: var(--text-title); font-weight: 400;
@@ -404,9 +495,9 @@ const DEFAULT_WINGS: { id: string; label: string }[] = [
     @media (hover: none) { .kbd-hint { display: none; } }
 
     @media (max-width: 960px) {
-      .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; padding-bottom: 36px; }
+      .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; padding-bottom: 32px; }
       .hero-title { max-width: none; }
-      .hero-plate { padding-left: 0; border-left: none; }
+      .ex-preview-grid { grid-template-columns: 1fr; gap: 24px; }
       .wings-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .wing-tile { border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
       .wing-tile:nth-child(5n) { border-right: 1px solid var(--border); }
@@ -445,6 +536,8 @@ export class HomeComponent implements OnInit {
   }).format(new Date());
   readonly skeletons = [1, 2, 3, 4, 5, 6];
   readonly items = signal<ObjectSummary[]>([]);
+  readonly exhibitions = signal<ExhibitionSummary[]>([]);
+  readonly failedExImages = signal<Set<string>>(new Set());
   readonly recommended = signal<ObjectSummary[]>([]);
   readonly raw3d = signal<ObjectSummary[]>([]);
   readonly sourceFacets = signal<FacetBucket[]>([]);
@@ -459,6 +552,22 @@ export class HomeComponent implements OnInit {
   readonly leadItem = computed(() => this.items()[0] ?? null);
   readonly diptychItems = computed(() => this.items().slice(1, 3));
   readonly archiveItems = computed(() => this.items().slice(3, 7));
+
+  readonly homeExhibitions = computed(() => {
+    const list = this.exhibitions();
+    if (list.length === 0) return [];
+    const featured = list.find((e) => e.is_featured);
+    const ordered = featured ? [featured, ...list.filter((e) => e.slug !== featured.slug)] : list;
+    return ordered.slice(0, 3);
+  });
+
+  onExImgError(slug: string): void {
+    this.failedExImages.update((prev) => {
+      const next = new Set(prev);
+      next.add(slug);
+      return next;
+    });
+  }
 
   readonly highlights3d = computed(() => {
     const shownIds = new Set(this.items().map((i) => i.id));
@@ -501,8 +610,12 @@ export class HomeComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.title.setTitle('Curio — Museum Collections');
+    this.title.setTitle('Curio — Open Museum Collections');
     this.loadFeatured();
+    this.api.getExhibitions().subscribe({
+      next: (res) => this.exhibitions.set(res.exhibitions),
+      error: () => this.exhibitions.set([]),
+    });
     this.api.searchObjects({ has_3d: true, limit: 24, sort: 'discovery' }).subscribe({
       next: (res) => this.raw3d.set(res.items),
       error: () => this.raw3d.set([]),

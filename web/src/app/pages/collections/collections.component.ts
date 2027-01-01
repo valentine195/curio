@@ -468,7 +468,7 @@ const ERA_PRESETS: EraPreset[] = [
 
     .toolbar-wrap {
       position: sticky; top: 58px; z-index: 20; background: var(--bg);
-      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
     .toolbar { display: flex; flex-direction: column; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
     .toolbar-primary { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
@@ -536,7 +536,8 @@ const ERA_PRESETS: EraPreset[] = [
     .drawer {
       display: grid;
       grid-template-columns: minmax(180px, 0.9fr) minmax(280px, 1.5fr) minmax(180px, 1fr) minmax(180px, 1fr);
-      gap: 18px 24px; padding: 14px 0 4px; border-top: 1px solid var(--border);
+      gap: 18px 24px; padding: 14px 16px;
+      background: var(--surface-subtle); border-radius: var(--radius-sm);
     }
     .drawer-field { display: flex; flex-direction: column; gap: 8px; }
     .drawer-field select, .drawer-field input[type='number'] {
@@ -550,7 +551,7 @@ const ERA_PRESETS: EraPreset[] = [
 
     .era-presets { display: flex; flex-wrap: wrap; gap: 6px; }
     .era-chip {
-      padding: 4px 10px; border: 1px solid var(--border-strong); border-radius: 999px;
+      padding: 4px 10px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
       background: transparent; font-size: var(--text-label); color: var(--ink-muted); cursor: pointer;
       transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
     }
@@ -577,7 +578,7 @@ const ERA_PRESETS: EraPreset[] = [
 
     .pager {
       display: flex; flex-direction: column; align-items: center; gap: 14px;
-      margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--border);
+      margin-top: 48px; padding-top: 8px;
     }
     .pager-status { font-size: var(--text-label); color: var(--ink-faint); }
     .pager-actions { display: flex; align-items: center; gap: 16px; }
