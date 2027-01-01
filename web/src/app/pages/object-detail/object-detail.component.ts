@@ -1,8 +1,8 @@
-import { Component, ElementRef, HostListener, OnInit, ViewChild, computed, inject, signal } from '@angular/core';
+import { Component, ElementRef, HostListener, OnDestroy, OnInit, ViewChild, computed, inject, signal } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl, Title } from '@angular/platform-browser';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { ObjectCardComponent } from '../../components/object-card.component';
-import { MediaDto, ObjectDetail, ObjectSummary, licenseLabel } from '../../models/curio.models';
+import { MediaDto, ObjectDetail, ObjectSummary, licenseLabel, pigmentLabel } from '../../models/curio.models';
 import { AuthService } from '../../services/auth.service';
 import { CurioApiService } from '../../services/curio-api.service';
 
@@ -11,7 +11,7 @@ import { CurioApiService } from '../../services/curio-api.service';
   standalone: true,
   imports: [RouterLink, ObjectCardComponent],
   template: `
-    <div class="container detail-page">
+    <div class="container page-shell">
       <nav class="breadcrumb">
         @if (returnTo(); as backUrl) {
           <a [href]="backUrl" (click)="goBack($event, backUrl)">
@@ -33,7 +33,7 @@ import { CurioApiService } from '../../services/curio-api.service';
       @if (loading()) {
         <p class="muted">Loading object...</p>
       } @else if (notFound()) {
-        <div class="not-found">
+        <div class="state-panel">
           <h1>Object not found</h1>
           <p>This record may have been archived or removed.</p>
           <a class="btn" routerLink="/collections">Browse collections</a>
@@ -185,21 +185,47 @@ import { CurioApiService } from '../../services/curio-api.service';
                 </div>
               }
 
-              <button
-                type="button"
-                class="btn"
-                [class.btn-success]="copied()"
-                (click)="copyAttribution(obj.attribution_text)"
-              >
-                @if (copied()) {
-                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                  Attribution copied
-                } @else {
-                  Copy attribution
+              <div class="col-picker-wrap">
+                <button
+                  type="button"
+                  class="btn"
+                  [class.btn-success]="copied()"
+                  [attr.aria-expanded]="citeOpen()"
+                  (click)="citeOpen.set(!citeOpen())"
+                >
+                  @if (copied()) {
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    {{ copiedFormat() }} copied
+                  } @else {
+                    Cite
+                    <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  }
+                </button>
+                @if (citeOpen()) {
+                  <div class="col-picker-menu cite-menu" role="menu" aria-label="Citation formats">
+                    <button type="button" class="cite-opt" role="menuitem" (click)="copyCitation('Plain text', obj.attribution_text)">
+                      <strong>Plain text</strong>
+                      <span>Standard museum attribution</span>
+                    </button>
+                    <button type="button" class="cite-opt" role="menuitem" (click)="copyCitation('Chicago', formatChicago(obj))">
+                      <strong>Chicago</strong>
+                      <span>Notes &amp; Bibliography</span>
+                    </button>
+                    <button type="button" class="cite-opt" role="menuitem" (click)="copyCitation('MLA', formatMla(obj))">
+                      <strong>MLA</strong>
+                      <span>9th edition</span>
+                    </button>
+                    <button type="button" class="cite-opt" role="menuitem" (click)="copyCitation('BibTeX', formatBibtex(obj))">
+                      <strong>BibTeX</strong>
+                      <span>LaTeX / reference managers</span>
+                    </button>
+                  </div>
                 }
-              </button>
+              </div>
               <a class="btn" [href]="obj.source_url" target="_blank" rel="noopener noreferrer">
                 View original
                 <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -249,6 +275,23 @@ import { CurioApiService } from '../../services/curio-api.service';
                 <div class="meta-row">
                   <dt>Medium</dt>
                   <dd>{{ obj.medium }}</dd>
+                </div>
+              }
+
+              @if (obj.dominant_hex && obj.color_family) {
+                <div class="meta-row">
+                  <dt>Pigment</dt>
+                  <dd>
+                    <a
+                      class="pigment-link"
+                      [routerLink]="['/collections']"
+                      [queryParams]="{ color: obj.color_family }"
+                    >
+                      <span class="pigment-swatch" [style.background]="obj.dominant_hex" aria-hidden="true"></span>
+                      <span>{{ labelForPigment(obj.color_family) }}</span>
+                      <span class="pigment-hex tabular">{{ obj.dominant_hex }}</span>
+                    </a>
+                  </dd>
                 </div>
               }
 
@@ -366,27 +409,6 @@ import { CurioApiService } from '../../services/curio-api.service';
     </div>
   `,
   styles: `
-    .detail-page {
-      padding-top: 24px;
-      padding-bottom: 80px;
-    }
-
-    .breadcrumb {
-      margin-bottom: 24px;
-      font-size: 13.5px;
-      color: var(--ink-muted);
-
-      a {
-        display: inline-flex;
-        align-items: center;
-        gap: 4px;
-
-        &:hover {
-          color: var(--ink);
-        }
-      }
-    }
-
     .detail-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
@@ -480,7 +502,7 @@ import { CurioApiService } from '../../services/curio-api.service';
       overflow: hidden;
       cursor: pointer;
       flex-shrink: 0;
-      background: var(--surface-subtle);
+      background: transparent;
 
       &.active {
         border-color: var(--ink);
@@ -489,7 +511,8 @@ import { CurioApiService } from '../../services/curio-api.service';
       img {
         width: 100%;
         height: 100%;
-        object-fit: cover;
+        object-fit: contain;
+        object-position: center;
         display: block;
       }
     }
@@ -573,6 +596,7 @@ import { CurioApiService } from '../../services/curio-api.service';
       top: calc(100% + 6px);
       left: 0;
       min-width: 210px;
+      max-width: calc(100vw - 32px);
       padding: 8px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-strong);
@@ -662,11 +686,6 @@ import { CurioApiService } from '../../services/curio-api.service';
       }
     }
 
-    .not-found {
-      text-align: center;
-      padding: 64px 20px;
-    }
-
     .related-section {
       margin-top: 64px;
       padding-top: 32px;
@@ -680,10 +699,6 @@ import { CurioApiService } from '../../services/curio-api.service';
       margin: 0 0 24px;
     }
 
-    .muted {
-      color: var(--ink-muted);
-    }
-
     @media (max-width: 900px) {
       .detail-grid {
         grid-template-columns: minmax(0, 1fr);
@@ -694,9 +709,66 @@ import { CurioApiService } from '../../services/curio-api.service';
         gap: 3px;
       }
     }
+
+    .cite-menu {
+      min-width: 230px;
+      padding: 6px;
+    }
+
+    .cite-opt {
+      width: 100%;
+      appearance: none;
+      border: 0;
+      background: transparent;
+      padding: 7px 9px;
+      border-radius: var(--radius-sm);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      color: var(--ink);
+
+      strong { font-size: var(--text-meta); font-weight: 500; }
+      span { font-size: var(--text-label); color: var(--ink-faint); }
+      &:hover { background: var(--surface-subtle); }
+    }
+
+    .pigment-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--ink);
+
+      &:hover { color: var(--accent); }
+    }
+
+    .pigment-swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+      border: 1px solid rgba(23, 22, 20, 0.18);
+      flex-shrink: 0;
+    }
+
+    .pigment-hex {
+      font-size: var(--text-label);
+      color: var(--ink-faint);
+    }
+
+    @media (max-width: 640px) {
+      .tag-link {
+        min-height: 40px;
+      }
+      .related-section {
+        margin-top: 48px;
+        padding-top: 24px;
+      }
+    }
   `,
 })
-export class ObjectDetailComponent implements OnInit {
+export class ObjectDetailComponent implements OnInit, OnDestroy {
   private readonly api = inject(CurioApiService);
   readonly auth = inject(AuthService);
   private readonly route = inject(ActivatedRoute);
@@ -717,6 +789,8 @@ export class ObjectDetailComponent implements OnInit {
   readonly viewMode = signal<'images' | '3d'>('images');
   readonly zoomOpen = signal(false);
   readonly copied = signal(false);
+  readonly copiedFormat = signal('Citation');
+  readonly citeOpen = signal(false);
   readonly pickerOpen = signal(false);
   readonly objectCollectionIds = signal<Set<string>>(new Set());
   readonly returnTo = signal<string | null>(null);
@@ -798,7 +872,9 @@ export class ObjectDetailComponent implements OnInit {
         const hasImages = res.media.some((m) => m.kind !== 'model_3d' && m.status !== 'broken');
         this.viewMode.set(hasImages ? 'images' : res.has_3d_model ? '3d' : 'images');
         this.pickerOpen.set(false);
+        this.citeOpen.set(false);
         this.objectCollectionIds.set(new Set());
+        this.setJsonLd(res);
         this.loading.set(false);
         this.auth.recordView(res.id);
         this.api.getRelatedObjects(res.id, 4, 4).subscribe({
@@ -874,12 +950,57 @@ export class ObjectDetailComponent implements OnInit {
     }
   }
 
+  ngOnDestroy(): void {
+    this.removeJsonLd();
+  }
+
+  private setJsonLd(obj: ObjectDetail): void {
+    if (typeof document === 'undefined') return;
+    this.removeJsonLd();
+    const img = obj.media.find((m) => m.kind !== 'model_3d' && m.status !== 'broken');
+    const url = `https://curio.javalent.com/collections/${obj.id}`;
+    const ld: Record<string, unknown> = {
+      '@context': 'https://schema.org',
+      '@type': 'VisualArtwork',
+      name: obj.title,
+      url,
+      sameAs: obj.source_url,
+      isPartOf: {
+        '@type': 'Museum',
+        name: obj.source_name,
+      },
+    };
+    if (obj.makers.length > 0) {
+      ld['creator'] = obj.makers.map((m) => ({ '@type': 'Person', name: m.name }));
+    }
+    if (obj.display_date) ld['dateCreated'] = obj.display_date;
+    if (obj.medium) ld['artMedium'] = obj.medium;
+    if (obj.object_type) ld['artform'] = obj.object_type;
+    if (img) {
+      ld['image'] = img.proxy_url_800
+        ? `https://curio.javalent.com${img.proxy_url_800}`
+        : img.url;
+    }
+    const script = document.createElement('script');
+    script.id = 'curio-jsonld';
+    script.type = 'application/ld+json';
+    script.textContent = JSON.stringify(ld);
+    document.head.appendChild(script);
+  }
+
+  private removeJsonLd(): void {
+    if (typeof document === 'undefined') return;
+    document.getElementById('curio-jsonld')?.remove();
+  }
+
   @HostListener('window:keydown', ['$event'])
   onKeydown(event: KeyboardEvent): void {
     const tag = (event.target as HTMLElement | null)?.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
-    if (event.key === 'Escape' && this.zoomOpen()) {
+    if (event.key === 'Escape' && this.citeOpen()) {
+      this.citeOpen.set(false);
+    } else if (event.key === 'Escape' && this.zoomOpen()) {
       this.closeZoom();
     } else if (event.key === 'ArrowRight' && this.imageMedia().length > 1) {
       this.stepImage(1);
@@ -937,14 +1058,43 @@ export class ObjectDetailComponent implements OnInit {
     }
   }
 
-  copyAttribution(text: string): void {
+  copyCitation(label: string, text: string): void {
+    this.citeOpen.set(false);
     navigator.clipboard?.writeText(text).then(() => {
+      this.copiedFormat.set(label);
       this.copied.set(true);
-      setTimeout(() => this.copied.set(false), 2000);
+      setTimeout(() => this.copied.set(false), 2200);
     });
+  }
+
+  formatChicago(obj: ObjectDetail): string {
+    const maker = obj.makers.map((m) => m.name).join(', ');
+    const date = obj.display_date ? `, ${obj.display_date}` : '';
+    const medium = obj.medium ? ` ${obj.medium}.` : '';
+    const url = `https://curio.javalent.com/collections/${obj.id}`;
+    return `${maker ? maker + '. ' : ''}${obj.title}${date}.${medium} ${obj.source_name}. ${url}.`;
+  }
+
+  formatMla(obj: ObjectDetail): string {
+    const maker = obj.makers.map((m) => m.name).join(', ');
+    const date = obj.display_date ? `${obj.display_date}, ` : '';
+    const url = `https://curio.javalent.com/collections/${obj.id}`;
+    return `${maker ? maker + '. ' : ''}${obj.title}. ${date}${obj.source_name}. Curio, ${url}.`;
+  }
+
+  formatBibtex(obj: ObjectDetail): string {
+    const key = `curio_${obj.id.slice(0, 8)}`;
+    const author = obj.makers.map((m) => m.name).join(' and ') || obj.source_name;
+    const year = obj.year_start !== null ? String(obj.year_start) : obj.display_date || 'n.d.';
+    const url = `https://curio.javalent.com/collections/${obj.id}`;
+    return `@misc{${key},\n  author = {${author}},\n  title = {{${obj.title}}},\n  year = {${year}},\n  howpublished = {${obj.source_name}},\n  url = {${url}}\n}`;
   }
 
   labelForLicense(lic: string): string {
     return licenseLabel(lic);
+  }
+
+  labelForPigment(id: string): string {
+    return pigmentLabel(id);
   }
 }

@@ -70,6 +70,8 @@ export interface ObjectDetail {
   has_primary_image: boolean;
   has_3d_model: boolean;
   quality_score: number;
+  dominant_hex?: string | null;
+  color_family?: string | null;
   attributes: Record<string, string[]>;
   makers: MakerDto[];
   media: MediaDto[];
@@ -200,6 +202,7 @@ export interface SearchParams {
   year_max?: number | null;
   maker?: string;
   tag?: string;
+  color?: string;
   sort?: string;
   cursor?: string;
   limit?: number;
@@ -286,6 +289,28 @@ export interface ExhibitionsIndexResponse {
   featured_slug: string;
   exhibitions: ExhibitionSummary[];
   galleries: CommunityGallery[];
+}
+
+export interface PigmentSwatch {
+  id: string;
+  label: string;
+  hex: string;
+}
+
+export const PIGMENT_SWATCHES: PigmentSwatch[] = [
+  { id: 'red', label: 'Venetian Red', hex: '#9f2a2b' },
+  { id: 'ochre', label: 'Burnt Ochre', hex: '#b45309' },
+  { id: 'gold', label: 'Gilded Gold', hex: '#b5891d' },
+  { id: 'green', label: 'Verdigris', hex: '#2f6f4e' },
+  { id: 'teal', label: 'Mineral Teal', hex: '#0f766e' },
+  { id: 'blue', label: 'Prussian Blue', hex: '#1e40af' },
+  { id: 'indigo', label: 'Indigo', hex: '#4338ca' },
+  { id: 'plum', label: 'Plum', hex: '#6b21a8' },
+  { id: 'neutral', label: 'Stone & Ink', hex: '#78716c' },
+];
+
+export function pigmentLabel(id: string): string {
+  return PIGMENT_SWATCHES.find((p) => p.id === id)?.label ?? id;
 }
 
 export function licenseLabel(license: string): string {

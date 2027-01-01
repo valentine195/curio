@@ -246,7 +246,7 @@ async fn fetch_and_transcode(
 
     let is_iiif = row.kind == "iiif";
     let fmt_owned = fmt.to_string();
-    let encoded = tokio::task::spawn_blocking(move || {
+    let (encoded, pigment) = tokio::task::spawn_blocking(move || {
         let _permit = permit;
         let img = image::load_from_memory(&raw_bytes)
             .map_err(|e| ProxyErrorKind::BadGateway(format!("Image decode error: {e}")))?;
@@ -262,6 +262,8 @@ async fn fetch_and_transcode(
             img
         };
 
+        let pigment = extract_dominant_pigment(&resized);
+
         let mut out = Cursor::new(Vec::new());
         let (target_fmt, ct) = if fmt_owned == "webp" {
             (ImageFormat::WebP, "image/webp".to_string())
@@ -272,12 +274,219 @@ async fn fetch_and_transcode(
             .write_to(&mut out, target_fmt)
             .map_err(|e| ProxyErrorKind::Internal(format!("Image encode error: {e}")))?;
 
-        Ok::<(Bytes, String), ProxyErrorKind>((Bytes::from(out.into_inner()), ct))
+        Ok::<((Bytes, String), (String, &'static str)), ProxyErrorKind>((
+            (Bytes::from(out.into_inner()), ct),
+            pigment,
+        ))
     })
     .await
     .map_err(|e| ProxyErrorKind::Internal(e.to_string()))??;
 
+    // Persist dominant pigment asynchronously if not yet recorded
+    let pool = state.pool.clone();
+    let (hex, family) = pigment;
+    tokio::spawn(async move {
+        let _ = sqlx::query(
+            r#"
+            UPDATE objects o
+            SET dominant_hex = $1, color_family = $2
+            FROM object_media m
+            WHERE m.id = $3
+              AND o.id = m.object_id
+              AND m.is_primary = true
+              AND o.dominant_hex IS NULL
+            "#,
+        )
+        .bind(&hex)
+        .bind(family)
+        .bind(media_id)
+        .execute(&pool)
+        .await;
+    });
+
     Ok(encoded)
+}
+
+/// Extracts a dominant pigment hex (`#rrggbb`) and archival color family from a decoded image.
+pub fn extract_dominant_pigment(img: &image::DynamicImage) -> (String, &'static str) {
+    let small = img.resize_exact(24, 24, image::imageops::FilterType::Nearest).to_rgb8();
+
+    const FAMILIES: [&str; 8] = [
+        "red", "ochre", "gold", "green", "teal", "blue", "indigo", "plum",
+    ];
+    let mut bucket_w = [0.0f64; 8];
+    let mut bucket_r = [0.0f64; 8];
+    let mut bucket_g = [0.0f64; 8];
+    let mut bucket_b = [0.0f64; 8];
+
+    let mut neut_w = 0.0f64;
+    let mut neut_r = 0.0f64;
+    let mut neut_g = 0.0f64;
+    let mut neut_b = 0.0f64;
+
+    for p in small.pixels() {
+        let r = p[0] as f64 / 255.0;
+        let g = p[1] as f64 / 255.0;
+        let b = p[2] as f64 / 255.0;
+
+        let max = r.max(g).max(b);
+        let min = r.min(g).min(b);
+        let delta = max - min;
+        let lum = (max + min) * 0.5;
+        let sat = if delta < 1e-6 {
+            0.0
+        } else {
+            delta / (1.0 - (2.0 * lum - 1.0).abs()).max(1e-6)
+        };
+
+        if sat >= 0.15 && (0.09..=0.91).contains(&lum) {
+            let mut hue = if delta < 1e-6 {
+                0.0
+            } else if (max - r).abs() < 1e-6 {
+                60.0 * (((g - b) / delta) % 6.0)
+            } else if (max - g).abs() < 1e-6 {
+                60.0 * (((b - r) / delta) + 2.0)
+            } else {
+                60.0 * (((r - g) / delta) + 4.0)
+            };
+            if hue < 0.0 {
+                hue += 360.0;
+            }
+
+            let idx = if !(18.0..345.0).contains(&hue) {
+                0 // red
+            } else if hue < 42.0 {
+                1 // ochre
+            } else if hue < 72.0 {
+                2 // gold
+            } else if hue < 155.0 {
+                3 // green
+            } else if hue < 198.0 {
+                4 // teal
+            } else if hue < 238.0 {
+                5 // blue
+            } else if hue < 278.0 {
+                6 // indigo
+            } else {
+                7 // plum
+            };
+
+            let w = sat * (1.0 - (lum - 0.5).abs() * 1.3).max(0.15);
+            bucket_w[idx] += w;
+            bucket_r[idx] += p[0] as f64 * w;
+            bucket_g[idx] += p[1] as f64 * w;
+            bucket_b[idx] += p[2] as f64 * w;
+        } else if (0.06..=0.94).contains(&lum) {
+            neut_w += 1.0;
+            neut_r += p[0] as f64;
+            neut_g += p[1] as f64;
+            neut_b += p[2] as f64;
+        }
+    }
+
+    let total_chrom: f64 = bucket_w.iter().sum();
+    if total_chrom >= 8.0 {
+        let mut best = 0usize;
+        for i in 1..8 {
+            if bucket_w[i] > bucket_w[best] {
+                best = i;
+            }
+        }
+        let w = bucket_w[best].max(1e-6);
+        let r = (bucket_r[best] / w).round().clamp(0.0, 255.0) as u8;
+        let g = (bucket_g[best] / w).round().clamp(0.0, 255.0) as u8;
+        let b = (bucket_b[best] / w).round().clamp(0.0, 255.0) as u8;
+        return (format!("#{r:02x}{g:02x}{b:02x}"), FAMILIES[best]);
+    }
+
+    if neut_w > 0.0 {
+        let r = (neut_r / neut_w).round().clamp(0.0, 255.0) as u8;
+        let g = (neut_g / neut_w).round().clamp(0.0, 255.0) as u8;
+        let b = (neut_b / neut_w).round().clamp(0.0, 255.0) as u8;
+        (format!("#{r:02x}{g:02x}{b:02x}"), "neutral")
+    } else {
+        ("#78716c".to_string(), "neutral")
+    }
+}
+
+/// Scans cached `*_400.webp` thumbnails on disk and backfills `dominant_hex` / `color_family`
+/// for objects that don't have one yet. Runs quietly in the background on API startup.
+pub async fn backfill_colors_from_disk_cache(pool: curio_db::PgPool, cache_dir: std::path::PathBuf) {
+    let entries = match std::fs::read_dir(&cache_dir) {
+        Ok(rd) => rd
+            .filter_map(|e| e.ok().map(|e| e.path()))
+            .filter(|p| {
+                p.file_name()
+                    .and_then(|n| n.to_str())
+                    .is_some_and(|n| n.ends_with("_400.webp"))
+            })
+            .take(5_000)
+            .collect::<Vec<_>>(),
+        Err(_) => return,
+    };
+
+    if entries.is_empty() {
+        return;
+    }
+
+    let mut updated = 0usize;
+    for path in entries {
+        let Some(stem) = path.file_name().and_then(|n| n.to_str()) else {
+            continue;
+        };
+        let Some(uuid_str) = stem.strip_suffix("_400.webp") else {
+            continue;
+        };
+        let Ok(media_id) = Uuid::parse_str(uuid_str) else {
+            continue;
+        };
+
+        // Quick check if object already has a color
+        let needs_color: Option<Uuid> = sqlx::query_scalar(
+            r#"
+            SELECT o.id
+            FROM object_media m
+            JOIN objects o ON o.id = m.object_id
+            WHERE m.id = $1 AND m.is_primary = true AND o.dominant_hex IS NULL
+            "#,
+        )
+        .bind(media_id)
+        .fetch_optional(&pool)
+        .await
+        .ok()
+        .flatten();
+
+        let Some(obj_id) = needs_color else {
+            continue;
+        };
+
+        let path_clone = path.clone();
+        let extracted = tokio::task::spawn_blocking(move || {
+            let bytes = std::fs::read(path_clone).ok()?;
+            let img = image::load_from_memory(&bytes).ok()?;
+            Some(extract_dominant_pigment(&img))
+        })
+        .await
+        .ok()
+        .flatten();
+
+        if let Some((hex, family)) = extracted {
+            if sqlx::query("UPDATE objects SET dominant_hex = $1, color_family = $2 WHERE id = $3")
+                .bind(&hex)
+                .bind(family)
+                .bind(obj_id)
+                .execute(&pool)
+                .await
+                .is_ok()
+            {
+                updated += 1;
+            }
+        }
+    }
+
+    if updated > 0 {
+        tracing::info!(updated, "Backfilled dominant pigment colors from disk cache");
+    }
 }
 
 #[cfg(test)]

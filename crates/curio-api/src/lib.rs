@@ -3,6 +3,7 @@
 pub mod auth;
 pub mod media;
 pub mod routes;
+pub mod seo;
 pub mod state;
 pub mod user_routes;
 
@@ -31,6 +32,12 @@ pub fn build_router(state: AppState) -> Router {
         .route("/api/v1/objects/{id}", get(routes::get_object))
         .route("/api/v1/objects/{id}/related", get(routes::related_objects))
         .route("/api/v1/og/collections/{id}", get(routes::object_opengraph))
+        .route("/api/v1/og/c/{slug}", get(seo::shared_collection_opengraph))
+        .route("/robots.txt", get(seo::robots_txt))
+        .route("/sitemap.xml", get(seo::sitemap_index))
+        .route("/sitemap-static.xml", get(seo::sitemap_static))
+        .route("/sitemaps/objects/{page}", get(seo::sitemap_objects))
+        .route("/feed.xml", get(seo::atom_feed))
         .route("/api/v1/suggest", get(routes::suggest))
         .route("/api/v1/timeline", get(routes::timeline))
         .route("/api/v1/exhibitions", get(routes::list_exhibitions))

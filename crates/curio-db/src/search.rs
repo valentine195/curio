@@ -20,6 +20,7 @@ pub struct SearchQuery {
     pub year_max: Option<i32>,
     pub maker: Option<String>,
     pub tag: Option<String>,
+    pub color: Option<String>,
     pub sort: Option<String>,
     pub cursor: Option<String>,
     pub limit: i64,
@@ -87,6 +88,15 @@ fn apply_filters<'a>(qb: &mut QueryBuilder<'a, Postgres>, query: &'a SearchQuery
         let trimmed = ot.trim();
         if !trimmed.is_empty() {
             qb.push(" AND lower(o.object_type) = lower(");
+            qb.push_bind(trimmed);
+            qb.push(")");
+        }
+    }
+
+    if let Some(ref color) = query.color {
+        let trimmed = color.trim();
+        if !trimmed.is_empty() {
+            qb.push(" AND o.color_family = lower(");
             qb.push_bind(trimmed);
             qb.push(")");
         }
@@ -210,16 +220,17 @@ pub async fn search_objects(
                 qb.push_bind(emb);
                 qb.push("::vector)) * 2.4 ELSE 0.0 END");
             }
+            qb.push(" + CASE WHEN o.has_primary_image THEN 0.35 ELSE 0.0 END");
             qb.push(") DESC, o.has_primary_image DESC, o.quality_score DESC, o.id ASC");
         }
         "date_asc" => {
-            qb.push(" ORDER BY o.year_start ASC NULLS LAST, o.quality_score DESC, o.id ASC");
+            qb.push(" ORDER BY o.has_primary_image DESC, o.year_start ASC NULLS LAST, o.quality_score DESC, o.id ASC");
         }
         "date_desc" => {
-            qb.push(" ORDER BY o.year_start DESC NULLS LAST, o.quality_score DESC, o.id ASC");
+            qb.push(" ORDER BY o.has_primary_image DESC, o.year_start DESC NULLS LAST, o.quality_score DESC, o.id ASC");
         }
         "newest" => {
-            qb.push(" ORDER BY o.created_at DESC, o.id ASC");
+            qb.push(" ORDER BY o.has_primary_image DESC, o.created_at DESC, o.id ASC");
         }
         _ => {
             // Default discovery sort: imaged objects first, interleaved across all museums
@@ -406,7 +417,8 @@ pub async fn fetch_object_detail_by_uuid(
             o.source_url, o.title, o.object_type, o.display_date,
             o.year_start, o.year_end, o.summary, o.medium, o.dimensions_display,
             o.license::text AS license, o.is_public_domain,
-            o.has_primary_image, o.has_3d_model, o.quality_score, o.attributes
+            o.has_primary_image, o.has_3d_model, o.quality_score,
+            o.dominant_hex, o.color_family, o.attributes
         FROM objects o
         JOIN sources s ON s.id = o.source_id
         WHERE o.id = $1 AND o.is_archived = false
@@ -543,6 +555,8 @@ pub async fn fetch_object_detail_by_uuid(
         has_primary_image: row.get("has_primary_image"),
         has_3d_model: row.get("has_3d_model"),
         quality_score: row.get("quality_score"),
+        dominant_hex: row.get("dominant_hex"),
+        color_family: row.get("color_family"),
         attributes: row.get("attributes"),
         makers,
         media,

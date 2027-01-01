@@ -16,10 +16,12 @@ import { catchError, map, switchMap } from 'rxjs/operators';
 import { ObjectCardComponent } from '../../components/object-card.component';
 import {
   ObjectSummary,
+  PIGMENT_SWATCHES,
   SearchFacets,
   SearchParams,
   licenseLabel,
   museumName,
+  pigmentLabel,
 } from '../../models/curio.models';
 import { CollectionsStateService } from '../../services/collections-state.service';
 import { CurioApiService } from '../../services/curio-api.service';
@@ -48,7 +50,7 @@ const ERA_PRESETS: EraPreset[] = [
     '(document:keydown)': 'onGlobalKeydown($event)',
   },
   template: `
-    <div class="browse-page">
+    <div class="page-shell">
       <div class="container page-head">
         <h1 class="page-title">
           @if (headingMuseumId(); as mid) {
@@ -312,6 +314,25 @@ const ERA_PRESETS: EraPreset[] = [
                 </select>
               </div>
             }
+
+            <div class="drawer-field drawer-pigment">
+              <span class="field-label">Dominant Pigment</span>
+              <div class="pigment-row" role="group" aria-label="Filter by dominant pigment">
+                @for (sw of pigmentSwatches; track sw.id) {
+                  <button
+                    type="button"
+                    class="pigment-btn"
+                    [class.active]="color() === sw.id"
+                    [attr.aria-pressed]="color() === sw.id"
+                    [title]="sw.label"
+                    (click)="updateQuery({ color: color() === sw.id ? null : sw.id })"
+                  >
+                    <span class="swatch-dot" [style.background]="sw.hex" aria-hidden="true"></span>
+                    <span>{{ sw.label }}</span>
+                  </button>
+                }
+              </div>
+            </div>
           </div>
         }
 
@@ -377,6 +398,15 @@ const ERA_PRESETS: EraPreset[] = [
               @if (tag(); as tg) {
                 <button type="button" class="active-tag" (click)="updateQuery({ tag: null })">
                   Tag: {{ tg }}
+                  <svg width="11" height="11" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                </button>
+              }
+              @if (color(); as clr) {
+                <button type="button" class="active-tag" (click)="updateQuery({ color: null })">
+                  <span class="swatch-dot" [style.background]="pigmentHex(clr)" aria-hidden="true"></span>
+                  {{ labelForPigment(clr) }}
                   <svg width="11" height="11" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                     <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
                   </svg>
@@ -452,11 +482,9 @@ const ERA_PRESETS: EraPreset[] = [
     </div>
   `,
   styles: `
-    .browse-page { padding-top: 28px; padding-bottom: 72px; }
-
     .page-head {
       display: flex; align-items: baseline; justify-content: space-between;
-      flex-wrap: wrap; gap: 8px 20px; padding-bottom: 16px;
+      flex-wrap: wrap; gap: 8px 20px; padding-bottom: 8px;
     }
     .page-title {
       margin: 0; font-family: var(--font-serif); font-size: clamp(1.875rem, 3.2vw, 2.375rem);
@@ -470,7 +498,7 @@ const ERA_PRESETS: EraPreset[] = [
       position: sticky; top: 58px; z-index: 20; background: var(--bg);
       border-bottom: 1px solid var(--border);
     }
-    .toolbar { display: flex; flex-direction: column; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+    .toolbar { display: flex; flex-direction: column; gap: 12px; padding-top: 10px; padding-bottom: 14px; }
     .toolbar-primary { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 
     .search-form { position: relative; flex: 1 1 320px; max-width: 560px; display: flex; align-items: center; }
@@ -488,11 +516,6 @@ const ERA_PRESETS: EraPreset[] = [
       display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
     }
     .search-clear:hover { background: var(--surface-subtle); color: var(--ink); }
-    .kbd-hint {
-      position: absolute; right: 11px; padding: 2px 7px; border-radius: var(--radius-sm);
-      border: 1px solid var(--border); background: var(--bg); color: var(--ink-faint);
-      font-family: inherit; font-size: var(--text-label); line-height: 1.25; pointer-events: none;
-    }
 
     .toolbar-controls { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 
@@ -559,6 +582,17 @@ const ERA_PRESETS: EraPreset[] = [
     .era-chip.active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
     .year-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 280px; }
 
+    .drawer-pigment { grid-column: 1 / -1; }
+    .pigment-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pigment-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px;
+      border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+      background: var(--surface); font-size: var(--text-label); color: var(--ink-muted); cursor: pointer;
+    }
+    .pigment-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .pigment-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-hover); font-weight: 500; }
+    .swatch-dot { width: 10px; height: 10px; border-radius: 2px; flex-shrink: 0; border: 1px solid rgba(23, 22, 20, 0.16); }
+
     .active-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding-top: 2px; }
     .active-tag {
       display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px;
@@ -592,8 +626,6 @@ const ERA_PRESETS: EraPreset[] = [
     .empty-state p { margin: 0 auto 18px; }
     .empty-actions { display: flex; justify-content: center; gap: 10px; }
 
-    @media (hover: none) { .kbd-hint { display: none; } }
-
     @media (max-width: 1024px) {
       .drawer { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -604,9 +636,7 @@ const ERA_PRESETS: EraPreset[] = [
     }
 
     @media (max-width: 640px) {
-      .browse-page { padding-top: 20px; }
       .toolbar-wrap { position: static; }
-      .kbd-hint { display: none; }
       .toolbar-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
       .museums-wrap { grid-column: 1 / -1; }
       .museums-wrap .tool-btn, .tool-btn, .tool-select { width: 100%; justify-content: space-between; min-height: 44px; }
@@ -632,6 +662,7 @@ export class CollectionsComponent implements OnInit, OnDestroy {
   yearMaxInput: number | null = null;
   readonly skeletons = [1, 2, 3, 4, 5, 6, 7, 8];
   readonly eraPresets = ERA_PRESETS;
+  readonly pigmentSwatches = PIGMENT_SWATCHES;
 
   private searchTimer: ReturnType<typeof setTimeout> | null = null;
   private currentParamKey = '';
@@ -651,6 +682,7 @@ export class CollectionsComponent implements OnInit, OnDestroy {
   readonly yearMax = signal<number | null>(null);
   readonly maker = signal<string | undefined>(undefined);
   readonly tag = signal<string | undefined>(undefined);
+  readonly color = signal<string | undefined>(undefined);
   readonly sort = signal<string>('discovery');
 
   readonly items = signal<ObjectSummary[]>([]);
@@ -666,6 +698,7 @@ export class CollectionsComponent implements OnInit, OnDestroy {
     if (this.yearMin() !== null || this.yearMax() !== null) n++;
     if (this.license()) n++;
     if (this.objectType()) n++;
+    if (this.color()) n++;
     return n;
   });
 
@@ -857,6 +890,7 @@ export class CollectionsComponent implements OnInit, OnDestroy {
 
     this.maker.set(p['maker'] || undefined);
     this.tag.set(p['tag'] || undefined);
+    this.color.set(p['color'] || undefined);
     this.sort.set(p['sort'] || (q ? 'relevance' : 'discovery'));
   }
 
@@ -872,10 +906,19 @@ export class CollectionsComponent implements OnInit, OnDestroy {
       year_max: this.yearMax(),
       maker: this.maker(),
       tag: this.tag(),
+      color: this.color(),
       sort: this.sort(),
       cursor,
       limit: 24,
     };
+  }
+
+  labelForPigment(id: string): string {
+    return pigmentLabel(id);
+  }
+
+  pigmentHex(id: string): string {
+    return PIGMENT_SWATCHES.find((p) => p.id === id)?.hex ?? '#78716c';
   }
 
   loadMore(): void {

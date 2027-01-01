@@ -194,6 +194,16 @@ async fn test_health_search_legacy_redirect_and_media_proxy() {
         .unwrap();
     assert_eq!(resp.status(), StatusCode::OK);
 
+    // 4d. SEO endpoints (robots.txt, sitemap.xml, Atom feed)
+    for path in ["/robots.txt", "/sitemap.xml", "/sitemap-static.xml", "/feed.xml"] {
+        let resp = app
+            .clone()
+            .oneshot(Request::builder().uri(path).body(Body::empty()).unwrap())
+            .await
+            .unwrap();
+        assert_eq!(resp.status(), StatusCode::OK, "SEO path {path} failed");
+    }
+
     // 5. Media proxy width/format validation
     let random_id = Uuid::new_v4();
     let resp = app

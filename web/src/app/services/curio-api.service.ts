@@ -38,6 +38,7 @@ export class CurioApiService {
     }
     if (params.maker) httpParams = httpParams.set('maker', params.maker);
     if (params.tag) httpParams = httpParams.set('tag', params.tag);
+    if (params.color) httpParams = httpParams.set('color', params.color);
     if (params.sort) httpParams = httpParams.set('sort', params.sort);
     if (params.cursor) httpParams = httpParams.set('cursor', params.cursor);
     if (params.limit) httpParams = httpParams.set('limit', String(params.limit));

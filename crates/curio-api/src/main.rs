@@ -43,6 +43,9 @@ async fn main() -> Result<()> {
     let pool = connect(&args.database_url).await?;
     run_migrations(&pool).await?;
 
+    let cache_dir_for_colors = args.media_cache_dir.clone();
+    let pool_for_colors = pool.clone();
+
     let state = AppState::new(
         pool,
         args.media_cache_dir,
@@ -54,6 +57,12 @@ async fn main() -> Result<()> {
     let warm_state = state.clone();
     tokio::spawn(async move {
         let _ = warm_state.get_query_embedder().await;
+    });
+
+    // Quietly backfill dominant pigment colors from already-cached thumbnails on disk
+    tokio::spawn(async move {
+        curio_api::media::backfill_colors_from_disk_cache(pool_for_colors, cache_dir_for_colors)
+            .await;
     });
 
     let app = build_router(state);

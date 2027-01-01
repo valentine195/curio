@@ -135,6 +135,8 @@ pub struct ObjectDetail {
     pub has_primary_image: bool,
     pub has_3d_model: bool,
     pub quality_score: i16,
+    pub dominant_hex: Option<String>,
+    pub color_family: Option<String>,
     pub attributes: Value,
     pub makers: Vec<MakerDto>,
     pub media: Vec<MediaDto>,
