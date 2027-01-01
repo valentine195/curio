@@ -10,15 +10,21 @@ colors:
   raw-ochre: "#92400e"
   iron-oxide: "#991b1b"
   prussian-cobalt: "#1e40af"
+  cerulean-slate: "#0369a1"
+  crimson-rose: "#be185d"
+  botanical-green: "#15803d"
+  burgundy-lake: "#9f1239"
+  indigo-mineral: "#4338ca"
   plum-aubergine: "#6b21a8"
   brass-ochre: "#a16207"
+  verdigris-teal: "#0f766e"
   gallery-alabaster: "#faf9f6"
   vellum-white: "#ffffff"
   linen-wash: "#f2f0ea"
   warm-slate: "#57534e"
-  graphite-faint: "#78716c"
+  graphite-faint: "#6b655f"
   hairline-stone: "#e6e2da"
-  parchment-rule: "#c9c3b8"
+  parchment-rule: "#8f887d"
   darkroom-obsidian: "#141311"
 typography:
   display:
@@ -59,8 +65,8 @@ typography:
     letterSpacing: "0em"
 rounded:
   frame: "4px"
+  control: "4px"
   popover: "12px"
-  pill: "999px"
 spacing:
   xs: "6px"
   sm: "12px"
@@ -73,7 +79,7 @@ components:
     backgroundColor: "{colors.venetian-terracotta}"
     textColor: "{colors.gallery-alabaster}"
     typography: "{typography.meta}"
-    rounded: "{rounded.pill}"
+    rounded: "{rounded.control}"
     padding: "9px 16px"
   button-primary-hover:
     backgroundColor: "{colors.terracotta-deep}"
@@ -82,7 +88,7 @@ components:
     backgroundColor: "transparent"
     textColor: "{colors.archival-ink}"
     typography: "{typography.meta}"
-    rounded: "{rounded.pill}"
+    rounded: "{rounded.control}"
     padding: "8px 15px"
   button-secondary-hover:
     backgroundColor: "{colors.linen-wash}"
@@ -91,17 +97,17 @@ components:
     backgroundColor: "{colors.vellum-white}"
     textColor: "{colors.archival-ink}"
     typography: "{typography.body}"
-    rounded: "{rounded.pill}"
+    rounded: "{rounded.control}"
     padding: "11px 16px"
   source-tab:
     backgroundColor: "transparent"
     textColor: "{colors.warm-slate}"
     typography: "{typography.meta}"
-    rounded: "{rounded.pill}"
+    rounded: "0px"
     padding: "6px 12px"
   source-tab-active:
-    backgroundColor: "{colors.archival-ink}"
-    textColor: "{colors.gallery-alabaster}"
+    backgroundColor: "transparent"
+    textColor: "{colors.archival-ink}"
   artifact-frame:
     backgroundColor: "{colors.linen-wash}"
     rounded: "{rounded.frame}"
@@ -109,7 +115,7 @@ components:
     backgroundColor: "{colors.archival-ink}"
     textColor: "{colors.gallery-alabaster}"
     typography: "{typography.label}"
-    rounded: "{rounded.pill}"
+    rounded: "{rounded.frame}"
     padding: "2px 8px"
 ---
 
@@ -141,18 +147,17 @@ Curio's palette is a warm, sunlit archival neutral scale anchored by deep charco
 ### Secondary & Semantic
 - **Verdigris Green** (`#166534`): Open-access and healthy-state semantic—used for Public Domain / CC0 marks, completed ingestion runs, and the `"Attribution copied"` confirmation state.
 - **Raw Ochre** (`#92400e`) & **Iron Oxide** (`#991b1b`): Operational warning (non-zero broken media %) and error (failed sync run) semantics on `/status`, always paired with text labels.
-- **Institutional Wayfinding Pigments** (7px dots paired with museum names): **Prussian Cobalt** (`#1e40af`, NASM), **Venetian Terracotta** (`#9a3412`, AIC), **Plum Aubergine** (`#6b21a8`, V&A), and **Brass Ochre** (`#a16207`, SMG).
+- **Institutional Wayfinding Pigments** (7px dots paired with museum names): **Prussian Cobalt** (`#1e40af`, NASM), **Cerulean Slate** (`#0369a1`, NMAH), **Crimson Rose** (`#be185d`, CHNDM), **Botanical Green** (`#15803d`, NMNH), **Burgundy Lake** (`#9f1239`, The Met), **Indigo Mineral** (`#4338ca`, Mia), **Venetian Terracotta** (`#9a3412`, AIC), **Plum Aubergine** (`#6b21a8`, V&A), **Brass Ochre** (`#a16207`, SMG), and **Verdigris Teal** (`#0f766e`, CMA).
 
 ### Neutral
 - **Gallery Alabaster** (`#faf9f6`): Global page background and sticky header surface.
 - **Vellum White** (`#ffffff`): Crisp input fields, dropdowns, and autocomplete menus.
 - **Linen Wash** (`#f2f0ea`): Artifact image frame mattes, typographic fallback plates, and subtle hover fills.
 - **Warm Slate** (`#57534e`): Secondary text, artifact captions, summaries, and inactive navigation links.
-- **Graphite Faint** (`#78716c`): Metadata keys (`<dt>`), table headers, facet counts, and footer text.
+- **Graphite Faint** (`#6b655f`): Metadata keys (`<dt>`), table headers, facet counts, and footer text (≥ 4.8:1 on Linen Wash and ≥ 5.2:1 on Gallery Alabaster).
 - **Hairline Stone** (`#e6e2da`): Structural 1px horizontal rules, header/footer dividers, and metadata row separators.
-- **Parchment Rule** (`#c9c3b8`): Interactive control borders (inputs, secondary buttons, select boxes) and metadata separators (`/`).
-- **Selection Sand** (`#e6e0d4`): Text selection highlight background (`::selection`).
-- **Darkroom Obsidian** (`#141311`): Dedicated dark viewing background for the Smithsonian Voyager 3D iframe and the high-resolution image zoom overlay (`rgba(20, 19, 17, 0.94)`).
+- **Parchment Rule** (`#8f887d`): Interactive control borders (inputs, secondary buttons, select boxes) and metadata separators (`/`) — ≥ 3.3:1 on Gallery Alabaster for WCAG 1.4.11 non-text contrast.
+- **Darkroom Obsidian** (`#141311`, tokenized via `--darkroom-bg` / `--darkroom-overlay` / `--darkroom-scrim` / `--darkroom-ink` / `--darkroom-border`): Dedicated dark viewing background for 3D viewers and the high-resolution image zoom overlay (`rgba(20, 19, 17, 0.94)`).
 
 ### Named Rules
 
@@ -190,52 +195,52 @@ Curio uses **flat tonal layering** with **zero drop shadows**. Visual hierarchy 
 
 ### Named Rules
 
-**The Paper-Not-Plastic Rule.** Never lift cards or popovers with `box-shadow` or blur glass (`backdrop-filter`). Separate floating menus (such as search autocomplete) with a `1px solid #c9c3b8` border on a `Vellum White` surface.
+**The Paper-Not-Plastic Rule.** Never lift cards or popovers with `box-shadow` or blur glass (`backdrop-filter`). Separate floating menus (such as search autocomplete) with a `1px solid #8f887d` border on a `Vellum White` surface.
 
 ## Shapes
 
-Curio pairs two contrasting geometries to separate **artifacts** from **controls**:
-- **Artifacts & Structural Frames (`4px` radius):** Crisp, near-square corners (`--radius-sm: 4px`) for 4:3 photography plates, typographic fallback cards, detail stages, thumbnail strips, and 3D viewer frames—echoing archival prints and exhibition mounts.
-- **Interactive Controls (`999px` pill radius):** Full pills for primary/secondary buttons, search inputs, museum filter tabs, sort selects, active filter chips, and the `3D` badge.
-- **Floating Panels (`12px` radius):** Modest softening (`--radius-md: 12px`) for the autocomplete dropdown container, with `8px` inputs inside the secondary filter drawer.
+Curio uses crisp, archival geometry throughout—avoiding decorative pill-badge soup:
+- **Artifacts & Interactive Controls (`4px` radius):** Crisp, near-square corners (`--radius-sm: 4px`) for 4:3 photography plates, typographic fallback cards, detail stages, buttons, inputs, select boxes, and `3D` badges—echoing archival prints and exhibition mounts.
+- **Archival Ledger Tabs (`0px` radius):** Borderless underline-accented wing tabs in the collections ledger bar (`2px` bottom rule on active state).
+- **Floating Panels (`12px` radius):** Modest softening (`--radius-md: 12px`) for autocomplete dropdown containers and modal dialogs.
 
 ## Components
 
 ### Primary Button (`button-primary`)
 Quiet, high-contrast action for search submission, active viewer mode, and primary attribution copy.
-- **Shape & Padding:** Full pill (`999px`), `8px 15px`.
-- **Colors:** `Archival Ink` (`#171614`) fill, `Gallery Alabaster` (`#faf9f6`) text, `1px solid #171614` border.
-- **States:** Hover darkens/softens to `#2e2c28`; `:focus-visible` shows a `2px solid #171614` ring with `2px` offset; disabled drops to `0.45` opacity.
+- **Shape & Padding:** `4px` radius (`--radius-sm`), `8px 15px`.
+- **Colors:** `Venetian Terracotta` (`#9a3412`) fill, `Gallery Alabaster` (`#faf9f6`) text, `1px solid #9a3412` border.
+- **States:** Hover deepens to `#7c2d12`; `:focus-visible` shows a `2px solid #9a3412` ring with `2px` offset; disabled drops to `0.45` opacity.
 
 ### Secondary Button (`button-secondary`)
 Understated hairline control for secondary actions (`View original`, `Filters`, `Load more`).
-- **Shape & Padding:** Full pill (`999px`), `8px 15px`.
-- **Colors:** Transparent fill, `Archival Ink` text, `1px solid #c9c3b8` border.
+- **Shape & Padding:** `4px` radius (`--radius-sm`), `8px 15px`.
+- **Colors:** Transparent fill, `Archival Ink` text, `1px solid #8f887d` border.
 - **States:** Hover fills with `Linen Wash` (`#f2f0ea`) and deepens border to `Archival Ink`.
 
 ### Search Input (`input-search`)
-Calm, pill-shaped entry point for keyword and autocomplete queries.
-- **Shape & Padding:** Full pill (`999px`), `11px 16px` on Home (`8px 14px` in the browse toolbar).
-- **Colors:** `Vellum White` (`#ffffff`) fill, `Archival Ink` text, `1px solid #c9c3b8` border.
+Calm, archival entry point for keyword and autocomplete queries.
+- **Shape & Padding:** `4px` radius (`--radius-sm`), `11px 16px` on Home (`8px 14px` in the browse toolbar).
+- **Colors:** `Vellum White` (`#ffffff`) fill, `Archival Ink` text, `1px solid #8f887d` border.
 - **States:** Focus transitions border to `Archival Ink` (`#171614`).
 
-### Museum Source Tab (`source-tab`)
-Inline filter button for switching between `All` and individual museums (`Air & Space`, `Art Institute`, `V&A`, `Science Museum`) with tabular object counts.
-- **Shape & Padding:** Full pill (`999px`), `6px 12px`.
-- **Colors:** Transparent fill with `Warm Slate` (`#57534e`) text and `Graphite Faint` (`#78716c`) count; active state inverts to `Archival Ink` fill and `Gallery Alabaster` text.
+### Museum Wing Tab (`source-tab`)
+Archival ledger tab for switching between `All` and individual museums (all 10 institutions) with tabular object counts.
+- **Shape & Padding:** Flat (`0px` radius) with `2px` active bottom rule, `6px 12px`.
+- **Colors:** Transparent fill with `Warm Slate` (`#57534e`) text and `Graphite Faint` (`#6b655f`) count; active state highlights text in `Archival Ink` with a bottom rule.
 
 ### Artifact Plate (`artifact-frame`)
 Curio's signature gallery unit—a borderless 4:3 specimen frame paired with a two-line caption beneath.
 - **Shape & Structure:** `4px` radius frame on `Linen Wash` (`#f2f0ea`) with `object-fit: cover` photography (or a `1px solid #e6e2da` typographic fallback plate using `Instrument Serif` when no image exists).
 - **Caption:** Title (`14.5px`, weight `500`, 2-line clamp) above a single `/` delimited provenance line (`Maker / Date / Museum / License`), keeping `Verdigris Green` strictly on public-domain labels.
-- **Motion & Hover:** Image scales subtly to `1.02` over `280ms cubic-bezier(0.22, 1, 0.36, 1)`; title gains a subtle `#c9c3b8` underline.
+- **Motion & Hover:** Image scales subtly to `1.02` over `280ms cubic-bezier(0.22, 1, 0.36, 1)`; title gains a subtle `#8f887d` underline.
 
 ### 3D Model Badge (`badge-3d`)
 Minimal overlay indicator placed top-right (`10px`) inside an artifact frame only when `has_3d_model` is true.
-- **Shape & Colors:** Full pill (`999px`), `2px 8px`, `Archival Ink` fill, `Gallery Alabaster` text, `11px` weight `600`.
+- **Shape & Colors:** `4px` radius (`--radius-sm`), `2px 8px`, `Archival Ink` fill, `Gallery Alabaster` text, `11px` weight `600`.
 
 ### Site Header & Navigation
-Single-row sticky bar (`58px` height) on solid `Gallery Alabaster` (`#faf9f6`) with a `1px solid #e6e2da` bottom rule, pairing the `Instrument Serif` `Curio` wordmark on the left with `Collections` and `Status` links on the right.
+Single-row sticky bar (`58px` height) on solid `Gallery Alabaster` (`#faf9f6`) with a `1px solid #e6e2da` bottom rule, pairing the `Instrument Serif` `Curio` wordmark on the left with `Collections`, `Saved` / `Sign in`, and `Status` links on the right, plus a footer directory linking to `/attribution`.
 
 ### Museum Plaque Metadata Table
 Borderless horizontal `<dl>` rows separated by `1px solid #e6e2da` hairlines, pairing `130px` `Graphite Faint` keys with `14.5px` values (and underlined links to filter by maker or tag).
