@@ -22,6 +22,7 @@
 
 .nav {
   display: flex;
+  align-items: center;
   gap: 24px;
   font-size: var(--text-meta);
   color: var(--ink-muted);
@@ -41,6 +42,79 @@
     font-weight: 500;
     border-bottom-color: var(--accent);
   }
+}
+
+.signin-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 10px 3px 4px !important;
+  border: 1px solid var(--border);
+  border-bottom: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink) !important;
+  transition: border-color 140ms ease, background-color 140ms ease;
+
+  &:hover {
+    border-color: var(--border-strong) !important;
+    background: var(--surface-subtle);
+  }
+
+  &.active {
+    border-color: var(--accent) !important;
+    background: var(--accent-soft);
+    color: var(--accent) !important;
+  }
+}
+
+.nav-seal {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--ink);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.nav-seal-lg {
+  width: 34px;
+  height: 34px;
+  font-size: 1.05rem;
+}
+
+.nav-user-name {
+  font-weight: 500;
+  line-height: 1;
+}
+
+.nav-saved-count {
+  font-size: var(--text-label);
+  color: var(--ink-faint);
+  padding-left: 6px;
+  border-left: 1px solid var(--border);
+  line-height: 1;
 }
 
 .menu-toggle {
@@ -102,6 +176,29 @@
       color: var(--accent);
       font-weight: 500;
     }
+  }
+}
+
+.mobile-member-row {
+  gap: 12px;
+  padding: 10px 0 !important;
+  color: var(--ink) !important;
+}
+
+.mobile-member-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  strong {
+    font-weight: 500;
+    font-size: 0.98rem;
+    line-height: 1.2;
+  }
+
+  span {
+    font-size: var(--text-label);
+    color: var(--ink-faint);
   }
 }
 

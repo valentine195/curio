@@ -8,12 +8,36 @@
       <a routerLink="/collections" routerLinkActive="active">Collections</a>
       <a routerLink="/timeline" routerLinkActive="active">Timeline</a>
       <a routerLink="/exhibitions" routerLinkActive="active">Exhibitions</a>
-      @if (auth.user(); as u) {
-        <a routerLink="/saved" routerLinkActive="active">{{ u.display_name }}</a>
-      } @else {
-        <a routerLink="/signin" routerLinkActive="active">Sign in</a>
-      }
       <a routerLink="/status" routerLinkActive="active">Status</a>
+
+      @if (auth.user(); as u) {
+        <a
+          routerLink="/saved"
+          routerLinkActive="active"
+          class="profile-nav-link"
+          [attr.aria-label]="u.display_name + ' — Personal Archive'"
+        >
+          <span class="nav-seal" aria-hidden="true">
+            @if (u.avatar_url && !avatarFailed()) {
+              <img [src]="u.avatar_url" alt="" (error)="avatarFailed.set(true)" />
+            } @else {
+              <span>{{ userInitials() }}</span>
+            }
+          </span>
+          <span class="nav-user-name">{{ userFirstName() }}</span>
+          @if (savedTotal() > 0) {
+            <span class="nav-saved-count tabular">{{ savedTotal() }}</span>
+          }
+        </a>
+      } @else {
+        <a routerLink="/signin" routerLinkActive="active" class="signin-nav-link">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="8" cy="5.5" r="2.75" />
+            <path d="M3 13.5c.8-2.4 2.7-3.5 5-3.5s4.2 1.1 5 3.5" stroke-linecap="round" />
+          </svg>
+          Sign in
+        </a>
+      }
     </nav>
 
     <button
@@ -40,13 +64,28 @@
   @if (menuOpen()) {
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
       <div class="container mobile-nav-list">
+        @if (auth.user(); as u) {
+          <a routerLink="/saved" routerLinkActive="active" class="mobile-member-row" (click)="closeMenu()">
+            <span class="nav-seal nav-seal-lg" aria-hidden="true">
+              @if (u.avatar_url && !avatarFailed()) {
+                <img [src]="u.avatar_url" alt="" (error)="avatarFailed.set(true)" />
+              } @else {
+                <span>{{ userInitials() }}</span>
+              }
+            </span>
+            <span class="mobile-member-text">
+              <strong>{{ u.display_name }}</strong>
+              <span class="tabular">
+                {{ savedTotal() }} saved {{ savedTotal() === 1 ? 'work' : 'works' }} · Personal Archive
+              </span>
+            </span>
+          </a>
+        }
         <a routerLink="/collections" routerLinkActive="active" (click)="closeMenu()">Collections</a>
         <a routerLink="/timeline" routerLinkActive="active" (click)="closeMenu()">Timeline</a>
         <a routerLink="/exhibitions" routerLinkActive="active" (click)="closeMenu()">Exhibitions</a>
         <a routerLink="/galleries" routerLinkActive="active" (click)="closeMenu()">Community Galleries</a>
-        @if (auth.user(); as u) {
-          <a routerLink="/saved" routerLinkActive="active" (click)="closeMenu()">{{ u.display_name }}</a>
-        } @else {
+        @if (!auth.user()) {
           <a routerLink="/signin" routerLinkActive="active" (click)="closeMenu()">Sign in</a>
         }
         <a routerLink="/status" routerLinkActive="active" (click)="closeMenu()">Status</a>
