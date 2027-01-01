@@ -3,6 +3,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { ObjectCardComponent } from '../../components/object-card.component';
+import { TimelineChronometerComponent } from './timeline-chronometer.component';
 import {
   ObjectSummary,
   TimelineEraBucket,
@@ -20,7 +21,7 @@ interface SimultaneityPair {
 @Component({
   selector: 'app-timeline',
   standalone: true,
-  imports: [FormsModule, RouterLink, ObjectCardComponent],
+  imports: [FormsModule, RouterLink, ObjectCardComponent, TimelineChronometerComponent],
   template: `
     <div class="container tl-page">
       <header class="tl-head">
@@ -81,40 +82,13 @@ interface SimultaneityPair {
         }
       </header>
 
-      <!-- Archival Chronology Scrubber -->
+      <!-- HiDPI Canvas Archival Chronometer & Spring Scrubber -->
       <section class="ruler-section" aria-label="Historical eras">
-        <div class="ruler-wrap">
-          <div class="ruler-bar" role="tablist" aria-label="Select historical era">
-            @for (era of eras(); track era.slug; let i = $index) {
-              <button
-                type="button"
-                role="tab"
-                class="era-cell"
-                [class.active]="isEraActive(era)"
-                [attr.aria-selected]="isEraActive(era)"
-                (click)="selectEra(era)"
-              >
-                <span class="era-bars" aria-hidden="true">
-                  <span class="era-fill" [style.height.%]="barHeight(era.count)"></span>
-                </span>
-                <span class="era-short tabular">{{ era.short_label }}</span>
-                <span class="era-name">{{ era.label }}</span>
-                <span class="era-count tabular">
-                  {{ era.count.toLocaleString() }}
-                  <span class="era-museums">· {{ era.museum_count }}m</span>
-                </span>
-              </button>
-            }
-          </div>
-          @if (activeEraIndex() >= 0 && eras().length > 0) {
-            <div
-              class="ruler-needle"
-              aria-hidden="true"
-              [style.width.%]="100 / eras().length"
-              [style.transform]="'translateX(' + activeEraIndex() * 100 + '%)'"
-            ></div>
-          }
-        </div>
+        <app-timeline-chronometer
+          [eras]="eras()"
+          [activeIndex]="activeEraIndex()"
+          (eraSelect)="selectEra($event)"
+        />
 
         <!-- Ledger Controls: View Mode + Custom Year Window + Era Step + Serendipity -->
         <div class="ledger-row">
@@ -411,108 +385,9 @@ interface SimultaneityPair {
       background: var(--pd-soft);
     }
 
-    /* Archival chronology ruler with gliding index needle */
+    /* Archival chronology section */
     .ruler-section {
       margin-bottom: 1.5rem;
-    }
-
-    .ruler-wrap {
-      position: relative;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .ruler-bar {
-      display: grid;
-      grid-template-columns: repeat(10, minmax(92px, 1fr));
-      gap: 0.25rem;
-      overflow-x: auto;
-      padding-bottom: 0.35rem;
-      scrollbar-width: thin;
-    }
-
-    .ruler-needle {
-      position: absolute;
-      left: 0;
-      bottom: -1px;
-      height: 2px;
-      background: var(--accent);
-      pointer-events: none;
-      transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .era-cell {
-      appearance: none;
-      background: transparent;
-      border: 0;
-      padding: 0.5rem 0.45rem 0.65rem;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.2rem;
-      cursor: pointer;
-      text-align: left;
-      color: var(--ink-muted);
-      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
-      transition: color 150ms ease, background-color 150ms ease;
-
-      &:hover {
-        color: var(--ink);
-        background: var(--surface-subtle);
-      }
-
-      &.active {
-        color: var(--ink);
-      }
-    }
-
-    .era-bars {
-      width: 100%;
-      height: 2.25rem;
-      display: flex;
-      align-items: flex-end;
-      margin-bottom: 0.35rem;
-    }
-
-    .era-fill {
-      width: 100%;
-      min-height: 4px;
-      background: var(--border-strong);
-      border-radius: 2px 2px 0 0;
-      transition: background-color 180ms ease, height 280ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .era-cell:hover .era-fill {
-      background: var(--ink-muted);
-    }
-
-    .era-cell.active .era-fill {
-      background: var(--accent);
-    }
-
-    .era-short {
-      font-size: var(--text-label);
-      font-weight: 600;
-      color: var(--ink);
-      white-space: nowrap;
-    }
-
-    .era-name {
-      font-size: 0.72rem;
-      color: var(--ink-faint);
-      line-height: 1.25;
-      display: -webkit-box;
-      -webkit-line-clamp: 1;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .era-count {
-      font-size: 0.72rem;
-      color: var(--ink-faint);
-    }
-
-    .era-museums {
-      opacity: 0.75;
     }
 
     /* Ledger row */
@@ -865,14 +740,6 @@ interface SimultaneityPair {
     }
 
     @media (max-width: 960px) {
-      .ruler-needle {
-        display: none;
-      }
-
-      .era-cell.active {
-        border-bottom: 2px solid var(--accent);
-      }
-
       .kbd-hint {
         display: none;
       }
@@ -909,11 +776,6 @@ interface SimultaneityPair {
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .ruler-needle,
-      .era-fill {
-        transition: none;
-      }
-
       .enter-forward,
       .enter-backward {
         animation: none;
@@ -938,6 +800,8 @@ export class TimelineComponent implements OnInit {
 
   private lastFromYear: number | null = null;
   private copyTimer: ReturnType<typeof setTimeout> | null = null;
+  private readonly eraCache = new Map<string, TimelineResponse>();
+  private readonly inflightPrefetch = new Set<string>();
 
   customFrom: number | null = 1850;
   customTo: number | null = 1899;
@@ -1134,6 +998,63 @@ export class TimelineComponent implements OnInit {
     return `${this.formatYear(from)} – ${this.formatYear(to)}`;
   }
 
+  private cacheKey(params: {
+    era?: string;
+    from?: number;
+    to?: number;
+    source?: string;
+    per_museum?: number;
+  }): string {
+    return JSON.stringify([
+      params.era ?? (params.from === undefined && params.to === undefined ? 'late-19th' : ''),
+      params.from ?? '',
+      params.to ?? '',
+      params.source ?? '',
+      params.per_museum ?? 3,
+    ]);
+  }
+
+  private applyResponse(res: TimelineResponse): void {
+    if (this.lastFromYear !== null && res.from !== this.lastFromYear) {
+      this.transitionDir.set(res.from > this.lastFromYear ? 'forward' : 'backward');
+    } else {
+      this.transitionDir.set('none');
+    }
+    this.lastFromYear = res.from;
+    this.data.set(res);
+    this.customFrom = res.from;
+    this.customTo = res.to;
+    this.pairingIndex.set(0);
+    this.eraRenderKey.update((k) => k + 1);
+    this.loading.set(false);
+    this.prefetchNeighbors(res);
+  }
+
+  private prefetchNeighbors(res: TimelineResponse): void {
+    if (!res.active_era) return;
+    const idx = res.eras.findIndex((e) => e.slug === res.active_era);
+    if (idx < 0) return;
+    for (const neighborIdx of [idx - 1, idx + 1]) {
+      const era = res.eras[neighborIdx];
+      if (!era) continue;
+      const key = this.cacheKey({ era: era.slug, per_museum: 3 });
+      if (this.eraCache.has(key) || this.inflightPrefetch.has(key)) continue;
+      this.inflightPrefetch.add(key);
+      this.api
+        .getTimeline({ era: era.slug, per_museum: 3 })
+        .pipe(takeUntilDestroyed(this.destroyRef))
+        .subscribe({
+          next: (prefetched) => {
+            this.eraCache.set(key, prefetched);
+            this.inflightPrefetch.delete(key);
+          },
+          error: () => {
+            this.inflightPrefetch.delete(key);
+          },
+        });
+    }
+  }
+
   private fetchTimeline(params: {
     era?: string;
     from?: number;
@@ -1141,6 +1062,14 @@ export class TimelineComponent implements OnInit {
     source?: string;
     per_museum?: number;
   }): void {
+    const key = this.cacheKey(params);
+    const cached = this.eraCache.get(key);
+    if (cached) {
+      this.error.set(null);
+      this.applyResponse(cached);
+      return;
+    }
+
     this.loading.set(true);
     this.error.set(null);
     this.api
@@ -1148,18 +1077,8 @@ export class TimelineComponent implements OnInit {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
         next: (res) => {
-          if (this.lastFromYear !== null && res.from !== this.lastFromYear) {
-            this.transitionDir.set(res.from > this.lastFromYear ? 'forward' : 'backward');
-          } else {
-            this.transitionDir.set('none');
-          }
-          this.lastFromYear = res.from;
-          this.data.set(res);
-          this.customFrom = res.from;
-          this.customTo = res.to;
-          this.pairingIndex.set(0);
-          this.eraRenderKey.update((k) => k + 1);
-          this.loading.set(false);
+          this.eraCache.set(key, res);
+          this.applyResponse(res);
         },
         error: () => {
           this.error.set('Could not load the timeline right now.');

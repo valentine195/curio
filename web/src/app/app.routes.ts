@@ -7,13 +7,16 @@ import { SavedComponent } from './pages/saved/saved.component';
 import { SharedCollectionComponent } from './pages/shared-collection/shared-collection.component';
 import { SigninComponent } from './pages/signin/signin.component';
 import { StatusComponent } from './pages/status/status.component';
-import { TimelineComponent } from './pages/timeline/timeline.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent },
   { path: 'collections', component: CollectionsComponent },
   { path: 'collections/:id', component: ObjectDetailComponent },
-  { path: 'timeline', component: TimelineComponent },
+  {
+    path: 'timeline',
+    loadComponent: () =>
+      import('./pages/timeline/timeline.component').then((m) => m.TimelineComponent),
+  },
   { path: 'saved', component: SavedComponent },
   { path: 'c/:slug', component: SharedCollectionComponent },
   { path: 'signin', component: SigninComponent },
