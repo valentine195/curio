@@ -11,6 +11,12 @@ import {
 } from '../../models/curio.models';
 import { CurioApiService } from '../../services/curio-api.service';
 
+interface SimultaneityPair {
+  left: ObjectSummary;
+  right: ObjectSummary;
+  yearGap: number | null;
+}
+
 @Component({
   selector: 'app-timeline',
   standalone: true,
@@ -41,42 +47,76 @@ import { CurioApiService } from '../../services/curio-api.service';
         </div>
 
         @if (data(); as d) {
-          <a
-            class="btn-secondary tl-browse-link"
-            [routerLink]="['/collections']"
-            [queryParams]="{ year_min: d.from, year_max: d.to, sort: 'oldest' }"
-          >
-            Browse all {{ d.total_in_window.toLocaleString() }} in Collections
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
+          <div class="tl-head-actions">
+            <button
+              type="button"
+              class="btn-secondary tl-copy-btn"
+              [class.copied]="linkCopied()"
+              (click)="copyShareLink()"
+              aria-live="polite"
+            >
+              @if (linkCopied()) {
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Link copied
+              } @else {
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M6.5 9.5 9.5 6.5M7 4.5l1.5-1.5a2.5 2.5 0 0 1 3.5 3.5L10.5 8M9 11.5 7.5 13a2.5 2.5 0 0 1-3.5-3.5L5.5 8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Share era
+              }
+            </button>
+            <a
+              class="btn-secondary tl-browse-link"
+              [routerLink]="['/collections']"
+              [queryParams]="{ year_min: d.from, year_max: d.to, sort: 'oldest' }"
+            >
+              Browse all {{ d.total_in_window.toLocaleString() }}
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
         }
       </header>
 
       <!-- Archival Chronology Scrubber -->
       <section class="ruler-section" aria-label="Historical eras">
-        <div class="ruler-bar" role="tablist" aria-label="Select historical era">
-          @for (era of eras(); track era.slug) {
-            <button
-              type="button"
-              role="tab"
-              class="era-cell"
-              [class.active]="isEraActive(era)"
-              [attr.aria-selected]="isEraActive(era)"
-              (click)="selectEra(era)"
-            >
-              <span class="era-bars" aria-hidden="true">
-                <span class="era-fill" [style.height.%]="barHeight(era.count)"></span>
-              </span>
-              <span class="era-short tabular">{{ era.short_label }}</span>
-              <span class="era-name">{{ era.label }}</span>
-              <span class="era-count tabular">{{ era.count.toLocaleString() }}</span>
-            </button>
+        <div class="ruler-wrap">
+          <div class="ruler-bar" role="tablist" aria-label="Select historical era">
+            @for (era of eras(); track era.slug; let i = $index) {
+              <button
+                type="button"
+                role="tab"
+                class="era-cell"
+                [class.active]="isEraActive(era)"
+                [attr.aria-selected]="isEraActive(era)"
+                (click)="selectEra(era)"
+              >
+                <span class="era-bars" aria-hidden="true">
+                  <span class="era-fill" [style.height.%]="barHeight(era.count)"></span>
+                </span>
+                <span class="era-short tabular">{{ era.short_label }}</span>
+                <span class="era-name">{{ era.label }}</span>
+                <span class="era-count tabular">
+                  {{ era.count.toLocaleString() }}
+                  <span class="era-museums">· {{ era.museum_count }}m</span>
+                </span>
+              </button>
+            }
+          </div>
+          @if (activeEraIndex() >= 0 && eras().length > 0) {
+            <div
+              class="ruler-needle"
+              aria-hidden="true"
+              [style.width.%]="100 / eras().length"
+              [style.transform]="'translateX(' + activeEraIndex() * 100 + '%)'"
+            ></div>
           }
         </div>
 
-        <!-- Ledger Controls: Era Step + Custom Year Window + View Mode -->
+        <!-- Ledger Controls: View Mode + Custom Year Window + Era Step + Serendipity -->
         <div class="ledger-row">
           <div class="view-tabs" role="tablist" aria-label="Timeline layout">
             <button
@@ -131,6 +171,19 @@ import { CurioApiService } from '../../services/curio-api.service';
             </label>
             <button type="submit" class="btn-secondary range-apply">Jump</button>
 
+            <button
+              type="button"
+              class="btn-secondary surprise-btn"
+              (click)="jumpToRandomEra()"
+              title="Jump to a different era"
+            >
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="8" cy="8" r="6" />
+                <path d="M10.5 5.5 9 9l-3.5 1.5L7 7l3.5-1.5Z" stroke-linejoin="round" />
+              </svg>
+              Surprise era
+            </button>
+
             <div class="step-group" aria-label="Step between eras">
               <button
                 type="button"
@@ -156,10 +209,54 @@ import { CurioApiService } from '../../services/curio-api.service';
                   <path d="M6 3.5 10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </button>
+              <span class="kbd-hint" aria-hidden="true"><kbd>←</kbd><kbd>→</kbd></span>
             </div>
           </form>
         </div>
       </section>
+
+      <!-- Meanwhile, Across Museums: Curatorial Simultaneity Plaque -->
+      @if (simultaneityPair(); as pair) {
+        <aside class="meanwhile-bar" aria-label="Simultaneous works across museums" aria-live="polite">
+          <div class="meanwhile-body">
+            <span class="meanwhile-lead">
+              @if (pair.yearGap !== null && pair.yearGap <= 2) {
+                Made within {{ pair.yearGap === 0 ? 'the same year' : pair.yearGap + ' years' }}:
+              } @else {
+                Meanwhile in {{ formatSpan(data()!.from, data()!.to) }}:
+              }
+            </span>
+            <a class="meanwhile-item" [routerLink]="['/collections', pair.left.id]">
+              <span class="museum-dot" [class]="pair.left.source_id" aria-hidden="true"></span>
+              <span class="meanwhile-title">{{ pair.left.title }}</span>
+              <span class="meanwhile-meta tabular">
+                ({{ shortMuseum(pair.left.source_id) }}{{ pair.left.year_start !== null ? ', ' + formatYear(pair.left.year_start) : '' }})
+              </span>
+            </a>
+            <span class="meanwhile-join" aria-hidden="true">alongside</span>
+            <a class="meanwhile-item" [routerLink]="['/collections', pair.right.id]">
+              <span class="museum-dot" [class]="pair.right.source_id" aria-hidden="true"></span>
+              <span class="meanwhile-title">{{ pair.right.title }}</span>
+              <span class="meanwhile-meta tabular">
+                ({{ shortMuseum(pair.right.source_id) }}{{ pair.right.year_start !== null ? ', ' + formatYear(pair.right.year_start) : '' }})
+              </span>
+            </a>
+          </div>
+          @if (allPairings().length > 1) {
+            <button
+              type="button"
+              class="meanwhile-shuffle"
+              (click)="nextPairing()"
+              aria-label="Show another cross-museum pairing in this era"
+            >
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M2.5 5h2.3l6.4 6h2.3M11.5 9l2 2-2 2M2.5 11h2.3l1.8-1.7M9.4 6.7 11.2 5h2.3M11.5 3l2 2-2 2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Another pairing
+            </button>
+          }
+        </aside>
+      }
 
       @if (error()) {
         <div class="tl-state" role="alert">
@@ -189,7 +286,13 @@ import { CurioApiService } from '../../services/curio-api.service';
             </button>
           </div>
         } @else if (viewMode() === 'wings') {
-          <div class="tl-lanes" [class.is-refreshing]="loading()">
+          <div
+            class="tl-lanes"
+            [class.is-refreshing]="loading()"
+            [class.enter-forward]="transitionDir() === 'forward'"
+            [class.enter-backward]="transitionDir() === 'backward'"
+            [attr.data-era-key]="eraRenderKey()"
+          >
             @for (lane of d.museums; track lane.source_id) {
               <section class="museum-lane" [attr.aria-label]="displayMuseum(lane.source_id, lane.source_name)">
                 <div class="lane-head">
@@ -226,7 +329,12 @@ import { CurioApiService } from '../../services/curio-api.service';
             }
           </div>
         } @else {
-          <div class="tl-stream" [class.is-refreshing]="loading()">
+          <div
+            class="tl-stream"
+            [class.is-refreshing]="loading()"
+            [class.enter-forward]="transitionDir() === 'forward'"
+            [class.enter-backward]="transitionDir() === 'backward'"
+          >
             @for (group of chronologicalGroups(); track group.yearLabel) {
               <section class="year-band">
                 <div class="year-marker">
@@ -280,17 +388,37 @@ import { CurioApiService } from '../../services/curio-api.service';
       color: var(--border-strong);
     }
 
-    .tl-browse-link {
+    .tl-head-actions {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .tl-browse-link,
+    .tl-copy-btn,
+    .surprise-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
       white-space: nowrap;
       text-decoration: none;
     }
 
-    /* Archival chronology ruler */
+    .tl-copy-btn.copied {
+      color: var(--pd-ink);
+      border-color: var(--pd-ink);
+      background: var(--pd-soft);
+    }
+
+    /* Archival chronology ruler with gliding index needle */
     .ruler-section {
-      margin-bottom: 2.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .ruler-wrap {
+      position: relative;
+      border-bottom: 1px solid var(--border);
     }
 
     .ruler-bar {
@@ -298,16 +426,24 @@ import { CurioApiService } from '../../services/curio-api.service';
       grid-template-columns: repeat(10, minmax(92px, 1fr));
       gap: 0.25rem;
       overflow-x: auto;
-      padding-bottom: 0.5rem;
-      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
       scrollbar-width: thin;
+    }
+
+    .ruler-needle {
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      height: 2px;
+      background: var(--accent);
+      pointer-events: none;
+      transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .era-cell {
       appearance: none;
       background: transparent;
       border: 0;
-      border-bottom: 2px solid transparent;
       padding: 0.5rem 0.45rem 0.65rem;
       display: flex;
       flex-direction: column;
@@ -316,7 +452,8 @@ import { CurioApiService } from '../../services/curio-api.service';
       cursor: pointer;
       text-align: left;
       color: var(--ink-muted);
-      transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+      transition: color 150ms ease, background-color 150ms ease;
 
       &:hover {
         color: var(--ink);
@@ -325,7 +462,6 @@ import { CurioApiService } from '../../services/curio-api.service';
 
       &.active {
         color: var(--ink);
-        border-bottom-color: var(--accent);
       }
     }
 
@@ -342,7 +478,7 @@ import { CurioApiService } from '../../services/curio-api.service';
       min-height: 4px;
       background: var(--border-strong);
       border-radius: 2px 2px 0 0;
-      transition: background-color 180ms ease, height 220ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition: background-color 180ms ease, height 280ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .era-cell:hover .era-fill {
@@ -373,6 +509,10 @@ import { CurioApiService } from '../../services/curio-api.service';
     .era-count {
       font-size: 0.72rem;
       color: var(--ink-faint);
+    }
+
+    .era-museums {
+      opacity: 0.75;
     }
 
     /* Ledger row */
@@ -428,7 +568,7 @@ import { CurioApiService } from '../../services/curio-api.service';
       color: var(--ink-faint);
 
       input {
-        width: 5.25rem;
+        width: 5.15rem;
         padding: 0.38rem 0.5rem;
         font-size: var(--text-meta);
         color: var(--ink);
@@ -442,13 +582,15 @@ import { CurioApiService } from '../../services/curio-api.service';
       color: var(--border-strong);
     }
 
-    .range-apply {
-      padding: 0.38rem 0.75rem;
+    .range-apply,
+    .surprise-btn {
+      padding: 0.38rem 0.7rem;
       font-size: var(--text-meta);
     }
 
     .step-group {
       display: inline-flex;
+      align-items: center;
       gap: 0.25rem;
       margin-left: 0.25rem;
     }
@@ -477,7 +619,100 @@ import { CurioApiService } from '../../services/curio-api.service';
       }
     }
 
-    /* Parallel museum lanes */
+    .kbd-hint {
+      display: inline-flex;
+      gap: 0.15rem;
+      margin-left: 0.3rem;
+
+      kbd {
+        font-family: var(--font-sans);
+        font-size: 0.68rem;
+        line-height: 1;
+        padding: 0.2rem 0.32rem;
+        color: var(--ink-faint);
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        background: var(--surface);
+      }
+    }
+
+    /* Curatorial simultaneity plaque */
+    .meanwhile-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      flex-wrap: wrap;
+    }
+
+    .meanwhile-body {
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      font-size: var(--text-meta);
+      line-height: 1.45;
+    }
+
+    .meanwhile-lead {
+      color: var(--ink-faint);
+      font-weight: 500;
+    }
+
+    .meanwhile-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--ink);
+      text-decoration: none;
+
+      &:hover .meanwhile-title {
+        text-decoration: underline;
+        text-decoration-color: var(--accent);
+        text-underline-offset: 3px;
+      }
+    }
+
+    .meanwhile-title {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+    }
+
+    .meanwhile-meta {
+      font-size: var(--text-label);
+      color: var(--ink-faint);
+    }
+
+    .meanwhile-join {
+      color: var(--ink-faint);
+      font-style: italic;
+    }
+
+    .meanwhile-shuffle {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: transparent;
+      border: 0;
+      padding: 0.25rem 0.35rem;
+      font-size: var(--text-label);
+      font-weight: 500;
+      color: var(--ink-muted);
+      cursor: pointer;
+      white-space: nowrap;
+
+      &:hover {
+        color: var(--accent);
+      }
+    }
+
+    /* Parallel museum lanes + directional arrival */
     .tl-lanes,
     .tl-stream {
       display: flex;
@@ -488,6 +723,36 @@ import { CurioApiService } from '../../services/curio-api.service';
 
     .is-refreshing {
       opacity: 0.55;
+    }
+
+    .enter-forward {
+      animation: tl-arrive-fwd 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .enter-backward {
+      animation: tl-arrive-bwd 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes tl-arrive-fwd {
+      from {
+        opacity: 0.35;
+        transform: translateX(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes tl-arrive-bwd {
+      from {
+        opacity: 0.35;
+        transform: translateX(-14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
     }
 
     .museum-lane {
@@ -542,13 +807,13 @@ import { CurioApiService } from '../../services/curio-api.service';
       }
     }
 
-    .lane-grid {
+    .lane-grid,
+    .stream-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.5rem;
     }
 
-    /* Chronological stream */
     .year-band {
       display: grid;
       grid-template-columns: 7.5rem minmax(0, 1fr);
@@ -567,13 +832,6 @@ import { CurioApiService } from '../../services/curio-api.service';
       display: block;
     }
 
-    .stream-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
-
-    /* Empty / Error / Loading states */
     .tl-state {
       padding: 3rem 1rem;
       text-align: center;
@@ -606,7 +864,19 @@ import { CurioApiService } from '../../services/curio-api.service';
       border-radius: var(--radius-sm);
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
+      .ruler-needle {
+        display: none;
+      }
+
+      .era-cell.active {
+        border-bottom: 2px solid var(--accent);
+      }
+
+      .kbd-hint {
+        display: none;
+      }
+
       .lane-grid,
       .stream-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -631,8 +901,22 @@ import { CurioApiService } from '../../services/curio-api.service';
 
       .ledger-tab,
       .step-btn,
-      .range-apply {
+      .range-apply,
+      .surprise-btn,
+      .meanwhile-shuffle {
         min-height: 44px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ruler-needle,
+      .era-fill {
+        transition: none;
+      }
+
+      .enter-forward,
+      .enter-backward {
+        animation: none;
       }
     }
   `,
@@ -647,6 +931,13 @@ export class TimelineComponent implements OnInit {
   readonly loading = signal<boolean>(true);
   readonly error = signal<string | null>(null);
   readonly viewMode = signal<'wings' | 'stream'>('wings');
+  readonly pairingIndex = signal<number>(0);
+  readonly linkCopied = signal<boolean>(false);
+  readonly transitionDir = signal<'none' | 'forward' | 'backward'>('none');
+  readonly eraRenderKey = signal<number>(0);
+
+  private lastFromYear: number | null = null;
+  private copyTimer: ReturnType<typeof setTimeout> | null = null;
 
   customFrom: number | null = 1850;
   customTo: number | null = 1899;
@@ -669,14 +960,39 @@ export class TimelineComponent implements OnInit {
     return idx >= 0 ? this.eras()[idx].label : null;
   });
 
-  readonly canStepPrev = computed(() => {
-    const idx = this.activeEraIndex();
-    return idx > 0;
-  });
+  readonly canStepPrev = computed(() => this.activeEraIndex() > 0);
 
   readonly canStepNext = computed(() => {
     const idx = this.activeEraIndex();
     return idx >= 0 && idx < this.eras().length - 1;
+  });
+
+  readonly allPairings = computed<SimultaneityPair[]>(() => {
+    const lanes = this.data()?.museums ?? [];
+    if (lanes.length < 2) return [];
+    const reps = lanes
+      .map((l) => l.items[0])
+      .filter((item): item is ObjectSummary => Boolean(item));
+    const pairs: SimultaneityPair[] = [];
+    for (let i = 0; i < reps.length; i++) {
+      for (let j = i + 1; j < reps.length; j++) {
+        const a = reps[i];
+        const b = reps[j];
+        const gap =
+          a.year_start !== null && b.year_start !== null
+            ? Math.abs(a.year_start - b.year_start)
+            : null;
+        pairs.push({ left: a, right: b, yearGap: gap });
+      }
+    }
+    pairs.sort((p1, p2) => (p1.yearGap ?? 9999) - (p2.yearGap ?? 9999));
+    return pairs.slice(0, 12);
+  });
+
+  readonly simultaneityPair = computed<SimultaneityPair | null>(() => {
+    const list = this.allPairings();
+    if (list.length === 0) return null;
+    return list[this.pairingIndex() % list.length];
   });
 
   readonly chronologicalGroups = computed(() => {
@@ -734,27 +1050,43 @@ export class TimelineComponent implements OnInit {
   }
 
   selectEra(era: TimelineEraBucket): void {
-    this.router.navigate(['/timeline'], {
-      queryParams: { era: era.slug },
-    });
+    this.router.navigate(['/timeline'], { queryParams: { era: era.slug } });
   }
 
   stepEra(delta: -1 | 1): void {
     const list = this.eras();
     const idx = this.activeEraIndex();
     const next = list[idx + delta];
-    if (next) {
-      this.selectEra(next);
-    }
+    if (next) this.selectEra(next);
+  }
+
+  jumpToRandomEra(): void {
+    const list = this.eras().filter((e) => e.count > 0);
+    if (list.length <= 1) return;
+    const currentSlug = this.data()?.active_era;
+    const candidates = list.filter((e) => e.slug !== currentSlug);
+    const pick = candidates[Math.floor(Math.random() * candidates.length)];
+    if (pick) this.selectEra(pick);
+  }
+
+  nextPairing(): void {
+    this.pairingIndex.update((n) => n + 1);
+  }
+
+  copyShareLink(): void {
+    if (typeof window === 'undefined' || !navigator.clipboard) return;
+    navigator.clipboard.writeText(window.location.href).then(() => {
+      this.linkCopied.set(true);
+      if (this.copyTimer) clearTimeout(this.copyTimer);
+      this.copyTimer = setTimeout(() => this.linkCopied.set(false), 2200);
+    });
   }
 
   applyCustomRange(): void {
     if (this.customFrom === null || this.customTo === null) return;
     const lo = Math.min(this.customFrom, this.customTo);
     const hi = Math.max(this.customFrom, this.customTo);
-    this.router.navigate(['/timeline'], {
-      queryParams: { from: lo, to: hi },
-    });
+    this.router.navigate(['/timeline'], { queryParams: { from: lo, to: hi } });
   }
 
   resetToDefault(): void {
@@ -774,10 +1106,26 @@ export class TimelineComponent implements OnInit {
     return museumName(sourceId) || fallback;
   }
 
+  shortMuseum(sourceId: string): string {
+    switch (sourceId) {
+      case 'nasm': return 'Air & Space';
+      case 'nmah': return 'American History';
+      case 'chndm': return 'Cooper Hewitt';
+      case 'nmnh': return 'Natural History';
+      case 'met': return 'The Met';
+      case 'mia': return 'Mia';
+      case 'aic': return 'Art Institute';
+      case 'cma': return 'Cleveland';
+      case 'va': return 'V&A';
+      case 'smg': return 'Science Museum';
+      default: return sourceId.toUpperCase();
+    }
+  }
+
   formatYear(year: number): string {
     if (year < 0) return `${Math.abs(year)} BCE`;
     if (year === 0) return '1 BCE';
-    return `${year} CE`.replace(' CE', year >= 1000 ? '' : ' CE');
+    return year >= 1000 ? `${year}` : `${year} CE`;
   }
 
   formatSpan(from: number, to: number): string {
@@ -800,9 +1148,17 @@ export class TimelineComponent implements OnInit {
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe({
         next: (res) => {
+          if (this.lastFromYear !== null && res.from !== this.lastFromYear) {
+            this.transitionDir.set(res.from > this.lastFromYear ? 'forward' : 'backward');
+          } else {
+            this.transitionDir.set('none');
+          }
+          this.lastFromYear = res.from;
           this.data.set(res);
           this.customFrom = res.from;
           this.customTo = res.to;
+          this.pairingIndex.set(0);
+          this.eraRenderKey.update((k) => k + 1);
           this.loading.set(false);
         },
         error: () => {
