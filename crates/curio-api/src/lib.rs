@@ -33,6 +33,8 @@ pub fn build_router(state: AppState) -> Router {
         .route("/api/v1/og/collections/{id}", get(routes::object_opengraph))
         .route("/api/v1/suggest", get(routes::suggest))
         .route("/api/v1/timeline", get(routes::timeline))
+        .route("/api/v1/exhibitions", get(routes::list_exhibitions))
+        .route("/api/v1/exhibitions/{slug}", get(routes::get_exhibition))
         .route("/api/v1/status/ingestion", get(routes::ingestion_status))
         .route("/media/{media_id}", get(media::proxy_media))
         // Auth (Google OAuth, Sign in with Apple, WebAuthn Passkeys)

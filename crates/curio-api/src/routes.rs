@@ -5,6 +5,10 @@ use axum::{
     response::{IntoResponse, Response},
     Json,
 };
+use curio_db::exhibitions::{
+    build_exhibition_summary, daily_featured_slug, find_exhibition, get_exhibition_detail,
+    list_community_galleries, ExhibitionsIndexResponse, CURATED_EXHIBITIONS,
+};
 use curio_db::search::{
     find_related_grouped, get_ingestion_status, get_object_by_id_or_external, search_objects,
     suggest as db_suggest, ObjectLookupResult, SearchQuery,
@@ -415,6 +419,97 @@ pub async fn timeline(
             (
                 StatusCode::INTERNAL_SERVER_ERROR,
                 Json(json!({ "error": "Failed to load timeline" })),
+            )
+                .into_response()
+        }
+    }
+}
+
+pub async fn list_exhibitions(State(state): State<AppState>) -> Response {
+    let featured_slug = daily_featured_slug();
+    let mut exhibitions = Vec::with_capacity(CURATED_EXHIBITIONS.len());
+
+    for def in CURATED_EXHIBITIONS {
+        let emb = if def.has_3d_only {
+            None
+        } else {
+            state.embed_query_cached(def.seed_query).await
+        };
+        match build_exhibition_summary(&state.pool, def, emb.as_deref(), featured_slug).await {
+            Ok(summary) => exhibitions.push(summary),
+            Err(e) => {
+                tracing::error!(slug = def.slug, error = %e, "Failed building exhibition summary");
+                return (
+                    StatusCode::INTERNAL_SERVER_ERROR,
+                    Json(json!({ "error": "Failed to load exhibitions" })),
+                )
+                    .into_response();
+            }
+        }
+    }
+
+    let galleries = match list_community_galleries(&state.pool, 24).await {
+        Ok(g) => g,
+        Err(e) => {
+            tracing::error!(error = %e, "Failed listing community galleries");
+            Vec::new()
+        }
+    };
+
+    let mut headers = HeaderMap::new();
+    headers.insert(
+        header::CACHE_CONTROL,
+        HeaderValue::from_static("public, max-age=300"),
+    );
+    (
+        StatusCode::OK,
+        headers,
+        Json(ExhibitionsIndexResponse {
+            featured_slug: featured_slug.to_string(),
+            exhibitions,
+            galleries,
+        }),
+    )
+        .into_response()
+}
+
+pub async fn get_exhibition(
+    State(state): State<AppState>,
+    Path(slug): Path<String>,
+) -> Response {
+    let Some(def) = find_exhibition(&slug) else {
+        return (
+            StatusCode::NOT_FOUND,
+            Json(json!({ "error": "Exhibition not found" })),
+        )
+            .into_response();
+    };
+
+    let emb = if def.has_3d_only {
+        None
+    } else {
+        state.embed_query_cached(def.seed_query).await
+    };
+
+    match get_exhibition_detail(&state.pool, &slug, emb.as_deref()).await {
+        Ok(Some(detail)) => {
+            let mut headers = HeaderMap::new();
+            headers.insert(
+                header::CACHE_CONTROL,
+                HeaderValue::from_static("public, max-age=300"),
+            );
+            (StatusCode::OK, headers, Json(detail)).into_response()
+        }
+        Ok(None) => (
+            StatusCode::NOT_FOUND,
+            Json(json!({ "error": "Exhibition not found" })),
+        )
+            .into_response(),
+        Err(e) => {
+            tracing::error!(slug = %slug, error = %e, "Failed loading exhibition detail");
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Json(json!({ "error": "Failed to load exhibition" })),
             )
                 .into_response()
         }

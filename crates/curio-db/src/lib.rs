@@ -1,5 +1,6 @@
 //! PostgreSQL database layer, repositories, `SKIP LOCKED` job queue, and search queries.
 
+pub mod exhibitions;
 pub mod ingestion;
 pub mod models;
 pub mod queue;

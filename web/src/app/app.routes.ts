@@ -17,6 +17,24 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/timeline/timeline.component').then((m) => m.TimelineComponent),
   },
+  {
+    path: 'exhibitions',
+    loadComponent: () =>
+      import('./pages/exhibitions/exhibitions.component').then((m) => m.ExhibitionsComponent),
+  },
+  {
+    path: 'exhibitions/:slug',
+    loadComponent: () =>
+      import('./pages/exhibitions/exhibition-detail.component').then(
+        (m) => m.ExhibitionDetailComponent
+      ),
+  },
+  {
+    path: 'galleries',
+    loadComponent: () =>
+      import('./pages/exhibitions/exhibitions.component').then((m) => m.ExhibitionsComponent),
+    data: { initialTab: 'galleries' },
+  },
   { path: 'saved', component: SavedComponent },
   { path: 'c/:slug', component: SharedCollectionComponent },
   { path: 'signin', component: SigninComponent },

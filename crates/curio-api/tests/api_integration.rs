@@ -166,6 +166,34 @@ async fn test_health_search_legacy_redirect_and_media_proxy() {
     assert_eq!(tl_json["eras"].as_array().unwrap().len(), 10);
     assert_eq!(tl_json["eras"][0]["bins"].as_array().unwrap().len(), 10);
 
+    // 4c. Exhibitions index & detail endpoints
+    let resp = app
+        .clone()
+        .oneshot(
+            Request::builder()
+                .uri("/api/v1/exhibitions")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(resp.status(), StatusCode::OK);
+    let ex_body = axum::body::to_bytes(resp.into_body(), usize::MAX).await.unwrap();
+    let ex_json: Value = serde_json::from_slice(&ex_body).unwrap();
+    assert_eq!(ex_json["exhibitions"].as_array().unwrap().len(), 8);
+
+    let resp = app
+        .clone()
+        .oneshot(
+            Request::builder()
+                .uri("/api/v1/exhibitions/earth-kiln-and-glaze")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(resp.status(), StatusCode::OK);
+
     // 5. Media proxy width/format validation
     let random_id = Uuid::new_v4();
     let resp = app

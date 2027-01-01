@@ -245,6 +245,49 @@ export interface TimelineParams {
   per_museum?: number;
 }
 
+export interface ExhibitionSummary {
+  slug: string;
+  title: string;
+  subtitle: string;
+  curatorial_note: string;
+  is_featured: boolean;
+  object_count: number;
+  museum_count: number;
+  source_ids: string[];
+  cover_items: ObjectSummary[];
+}
+
+export interface ExhibitionMuseumCount {
+  source_id: string;
+  source_name: string;
+  count: number;
+}
+
+export interface ExhibitionDetail {
+  slug: string;
+  title: string;
+  subtitle: string;
+  curatorial_note: string;
+  is_featured: boolean;
+  museums: ExhibitionMuseumCount[];
+  items: ObjectSummary[];
+}
+
+export interface CommunityGallery {
+  id: string;
+  name: string;
+  slug: string;
+  owner_name: string;
+  item_count: number;
+  preview_items: ObjectSummary[];
+}
+
+export interface ExhibitionsIndexResponse {
+  featured_slug: string;
+  exhibitions: ExhibitionSummary[];
+  galleries: CommunityGallery[];
+}
+
 export function licenseLabel(license: string): string {
   switch (license) {
     case 'cc0': return 'CC0';

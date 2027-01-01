@@ -2,6 +2,8 @@ import { HttpClient, HttpParams } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { Observable, map } from 'rxjs';
 import {
+  ExhibitionDetail,
+  ExhibitionsIndexResponse,
   ObjectDetail,
   RelatedObjectsResponse,
   SearchParams,
@@ -89,5 +91,15 @@ export class CurioApiService {
       httpParams = httpParams.set('per_museum', String(params.per_museum));
     }
     return this.http.get<TimelineResponse>('/api/v1/timeline', { params: httpParams });
+  }
+
+  getExhibitions(): Observable<ExhibitionsIndexResponse> {
+    return this.http.get<ExhibitionsIndexResponse>('/api/v1/exhibitions');
+  }
+
+  getExhibition(slug: string): Observable<ExhibitionDetail> {
+    return this.http.get<ExhibitionDetail>(
+      `/api/v1/exhibitions/${encodeURIComponent(slug)}`
+    );
   }
 }
