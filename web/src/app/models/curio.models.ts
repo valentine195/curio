@@ -213,6 +213,7 @@ export interface TimelineEraBucket {
   year_max: number;
   count: number;
   museum_count: number;
+  bins?: number[];
 }
 
 export interface TimelineMuseumLane {

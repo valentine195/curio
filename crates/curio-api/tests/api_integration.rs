@@ -164,6 +164,7 @@ async fn test_health_search_legacy_redirect_and_media_proxy() {
     assert_eq!(tl_json["to"], 1899);
     assert_eq!(tl_json["active_era"], "late-19th");
     assert_eq!(tl_json["eras"].as_array().unwrap().len(), 10);
+    assert_eq!(tl_json["eras"][0]["bins"].as_array().unwrap().len(), 10);
 
     // 5. Media proxy width/format validation
     let random_id = Uuid::new_v4();

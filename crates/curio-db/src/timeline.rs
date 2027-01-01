@@ -110,6 +110,7 @@ pub struct TimelineEraBucket {
     pub year_max: i32,
     pub count: i64,
     pub museum_count: i64,
+    pub bins: Vec<i64>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -156,24 +157,10 @@ pub async fn get_timeline(
         (def.year_min, def.year_max, Some(def.slug.to_string()))
     };
 
-    // 1. Era histogram across the whole catalog (optionally filtered by sources)
+    // 1. Real year-level histogram across the catalog (10 sub-bins per era + exact museum counts)
     let mut qb_eras = QueryBuilder::<Postgres>::new(
         r#"
-        SELECT
-            CASE
-                WHEN o.year_start < -500 THEN 'antiquity'
-                WHEN o.year_start <= 0 THEN 'classical'
-                WHEN o.year_start <= 999 THEN 'first-millennium'
-                WHEN o.year_start <= 1499 THEN 'medieval'
-                WHEN o.year_start <= 1699 THEN 'early-modern'
-                WHEN o.year_start <= 1799 THEN 'enlightenment'
-                WHEN o.year_start <= 1849 THEN 'early-19th'
-                WHEN o.year_start <= 1899 THEN 'late-19th'
-                WHEN o.year_start <= 1949 THEN 'early-20th'
-                ELSE 'modern'
-            END AS slug,
-            COUNT(*)::bigint AS total,
-            COUNT(DISTINCT o.source_id)::bigint AS museum_count
+        SELECT o.year_start, o.source_id, COUNT(*)::bigint AS total
         FROM objects o
         WHERE o.is_archived = false
           AND o.year_start IS NOT NULL
@@ -185,32 +172,48 @@ pub async fn get_timeline(
         qb_eras.push_bind(&query.sources);
         qb_eras.push(")");
     }
-    qb_eras.push(" GROUP BY 1");
+    qb_eras.push(" GROUP BY o.year_start, o.source_id");
 
     let era_rows = qb_eras.build().fetch_all(pool).await?;
-    let mut era_counts: HashMap<String, (i64, i64)> = HashMap::new();
+    let mut era_totals = vec![0i64; TIMELINE_ERAS.len()];
+    let mut era_museums: Vec<std::collections::HashSet<String>> =
+        vec![std::collections::HashSet::new(); TIMELINE_ERAS.len()];
+    let mut era_bins: Vec<[i64; 10]> = vec![[0i64; 10]; TIMELINE_ERAS.len()];
     let mut total_dated = 0i64;
+
     for r in era_rows {
-        let slug: String = r.get("slug");
+        let year: i32 = r.get("year_start");
+        let source_id: String = r.get("source_id");
         let cnt: i64 = r.get("total");
-        let mcnt: i64 = r.get("museum_count");
         total_dated += cnt;
-        era_counts.insert(slug, (cnt, mcnt));
+
+        if let Some((idx, def)) = TIMELINE_ERAS
+            .iter()
+            .enumerate()
+            .find(|(_, e)| year >= e.year_min && year <= e.year_max)
+        {
+            era_totals[idx] += cnt;
+            era_museums[idx].insert(source_id);
+            let span = (def.year_max - def.year_min + 1).max(1) as f64;
+            let bin = (((year - def.year_min) as f64 / span) * 10.0)
+                .floor()
+                .clamp(0.0, 9.0) as usize;
+            era_bins[idx][bin] += cnt;
+        }
     }
 
     let eras: Vec<TimelineEraBucket> = TIMELINE_ERAS
         .iter()
-        .map(|e| {
-            let (count, museum_count) = era_counts.get(e.slug).copied().unwrap_or((0, 0));
-            TimelineEraBucket {
-                slug: e.slug.to_string(),
-                label: e.label.to_string(),
-                short_label: e.short_label.to_string(),
-                year_min: e.year_min,
-                year_max: e.year_max,
-                count,
-                museum_count,
-            }
+        .enumerate()
+        .map(|(idx, e)| TimelineEraBucket {
+            slug: e.slug.to_string(),
+            label: e.label.to_string(),
+            short_label: e.short_label.to_string(),
+            year_min: e.year_min,
+            year_max: e.year_max,
+            count: era_totals[idx],
+            museum_count: era_museums[idx].len() as i64,
+            bins: era_bins[idx].to_vec(),
         })
         .collect();
 

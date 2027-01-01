@@ -538,9 +538,14 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     }
 
     const colW = w / n;
-    const maxCount = Math.max(1, ...list.map((e) => e.count));
+    const allBinCounts = list.flatMap((e) => (e.bins && e.bins.length > 0 ? e.bins : [e.count]));
+    const maxBinCount = Math.max(1, ...allBinCounts);
     const activeIdx = this.normToIndex(this.pos);
     const hoverIdx = this.hoverNorm !== null ? this.normToIndex(this.hoverNorm) : -1;
+    const hoverBinIdx =
+      this.hoverNorm !== null
+        ? Math.min(9, Math.max(0, Math.floor((this.hoverNorm - hoverIdx) * 10)))
+        : -1;
 
     const topPad = 14;
     const baseY = h - 18;
@@ -600,32 +605,35 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
         }
       }
 
-      // Calibrated archival density bar (log-scaled so ancient eras remain legible)
-      const ratio =
-        era.count > 0 ? Math.log10(era.count + 1) / Math.log10(maxCount + 1) : 0.06;
-      const barH = Math.max(5, Math.round(ratio * maxBarH));
+      // Real 10-bin chronological histogram inside each era column (100 real buckets total)
+      const bins = era.bins && era.bins.length > 0 ? era.bins : [era.count];
+      const binCount = bins.length;
+      const padX = colW < 56 ? 3 : 6;
+      const innerW = Math.max(10, colW - padX * 2);
+      const slotW = innerW / binCount;
+      const barW = Math.max(1.5, Math.min(6, slotW * 0.62));
 
-      // Draw fine archival engraving ribs inside each era column
-      const ribCount = Math.max(5, Math.min(13, Math.floor((colW - 16) / 7)));
-      const ribSpan = colW - 18;
-      const ribStep = ribCount > 1 ? ribSpan / (ribCount - 1) : 0;
-      for (let r = 0; r < ribCount; r++) {
-        // Gentle bell envelope across the era column so it reads like a real archival histogram
-        const u = ribCount > 1 ? r / (ribCount - 1) : 0.5;
-        const envelope = 0.72 + 0.28 * Math.sin(u * Math.PI);
-        const rh = Math.max(3, Math.round(barH * envelope));
-        const rx = Math.round(x0 + 9 + r * ribStep) + 0.5;
+      for (let b = 0; b < binCount; b++) {
+        const count = bins[b] ?? 0;
+        const isHoveredBin = isHov && b === hoverBinIdx;
+        const ratio =
+          count > 0 ? Math.log10(count + 1) / Math.log10(maxBinCount + 1) : 0;
+        const bh = count > 0 ? Math.max(3, Math.round(ratio * maxBarH)) : 1.5;
+        const bx = x0 + padX + b * slotW + (slotW - barW) / 2;
 
-        ctx.strokeStyle = isAct
-          ? '#9a3412'
-          : isHov
-            ? '#57534e'
-            : '#c7c1b6';
-        ctx.lineWidth = isAct ? 2 : 1.5;
-        ctx.beginPath();
-        ctx.moveTo(rx, baseY - 2);
-        ctx.lineTo(rx, baseY - 2 - rh);
-        ctx.stroke();
+        if (count === 0) {
+          ctx.fillStyle = isAct ? 'rgba(154, 52, 18, 0.22)' : '#e6e2da';
+        } else if (isAct) {
+          ctx.fillStyle = isHoveredBin ? '#7c2d12' : '#9a3412';
+        } else if (isHoveredBin) {
+          ctx.fillStyle = '#171614';
+        } else if (isHov) {
+          ctx.fillStyle = '#6b655f';
+        } else {
+          ctx.fillStyle = '#c4beb3';
+        }
+
+        ctx.fillRect(bx, baseY - 2 - bh, barW, bh);
       }
     }
 
@@ -698,6 +706,24 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     const era = list[idx];
     const frac = Math.max(0, Math.min(1, norm - idx));
     const approxYear = Math.round(era.year_min + frac * (era.year_max - era.year_min));
+
+    if ((this.isPointerDown || this.hoverNorm !== null) && era.bins && era.bins.length === 10) {
+      const binIdx = Math.min(9, Math.max(0, Math.floor(frac * 10)));
+      const span = era.year_max - era.year_min + 1;
+      const binStart = Math.round(era.year_min + (binIdx / 10) * span);
+      const binEnd = Math.min(era.year_max, Math.round(era.year_min + ((binIdx + 1) / 10) * span) - 1);
+      const binCount = era.bins[binIdx] ?? 0;
+      this.readoutYear.set(
+        binEnd > binStart
+          ? `${this.formatYear(binStart)}–${this.formatYear(binEnd)}`
+          : this.formatYear(binStart)
+      );
+      this.readoutEra.set(era.label);
+      this.readoutMeta.set(
+        `${binCount.toLocaleString()} ${binCount === 1 ? 'work' : 'works'} in slice · ${era.count.toLocaleString()} in era`
+      );
+      return;
+    }
 
     if (this.isPointerDown || this.hoverNorm !== null) {
       this.readoutYear.set(`c. ${this.formatYear(approxYear)}`);
