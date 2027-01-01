@@ -426,19 +426,51 @@ pub async fn timeline(
 }
 
 pub async fn list_exhibitions(State(state): State<AppState>) -> Response {
-    let featured_slug = daily_featured_slug();
-    let mut exhibitions = Vec::with_capacity(CURATED_EXHIBITIONS.len());
+    let mut headers = HeaderMap::new();
+    headers.insert(
+        header::CACHE_CONTROL,
+        HeaderValue::from_static("public, max-age=300"),
+    );
 
-    for def in CURATED_EXHIBITIONS {
-        let emb = if def.has_3d_only {
-            None
-        } else {
-            state.embed_query_cached(def.seed_query).await
-        };
-        match build_exhibition_summary(&state.pool, def, emb.as_deref(), featured_slug).await {
-            Ok(summary) => exhibitions.push(summary),
+    if let Some(cached) = state.exhibitions_index_cache.get("index").await {
+        return (StatusCode::OK, headers, Json(cached)).into_response();
+    }
+
+    let featured_slug = daily_featured_slug();
+
+    // Run all 8 exhibition summary queries + community galleries concurrently
+    let mut set = tokio::task::JoinSet::new();
+    for (idx, def) in CURATED_EXHIBITIONS.iter().enumerate() {
+        let st = state.clone();
+        let slug_featured = featured_slug;
+        set.spawn(async move {
+            let emb = if def.has_3d_only {
+                None
+            } else {
+                st.embed_query_cached(def.seed_query).await
+            };
+            let res = build_exhibition_summary(&st.pool, def, emb.as_deref(), slug_featured).await;
+            (idx, res)
+        });
+    }
+
+    let galleries_fut = list_community_galleries(&state.pool, 24);
+    let mut ordered: Vec<Option<curio_db::exhibitions::ExhibitionSummaryDto>> =
+        vec![None; CURATED_EXHIBITIONS.len()];
+
+    while let Some(joined) = set.join_next().await {
+        match joined {
+            Ok((idx, Ok(summary))) => ordered[idx] = Some(summary),
+            Ok((_, Err(e))) => {
+                tracing::error!(error = %e, "Failed building exhibition summary");
+                return (
+                    StatusCode::INTERNAL_SERVER_ERROR,
+                    Json(json!({ "error": "Failed to load exhibitions" })),
+                )
+                    .into_response();
+            }
             Err(e) => {
-                tracing::error!(slug = def.slug, error = %e, "Failed building exhibition summary");
+                tracing::error!(error = %e, "Exhibition summary task panicked");
                 return (
                     StatusCode::INTERNAL_SERVER_ERROR,
                     Json(json!({ "error": "Failed to load exhibitions" })),
@@ -448,7 +480,8 @@ pub async fn list_exhibitions(State(state): State<AppState>) -> Response {
         }
     }
 
-    let galleries = match list_community_galleries(&state.pool, 24).await {
+    let exhibitions = ordered.into_iter().flatten().collect();
+    let galleries = match galleries_fut.await {
         Ok(g) => g,
         Err(e) => {
             tracing::error!(error = %e, "Failed listing community galleries");
@@ -456,21 +489,17 @@ pub async fn list_exhibitions(State(state): State<AppState>) -> Response {
         }
     };
 
-    let mut headers = HeaderMap::new();
-    headers.insert(
-        header::CACHE_CONTROL,
-        HeaderValue::from_static("public, max-age=300"),
-    );
-    (
-        StatusCode::OK,
-        headers,
-        Json(ExhibitionsIndexResponse {
-            featured_slug: featured_slug.to_string(),
-            exhibitions,
-            galleries,
-        }),
-    )
-        .into_response()
+    let payload = ExhibitionsIndexResponse {
+        featured_slug: featured_slug.to_string(),
+        exhibitions,
+        galleries,
+    };
+    state
+        .exhibitions_index_cache
+        .insert("index", payload.clone())
+        .await;
+
+    (StatusCode::OK, headers, Json(payload)).into_response()
 }
 
 pub async fn get_exhibition(
@@ -485,6 +514,17 @@ pub async fn get_exhibition(
             .into_response();
     };
 
+    let mut headers = HeaderMap::new();
+    headers.insert(
+        header::CACHE_CONTROL,
+        HeaderValue::from_static("public, max-age=300"),
+    );
+
+    let cache_key = def.slug.to_string();
+    if let Some(cached) = state.exhibition_detail_cache.get(&cache_key).await {
+        return (StatusCode::OK, headers, Json(cached)).into_response();
+    }
+
     let emb = if def.has_3d_only {
         None
     } else {
@@ -493,11 +533,10 @@ pub async fn get_exhibition(
 
     match get_exhibition_detail(&state.pool, &slug, emb.as_deref()).await {
         Ok(Some(detail)) => {
-            let mut headers = HeaderMap::new();
-            headers.insert(
-                header::CACHE_CONTROL,
-                HeaderValue::from_static("public, max-age=300"),
-            );
+            state
+                .exhibition_detail_cache
+                .insert(cache_key, detail.clone())
+                .await;
             (StatusCode::OK, headers, Json(detail)).into_response()
         }
         Ok(None) => (

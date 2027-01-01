@@ -2,8 +2,9 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a routerLink="/" class="brand">Curio</a>
-    <nav class="nav" aria-label="Primary navigation">
+    <a routerLink="/" class="brand" (click)="closeMenu()">Curio</a>
+
+    <nav class="nav desktop-nav" aria-label="Primary navigation">
       <a routerLink="/collections" routerLinkActive="active">Collections</a>
       <a routerLink="/timeline" routerLinkActive="active">Timeline</a>
       <a routerLink="/exhibitions" routerLinkActive="active">Exhibitions</a>
@@ -14,8 +15,50 @@
       }
       <a routerLink="/status" routerLinkActive="active">Status</a>
     </nav>
+
+    <button
+      #menuBtn
+      type="button"
+      class="menu-toggle"
+      [attr.aria-expanded]="menuOpen()"
+      aria-controls="mobile-nav"
+      [attr.aria-label]="menuOpen() ? 'Close navigation menu' : 'Open navigation menu'"
+      (click)="toggleMenu()"
+    >
+      @if (menuOpen()) {
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M5 5l10 10M15 5 5 15" stroke-linecap="round" />
+        </svg>
+      } @else {
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M3.5 6.5h13M3.5 13.5h13" stroke-linecap="round" />
+        </svg>
+      }
+    </button>
   </div>
+
+  @if (menuOpen()) {
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <div class="container mobile-nav-list">
+        <a routerLink="/collections" routerLinkActive="active" (click)="closeMenu()">Collections</a>
+        <a routerLink="/timeline" routerLinkActive="active" (click)="closeMenu()">Timeline</a>
+        <a routerLink="/exhibitions" routerLinkActive="active" (click)="closeMenu()">Exhibitions</a>
+        <a routerLink="/galleries" routerLinkActive="active" (click)="closeMenu()">Community Galleries</a>
+        @if (auth.user(); as u) {
+          <a routerLink="/saved" routerLinkActive="active" (click)="closeMenu()">{{ u.display_name }}</a>
+        } @else {
+          <a routerLink="/signin" routerLinkActive="active" (click)="closeMenu()">Sign in</a>
+        }
+        <a routerLink="/status" routerLinkActive="active" (click)="closeMenu()">Status</a>
+        <a routerLink="/attribution" routerLinkActive="active" (click)="closeMenu()">Attribution &amp; Rights</a>
+      </div>
+    </nav>
+  }
 </header>
+
+@if (menuOpen()) {
+  <div class="mobile-scrim" aria-hidden="true" (click)="closeMenu()"></div>
+}
 
 <main id="main-content" class="page-body">
   <router-outlet />

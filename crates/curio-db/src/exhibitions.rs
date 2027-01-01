@@ -239,6 +239,12 @@ pub async fn fetch_exhibition_items(
             JOIN sources s ON s.id = o.source_id
             WHERE o.is_archived = false
               AND o.has_primary_image = true
+              AND EXISTS (
+                  SELECT 1 FROM object_media m
+                  WHERE m.object_id = o.id
+                    AND m.kind IN ('iiif', 'direct_image')
+                    AND m.status <> 'broken'
+              )
         "#,
     );
 

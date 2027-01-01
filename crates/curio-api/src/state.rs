@@ -1,6 +1,10 @@
 use bytes::Bytes;
 use curio_core::format_pgvector;
-use curio_db::{models::MediaLookupRow, PgPool};
+use curio_db::{
+    exhibitions::{ExhibitionDetailDto, ExhibitionsIndexResponse},
+    models::MediaLookupRow,
+    PgPool,
+};
 use fastembed::{EmbeddingModel, TextEmbedding, TextInitOptions};
 use moka::future::Cache;
 use std::collections::HashMap;
@@ -88,6 +92,8 @@ pub struct AppState {
     pub webauthn: Arc<Webauthn>,
     pub media_lookup_cache: Cache<Uuid, Option<MediaLookupRow>>,
     pub query_embed_cache: Cache<String, String>,
+    pub exhibitions_index_cache: Cache<&'static str, ExhibitionsIndexResponse>,
+    pub exhibition_detail_cache: Cache<String, ExhibitionDetailDto>,
     pub query_embedder: Arc<OnceCell<Option<Arc<StdMutex<TextEmbedding>>>>>,
     pub transcode_semaphore: Arc<Semaphore>,
     pub inflight: Arc<Mutex<HashMap<String, Arc<OnceCell<SingleflightResult>>>>>,
@@ -134,6 +140,16 @@ impl AppState {
             .time_to_live(Duration::from_secs(3600))
             .build();
 
+        let exhibitions_index_cache = Cache::builder()
+            .max_capacity(2)
+            .time_to_live(Duration::from_secs(300))
+            .build();
+
+        let exhibition_detail_cache = Cache::builder()
+            .max_capacity(16)
+            .time_to_live(Duration::from_secs(300))
+            .build();
+
         let disk_cache = Arc::new(DiskLruCache::new(cache_dir, max_cache_bytes)?);
 
         Ok(Self {
@@ -143,6 +159,8 @@ impl AppState {
             webauthn,
             media_lookup_cache,
             query_embed_cache,
+            exhibitions_index_cache,
+            exhibition_detail_cache,
             query_embedder: Arc::new(OnceCell::new()),
             transcode_semaphore: Arc::new(Semaphore::new(transcode_permits.max(1))),
             inflight: Arc::new(Mutex::new(HashMap::new())),
