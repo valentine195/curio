@@ -82,6 +82,9 @@ export class CurioApiService {
     if (params.from !== undefined) httpParams = httpParams.set('from', String(params.from));
     if (params.to !== undefined) httpParams = httpParams.set('to', String(params.to));
     if (params.source) httpParams = httpParams.set('source', params.source);
+    if (params.q) httpParams = httpParams.set('q', params.q);
+    if (params.public_domain) httpParams = httpParams.set('public_domain', 'true');
+    if (params.has_3d) httpParams = httpParams.set('has_3d', 'true');
     if (params.per_museum !== undefined) {
       httpParams = httpParams.set('per_museum', String(params.per_museum));
     }

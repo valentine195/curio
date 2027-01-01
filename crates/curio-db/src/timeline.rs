@@ -98,7 +98,34 @@ pub struct TimelineQuery {
     pub from: Option<i32>,
     pub to: Option<i32>,
     pub sources: Vec<String>,
+    pub q: Option<String>,
+    pub public_domain: Option<bool>,
+    pub has_3d: Option<bool>,
     pub per_museum: i64,
+}
+
+fn push_timeline_filters<'a>(qb: &mut QueryBuilder<'a, Postgres>, query: &'a TimelineQuery) {
+    if !query.sources.is_empty() {
+        qb.push(" AND o.source_id = ANY(");
+        qb.push_bind(&query.sources);
+        qb.push(")");
+    }
+    if query.public_domain == Some(true) {
+        qb.push(" AND o.is_public_domain = true");
+    }
+    if query.has_3d == Some(true) {
+        qb.push(" AND o.has_3d_model = true");
+    }
+    if let Some(ref q) = query.q {
+        let trimmed = q.trim();
+        if !trimmed.is_empty() {
+            qb.push(" AND (o.search_vector @@ websearch_to_tsquery('english', ");
+            qb.push_bind(trimmed);
+            qb.push(") OR o.title ILIKE ");
+            qb.push_bind(format!("%{trimmed}%"));
+            qb.push(")");
+        }
+    }
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -167,11 +194,7 @@ pub async fn get_timeline(
           AND o.year_start BETWEEN -4000 AND 2030
         "#,
     );
-    if !query.sources.is_empty() {
-        qb_eras.push(" AND o.source_id = ANY(");
-        qb_eras.push_bind(&query.sources);
-        qb_eras.push(")");
-    }
+    push_timeline_filters(&mut qb_eras, query);
     qb_eras.push(" GROUP BY o.year_start, o.source_id");
 
     let era_rows = qb_eras.build().fetch_all(pool).await?;
@@ -231,11 +254,7 @@ pub async fn get_timeline(
     qb_counts.push_bind(from);
     qb_counts.push(" AND o.year_start <= ");
     qb_counts.push_bind(to);
-    if !query.sources.is_empty() {
-        qb_counts.push(" AND o.source_id = ANY(");
-        qb_counts.push_bind(&query.sources);
-        qb_counts.push(")");
-    }
+    push_timeline_filters(&mut qb_counts, query);
     qb_counts.push(" GROUP BY o.source_id, s.display_name ORDER BY total_count DESC, o.source_id ASC");
 
     let count_rows = qb_counts.build().fetch_all(pool).await?;
@@ -282,11 +301,7 @@ pub async fn get_timeline(
     qb_items.push_bind(from);
     qb_items.push(" AND o.year_start <= ");
     qb_items.push_bind(to);
-    if !query.sources.is_empty() {
-        qb_items.push(" AND o.source_id = ANY(");
-        qb_items.push_bind(&query.sources);
-        qb_items.push(")");
-    }
+    push_timeline_filters(&mut qb_items, query);
     qb_items.push(
         r#"
         )

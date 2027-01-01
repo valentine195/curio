@@ -369,6 +369,9 @@ pub struct TimelineParams {
     pub from: Option<i32>,
     pub to: Option<i32>,
     pub source: Option<String>,
+    pub q: Option<String>,
+    pub public_domain: Option<bool>,
+    pub has_3d: Option<bool>,
     pub per_museum: Option<i64>,
 }
 
@@ -392,6 +395,9 @@ pub async fn timeline(
         from: params.from,
         to: params.to,
         sources,
+        q: params.q,
+        public_domain: params.public_domain,
+        has_3d: params.has_3d,
         per_museum: params.per_museum.unwrap_or(3).clamp(1, 6),
     };
 

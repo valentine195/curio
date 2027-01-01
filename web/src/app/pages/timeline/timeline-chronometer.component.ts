@@ -45,6 +45,7 @@ import { TimelineEraBucket } from '../../models/curio.models';
           (pointerup)="onPointerUp($event)"
           (pointercancel)="onPointerUp($event)"
           (pointerleave)="onPointerLeave()"
+          (dblclick)="onDoubleClick($event)"
           (wheel)="onWheel($event)"
           (keydown)="onKeyDown($event)"
         ></canvas>
@@ -191,7 +192,10 @@ import { TimelineEraBucket } from '../../models/curio.models';
 export class TimelineChronometerComponent implements AfterViewInit, OnChanges, OnDestroy {
   readonly eras = input<TimelineEraBucket[]>([]);
   readonly activeIndex = input<number>(7);
+  readonly activeFrom = input<number | null>(null);
+  readonly activeTo = input<number | null>(null);
   readonly eraSelect = output<TimelineEraBucket>();
+  readonly rangeSelect = output<{ from: number; to: number }>();
 
   @ViewChild('canvasRef', { static: true }) canvasRef!: ElementRef<HTMLCanvasElement>;
   @ViewChild('stageRef', { static: true }) stageRef!: ElementRef<HTMLDivElement>;
@@ -206,6 +210,11 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
   private pos = 7.5;
   private targetPos = 7.5;
   private vel = 0;
+
+  // Smoothly animated 100-bin normalized heights (morphs live when filters change)
+  private displayedBins: number[] = new Array(100).fill(0);
+  private targetBins: number[] = new Array(100).fill(0);
+  private binsReady = false;
 
   private hoverNorm: number | null = null;
   private isPointerDown = false;
@@ -237,26 +246,39 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     this.pos = idx + 0.5;
     this.targetPos = idx + 0.5;
     this.initialized = true;
+    this.syncTargetBins(true);
     this.updateReadout(this.pos);
     this.measureAndDraw();
   }
 
   ngOnChanges(changes: SimpleChanges): void {
     if (!this.initialized) return;
-    if (changes['activeIndex'] || changes['eras']) {
+    let needsLoop = false;
+    if (changes['eras']) {
+      this.syncTargetBins(!this.binsReady || this.reducedMotion);
+      needsLoop = true;
+    }
+    if (changes['activeIndex'] || changes['eras'] || changes['activeFrom'] || changes['activeTo']) {
       const n = this.eras().length;
       if (n > 0 && !this.isPointerDown && !this.coasting) {
-        const idx = Math.max(0, Math.min(n - 1, this.activeIndex()));
-        this.targetPos = idx + 0.5;
+        if (this.activeIndex() >= 0) {
+          this.targetPos = Math.min(n - 1, this.activeIndex()) + 0.5;
+        } else if (this.activeFrom() !== null && this.activeTo() !== null) {
+          const mid = Math.round((this.activeFrom()! + this.activeTo()!) / 2);
+          this.targetPos = this.yearToNorm(mid);
+        }
         if (this.reducedMotion) {
           this.pos = this.targetPos;
           this.vel = 0;
         }
         this.updateReadout(this.hoverNorm ?? this.targetPos);
-        this.scheduleLoop();
-      } else {
-        this.draw();
+        needsLoop = true;
       }
+    }
+    if (needsLoop) {
+      this.scheduleLoop();
+    } else {
+      this.draw();
     }
   }
 
@@ -357,6 +379,20 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     this.draw();
   }
 
+  onDoubleClick(ev: MouseEvent): void {
+    const list = this.eras();
+    if (list.length === 0) return;
+    const norm = this.clientXToNorm(ev.clientX);
+    const idx = this.normToIndex(norm);
+    const era = list[idx];
+    const frac = Math.max(0, Math.min(1, norm - idx));
+    const binIdx = Math.min(9, Math.max(0, Math.floor(frac * 10)));
+    const span = era.year_max - era.year_min + 1;
+    const from = Math.round(era.year_min + (binIdx / 10) * span);
+    const to = Math.min(era.year_max, Math.round(era.year_min + ((binIdx + 1) / 10) * span) - 1);
+    this.rangeSelect.emit({ from, to: Math.max(from, to) });
+  }
+
   onWheel(ev: WheelEvent): void {
     const n = this.eras().length;
     if (n === 0) return;
@@ -439,15 +475,56 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     const accel = force - this.vel * 26;
     this.vel += accel * dt;
     this.pos += this.vel * dt;
+
+    // Smooth exponential morphing of the 100 histogram bars when filters change
+    let binsSettled = true;
+    const alpha = 1 - Math.exp(-14 * dt);
+    for (let k = 0; k < this.targetBins.length; k++) {
+      const diff = this.targetBins[k] - this.displayedBins[k];
+      if (Math.abs(diff) > 0.002) {
+        this.displayedBins[k] += diff * alpha;
+        binsSettled = false;
+      } else {
+        this.displayedBins[k] = this.targetBins[k];
+      }
+    }
+
     this.draw();
 
-    if (Math.abs(this.targetPos - this.pos) < 0.0015 && Math.abs(this.vel) < 0.005) {
+    const posSettled =
+      Math.abs(this.targetPos - this.pos) < 0.0015 && Math.abs(this.vel) < 0.005;
+    if (posSettled && binsSettled) {
       this.pos = this.targetPos;
       this.vel = 0;
       this.draw();
     } else {
       this.scheduleLoop();
     }
+  }
+
+  private syncTargetBins(snapImmediate: boolean): void {
+    const list = this.eras();
+    if (list.length === 0) return;
+    const allCounts = list.flatMap((e) => (e.bins && e.bins.length === 10 ? e.bins : new Array(10).fill(e.count)));
+    const maxBin = Math.max(1, ...allCounts);
+    const next = allCounts.map((c) => (c > 0 ? Math.log10(c + 1) / Math.log10(maxBin + 1) : 0));
+    this.targetBins = next;
+    if (snapImmediate || this.displayedBins.length !== next.length) {
+      this.displayedBins = [...next];
+    }
+    this.binsReady = true;
+  }
+
+  private yearToNorm(year: number): number {
+    const list = this.eras();
+    for (let i = 0; i < list.length; i++) {
+      const e = list[i];
+      if (year >= e.year_min && year <= e.year_max) {
+        const span = Math.max(1, e.year_max - e.year_min + 1);
+        return i + Math.max(0, Math.min(1, (year - e.year_min) / span));
+      }
+    }
+    return year < (list[0]?.year_min ?? -4000) ? 0.05 : Math.max(0, list.length - 0.05);
   }
 
   private measureAndDraw(): void {
@@ -482,8 +559,6 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     }
 
     const colW = w / n;
-    const allBinCounts = list.flatMap((e) => (e.bins && e.bins.length > 0 ? e.bins : [e.count]));
-    const maxBinCount = Math.max(1, ...allBinCounts);
     const activeIdx = this.normToIndex(this.pos);
     const hoverIdx = this.hoverNorm !== null ? this.normToIndex(this.hoverNorm) : -1;
     const hoverBinIdx =
@@ -495,9 +570,18 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     const baseY = h - 14;
     const maxBarH = baseY - topPad - 6;
 
-    // Active era paper wash (Linen Wash)
-    ctx.fillStyle = '#f2f0ea';
-    ctx.fillRect(activeIdx * colW, 0, colW, h);
+    // Active era or custom year-slice paper wash (Linen Wash)
+    const isCustomRange =
+      this.activeIndex() < 0 && this.activeFrom() !== null && this.activeTo() !== null;
+    if (isCustomRange) {
+      const x1 = (this.yearToNorm(this.activeFrom()!) / n) * w;
+      const x2 = Math.max(x1 + 6, (this.yearToNorm(this.activeTo()!) / n) * w);
+      ctx.fillStyle = '#f2f0ea';
+      ctx.fillRect(x1, 0, x2 - x1, h);
+    } else {
+      ctx.fillStyle = '#f2f0ea';
+      ctx.fillRect(activeIdx * colW, 0, colW, h);
+    }
 
     if (hoverIdx >= 0 && hoverIdx !== activeIdx) {
       ctx.fillStyle = 'rgba(242, 240, 234, 0.5)';
@@ -507,7 +591,7 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     for (let i = 0; i < n; i++) {
       const era = list[i];
       const x0 = i * colW;
-      const isAct = i === activeIdx;
+      const isAct = !isCustomRange && i === activeIdx;
       const isHov = i === hoverIdx;
 
       if (i > 0) {
@@ -519,8 +603,8 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
         ctx.stroke();
       }
 
-      // Real 10-bin chronological histogram (100 real buckets total)
-      const bins = era.bins && era.bins.length > 0 ? era.bins : [era.count];
+      // Real 10-bin chronological histogram (smoothly morphed when filters change)
+      const bins = era.bins && era.bins.length === 10 ? era.bins : new Array(10).fill(era.count);
       const binCount = bins.length;
       const padX = colW < 56 ? 3 : 6;
       const innerW = Math.max(10, colW - padX * 2);
@@ -528,16 +612,21 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       const barW = Math.max(1.5, Math.min(6, slotW * 0.62));
 
       for (let b = 0; b < binCount; b++) {
-        const count = bins[b] ?? 0;
+        const flatIdx = i * 10 + b;
+        const ratio = this.displayedBins[flatIdx] ?? 0;
         const isHoveredBin = isHov && b === hoverBinIdx;
-        const ratio =
-          count > 0 ? Math.log10(count + 1) / Math.log10(maxBinCount + 1) : 0;
-        const bh = count > 0 ? Math.max(3, Math.round(ratio * maxBarH)) : 1.5;
+        const binYearMid = era.year_min + ((b + 0.5) / 10) * (era.year_max - era.year_min + 1);
+        const inCustom =
+          isCustomRange &&
+          binYearMid >= this.activeFrom()! &&
+          binYearMid <= this.activeTo()!;
+        const inActive = isAct || inCustom;
+        const bh = ratio > 0.005 ? Math.max(3, Math.round(ratio * maxBarH)) : 1.5;
         const bx = x0 + padX + b * slotW + (slotW - barW) / 2;
 
-        if (count === 0) {
-          ctx.fillStyle = isAct ? 'rgba(154, 52, 18, 0.22)' : '#e6e2da';
-        } else if (isAct) {
+        if (ratio <= 0.005) {
+          ctx.fillStyle = inActive ? 'rgba(154, 52, 18, 0.2)' : '#e6e2da';
+        } else if (inActive) {
           ctx.fillStyle = isHoveredBin ? '#7c2d12' : '#9a3412';
         } else if (isHoveredBin) {
           ctx.fillStyle = '#171614';

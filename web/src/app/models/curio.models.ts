@@ -239,6 +239,9 @@ export interface TimelineParams {
   from?: number;
   to?: number;
   source?: string;
+  q?: string;
+  public_domain?: boolean;
+  has_3d?: boolean;
   per_museum?: number;
 }
 
