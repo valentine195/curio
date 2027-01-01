@@ -64,13 +64,19 @@ import { CurioApiService } from '../../services/curio-api.service';
             <a class="triptych" [routerLink]="['/exhibitions', feat.slug]">
               @for (item of feat.cover_items; track item.id) {
                 <div class="tri-frame">
-                  @if (item.primary_image_url) {
+                  @if (item.primary_image_url && !failedImages().has(item.id)) {
                     <img
                       [src]="item.primary_image_url"
                       [alt]="item.primary_alt_text || item.title"
                       loading="eager"
                       decoding="async"
+                      (error)="onImgError(item.id)"
                     />
+                  } @else {
+                    <div class="frame-fallback">
+                      <span class="museum-dot" [class]="item.source_id" aria-hidden="true"></span>
+                      <span class="fallback-title">{{ item.title }}</span>
+                    </div>
                   }
                 </div>
               }
@@ -105,13 +111,19 @@ import { CurioApiService } from '../../services/curio-api.service';
                 <div class="ex-strip">
                   @for (item of ex.cover_items; track item.id) {
                     <div class="strip-frame">
-                      @if (item.primary_image_url) {
+                      @if (item.primary_image_url && !failedImages().has(item.id)) {
                         <img
                           [src]="item.primary_image_url"
                           [alt]="item.primary_alt_text || item.title"
                           loading="lazy"
                           decoding="async"
+                          (error)="onImgError(item.id)"
                         />
+                      } @else {
+                        <div class="frame-fallback">
+                          <span class="museum-dot" [class]="item.source_id" aria-hidden="true"></span>
+                          <span class="fallback-title">{{ item.title }}</span>
+                        </div>
                       }
                     </div>
                   }
@@ -262,6 +274,29 @@ import { CurioApiService } from '../../services/curio-api.service';
     }
 
     .triptych:hover img, .ex-link:hover img { transform: scale(1.02); }
+
+    .frame-fallback {
+      width: 100%;
+      height: 100%;
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+    }
+
+    .fallback-title {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      line-height: 1.25;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
 
     .featured-body {
       display: flex;
@@ -420,6 +455,15 @@ export class ExhibitionsComponent implements OnInit {
   readonly loading = signal<boolean>(true);
   readonly error = signal<string | null>(null);
   readonly tab = signal<'curated' | 'galleries'>('curated');
+  readonly failedImages = signal<Set<string>>(new Set());
+
+  onImgError(id: string): void {
+    this.failedImages.update((prev) => {
+      const next = new Set(prev);
+      next.add(id);
+      return next;
+    });
+  }
 
   readonly featured = computed<ExhibitionSummary | null>(() => {
     const d = this.data();
