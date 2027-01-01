@@ -1,0 +1,220 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4b1ef02eb-842b-49d5-8766-152f79401626",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "VIEW OF A MORNING ROOM INTERIOR",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP6622",
+            "extDescrAccessibility": "A room interior with two brown-draped, white-curtained windows at left and an open door at right. A dog sits at the foot of a central table, where an array of objects is displayed. Behind and partly obscured by the table, a woman wearing a black bonnet sits just to the left of a dark gray fireplace. A mirror hangs above the mantelpiece, which is decorated with a clock flanked by two vases, all in bell jars. In the front of the room on the left, another woman, dressed in a white gown, sits at a dressing table, her image reflected in the mirror.  Additional furnishings include a chest placed between the windows; a sofa, ottoman and chair on the right; and framed drawings hung on the walls.",
+            "guid": "http://n2t.net/ark:/65665/vc9295939c7-b33d-4d55-b19b-398b1950a792",
+            "height": 2192,
+            "id": "media:CHSDM-CHP6622",
+            "idsId": "CHSDM-CHP6622",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2283",
+                "height": 2283,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP6622.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP6622_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP6622_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP6622",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "VIEW OF A MORNING ROOM INTERIOR",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1119",
+            "extDescrAccessibility": "A room interior with two brown-draped, white-curtained windows at left and an open door at right. A dog sits at the foot of a central table, where an array of objects is displayed. Behind and partly obscured by the table, a woman wearing a black bonnet sits just to the left of a dark gray fireplace. A mirror hangs above the mantelpiece, which is decorated with a clock flanked by two vases, all in bell jars. In the front of the room on the left, another woman, dressed in a white gown, sits at a dressing table, her image reflected in the mirror.  Additional furnishings include a chest placed between the windows; a sofa, ottoman and chair on the right; and framed drawings hung on the walls.",
+            "guid": "http://n2t.net/ark:/65665/vc91d014e09-24fb-49a9-b515-d7473412e6f0",
+            "height": 954,
+            "id": "media:CHSDM-CH1119",
+            "idsId": "CHSDM-CH1119",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1500x1118",
+                "height": 1118,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1119.jpg",
+                "width": 1500
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1119_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1119_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1119",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1280
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1938-57-66",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/58862",
+      "title": {
+        "content": "View of a Morning Room Interior",
+        "label": "Title"
+      },
+      "title_sort": "VIEW OF A MORNING ROOM INTERIOR",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Bequest of Erskine Hewitt",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1820\u201325",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1938-57-66",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Unknown",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "A room interior with two brown-draped, white-curtained windows at left and an open door at right. A dog sits at the foot of a central table, where an array of objects is displayed. Behind and partly obscured by the table, a woman wearing a black bonnet sits just to the left of a dark gray fireplace. A mirror hangs above the mantelpiece, which is decorated with a clock flanked by two vases, all in bell jars. In the front of the room on the left, another woman, dressed in a white gown, sits at a dressing table, her image reflected in the mirror. Additional furnishings include a chest placed between the windows; a sofa, ottoman and chair on the right; and framed drawings hung on the walls.",
+          "label": "Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "interiors",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Pen and ink, brush and watercolor on white laid paper",
+          "label": "Medium"
+        },
+        {
+          "content": "20.3 x 27cm (8 x 10 5/8in.)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Frame H x W x D: 39.7 x 50.2 x 2.5 cm (15 5/8 in. x 19 3/4 in. x 1 in.)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Mat: 35.6 x 45.7 cm (14 x 18 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1810s",
+        "1830s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "object_type": [
+        "Interior views",
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ],
+      "usage_flag": [
+        "Unknown"
+      ]
+    }
+  },
+  "docSignature": "ad3236c4e0df8a822b25eee275614c89",
+  "hash": "0b16c29a7ba00fe2d420d50adcd814dd02b0a0b5",
+  "id": "ld1-1643399887910-1643399907027-0",
+  "lastTimeUpdated": 1793443075,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "View of a Morning Room Interior",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1938-57-66",
+  "version": ""
+}

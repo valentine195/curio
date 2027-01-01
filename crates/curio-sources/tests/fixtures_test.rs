@@ -60,10 +60,12 @@ fn assert_common_invariants(source_id: &str, obj: &curio_core::CanonicalObject) 
 }
 
 #[test]
-fn test_all_75_golden_fixtures_normalize_cleanly() {
+fn test_all_150_golden_fixtures_normalize_cleanly() {
     let mut total = 0usize;
 
-    for source_id in ["nasm", "aic", "va", "smg", "cma"] {
+    for source_id in [
+        "nasm", "nmah", "chndm", "nmnh", "aic", "va", "smg", "cma", "met", "mia",
+    ] {
         let connector = build_connector(source_id, 5.0).unwrap();
         let fixtures = load_source_fixtures(source_id);
         let mut normalized = Vec::new();
@@ -87,6 +89,44 @@ fn test_all_75_golden_fixtures_normalize_cleanly() {
                 assert!(
                     normalized.iter().any(|o| !o.has_primary_image),
                     "NASM fixtures must include at least one missing-image object"
+                );
+            }
+            "nmah" => {
+                assert!(
+                    normalized.iter().any(|o| o.has_3d_model),
+                    "NMAH fixtures must include at least one 3D model"
+                );
+                assert!(
+                    normalized.iter().any(|o| o.has_primary_image),
+                    "NMAH fixtures must include items with images"
+                );
+                assert!(
+                    normalized.iter().any(|o| !o.makers.is_empty()),
+                    "NMAH fixtures must include makers"
+                );
+            }
+            "chndm" => {
+                assert!(
+                    normalized.iter().any(|o| o.year_start.is_some_and(|y| y < 0)),
+                    "CHNDM fixtures must include BCE dates"
+                );
+                assert!(
+                    normalized.iter().any(|o| o.has_primary_image),
+                    "CHNDM fixtures must include items with images"
+                );
+                assert!(
+                    normalized.iter().any(|o| !o.makers.is_empty()),
+                    "CHNDM fixtures must include makers"
+                );
+            }
+            "nmnh" => {
+                assert!(
+                    normalized.iter().any(|o| o.has_primary_image),
+                    "NMNH fixtures must include items with images"
+                );
+                assert!(
+                    normalized.iter().any(|o| o.is_public_domain),
+                    "NMNH fixtures must include public-domain items"
                 );
             }
             "aic" => {
@@ -137,11 +177,43 @@ fn test_all_75_golden_fixtures_normalize_cleanly() {
                     "CMA fixtures must include makers"
                 );
             }
+            "met" => {
+                assert!(
+                    normalized.iter().any(|o| o.year_start.is_some_and(|y| y < 0)),
+                    "Met fixtures must include BCE dates"
+                );
+                assert!(
+                    normalized.iter().any(|o| !o.is_public_domain),
+                    "Met fixtures must include non-public-domain items"
+                );
+                assert!(
+                    normalized.iter().any(|o| o.has_primary_image),
+                    "Met fixtures must include items with images"
+                );
+            }
+            "mia" => {
+                assert!(
+                    normalized.iter().any(|o| o.has_3d_model),
+                    "Mia fixtures must include Sketchfab 3D models"
+                );
+                assert!(
+                    normalized.iter().any(|o| o.year_start.is_some_and(|y| y < 0)),
+                    "Mia fixtures must include BCE dates"
+                );
+                assert!(
+                    normalized.iter().any(|o| !o.is_public_domain),
+                    "Mia fixtures must include non-public-domain items"
+                );
+                assert!(
+                    normalized.iter().any(|o| o.has_primary_image),
+                    "Mia fixtures must include items with images"
+                );
+            }
             _ => unreachable!(),
         }
 
         insta::assert_json_snapshot!(format!("{source_id}_fixtures"), normalized);
     }
 
-    assert_eq!(total, 75);
+    assert_eq!(total, 150);
 }

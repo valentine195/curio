@@ -1,0 +1,224 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq46b358a0d-4117-4132-975a-e59ff4630baa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "SHEET FROM A SKETCHBOOK: TRIUMPH OF SILENUS AND TRIUMPH OF BACCHUS AND ARIADNE",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1028",
+            "extDescrAccessibility": "Upper image: Silenus standing in a chariot supported by a Maenad holding the reins of the goats.  Satyrs follow carrying a basketfull of wine.\nLower image: Bacchus and Ariadne are seated in a chariot drawn by panthers.  Satyrs follow it.",
+            "guid": "http://n2t.net/ark:/65665/vc9a1633c1e-8e74-4724-9fbf-3d35931df541",
+            "height": 1280,
+            "id": "media:CHSDM-CH1028",
+            "idsId": "CHSDM-CH1028",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "965x1500",
+                "height": 1500,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1028.jpg",
+                "width": 965
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1028_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1028_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1028",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 823
+          },
+          {
+            "altTextAccessibility": "SHEET FROM A SKETCHBOOK: TRIUMPH OF SILENUS AND TRIUMPH OF BACCHUS AND ARIADNE",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-9661A4F1519D2-000001",
+            "extDescrAccessibility": "Upper image: Silenus standing in a chariot supported by a Maenad holding the reins of the goats.  Satyrs follow carrying a basketfull of wine.\nLower image: Bacchus and Ariadne are seated in a chariot drawn by panthers.  Satyrs follow it.",
+            "guid": "http://n2t.net/ark:/65665/vc98e4d4257-f180-4c8f-afb4-b1ac2ae04e85",
+            "height": 6400,
+            "id": "media:CHSDM-9661A4F1519D2-000001",
+            "idsId": "CHSDM-9661A4F1519D2-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4355x6598",
+                "height": 6598,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-9661A4F1519D2-000001.jpg",
+                "width": 4355
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-9661A4F1519D2-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-9661A4F1519D2-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-9661A4F1519D2-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4224
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1901-39-3357",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/10085",
+      "title": {
+        "content": "Sheet from a Sketchbook: Triumph of Silenus and Triumph of Bacchus and Ariadne",
+        "label": "Title"
+      },
+      "title_sort": "SHEET FROM A SKETCHBOOK: TRIUMPH OF SILENUS AND TRIUMPH OF BACCHUS AND ARIADNE",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Museum purchase through gift of various donors",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1800\u20131802",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1901-39-3357",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Felice Giani, Italian, 1758\u20131823",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Upper image: Silenus standing in a chariot supported by a Maenad holding the reins of the goats. Satyrs follow carrying a basketfull of wine.",
+          "label": "Description"
+        },
+        {
+          "content": "Lower image: Bacchus and Ariadne are seated in a chariot drawn by panthers. Satyrs follow it.",
+          "label": "Description"
+        },
+        {
+          "content": "Caption: ''Trionfo di sileno.'' Caption: ''Trionfo di Bacco e arianna.''??? Inscription*** in brown ink, below each",
+          "label": "Signed"
+        },
+        {
+          "content": "Below upper image in pen and brown ink: Trionfo di Sileno Below lower image in pen and brown ink: Trionfo di Bacco e arianna",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "wallpaper designs",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Pen and brown ink, brush and brown wash over traces of graphite on cream laid paper",
+          "label": "Medium"
+        },
+        {
+          "content": "37.7 x 24.1 cm (14 13/16 x 9 1/2 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Italy",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1800s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "Italy",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Giani, Felice"
+      ],
+      "object_type": [
+        "Design drawings",
+        "Wallpapers",
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Italy"
+      ]
+    }
+  },
+  "docSignature": "6431914b78eb5662a4f8c69e32a9b7d3",
+  "hash": "050e230e525c6053a7733910e44d93225dca1bf9",
+  "id": "ld1-1643399887910-1643399889877-0",
+  "lastTimeUpdated": 1794051351,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Sheet from a Sketchbook: Triumph of Silenus and Triumph of Bacchus and Ariadne",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1901-39-3357",
+  "version": ""
+}

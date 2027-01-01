@@ -1,0 +1,1186 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399930189-1",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/122766",
+    "title": "Drinking Vessel with Banqueting Youths",
+    "object_type": "ceramics (objects)",
+    "display_date": "5th century BC",
+    "year_start": -500,
+    "year_end": -401,
+    "summary": "Shallow circular bowl on pedestal foot; two, squared-loop handles; black ground of Interior with central red-orange decoration showing scene of two youths reclining on couch, one lifting phiale, the other playing a lyre, the scene framed by a circular band of alternating key and checkerboard patterns. Black ground of bowl exterior with red-orange decoration consisting of palmettes surrounding handles; between handles, on either side, tableaus of reveling youths on couches similar to scene in bowl.",
+    "medium": "red-figured earthenware",
+    "dimensions_display": "H x W x D: 11 x 36.5 x 28.2cm (4 5/16 x 14 3/8 x 11 1/8in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "1959-153-2"
+      ],
+      "credit_line": [
+        "Gift of the Heirs of Beatrix Farrand"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "H x W x D: 11 x 36.5 x 28.2cm (4 5/16 x 14 3/8 x 11 1/8in.)"
+      ],
+      "made_in": [
+        "Greece"
+      ],
+      "medium": [
+        "red-figured earthenware"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-3427BC8C68CA2-000001",
+        "iiif_base_url": null,
+        "alt_text": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+        "width": 6720,
+        "height": 4539,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1959-153-2v1MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+        "width": 3520,
+        "height": 3519,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1959-153-2MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+        "width": 4479,
+        "height": 4480,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399893519-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/20638",
+    "title": "Kylix",
+    "object_type": "ceramics (objects)",
+    "display_date": "ca. 440 BC",
+    "year_start": -440,
+    "year_end": -440,
+    "summary": "Research in Progress",
+    "medium": "Glazed terra-cotta",
+    "dimensions_display": "H x W x D: 10 x 32.5 x 26.3 cm (3 15/16 x 12 13/16 x 10 3/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 75,
+    "attributes": {
+      "accession_number": [
+        "1915-11-37"
+      ],
+      "credit_line": [
+        "Gift of Charles W. Gould"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "H x W x D: 10 x 32.5 x 26.3 cm (3 15/16 x 12 13/16 x 10 3/8 in.)"
+      ],
+      "made_in": [
+        "Greece"
+      ],
+      "medium": [
+        "Glazed terra-cotta"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37ver3MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "Kylix",
+        "width": 5120,
+        "height": 3777,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHA2512",
+        "iiif_base_url": null,
+        "alt_text": "Kylix",
+        "width": 1280,
+        "height": 540,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-79AE30998CF12-000001",
+        "iiif_base_url": null,
+        "alt_text": "Kylix",
+        "width": 7040,
+        "height": 4010,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "Kylix",
+        "width": 5440,
+        "height": 3760,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37ver2MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "Kylix",
+        "width": 5440,
+        "height": 4319,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399888110-1",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/5762",
+    "title": "Judith, from the series \"Heroes of the Old Testament\"",
+    "object_type": "prints",
+    "display_date": "ca. 1590",
+    "year_start": 1590,
+    "year_end": 1590,
+    "summary": "Judith stands in the foreground holding aloft the severed head of Holofernes. In her right hand she holds a sword. She is dramatically lit from the left which allows shadows to define her voluminous drapery. In the landscape behind her, there are hills to the left and at right, the tent where Judith is shown killing Holofernes.",
+    "medium": "Engraving on off-white laid paper",
+    "dimensions_display": "26.2 x 16.1 cm (10 5/16 x 6 5/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1896-3-111"
+      ],
+      "credit_line": [
+        "Bequest of George Campbell Cooper"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "26.2 x 16.1 cm (10 5/16 x 6 5/16 in.)"
+      ],
+      "made_in": [
+        "Netherlands"
+      ],
+      "medium": [
+        "Engraving on off-white laid paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Jacob Matham, Netherlandish, 1571–1631",
+        "sort_name": "Jacob Matham, Netherlandish, 1571–1631",
+        "role": "engraver",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Hendrik Goltzius, Netherlandish, 1558 – 1617",
+        "sort_name": "Hendrik Goltzius, Netherlandish, 1558 – 1617",
+        "role": "after",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-E3200BB3F7922-000001",
+        "iiif_base_url": null,
+        "alt_text": "JUDITH, FROM THE SERIES \"HEROES OF THE OLD TESTAMENT\"",
+        "width": 2048,
+        "height": 3200,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "graphic arts",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399889877-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/10085",
+    "title": "Sheet from a Sketchbook: Triumph of Silenus and Triumph of Bacchus and Ariadne",
+    "object_type": "design drawings",
+    "display_date": "1800–1802",
+    "year_start": 1800,
+    "year_end": 1802,
+    "summary": "Upper image: Silenus standing in a chariot supported by a Maenad holding the reins of the goats. Satyrs follow carrying a basketfull of wine.",
+    "medium": "Pen and brown ink, brush and brown wash over traces of graphite on cream laid paper",
+    "dimensions_display": "37.7 x 24.1 cm (14 13/16 x 9 1/2 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1901-39-3357"
+      ],
+      "credit_line": [
+        "Museum purchase through gift of various donors"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "37.7 x 24.1 cm (14 13/16 x 9 1/2 in.)"
+      ],
+      "made_in": [
+        "Italy"
+      ],
+      "medium": [
+        "Pen and brown ink, brush and brown wash over traces of graphite on cream laid paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Felice Giani, Italian, 1758–1823",
+        "sort_name": "Felice Giani, Italian, 1758–1823",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1028",
+        "iiif_base_url": null,
+        "alt_text": "SHEET FROM A SKETCHBOOK: TRIUMPH OF SILENUS AND TRIUMPH OF BACCHUS AND ARIADNE",
+        "width": 823,
+        "height": 1280,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-9661A4F1519D2-000001",
+        "iiif_base_url": null,
+        "alt_text": "SHEET FROM A SKETCHBOOK: TRIUMPH OF SILENUS AND TRIUMPH OF BACCHUS AND ARIADNE",
+        "width": 4224,
+        "height": 6400,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399892742-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/18501",
+    "title": "Piazza del Popolo, Rome",
+    "object_type": "drawings",
+    "display_date": "ca. 1754",
+    "year_start": 1754,
+    "year_end": 1754,
+    "summary": "View across the Piazza del Popolo of the twin churches of S. Maria in Montesanto on the left, and S. Maria dei Miracoli on the right, behind the Obelisk of Ramses II.",
+    "medium": "Pen and ink, brush and gray wash, charcoal on cream laid paper",
+    "dimensions_display": "34.4 x 44.3 cm (13 9/16 x 17 7/16 in.); Mat: 55.9 × 71.1 cm (22 × 28 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1911-28-448"
+      ],
+      "credit_line": [
+        "Purchased for the Museum by the Advisory Council"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "34.4 x 44.3 cm (13 9/16 x 17 7/16 in.)",
+        "Mat: 55.9 × 71.1 cm (22 × 28 in.)"
+      ],
+      "made_in": [
+        "France"
+      ],
+      "medium": [
+        "Pen and ink, brush and gray wash, charcoal on cream laid paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Jean-Baptiste Lallemand, French, 1716 – 1803",
+        "sort_name": "Jean-Baptiste Lallemand, French, 1716 – 1803",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Charles Michel-Ange Challe, French, 1718 – 1778",
+        "sort_name": "Charles Michel-Ange Challe, French, 1718 – 1778",
+        "role": "attributions",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4418",
+        "iiif_base_url": null,
+        "alt_text": "PIAZZA DEL POPOLO, ROME",
+        "width": 3840,
+        "height": 2732,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "architecture",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399892750-1",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/18517",
+    "title": "Design for a Monument Commemorating Systematization of Weights and Measures in France",
+    "object_type": "drawings",
+    "display_date": "1795–1800",
+    "year_start": 1795,
+    "year_end": 1800,
+    "summary": "A series of monuments lined side by side. At the center, Liberty and a tricolor with the inscription \"LIBERTE\" are on top of a pedestal in the shape of a prison tower; laterally are statues representing weights and measurements and columns with attributes referring to science. A snake, topped by an \"X\" is wound around the left column under a lozenge, representing Night: the top of the column is surrounded by a railing and carries a burning-glass; a thermometer and a weather-cock, \"S\" and \"N\" are at the right; the sculptures are shown against the parapet bordering a terrace; behind it rise two cranes, and parts of structures with loggias in Romanesque style.",
+    "medium": "Pen and black ink, brush and gray, red and blue wash on paper, joined at center",
+    "dimensions_display": "21.6 x 47.6cm (8 1/2 x 18 3/4in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1911-28-461"
+      ],
+      "credit_line": [
+        "Purchased for the Museum by the Advisory Council"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "21.6 x 47.6cm (8 1/2 x 18 3/4in.)"
+      ],
+      "made_in": [
+        "France"
+      ],
+      "medium": [
+        "Pen and black ink, brush and gray, red and blue wash on paper, joined at center"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Jean-Jacques Lequeu, French, 1757 – 1826",
+        "sort_name": "Jean-Jacques Lequeu, French, 1757 – 1826",
+        "role": "attributions",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1CAC691F4B9A2-000001",
+        "iiif_base_url": null,
+        "alt_text": "DESIGN FOR A MONUMENT COMMEMORATING SYSTEMATIZATION OF WEIGHTS AND MEASURES IN FRANCE",
+        "width": 5760,
+        "height": 2746,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1056",
+        "iiif_base_url": null,
+        "alt_text": "DESIGN FOR A MONUMENT COMMEMORATING SYSTEMATIZATION OF WEIGHTS AND MEASURES IN FRANCE",
+        "width": 1280,
+        "height": 589,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "architecture",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399892776-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/18570",
+    "title": "Ruin Fantasy",
+    "object_type": "drawings",
+    "display_date": "ca. 1762",
+    "year_start": 1762,
+    "year_end": 1762,
+    "summary": "Statues and columns stand on the top of a city fountain in front of a ruined classical building. A colonade is visible in the background and in the left foreground, a overturned barrel is visible in the shadows. The sheet has additions at top and bottom, and along the left and right sides.",
+    "medium": "Brush and black, gray wash, black chalk on cream laid paper",
+    "dimensions_display": "Overall sheet size with additions: 34.9 x 23.2 cm (13 3/4 x 9 1/8 in.); Mat: 55.9 x 40.6 cm (22 x 16 in.); Original Sheet size: 26.8 x 21.4 cm (10 9/16 x 8 7/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1911-28-505"
+      ],
+      "credit_line": [
+        "Purchased for the Museum by the Advisory Council"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "Overall sheet size with additions: 34.9 x 23.2 cm (13 3/4 x 9 1/8 in.)",
+        "Mat: 55.9 x 40.6 cm (22 x 16 in.)",
+        "Original Sheet size: 26.8 x 21.4 cm (10 9/16 x 8 7/16 in.)"
+      ],
+      "made_in": [
+        "France"
+      ],
+      "medium": [
+        "Brush and black, gray wash, black chalk on cream laid paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Louis-Joseph Le Lorrain, French, 1715–1759",
+        "sort_name": "Louis-Joseph Le Lorrain, French, 1715–1759",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1911-28-505MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "RUIN FANTASY",
+        "width": 4338,
+        "height": 6400,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4377",
+        "iiif_base_url": null,
+        "alt_text": "RUIN FANTASY",
+        "width": 2897,
+        "height": 4160,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CB3E9C737E442-000001",
+        "iiif_base_url": null,
+        "alt_text": "RUIN FANTASY",
+        "width": 3749,
+        "height": 5440,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "architecture",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399892888-1",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/18865",
+    "title": "Two Studies of Women Standing behind Railing, Looking at the Launching of Dories, Cullercoats, England",
+    "object_type": "seascapes",
+    "display_date": "1881",
+    "year_start": 1881,
+    "year_end": 1881,
+    "summary": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach. Framing lines. In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+    "medium": "Pen and brown ink on off-white wove paper",
+    "dimensions_display": "19.9 x 17.9 cm (7 13/16 x 7 1/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1912-12-16"
+      ],
+      "credit_line": [
+        "Gift of Charles Savage Homer, Jr."
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "19.9 x 17.9 cm (7 13/16 x 7 1/16 in.)"
+      ],
+      "made_in": [
+        "USA"
+      ],
+      "medium": [
+        "Pen and brown ink on off-white wove paper"
+      ],
+      "place_depicted": [
+        "Cullercoats, England"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Winslow Homer, American, 1836–1910",
+        "sort_name": "Winslow Homer, American, 1836–1910",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-18865_02-000001",
+        "iiif_base_url": null,
+        "alt_text": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+        "width": 4379,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-18865_03-000001",
+        "iiif_base_url": null,
+        "alt_text": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+        "width": 4356,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH103",
+        "iiif_base_url": null,
+        "alt_text": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+        "width": 1225,
+        "height": 1280,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH104",
+        "iiif_base_url": null,
+        "alt_text": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+        "width": 1160,
+        "height": 1280,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-A871245A12902-000001",
+        "iiif_base_url": null,
+        "alt_text": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+        "width": 2941,
+        "height": 3200,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399892980-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/19042",
+    "title": "Fishermen Beaching a Dory, Cullercoats, England",
+    "object_type": "seascapes",
+    "display_date": "1881",
+    "year_start": 1881,
+    "year_end": 1881,
+    "summary": "Horizontal view of five fishermen shown beaching a boat on a four- wheeled truck, in the foreground, with sailboats on the sea indicated in the background.",
+    "medium": "Charcoal, black and white chalk on cream wove paper",
+    "dimensions_display": "17.6 x 30 cm (6 15/16 x 11 13/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1912-12-41"
+      ],
+      "credit_line": [
+        "Gift of Charles Savage Homer, Jr."
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "17.6 x 30 cm (6 15/16 x 11 13/16 in.)"
+      ],
+      "made_in": [
+        "Cullercoats, England"
+      ],
+      "medium": [
+        "Charcoal, black and white chalk on cream wove paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Winslow Homer, American, 1836–1910",
+        "sort_name": "Winslow Homer, American, 1836–1910",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-19042_02-000001",
+        "iiif_base_url": null,
+        "alt_text": "FISHERMEN BEACHING A DORY, CULLERCOATS, ENGLAND",
+        "width": 7360,
+        "height": 4438,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-8DA805478DD92-000001",
+        "iiif_base_url": null,
+        "alt_text": "FISHERMEN BEACHING A DORY, CULLERCOATS, ENGLAND",
+        "width": 5120,
+        "height": 3170,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399894546-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23310",
+    "title": "Nightfall near Olana",
+    "object_type": "drawings",
+    "display_date": "August 1872",
+    "year_start": 1872,
+    "year_end": 1872,
+    "summary": "Landscape and atmosphere sketch showing a view of a vividly-illuminated pink cloud after sunset near the artist's New York estate, known as Olana. In the lower right corner, the tops of several nearby trees are visible, highlighted in a deep, saturated green. Beside them, heavily wooded hilltops are also shown along the lower margin. Dominating the composition at center, a puffy cumulus cloud catches the fiery pink light of the setting sun on its left edge, which grows fainter and darker as it extends across the cloud. At left, the sky is rendered in a deep shade of brownish purple, while at right, it is a deep, saturated, and dark greenish blue. The same paint tone is used to outline the right contour of the central cloud, figuring the cloud as a canvas that reflects the light around it. The paint is loosely and masterfully handled for a convincing illusionistic effect of light and color.",
+    "medium": "Brush and oil on tan paperboard",
+    "dimensions_display": "24.3 × 35.6 cm (9 9/16 × 14 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1917-4-587"
+      ],
+      "credit_line": [
+        "Gift of Louis P. Church"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "24.3 × 35.6 cm (9 9/16 × 14 in.)"
+      ],
+      "made_in": [
+        "Hudson, New York, USA"
+      ],
+      "medium": [
+        "Brush and oil on tan paperboard"
+      ],
+      "place_depicted": [
+        "Hudson, New York, USA"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Frederic Edwin Church, American, 1826–1900",
+        "sort_name": "Frederic Edwin Church, American, 1826–1900",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-23310_01-000001",
+        "iiif_base_url": null,
+        "alt_text": "NIGHTFALL NEAR OLANA",
+        "width": 6400,
+        "height": 4508,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4461",
+        "iiif_base_url": null,
+        "alt_text": "NIGHTFALL NEAR OLANA",
+        "width": 2240,
+        "height": 1539,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "landscapes",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399895217-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/24033",
+    "title": "Girl Shelling Peas",
+    "object_type": "paintings",
+    "display_date": "ca. 1873",
+    "year_start": 1873,
+    "year_end": 1873,
+    "summary": "Horizontal view of a porch with a girl, facing right and looking down at bowl held in her lap, seated at left middle ground; at right middle ground outside edge of porch filled with boxes, dog house, bench covered with plants etc. is visible. A door behind her in far wall gives a view of the distant sky in background.",
+    "medium": "Brush and oil paint on canvas",
+    "dimensions_display": "31.1 × 43.6 cm (12 1/4 × 17 3/16 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1918-20-12"
+      ],
+      "credit_line": [
+        "Gift of Mrs. Charles Savage Homer, Jr."
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "31.1 × 43.6 cm (12 1/4 × 17 3/16 in.)"
+      ],
+      "made_in": [
+        "USA"
+      ],
+      "medium": [
+        "Brush and oil paint on canvas"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Winslow Homer, American, 1836–1910",
+        "sort_name": "Winslow Homer, American, 1836–1910",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-24033_01-000001",
+        "iiif_base_url": null,
+        "alt_text": "GIRL SHELLING PEAS",
+        "width": 4160,
+        "height": 2957,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1373",
+        "iiif_base_url": null,
+        "alt_text": "GIRL SHELLING PEAS",
+        "width": 1280,
+        "height": 907,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399902660-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/44814",
+    "title": "Sidewall",
+    "object_type": "fill papers",
+    "display_date": "ca. 1780",
+    "year_start": 1780,
+    "year_end": 1780,
+    "summary": "Design simulating ribbon-like brocade, with vertical stripes of white line-work and vertical rows of pink flowers, singly and in sprays. Vertical rectangle.",
+    "medium": "Block-printed on handmade paper",
+    "dimensions_display": "H x W: 64 x 55 cm (25 3/16 x 21 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1931-45-25"
+      ],
+      "credit_line": [
+        "Gift of Eleanor and Sarah Hewitt"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "H x W: 64 x 55 cm (25 3/16 x 21 5/8 in.)"
+      ],
+      "made_in": [
+        "France"
+      ],
+      "medium": [
+        "Block-printed on handmade paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Jean-Baptiste Réveillon, French, 1725–1811",
+        "sort_name": "Jean-Baptiste Réveillon, French, 1725–1811",
+        "role": "attributed to",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-9B05B3657B212-000001",
+        "iiif_base_url": null,
+        "alt_text": "Sidewall",
+        "width": 4225,
+        "height": 4800,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH521",
+        "iiif_base_url": null,
+        "alt_text": "Sidewall",
+        "width": 1090,
+        "height": 1280,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399907027-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/58862",
+    "title": "View of a Morning Room Interior",
+    "object_type": "interior views",
+    "display_date": "ca. 1820–25",
+    "year_start": 1820,
+    "year_end": 1825,
+    "summary": "A room interior with two brown-draped, white-curtained windows at left and an open door at right. A dog sits at the foot of a central table, where an array of objects is displayed. Behind and partly obscured by the table, a woman wearing a black bonnet sits just to the left of a dark gray fireplace. A mirror hangs above the mantelpiece, which is decorated with a clock flanked by two vases, all in bell jars. In the front of the room on the left, another woman, dressed in a white gown, sits at a dressing table, her image reflected in the mirror. Additional furnishings include a chest placed between the windows; a sofa, ottoman and chair on the right; and framed drawings hung on the walls.",
+    "medium": "Pen and ink, brush and watercolor on white laid paper",
+    "dimensions_display": "20.3 x 27cm (8 x 10 5/8in.); Frame H x W x D: 39.7 x 50.2 x 2.5 cm (15 5/8 in. x 19 3/4 in. x 1 in.); Mat: 35.6 x 45.7 cm (14 x 18 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1938-57-66"
+      ],
+      "credit_line": [
+        "Bequest of Erskine Hewitt"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "20.3 x 27cm (8 x 10 5/8in.)",
+        "Frame H x W x D: 39.7 x 50.2 x 2.5 cm (15 5/8 in. x 19 3/4 in. x 1 in.)",
+        "Mat: 35.6 x 45.7 cm (14 x 18 in.)"
+      ],
+      "made_in": [
+        "France"
+      ],
+      "medium": [
+        "Pen and ink, brush and watercolor on white laid paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Unknown",
+        "sort_name": "Unknown",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP6622",
+        "iiif_base_url": null,
+        "alt_text": "VIEW OF A MORNING ROOM INTERIOR",
+        "width": 2880,
+        "height": 2192,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1119",
+        "iiif_base_url": null,
+        "alt_text": "VIEW OF A MORNING ROOM INTERIOR",
+        "width": 1280,
+        "height": 954,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399914362-0",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/75222",
+    "title": "Sampler",
+    "object_type": "embroidery (visual works)",
+    "display_date": "1830",
+    "year_start": 1830,
+    "year_end": 1830,
+    "summary": "Nearly square sampler embroidered in soft shades of browns, blues, greens, and yellow on a natural linen ground. The field contains three alphabets, a set of numerals, a verse and inscription. At the bottom, a view delicately rendered in embroidery and watercolor of the Charlestown Neck House. On three sides, a deep border of rose garlands caught up with bows of blue ribbon at the upper corners.",
+    "medium": "Medium: silk embroidery, linen foundation, watercolor paint Technique: embroidered in cross, satin, and stem stitches and French knots on plain weave foundation Label: linen embroidered with silk in cross, satin, and stem stitches and French knots, with watercolor paint",
+    "dimensions_display": "H x W: 69.2 x 65.1 cm (27 1/4 x 25 5/8 in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1941-69-160"
+      ],
+      "credit_line": [
+        "Bequest of Mrs. Henry E. Coe"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "H x W: 69.2 x 65.1 cm (27 1/4 x 25 5/8 in.)"
+      ],
+      "made_in": [
+        "Charlestown, Massachusetts, USA"
+      ],
+      "medium": [
+        "Medium: silk embroidery, linen foundation, watercolor paint Technique: embroidered in cross, satin, and stem stitches and French knots on plain weave foundation Label: linen embroidered with silk in cross, satin, and stem stitches and French knots, with watercolor paint"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Lucy D. Stickney, American, 1818 - 1902",
+        "sort_name": "Lucy D. Stickney, American, 1818 - 1902",
+        "role": "embroiderer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1941-69-160MattFlynn",
+        "iiif_base_url": null,
+        "alt_text": "Sampler",
+        "width": 6400,
+        "height": 6400,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH378",
+        "iiif_base_url": null,
+        "alt_text": "Sampler",
+        "width": 1178,
+        "height": 1280,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "chndm",
+    "external_id": "ld1-1643399887910-1643399942818-1",
+    "source_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/148398",
+    "title": "The Riverside",
+    "object_type": "friezes (ornamental areas)",
+    "display_date": "1905–15",
+    "year_start": 1905,
+    "year_end": 1915,
+    "summary": "Landscape frieze, with two clusters of trees in foreground, and large clusters of trees in background, printed in silhouette. Printed in shades of greens and browns on ground that shades from light yellow at top to green at bottom.",
+    "medium": "Machine-printed on paper",
+    "dimensions_display": "H x W: 75 x 49 cm (29 1/2 x 19 5/16in.)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1971-58-47"
+      ],
+      "credit_line": [
+        "Gift of Philadelphia Museum of Art"
+      ],
+      "data_source": [
+        "Cooper Hewitt, Smithsonian Design Museum"
+      ],
+      "dimensions": [
+        "H x W: 75 x 49 cm (29 1/2 x 19 5/16in.)"
+      ],
+      "made_in": [
+        "USA"
+      ],
+      "medium": [
+        "Machine-printed on paper"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Becker, Smith & Page, Inc., founded 1899",
+        "sort_name": "Becker, Smith & Page, Inc., founded 1899",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH627",
+        "iiif_base_url": null,
+        "alt_text": "THE RIVERSIDE",
+        "width": 1280,
+        "height": 810,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-148398_01-000001",
+        "iiif_base_url": null,
+        "alt_text": "THE RIVERSIDE",
+        "width": 6080,
+        "height": 4029,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": []
+  }
+]

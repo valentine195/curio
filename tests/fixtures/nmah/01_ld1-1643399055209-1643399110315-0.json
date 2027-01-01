@@ -1,0 +1,575 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746ab-7128-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-90-13700",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746bd-b15b-704b-e053-15f76fa0b4fa",
+            "height": 2880,
+            "id": "media:NMAH-90-13700",
+            "idsId": "NMAH-90-13700",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "1915x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-90-13700.tif",
+                "width": 1915
+              },
+              {
+                "dimensions": "1915x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-90-13700.jpg",
+                "width": 1915
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-90-13700_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-90-13700_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-90-13700&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1838
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2015-7738-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746bc-0e74-704b-e053-15f76fa0b4fa",
+            "height": 5665,
+            "id": "media:NMAH-JN2015-7738-000001",
+            "idsId": "NMAH-JN2015-7738-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7762x5725",
+                "height": 5725,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2015-7738-000001.jpg",
+                "width": 7762
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2015-7738-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2015-7738-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2015-7738-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7680
+          },
+          {
+            "content": "https://3d-api.si.edu/voyager/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850",
+            "id": "3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850",
+            "resources": [
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-150k-4096_std.glb",
+                "name": "Sunstone Capital: Sunstone Capital: Top",
+                "title": "Sunstone Capital: Sunstone Capital: Top (Low resolution 3D mesh, glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/resources/Sunstone_Capital-150k-4096_std.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": true,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-100k-2048_std_draco.glb",
+                "name": "Sunstone Capital: Sunstone Capital: Top",
+                "title": "Sunstone Capital: Sunstone Capital: Top (Low resolution 3D mesh, glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/resources/Sunstone_Capital-100k-2048_std_draco.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "usdz",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "usdz",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "iOS AR model",
+                "filename": "Sunstone_Capital-100k-2048_std.usdz",
+                "name": "Sunstone Capital: Sunstone Capital: Top",
+                "title": "Sunstone Capital: Sunstone Capital: Top (iOS AR model 3D mesh, usdz, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/resources/Sunstone_Capital-100k-2048_std.usdz"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Full resolution",
+                "filename": "Sunstone_Capital-full_resolution-obj_std.zip",
+                "name": "Sunstone Capital: Sunstone Capital: Top",
+                "title": "Sunstone Capital: Sunstone Capital: Top (Full resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/resources/Sunstone_Capital-full_resolution-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "gltf",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-150k-4096-gltf_std.zip",
+                "name": "Sunstone Capital: Sunstone Capital: Top",
+                "title": "Sunstone Capital: Sunstone Capital: Top (Low resolution 3D mesh, gltf, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/resources/Sunstone_Capital-150k-4096-gltf_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-150k-4096-obj_std.zip",
+                "name": "Sunstone Capital: Sunstone Capital: Top",
+                "title": "Sunstone Capital: Sunstone Capital: Top (Low resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/resources/Sunstone_Capital-150k-4096-obj_std.zip"
+              }
+            ],
+            "thumbnail": "https://3d-api.si.edu/content/document/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850/Sunstone_Capital-image-thumb.jpg",
+            "type": "3d_voyager",
+            "usage": {
+              "access": "CC0",
+              "codes": "",
+              "text": ""
+            },
+            "voyagerId": "3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850"
+          },
+          {
+            "content": "https://3d-api.si.edu/voyager/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19",
+            "id": "3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19",
+            "resources": [
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-150k-4096_std.glb",
+                "name": "Sunstone Capital: Sunstone Capital: Base",
+                "title": "Sunstone Capital: Sunstone Capital: Base (Low resolution 3D mesh, glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/resources/Sunstone_Capital-150k-4096_std.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": true,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-100k-2048_std_draco.glb",
+                "name": "Sunstone Capital: Sunstone Capital: Base",
+                "title": "Sunstone Capital: Sunstone Capital: Base (Low resolution 3D mesh, glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/resources/Sunstone_Capital-100k-2048_std_draco.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "usdz",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "usdz",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "iOS AR model",
+                "filename": "Sunstone_Capital-100k-2048_std.usdz",
+                "name": "Sunstone Capital: Sunstone Capital: Base",
+                "title": "Sunstone Capital: Sunstone Capital: Base (iOS AR model 3D mesh, usdz, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/resources/Sunstone_Capital-100k-2048_std.usdz"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Full resolution",
+                "filename": "Sunstone_Capital-full_resolution-obj_std.zip",
+                "name": "Sunstone Capital: Sunstone Capital: Base",
+                "title": "Sunstone Capital: Sunstone Capital: Base (Full resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/resources/Sunstone_Capital-full_resolution-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "gltf",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-150k-4096-gltf_std.zip",
+                "name": "Sunstone Capital: Sunstone Capital: Base",
+                "title": "Sunstone Capital: Sunstone Capital: Base (Low resolution 3D mesh, gltf, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/resources/Sunstone_Capital-150k-4096-gltf_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  }
+                ],
+                "category": "Low resolution",
+                "filename": "Sunstone_Capital-150k-4096-obj_std.zip",
+                "name": "Sunstone Capital: Sunstone Capital: Base",
+                "title": "Sunstone Capital: Sunstone Capital: Base (Low resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/resources/Sunstone_Capital-150k-4096-obj_std.zip"
+              }
+            ],
+            "thumbnail": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/Sunstone_Capital-image-thumb.jpg",
+            "type": "3d_voyager",
+            "usage": {
+              "access": "CC0",
+              "codes": "",
+              "text": ""
+            },
+            "voyagerId": "3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19"
+          }
+        ],
+        "mediaCount": 4
+      },
+      "record_ID": "nmah_1110405",
+      "title": {
+        "content": "Sunstone Capital",
+        "label": "Title"
+      },
+      "title_sort": "SUNSTONE CAPITAL",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1846",
+          "label": "Date made"
+        },
+        {
+          "content": "1844",
+          "label": "associated dates"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1989.0453.01a",
+          "label": "ID Number"
+        },
+        {
+          "content": "1989.0453.01a",
+          "label": "catalog number"
+        },
+        {
+          "content": "1989.0453",
+          "label": "accession number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Weeks, William",
+          "label": "architect"
+        },
+        {
+          "content": "Church of Jesus Christ of Latter-day Saints",
+          "label": "associated institution"
+        },
+        {
+          "content": "Smith, Joseph",
+          "label": "associated person"
+        },
+        {
+          "content": "Weeks, William",
+          "label": "maker"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Members of the Church of Jesus Christ of Latter Day Saints founded the town of Nauvoo, Illinois in 1839 and finished construction of their elaborate temple in 1846. Initially welcomed by the Illinois General Assembly, growing anti-Mormonism and the 1844 murder of leader Joseph Smith drove them to abandon the town less than three years after completing the temple.",
+          "label": "Description"
+        },
+        {
+          "content": "This celestial limestone carving was one of thirty that adorned the grand temple at Nauvoo, which was destroyed by a fire (possibly due to arson) in 1848 and tornado-force winds in 1850.",
+          "label": "Description"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "capital",
+          "label": "Object Name"
+        },
+        {
+          "content": "capital, part of",
+          "label": "Object Name"
+        },
+        {
+          "content": "capitol, part of",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "limestone (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "white (overall color)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "capital, part of (1989.0453.01a): 38 1/4 in x 62 3/8 in x 21 in; 97.155 cm x 158.4325 cm x 53.34 cm",
+          "label": "Measurements"
+        },
+        {
+          "content": "sunstone (two sections assembled): 54 in x 71 3/4 in x 20 3/8 in; 137.16 cm x 182.245 cm x 51.7525 cm",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States: Illinois, Nauvoo",
+          "label": "Place Made"
+        },
+        {
+          "content": "United States: Illinois, Nauvoo",
+          "label": "associated place"
+        }
+      ],
+      "publisher": [
+        {
+          "content": "Ancestry's Red Book",
+          "label": "Related Publication"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Home and Community Life: Religion",
+          "label": "See more items in"
+        },
+        {
+          "content": "Cultures & Communities",
+          "label": "See more items in"
+        },
+        {
+          "content": "Family & Social Life",
+          "label": "See more items in"
+        },
+        {
+          "content": "Engineering, Building, and Architecture",
+          "label": "See more items in"
+        },
+        {
+          "content": "Religion",
+          "label": "See more items in"
+        }
+      ],
+      "title": [
+        {
+          "content": "Sunstone from Mormon Temple",
+          "label": "Title"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Prejudice",
+          "label": "Subject"
+        },
+        {
+          "content": "Architecture",
+          "label": "Subject"
+        },
+        {
+          "content": "Migration",
+          "label": "Subject"
+        },
+        {
+          "content": "Latter Day Saints",
+          "label": "Subject"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1840s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Illinois",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Nauvoo",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "40.55",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-91.3833",
+                "type": "decimal"
+              }
+            }
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "40.55",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-91.3833",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Church of Jesus Christ of Latter-day Saints",
+        "Weeks, William",
+        "Smith, Joseph"
+      ],
+      "object_type": [
+        "capital, part of",
+        "Capitals (column components)",
+        "capitol, part of"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Nauvoo",
+        "United States",
+        "Illinois"
+      ],
+      "topic": [
+        "Engineering",
+        "Emigration and immigration",
+        "Discrimination",
+        "Architecture",
+        "Social life and customs",
+        "Latter Day Saints",
+        "Migrations",
+        "Religion",
+        "Family"
+      ]
+    }
+  },
+  "docSignature": "a00e3f970d2347f2e391e1a123472205",
+  "hash": "046d02fd08299e08e7b59dae54ad6b7adab1ba30",
+  "id": "ld1-1643399055209-1643399110315-0",
+  "lastTimeUpdated": 1793265709,
+  "linkedId": "",
+  "timestamp": 1663781939,
+  "title": "Sunstone Capital",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_1110405",
+  "version": ""
+}

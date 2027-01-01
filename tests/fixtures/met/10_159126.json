@@ -1,0 +1,78 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2009.300.58",
+  "accessionYear": "2009",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/es/original/22.1752_back_CP4.jpg"
+  ],
+  "artistAlphaSort": "Velasco, Alejandro",
+  "artistBeginDate": "",
+  "artistDisplayBio": "Spanish",
+  "artistDisplayName": "Alejandro Velasco",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "Spanish",
+  "artistPrefix": "",
+  "artistRole": "Department Store",
+  "artistSuffix": "",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Outerwear-Menswear",
+  "constituents": [
+    {
+      "constituentID": 29279,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Alejandro Velasco",
+      "role": "Department Store"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Museum Expedition 1922, Robert B. Woodward Memorial Fund, 1922",
+  "culture": "",
+  "department": "European Sculpture and Decorative Arts",
+  "dimensions": "Length at CB: 36 in. (91.4 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Length": 91.440186
+      },
+      "elementName": "Length at CB"
+    }
+  ],
+  "medium": "silk, metallic, glass, cotton",
+  "metadataDate": "2026-10-10T04:49:47.847Z",
+  "objectBeginDate": 1876,
+  "objectDate": "fourth quarter 19th century",
+  "objectEndDate": 1899,
+  "objectID": 159126,
+  "objectName": "Toreador cape",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/159126",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/22.1752_front_CP4.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/22.1752_front_CP4.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": null,
+  "title": "Toreador cape"
+}

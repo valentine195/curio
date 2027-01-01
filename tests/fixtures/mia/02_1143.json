@@ -1,0 +1,49 @@
+{
+  "Cache_Location": "001000\\100\\40\\1143",
+  "Primary_RenditionNumber": "mia_609640.jpg",
+  "Rights_Image_Display": "Full",
+  "accession_number": "50.46.81",
+  "artist": "China",
+  "artist_alt_names": [
+    "China"
+  ],
+  "classification": "Metalwork",
+  "continent": "Asia",
+  "country": "China",
+  "creditline": "Bequest of Alfred F. Pillsbury",
+  "curator_approved": 0,
+  "dated": "11th century BCE",
+  "department": "Asian Art",
+  "dimension": "8 9/16 \u00d7 6 5/8 \u00d7 5 1/4 in., 6.8 lb. (21.7 \u00d7 16.9 \u00d7 13.4 cm, 3.1 kg)",
+  "dynasty": "Late Shang dynasty",
+  "highlights": 0,
+  "id": 1143,
+  "image": "valid",
+  "image_height": 5964,
+  "image_width": 7760,
+  "inscription": "Inscription",
+  "medium": "Bronze",
+  "mtime": "2026-10-16T00:00:41.778Z",
+  "nationality": "Chinese",
+  "object_name": "Vessel",
+  "object_title_html": "<i>Fangding</i> food vessel",
+  "public_access": 1,
+  "recent": 0,
+  "related:3dmodels": [
+    {
+      "_id": "1143",
+      "link": "https://sketchfab.com/models/aae4f51f1c874a0dad5f59eec2340811",
+      "objectId": "1143",
+      "thumb": "https://dg5bepmjyhz9h.cloudfront.net/urls/aae4f51f1c874a0dad5f59eec2340811/dist/thumbnails/cc0f82a02b4847fbac9a231eb7d6a98e/50x50.jpeg",
+      "title": "Fangding (Chinese food vessel)",
+      "type": "3d"
+    }
+  ],
+  "rights_type": "Public Domain",
+  "role": "Artist",
+  "room": "G214",
+  "see_also": [],
+  "sort_number": "50    46   81",
+  "text": "This fangding, or \u201csquared ding, \u201d shows an interesting development in ding design as the decoration tends toward the abstract\u2014possibly influenced by textile design of the time. Long-tailed birds flank the short flanges forming the central ridge of a rudimentary taotie mask. Notably, all the linear patterns on this small vessel have been filled with a black carbon-based substance, to emphasize the graphic designs.",
+  "title": "Fangding food vessel"
+}

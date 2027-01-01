@@ -1,0 +1,244 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a1-73f8-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "content": "https://3d-api.si.edu/voyager/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7",
+            "id": "3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7",
+            "resources": [
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "usdz",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "usdz",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 5390375
+                  }
+                ],
+                "category": "iOS AR model",
+                "filename": "CS_306101_002-150k.usdz",
+                "name": "shirtwaist",
+                "title": "shirtwaist (iOS AR model 3D mesh, usdz, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/resources/CS_306101_002-150k.usdz"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 9510024
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "CS_306101_002-100k-4096_std.glb",
+                "name": "shirtwaist",
+                "title": "shirtwaist (Low Resolution 3D mesh, glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/resources/CS_306101_002-100k-4096_std.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": true,
+                    "FILE_TYPE": "draco compressed glb",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "draco compressed glb",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 7262328
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "CS_306101_002-100k-4096_std_draco.glb",
+                "name": "shirtwaist",
+                "title": "shirtwaist (Low Resolution 3D mesh, draco compressed glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/resources/CS_306101_002-100k-4096_std_draco.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 9308239
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "CS_306101_002-100k-4096-obj_std.zip",
+                "name": "shirtwaist",
+                "title": "shirtwaist (Low Resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/resources/CS_306101_002-100k-4096-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 787193292
+                  }
+                ],
+                "category": "Full Resolution",
+                "filename": "CS_306101_002-full_resolution-obj_std.zip",
+                "name": "shirtwaist",
+                "title": "shirtwaist (Full Resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/resources/CS_306101_002-full_resolution-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "gltf",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 8960236
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "CS_306101_002-100k-4096-gltf_std.zip",
+                "name": "shirtwaist",
+                "title": "shirtwaist (Low Resolution 3D mesh, gltf, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/resources/CS_306101_002-100k-4096-gltf_std.zip"
+              }
+            ],
+            "thumbnail": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/scene-image-thumb.jpg",
+            "type": "3d_voyager",
+            "usage": {
+              "access": "CC0",
+              "codes": "",
+              "text": ""
+            },
+            "voyagerId": "3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7"
+          }
+        ],
+        "mediaCount": 1
+      },
+      "record_ID": "nmah_368509",
+      "title": {
+        "content": "shirtwaist",
+        "label": "Object Name"
+      },
+      "title_sort": "SHIRTWAIST",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1901 - 1911",
+          "label": "Date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "CS.306101.002",
+          "label": "ID Number"
+        },
+        {
+          "content": "306101.002",
+          "label": "catalog number"
+        },
+        {
+          "content": "306101",
+          "label": "accession number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "Shirtwaist",
+          "label": "Object Name"
+        },
+        {
+          "content": "Shirtwaist; Upper Body; Main Dress; Female",
+          "label": "Other Terms"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "overall, flat: 66 cm x 91 cm; 25 31/32 in x 35 13/16 in",
+          "label": "Measurements"
+        },
+        {
+          "content": "part, armpit to cuff: 49 cm; 19 9/32 in",
+          "label": "Measurements"
+        },
+        {
+          "content": "overall, mounted: 20 in x 20 1/2 in x 11 in; 50.8 cm x 52.07 cm x 27.94 cm",
+          "label": "Measurements"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Home and Community Life: Costume",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1910s"
+      ],
+      "object_type": [
+        "Shirtwaist",
+        "Shirtwaist; Upper Body; Main Dress; Female"
+      ],
+      "online_media_type": [
+        "Images"
+      ]
+    }
+  },
+  "docSignature": "4f5b6898fe358cb124ae160a9f702436",
+  "hash": "040de584198cd4b4b854bce22e5dfe422cee527d",
+  "id": "ld1-1643398853934-1643398855409-1",
+  "lastTimeUpdated": 1793266036,
+  "linkedId": "",
+  "timestamp": 1663781971,
+  "title": "shirtwaist",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_368509",
+  "version": ""
+}

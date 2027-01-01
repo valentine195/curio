@@ -1,0 +1,263 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746b3-8570-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q066489",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b7-7abc-704b-e053-15f76fa0b4fa",
+            "height": 2880,
+            "id": "media:NMAH-AHB2014q066489",
+            "idsId": "NMAH-AHB2014q066489",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4000x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q066489.jpg",
+                "width": 4000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q066489_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q066489_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q066489&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3840
+          }
+        ],
+        "mediaCount": 1
+      },
+      "record_ID": "nmah_316227",
+      "title": {
+        "content": "Flints",
+        "label": "Title"
+      },
+      "title_sort": "FLINTS",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of John Brenton Copp",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1825 - 1875",
+          "label": "date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "DL.006511",
+          "label": "ID Number"
+        },
+        {
+          "content": "6511",
+          "label": "catalog number"
+        },
+        {
+          "content": "28810",
+          "label": "accession number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Copp Family",
+          "label": "user"
+        }
+      ],
+      "notes": [
+        {
+          "content": "The Copp family of Stonington, Connecticut owned these three gun-flints for flintlock rifles. In a flintlock rifle, a wedge-shaped flint would be held in the jaw of the hammer. Once cocked, the trigger pull propels the hammer forward, the flint strikes the steel frizzen, simultaneously creating a spark and opening the pan to reveal the gunpowder. The spark ignites the gunpowder, firing the rifle.",
+          "label": "Description"
+        },
+        {
+          "content": "The Copp Collection contains a variety of household objects that the Copp family of Connecticut used from around 1700 until the mid-1800s. Part of the Puritan Great Migration from England to Boston, the family eventually made their home in New London County, Connecticut, where their textiles, clothes, utensils, ceramics, books, bibles, and letters provide a vivid picture of daily life. More of the collection from the Division of Home and Community Life can be viewed by searching accession number 28810.",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "flints",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "flint (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "paper (backing material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 1/2 in x 4 in x 6 in; 1.27 cm x 10.16 cm x 15.24 cm",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United Kingdom: England",
+          "label": "place made"
+        },
+        {
+          "content": "United States: Connecticut, Stonington",
+          "label": "place used"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Home and Community Life: Domestic Life",
+          "label": "See more items in"
+        },
+        {
+          "content": "Copp Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Domestic Furnishings",
+          "label": "See more items in"
+        }
+      ],
+      "title": [
+        {
+          "content": "Gun Flints",
+          "label": "Title"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Lighting",
+          "label": "Subject"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1870s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United Kingdom",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "England",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Connecticut",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Stonington",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "53",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-2",
+                "type": "decimal"
+              }
+            }
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "41.3333",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-71.9",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Copp Family"
+      ],
+      "object_type": [
+        "flints"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States",
+        "Connecticut",
+        "England",
+        "United Kingdom",
+        "Stonington"
+      ],
+      "topic": [
+        "Copp Collection",
+        "Lighting",
+        "Furnishings"
+      ]
+    }
+  },
+  "docSignature": "513d9bcdb2805135298cfee72b45607f",
+  "hash": "0736cc5aee0340a4fc15f94fff58d2c884851496",
+  "id": "ld1-1643398853934-1643398856565-1",
+  "lastTimeUpdated": 1793266036,
+  "linkedId": "",
+  "timestamp": 1663781971,
+  "title": "Flints",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_316227",
+  "version": ""
+}

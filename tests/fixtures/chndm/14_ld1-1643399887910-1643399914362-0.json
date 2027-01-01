@@ -1,0 +1,272 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4cae5c890-679b-441d-8040-71701ae05d2b",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1941-69-160MattFlynn",
+            "extDescrAccessibility": "Nearly square sampler embroidered in soft shades of browns, blues, greens, and yellow on a natural linen ground. The field contains three alphabets, a set of numerals, a verse and inscription.  At the bottom, a view delicately rendered in embroidery and watercolor of the Charlestown Neck House. On three sides, a deep border of rose garlands caught up with bows of blue ribbon at the upper corners.\n\nThe verse reads: \nA Morning in Spring\nLo! the bright the rosy morning\nCalls me forth to take the air\nCheerful spring with smiles returning\nUshers in the new-born year\n\nPraise to thee thou great creator\nPraise be thine from ev'ry tongue\nJoin my soul with evry creature\nJoin the univeral song\n\nWrought by Lucy D Stickney Charlestown November 16 1830  Aged 12",
+            "guid": "http://n2t.net/ark:/65665/vc9bbf1201a-8cbc-4a9b-91f7-49daa1254521",
+            "height": 6400,
+            "id": "media:CHSDM-1941-69-160MattFlynn",
+            "idsId": "CHSDM-1941-69-160MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1941-69-160MattFlynn.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1941-69-160MattFlynn.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1941-69-160MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1941-69-160MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1941-69-160MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH378",
+            "extDescrAccessibility": "Nearly square sampler embroidered in soft shades of browns, blues, greens, and yellow on a natural linen ground. The field contains three alphabets, a set of numerals, a verse and inscription.  At the bottom, a view delicately rendered in embroidery and watercolor of the Charlestown Neck House. On three sides, a deep border of rose garlands caught up with bows of blue ribbon at the upper corners.\n\nThe verse reads: \nA Morning in Spring\nLo! the bright the rosy morning\nCalls me forth to take the air\nCheerful spring with smiles returning\nUshers in the new-born year\n\nPraise to thee thou great creator\nPraise be thine from ev'ry tongue\nJoin my soul with evry creature\nJoin the univeral song\n\nWrought by Lucy D Stickney Charlestown November 16 1830  Aged 12",
+            "guid": "http://n2t.net/ark:/65665/vc9e81cfb93-a214-435c-b676-277dcc83c2c2",
+            "height": 1280,
+            "id": "media:CHSDM-CH378",
+            "idsId": "CHSDM-CH378",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1381x1500",
+                "height": 1500,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH378.jpg",
+                "width": 1381
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH378_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH378_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH378",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1178
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1941-69-160",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/75222",
+      "title": {
+        "content": "Sampler",
+        "label": "Title"
+      },
+      "title_sort": "SAMPLER",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Bequest of Mrs. Henry E. Coe",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1830",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1941-69-160",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Lucy D. Stickney, American, 1818 - 1902",
+          "label": "Embroiderer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Nearly square sampler embroidered in soft shades of browns, blues, greens, and yellow on a natural linen ground. The field contains three alphabets, a set of numerals, a verse and inscription. At the bottom, a view delicately rendered in embroidery and watercolor of the Charlestown Neck House. On three sides, a deep border of rose garlands caught up with bows of blue ribbon at the upper corners.",
+          "label": "Description"
+        },
+        {
+          "content": "The verse reads:",
+          "label": "Description"
+        },
+        {
+          "content": "A Morning in Spring",
+          "label": "Description"
+        },
+        {
+          "content": "Lo! the bright the rosy morning",
+          "label": "Description"
+        },
+        {
+          "content": "Calls me forth to take the air",
+          "label": "Description"
+        },
+        {
+          "content": "Cheerful spring with smiles returning",
+          "label": "Description"
+        },
+        {
+          "content": "Ushers in the new-born year",
+          "label": "Description"
+        },
+        {
+          "content": "Praise to thee thou great creator",
+          "label": "Description"
+        },
+        {
+          "content": "Praise be thine from ev'ry tongue",
+          "label": "Description"
+        },
+        {
+          "content": "Join my soul with evry creature",
+          "label": "Description"
+        },
+        {
+          "content": "Join the univeral song",
+          "label": "Description"
+        },
+        {
+          "content": "Wrought by Lucy D Stickney Charlestown November 16 1830 Aged 12",
+          "label": "Description"
+        },
+        {
+          "content": "Wrought by Lucy D Stickney Charlestown November 16 1830 Aged 12",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "embroidery & stitching",
+          "label": "Type"
+        },
+        {
+          "content": "Sampler",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Medium: silk embroidery, linen foundation, watercolor paint Technique: embroidered in cross, satin, and stem stitches and French knots on plain weave foundation Label: linen embroidered with silk in cross, satin, and stem stitches and French knots, with watercolor paint",
+          "label": "Medium"
+        },
+        {
+          "content": "H x W: 69.2 x 65.1 cm (27 1/4 x 25 5/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Charlestown, Massachusetts, USA",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Textiles Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1830s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "USA",
+            "type": "Country"
+          },
+          "L3": {
+            "content": "Massachusetts",
+            "type": "State"
+          },
+          "L5": {
+            "content": "Charlestown",
+            "type": "City"
+          }
+        }
+      ],
+      "name": [
+        "Stickney, Lucy D."
+      ],
+      "object_type": [
+        "Embroidery (visual works)",
+        "Samplers (embroidery)"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "USA",
+        "Massachusetts",
+        "Charlestown"
+      ]
+    }
+  },
+  "docSignature": "70044a2ddb7e7f054735d23bb8bf06e8",
+  "hash": "042a08b50d48a94a56c8384bb5d8ec6e8d3cdc76",
+  "id": "ld1-1643399887910-1643399914362-0",
+  "lastTimeUpdated": 1794051351,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Sampler",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1941-69-160",
+  "version": ""
+}

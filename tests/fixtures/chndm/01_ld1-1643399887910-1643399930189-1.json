@@ -1,0 +1,251 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4de8809c2-3d1f-496d-9b13-b6a7c828e0b9",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-3427BC8C68CA2-000001",
+            "extDescrAccessibility": "Shallow circular bowl on pedestal foot; two, squared-loop handles; black ground of Interior with central red-orange decoration showing scene of two youths reclining on couch, one lifting phiale, the other playing a lyre, the scene framed by a circular band of alternating key and checkerboard patterns.   Black ground of bowl exterior with red-orange decoration consisting of palmettes surrounding handles; between handles, on either side, tableaus of reveling youths on couches similar to scene in bowl.",
+            "guid": "http://n2t.net/ark:/65665/vc9da1766e1-a03e-40da-870e-cd5cf16a3d38",
+            "height": 4539,
+            "id": "media:CHSDM-3427BC8C68CA2-000001",
+            "idsId": "CHSDM-3427BC8C68CA2-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6913x4669",
+                "height": 4669,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-3427BC8C68CA2-000001.jpg",
+                "width": 6913
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-3427BC8C68CA2-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-3427BC8C68CA2-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-3427BC8C68CA2-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6720
+          },
+          {
+            "altTextAccessibility": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1959-153-2v1MattFlynn",
+            "extDescrAccessibility": "Shallow circular bowl on pedestal foot; two, squared-loop handles; black ground of Interior with central red-orange decoration showing scene of two youths reclining on couch, one lifting phiale, the other playing a lyre, the scene framed by a circular band of alternating key and checkerboard patterns.   Black ground of bowl exterior with red-orange decoration consisting of palmettes surrounding handles; between handles, on either side, tableaus of reveling youths on couches similar to scene in bowl.",
+            "guid": "http://n2t.net/ark:/65665/vc9ce38d168-bd2d-4cca-84e9-e0a479e49985",
+            "height": 3519,
+            "id": "media:CHSDM-1959-153-2v1MattFlynn",
+            "idsId": "CHSDM-1959-153-2v1MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2999",
+                "height": 2999,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2v1MattFlynn.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2999",
+                "height": 2999,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2v1MattFlynn.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2v1MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2v1MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1959-153-2v1MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3520
+          },
+          {
+            "altTextAccessibility": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1959-153-2MattFlynn",
+            "extDescrAccessibility": "Shallow circular bowl on pedestal foot; two, squared-loop handles; black ground of Interior with central red-orange decoration showing scene of two youths reclining on couch, one lifting phiale, the other playing a lyre, the scene framed by a circular band of alternating key and checkerboard patterns.   Black ground of bowl exterior with red-orange decoration consisting of palmettes surrounding handles; between handles, on either side, tableaus of reveling youths on couches similar to scene in bowl.",
+            "guid": "http://n2t.net/ark:/65665/vc998ac08d0-a38c-4458-b766-c9b855998816",
+            "height": 4480,
+            "id": "media:CHSDM-1959-153-2MattFlynn",
+            "idsId": "CHSDM-1959-153-2MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "2999x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2MattFlynn.tif",
+                "width": 2999
+              },
+              {
+                "dimensions": "2999x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2MattFlynn.jpg",
+                "width": 2999
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1959-153-2MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1959-153-2MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4479
+          }
+        ],
+        "mediaCount": 3
+      },
+      "record_ID": "chndm_1959-153-2",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/122766",
+      "title": {
+        "content": "Drinking Vessel with Banqueting Youths",
+        "label": "Title"
+      },
+      "title_sort": "DRINKING VESSEL WITH BANQUETING YOUTHS",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of the Heirs of Beatrix Farrand",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "5th century BC",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1959-153-2",
+          "label": "Accession Number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Shallow circular bowl on pedestal foot; two, squared-loop handles; black ground of Interior with central red-orange decoration showing scene of two youths reclining on couch, one lifting phiale, the other playing a lyre, the scene framed by a circular band of alternating key and checkerboard patterns. Black ground of bowl exterior with red-orange decoration consisting of palmettes surrounding handles; between handles, on either side, tableaus of reveling youths on couches similar to scene in bowl.",
+          "label": "Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "ceramics",
+          "label": "Type"
+        },
+        {
+          "content": "Decorative Arts",
+          "label": "Type"
+        },
+        {
+          "content": "kylix",
+          "label": "Object Name"
+        },
+        {
+          "content": "kylix",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "red-figured earthenware",
+          "label": "Medium"
+        },
+        {
+          "content": "H x W x D: 11 x 36.5 x 28.2cm (4 5/16 x 14 3/8 x 11 1/8in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Greece",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Product Design and Decorative Arts Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "Greece",
+            "type": "Country"
+          }
+        }
+      ],
+      "object_type": [
+        "Ceramics (objects)",
+        "Decorative arts",
+        "Kylikes"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Greece"
+      ]
+    }
+  },
+  "docSignature": "0c961760f8ab6fdcf25bbaa3d9803340",
+  "hash": "036b0d834c6efce55e64b19e4255517efa1220ab",
+  "id": "ld1-1643399887910-1643399930189-1",
+  "lastTimeUpdated": 1793443075,
+  "linkedId": "",
+  "timestamp": 1663784057,
+  "title": "Drinking Vessel with Banqueting Youths",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1959-153-2",
+  "version": ""
+}

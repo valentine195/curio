@@ -1,0 +1,231 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq49e2114d3-2cf4-41eb-b270-5564f65f1342",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "FISHERMEN BEACHING A DORY, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-19042_02-000001",
+            "extDescrAccessibility": "Horizontal view of five fishermen shown beaching a boat on a four- wheeled truck, in the foreground, with sailboats on the sea indicated in the background.",
+            "guid": "http://n2t.net/ark:/65665/vc909691d60-8c8e-4794-9d0f-298ee1ba9238",
+            "height": 4438,
+            "id": "media:CHSDM-19042_02-000001",
+            "idsId": "CHSDM-19042_02-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7557x4557",
+                "height": 4557,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-19042_02-000001.tif",
+                "width": 7557
+              },
+              {
+                "dimensions": "7557x4557",
+                "height": 4557,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-19042_02-000001.jpg",
+                "width": 7557
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-19042_02-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-19042_02-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-19042_02-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7360
+          },
+          {
+            "altTextAccessibility": "FISHERMEN BEACHING A DORY, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-8DA805478DD92-000001",
+            "extDescrAccessibility": "Horizontal view of five fishermen shown beaching a boat on a four- wheeled truck, in the foreground, with sailboats on the sea indicated in the background.",
+            "guid": "http://n2t.net/ark:/65665/vc94edb992d-0411-4917-bb82-3b0389d9815f",
+            "height": 3170,
+            "id": "media:CHSDM-8DA805478DD92-000001",
+            "idsId": "CHSDM-8DA805478DD92-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5228x3237",
+                "height": 3237,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-8DA805478DD92-000001.jpg",
+                "width": 5228
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-8DA805478DD92-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-8DA805478DD92-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-8DA805478DD92-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5120
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1912-12-41",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/19042",
+      "title": {
+        "content": "Fishermen Beaching a Dory, Cullercoats, England",
+        "label": "Title"
+      },
+      "title_sort": "FISHERMEN BEACHING A DORY, CULLERCOATS, ENGLAND",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Charles Savage Homer, Jr.",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1881",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1912-12-41",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Winslow Homer, American, 1836\u20131910",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Horizontal view of five fishermen shown beaching a boat on a four- wheeled truck, in the foreground, with sailboats on the sea indicated in the background.",
+          "label": "Description"
+        },
+        {
+          "content": "Signed in charcoal, at lower left: HOMER",
+          "label": "Signed"
+        },
+        {
+          "content": "Watermark: Whatman 1878 \"B\" Stamped in ?, at lower right: Museum for the Arts of Decoration, Cooper-Union",
+          "label": "Markings"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "seascapes",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Charcoal, black and white chalk on cream wove paper",
+          "label": "Medium"
+        },
+        {
+          "content": "17.6 x 30 cm (6 15/16 x 11 13/16 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Cullercoats, England",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1880s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "England",
+            "type": "Country"
+          },
+          "L5": {
+            "content": "Cullercoats",
+            "type": "City"
+          }
+        }
+      ],
+      "name": [
+        "Homer, Winslow"
+      ],
+      "object_type": [
+        "Seascapes",
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "England",
+        "Cullercoats"
+      ]
+    }
+  },
+  "docSignature": "306f5e077c6d98950486bea36edb8484",
+  "hash": "032e90114c54bb5e77074793241b360c9d56fab7",
+  "id": "ld1-1643399887910-1643399892980-0",
+  "lastTimeUpdated": 1794051351,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Fishermen Beaching a Dory, Cullercoats, England",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1912-12-41",
+  "version": ""
+}

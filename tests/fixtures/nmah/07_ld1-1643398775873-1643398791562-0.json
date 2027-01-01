@@ -1,0 +1,885 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a4-4cc0-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-56301-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b6-7b4e-704b-e053-15f76fa0b4fa",
+            "height": 2393,
+            "id": "media:NMAH-MAH-56301-000001",
+            "idsId": "NMAH-MAH-56301-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2493",
+                "height": 2493,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-56301-000001.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2493",
+                "height": 2493,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-56301-000001.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-56301-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-56301-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-56301-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-80-18269",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-5ce0-704b-e053-15f76fa0b4fa",
+            "height": 2997,
+            "id": "media:NMAH-80-18269",
+            "idsId": "NMAH-80-18269",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5649x3112",
+                "height": 3112,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-80-18269.tif",
+                "width": 5649
+              },
+              {
+                "dimensions": "5649x3112",
+                "height": 3112,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-80-18269.jpg",
+                "width": 5649
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-80-18269_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-80-18269_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-80-18269&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70174-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b6-7dfe-704b-e053-15f76fa0b4fa",
+            "height": 2880,
+            "id": "media:NMAH-MAH-70174-000001",
+            "idsId": "NMAH-MAH-70174-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "1636x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70174-000001.tif",
+                "width": 1636
+              },
+              {
+                "dimensions": "1636x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70174-000001.jpg",
+                "width": 1636
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70174-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70174-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70174-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1571
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70175-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b6-7dff-704b-e053-15f76fa0b4fa",
+            "height": 1739,
+            "id": "media:NMAH-MAH-70175-000001",
+            "idsId": "NMAH-MAH-70175-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x1811",
+                "height": 1811,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70175-000001.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x1811",
+                "height": 1811,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70175-000001.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70175-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70175-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70175-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70176-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b6-7e00-704b-e053-15f76fa0b4fa",
+            "height": 1854,
+            "id": "media:NMAH-MAH-70176-000001",
+            "idsId": "NMAH-MAH-70176-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x1931",
+                "height": 1931,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70176-000001.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x1931",
+                "height": 1931,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70176-000001.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70176-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70176-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70176-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-27399-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-64ae-704b-e053-15f76fa0b4fa",
+            "height": 5120,
+            "id": "media:NMAH-ET2013-27399-000002",
+            "idsId": "NMAH-ET2013-27399-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2252x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27399-000002.tif",
+                "width": 2252
+              },
+              {
+                "dimensions": "4080x5436",
+                "height": 5436,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27399-000002.jpg",
+                "width": 4080
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27399-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27399-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-27399-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3843
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-27402-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-64af-704b-e053-15f76fa0b4fa",
+            "height": 3843,
+            "id": "media:NMAH-ET2013-27402-000002",
+            "idsId": "NMAH-ET2013-27402-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2252",
+                "height": 2252,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27402-000002.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "5436x4080",
+                "height": 4080,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27402-000002.jpg",
+                "width": 5436
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27402-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-27402-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-27402-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5120
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70173-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783b9-bff7-7e84-e053-15f76fa05eb7",
+            "height": 1295,
+            "id": "media:NMAH-MAH-70173-000001",
+            "idsId": "NMAH-MAH-70173-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x1349",
+                "height": 1349,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70173-000001.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x1349",
+                "height": 1349,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70173-000001.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70173-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70173-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70173-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00751-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99eb93f2d-9239-4113-95e0-38ea053ef231",
+            "height": 7679,
+            "id": "media:NMAH-JN2024-00751-000001",
+            "idsId": "NMAH-JN2024-00751-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "14060x10543",
+                "height": 10543,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00751-000001.jpg",
+                "width": 14060
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00751-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00751-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00751-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00752-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99d5f9b4a-fc61-448c-983a-403eb9bd23bb",
+            "height": 7677,
+            "id": "media:NMAH-JN2024-00752-000001",
+            "idsId": "NMAH-JN2024-00752-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "12883x9659",
+                "height": 9659,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00752-000001.jpg",
+                "width": 12883
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00752-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00752-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00752-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00753-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9dfe8147b-f1a0-4031-8bea-984273355ced",
+            "height": 7678,
+            "id": "media:NMAH-JN2024-00753-000001",
+            "idsId": "NMAH-JN2024-00753-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "13820x10362",
+                "height": 10362,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00753-000001.jpg",
+                "width": 13820
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00753-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00753-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00753-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00754-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9e1ff7591-d1ce-45c5-b8aa-bae0cdeb0fca",
+            "height": 7677,
+            "id": "media:NMAH-JN2024-00754-000001",
+            "idsId": "NMAH-JN2024-00754-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "13243x9929",
+                "height": 9929,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00754-000001.jpg",
+                "width": 13243
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00754-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00754-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00754-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00754-2",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq918059763-514e-41a7-a672-cb2bc07ad2a2",
+            "height": 7678,
+            "id": "media:NMAH-JN2024-00754-2",
+            "idsId": "NMAH-JN2024-00754-2",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "14204x10650",
+                "height": 10650,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00754-2.jpg",
+                "width": 14204
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00754-2_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00754-2_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00754-2&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00755-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9d5ae7d00-183a-4f77-ab35-a1407df5eb38",
+            "height": 7674,
+            "id": "media:NMAH-JN2024-00755-000001",
+            "idsId": "NMAH-JN2024-00755-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "14204x10645",
+                "height": 10645,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00755-000001.jpg",
+                "width": 14204
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00755-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00755-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00755-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00755-2",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq93ffd3959-e7b7-4852-9385-976f004d938e",
+            "height": 7674,
+            "id": "media:NMAH-JN2024-00755-2",
+            "idsId": "NMAH-JN2024-00755-2",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "14204x10645",
+                "height": 10645,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00755-2.jpg",
+                "width": 14204
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00755-2_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00755-2_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00755-2&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00756-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9fc1ec1a8-dd67-41ab-b480-39b8af956298",
+            "height": 7679,
+            "id": "media:NMAH-JN2024-00756-000001",
+            "idsId": "NMAH-JN2024-00756-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "13946x10458",
+                "height": 10458,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00756-000001.jpg",
+                "width": 13946
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00756-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00756-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00756-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00756-2",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9f774f6fc-7255-41e3-8a2f-3c7885a8916e",
+            "height": 4853,
+            "id": "media:NMAH-JN2024-00756-2",
+            "idsId": "NMAH-JN2024-00756-2",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "13946x6610",
+                "height": 6610,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00756-2.jpg",
+                "width": 13946
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00756-2_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00756-2_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00756-2&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00757-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq964396ecb-ca71-46b1-9c42-e3c2251133eb",
+            "height": 7679,
+            "id": "media:NMAH-JN2024-00757-000001",
+            "idsId": "NMAH-JN2024-00757-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "13946x10458",
+                "height": 10458,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00757-000001.jpg",
+                "width": 13946
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00757-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00757-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00757-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00757-2",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq992c37b30-ef5c-48f1-b64d-296ff16e5404",
+            "height": 4895,
+            "id": "media:NMAH-JN2024-00757-2",
+            "idsId": "NMAH-JN2024-00757-2",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "13946x6667",
+                "height": 6667,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00757-2.jpg",
+                "width": 13946
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00757-2_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00757-2_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00757-2&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00758-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9348790b8-4eb9-4749-9309-6f047cf3cc02",
+            "height": 7678,
+            "id": "media:NMAH-JN2024-00758-000001",
+            "idsId": "NMAH-JN2024-00758-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "14204x10650",
+                "height": 10650,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00758-000001.jpg",
+                "width": 14204
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00758-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2024-00758-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00758-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 10240
+          }
+        ],
+        "mediaCount": 20
+      },
+      "record_ID": "nmah_605989",
+      "title": {
+        "content": "De Quoco Single Manual Harpsichord",
+        "label": "Title"
+      },
+      "title_sort": "DE QUOCO SINGLE MANUAL HARPSICHORD",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1694",
+          "label": "date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "MI.095234",
+          "label": "ID Number"
+        },
+        {
+          "content": "26256",
+          "label": "accession number"
+        },
+        {
+          "content": "95234",
+          "label": "catalog number"
+        }
+      ],
+      "name": [
+        {
+          "content": "De Quoco, Nicolas",
+          "label": "maker"
+        }
+      ],
+      "notes": [
+        {
+          "content": "<p>This harpsichord was made by Nicolaus De Quoco in Florence, Italy in 1694. It is a single manual harpsichord with a compass of C - c3 (no C#), and a disposition of 2 x 8\u2019, 1 x 4\u2019, with ornate iron hand stops. The harpsichord has a spruce soundboard, a carved cartouche on nameboard and keywell end blocks, and boxwood-covered naturals and ebony-covered accidentals with boxwood inlay. The the wrestplank is inscribed:<p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>NICOLAUS DE QUOCO FECIT ANNO MDCLXXXXIII.</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>The separable outer case is painted dark green with scroll designs and birds in orange and yellow colors on top. The interior of the cover is painted with a scene probably representing Caesar crossing the Rubicon.</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>Typical Italian harpsichords were of much lighter construction than those made in northern Europe - the sides of the case were only about an eighth of an inch thick. These fragile instruments were usually placed in heavier, often elaborately decorated, outer cases from which the harpsichord could be removed.</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>Little is known of Nicolaus De Quoco except that he lived and worked in Florence. According to Italian harpsichord specialist, Dr. Denzil Wraight, this may be the only authentic instrument by De Quoco.</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>Restored to playing condition 1961-1965, by William Post Ross from the shop of Frank Hubbard, this De Quoco harpsichord is currently used in concerts and featured on recordings by the Smithsonian Chamber Music Society.</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>Recordings currently available can be found at the following link:</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "<p>www.smithsonianchambermusic.org</p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "harpsichord",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "metal (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "wood (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "paint (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 39 1/2 in x 34 1/2 in x 86 in; 100.33 cm x 87.63 cm x 218.44 cm",
+          "label": "Measurements"
+        }
+      ],
+      "publisher": [
+        {
+          "content": "Densmore, Frances. Handbook of the Collection of Musical Instruments in the United States National Museum.",
+          "label": "Related Publication"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Culture and the Arts: Musical Instruments",
+          "label": "See more items in"
+        },
+        {
+          "content": "Music & Musical Instruments",
+          "label": "See more items in"
+        },
+        {
+          "content": "Harpsichords",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1690s"
+      ],
+      "name": [
+        "De Quoco, Nicolas"
+      ],
+      "object_type": [
+        "harpsichord"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "topic": [
+        "Musical instruments",
+        "Harpsichords",
+        "Music"
+      ]
+    }
+  },
+  "docSignature": "1c135a16adbdf0de0ab6aef8dc5f2678",
+  "hash": "110b64ef3760bca06654188d7ac6489d130ded90",
+  "id": "ld1-1643398775873-1643398791562-0",
+  "lastTimeUpdated": 1793266456,
+  "linkedId": "",
+  "timestamp": 1663782563,
+  "title": "De Quoco Single Manual Harpsichord",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_605989",
+  "version": ""
+}

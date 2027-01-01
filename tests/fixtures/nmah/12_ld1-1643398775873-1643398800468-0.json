@@ -1,0 +1,313 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a9-572c-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "caption": "John Eager Howard at the Cowpens, 1781/1881, obverse",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01991-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746bc-7750-704b-e053-15f76fa0b4fa",
+            "height": 2160,
+            "id": "media:NMAH-JN2016-01991-000001",
+            "idsId": "NMAH-JN2016-01991-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2250",
+                "height": 2250,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01991-000001.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01991-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01991-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01991-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "caption": "John Eager Howard at the Cowpens, 1781/1881, reverse",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01992-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746bd-9b40-704b-e053-15f76fa0b4fa",
+            "height": 2160,
+            "id": "media:NMAH-JN2016-01992-000001",
+            "idsId": "NMAH-JN2016-01992-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2250",
+                "height": 2250,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01992-000001.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01992-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01992-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01992-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nmah_1097412",
+      "title": {
+        "content": "John Eager Howard at the Cowpens, United States, 1781/1881 (U.S. Mint copy dies)",
+        "label": "Title"
+      },
+      "title_sort": "JOHN EAGER HOWARD AT THE COWPENS, UNITED STATES, 1781/1881 (U.S. MINT COPY DIES)",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Library of Congress",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1781",
+          "label": "date of original medal"
+        },
+        {
+          "content": "1881",
+          "label": "date made"
+        },
+        {
+          "content": "1789",
+          "label": "original issue"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "NU.275799.0082",
+          "label": "ID Number"
+        },
+        {
+          "content": "275799",
+          "label": "accession number"
+        },
+        {
+          "content": "67.98173",
+          "label": "catalog number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Duvivier, Benjamin",
+          "label": "obverse engraver"
+        },
+        {
+          "content": "Duvivier, Benjamin",
+          "label": "reverse engraver"
+        },
+        {
+          "content": "United States Mint",
+          "label": "manufacturer"
+        },
+        {
+          "content": "United States Mint",
+          "label": "maker"
+        }
+      ],
+      "notes": [
+        {
+          "content": "One (1) John Eager Howard at the Cowpens medal, reproduction",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "United States (France), 1781/1881",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Obverse Image: Howard rides on horseback with sword raised as he chases an enemy soldier while winged Victory flies above him, with a palm raised in her left hand and laurel wreath in her right hand above Howard's head.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Obverse Text: JOH. EGAR. HOWARD LEGIONIS PEDITUM PRAEFECTO / COMITIA AMERICANA / REPRODUCTION 1881",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Reverse Image: Text within a wreath.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Reverse Text: QUOD / IN NUTANTEM HOSTIUM ACIEM / SUBITO IRRUENS / PRAECLARUM BELLICAE VIRTUTIS / SPECIMEN DEDIT / IN PUGNA AD COWPENS / XVII. JAN. MDCCLXXXI",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "General Information: Engraved by Benjamin Duvivier, U.S. Mint copy dies 1881.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "medal",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "struck (overall production method)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "bronze (overall metal)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "circular (overall shape)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 45.1 mm; 1 25/32 in",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "place made"
+        },
+        {
+          "content": "United States",
+          "label": "place of issue"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Work and Industry: National Numismatic Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Comitia Americana",
+          "label": "See more items in"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Battle of Cowpens, 1781",
+          "label": "related event"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1880s",
+        "1780s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "France",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "46",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "2",
+                "type": "decimal"
+              }
+            }
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "38",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-98",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Duvivier, Benjamin",
+        "United States Mint"
+      ],
+      "object_type": [
+        "Medals"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States",
+        "France"
+      ],
+      "topic": [
+        "Cowpens, Battle of (South Carolina : 1781)",
+        "American Revolution (1775-1783)",
+        "Comitia Americana"
+      ]
+    }
+  },
+  "docSignature": "c658d188dcf1eb9d07b560377be4742c",
+  "hash": "1fc6fb21cf9910e1f04dfcc8ac0f70743a7b6793",
+  "id": "ld1-1643398775873-1643398800468-0",
+  "lastTimeUpdated": 1793266456,
+  "linkedId": "",
+  "timestamp": 1663781938,
+  "title": "John Eager Howard at the Cowpens, United States, 1781/1881 (U.S. Mint copy dies)",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_1097412",
+  "version": ""
+}

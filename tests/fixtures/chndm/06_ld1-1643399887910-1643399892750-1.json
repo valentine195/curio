@@ -1,0 +1,218 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq48e13bc4f-b191-40d4-a5ff-88e3eb48f6e0",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "DESIGN FOR A MONUMENT COMMEMORATING SYSTEMATIZATION OF WEIGHTS AND MEASURES IN FRANCE",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1CAC691F4B9A2-000001",
+            "extDescrAccessibility": "A series of monuments lined side by side.  At the center, Liberty and a tricolor with the inscription \"LIBERTE\" are on top of a pedestal in the shape of a prison tower; laterally are statues representing weights and measurements and columns with attributes referring to science.  A snake, topped by an \"X\" is wound around the left column under a lozenge, representing Night: the top of the column is surrounded by a railing and carries a burning-glass; a thermometer and a weather-cock, \"S\" and \"N\" are at the right; the sculptures are shown against the parapet bordering a terrace; behind it rise two cranes, and parts of structures with loggias in Romanesque style.",
+            "guid": "http://n2t.net/ark:/65665/vc960d6ab89-9247-4853-acae-80dae4453903",
+            "height": 2746,
+            "id": "media:CHSDM-1CAC691F4B9A2-000001",
+            "idsId": "CHSDM-1CAC691F4B9A2-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "5989x2855",
+                "height": 2855,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1CAC691F4B9A2-000001.jpg",
+                "width": 5989
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1CAC691F4B9A2-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1CAC691F4B9A2-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1CAC691F4B9A2-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5760
+          },
+          {
+            "altTextAccessibility": "DESIGN FOR A MONUMENT COMMEMORATING SYSTEMATIZATION OF WEIGHTS AND MEASURES IN FRANCE",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1056",
+            "extDescrAccessibility": "A series of monuments lined side by side.  At the center, Liberty and a tricolor with the inscription \"LIBERTE\" are on top of a pedestal in the shape of a prison tower; laterally are statues representing weights and measurements and columns with attributes referring to science.  A snake, topped by an \"X\" is wound around the left column under a lozenge, representing Night: the top of the column is surrounded by a railing and carries a burning-glass; a thermometer and a weather-cock, \"S\" and \"N\" are at the right; the sculptures are shown against the parapet bordering a terrace; behind it rise two cranes, and parts of structures with loggias in Romanesque style.",
+            "guid": "http://n2t.net/ark:/65665/vc9b06ea2f3-b3ec-4111-89eb-a51b1400c41a",
+            "height": 589,
+            "id": "media:CHSDM-CH1056",
+            "idsId": "CHSDM-CH1056",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1500x690",
+                "height": 690,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1056.jpg",
+                "width": 1500
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1056_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1056_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1056",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1280
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1911-28-461",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/18517",
+      "title": {
+        "content": "Design for a Monument Commemorating Systematization of Weights and Measures in France",
+        "label": "Title"
+      },
+      "title_sort": "DESIGN FOR A MONUMENT COMMEMORATING SYSTEMATIZATION OF WEIGHTS AND MEASURES IN FRANCE",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Purchased for the Museum by the Advisory Council",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1795\u20131800",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1911-28-461",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Jean-Jacques Lequeu, French, 1757 \u2013 1826",
+          "label": "Attributions"
+        }
+      ],
+      "notes": [
+        {
+          "content": "A series of monuments lined side by side. At the center, Liberty and a tricolor with the inscription \"LIBERTE\" are on top of a pedestal in the shape of a prison tower; laterally are statues representing weights and measurements and columns with attributes referring to science. A snake, topped by an \"X\" is wound around the left column under a lozenge, representing Night: the top of the column is surrounded by a railing and carries a burning-glass; a thermometer and a weather-cock, \"S\" and \"N\" are at the right; the sculptures are shown against the parapet bordering a terrace; behind it rise two cranes, and parts of structures with loggias in Romanesque style.",
+          "label": "Description"
+        },
+        {
+          "content": "Inscribed in pen and black ink, on the flag: \"LIBERTE\"; on pedestal at left: \"POIDS\"; at right: \"MESURES\"; at lower center: \"LA LIBERTE/SORT DU SEIN DE L'ESCLAVAGE\"",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "architecture",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Pen and black ink, brush and gray, red and blue wash on paper, joined at center",
+          "label": "Medium"
+        },
+        {
+          "content": "21.6 x 47.6cm (8 1/2 x 18 3/4in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1800s",
+        "1790s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Lequeu, Jean-Jacques"
+      ],
+      "object_type": [
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ],
+      "topic": [
+        "Architecture"
+      ]
+    }
+  },
+  "docSignature": "b9b74675afffeebb9e488ae1fa897c2f",
+  "hash": "0b86c79b7ebba56902a3d9fa2835c786455e3f0d",
+  "id": "ld1-1643399887910-1643399892750-1",
+  "lastTimeUpdated": 1794051351,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Design for a Monument Commemorating Systematization of Weights and Measures in France",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1911-28-461",
+  "version": ""
+}

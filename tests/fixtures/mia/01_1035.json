@@ -1,0 +1,47 @@
+{
+  "Cache_Location": "001000\\000\\30\\1035",
+  "Primary_RenditionNumber": "mia_6028294.jpg",
+  "Rights_Image_Display": "Full",
+  "accession_number": "50.46.36",
+  "artist": "China",
+  "artist_alt_names": [
+    "China"
+  ],
+  "classification": "Metalwork, Sculpture",
+  "continent": "Asia",
+  "country": "China",
+  "creditline": "Bequest of Alfred F. Pillsbury",
+  "curator_approved": 0,
+  "dated": "6th-5th century BCE",
+  "department": "Asian Art",
+  "dimension": "5 9/16 \u00d7 10 1/2 \u00d7 3 3/8 in., 6.2 lb. (14.2 \u00d7 26.7 \u00d7 8.6 cm, 2.8 kg)",
+  "dynasty": "Spring and Autumn period",
+  "highlights": 0,
+  "id": 1035,
+  "image": "valid",
+  "image_height": 6245,
+  "image_width": 8411,
+  "medium": "Bronze",
+  "mtime": "2026-10-16T00:00:41.778Z",
+  "nationality": "Chinese",
+  "object_name": "Figure",
+  "public_access": 1,
+  "recent": 0,
+  "related:3dmodels": [
+    {
+      "_id": "1035",
+      "link": "https://sketchfab.com/models/8fe05f974a004d348d75ef76e045946b",
+      "objectId": "1035",
+      "thumb": "https://dg5bepmjyhz9h.cloudfront.net/urls/8fe05f974a004d348d75ef76e045946b/dist/thumbnails/8734c03ce30e448d8788a151f99de18a/640x360.jpeg",
+      "title": "Chinese Tiger, 5th C BCE",
+      "type": "3d"
+    }
+  ],
+  "rights_type": "Public Domain",
+  "role": "Artist",
+  "room": "Not on View",
+  "see_also": [],
+  "sort_number": "50    46   36",
+  "text": "This tiger with socket clearly served as the base for an upright support of some sort. Treatment of certain details like the rope patterns around the eyes, on the socket and eyebrows, and fetlocks and the granulation pattern on the ears indicate a date around 500 B.C.E.",
+  "title": "Tiger"
+}

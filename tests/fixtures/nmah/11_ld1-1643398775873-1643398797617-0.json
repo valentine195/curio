@@ -1,0 +1,299 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746ab-4263-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "caption": "George Washington before Boston, 1790, obverse",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01899",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746bb-eaf9-704b-e053-15f76fa0b4fa",
+            "height": 5520,
+            "id": "media:NMAH-JN2016-01899",
+            "idsId": "NMAH-JN2016-01899",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7512x5634",
+                "height": 5634,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01899.tif",
+                "width": 7512
+              },
+              {
+                "dimensions": "7512x5634",
+                "height": 5634,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01899.jpg",
+                "width": 7512
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01899_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01899_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01899&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7360
+          },
+          {
+            "altTextAccessibility": "",
+            "caption": "George Washington before Boston, 1790, reverse",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01900",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746bb-eafa-704b-e053-15f76fa0b4fa",
+            "height": 5520,
+            "id": "media:NMAH-JN2016-01900",
+            "idsId": "NMAH-JN2016-01900",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7527x5645",
+                "height": 5645,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01900.tif",
+                "width": 7527
+              },
+              {
+                "dimensions": "7527x5645",
+                "height": 5645,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01900.jpg",
+                "width": 7527
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01900_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2016-01900_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01900&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7360
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nmah_1121865",
+      "title": {
+        "content": "George Washington Before Boston, United States, 1790",
+        "label": "Title"
+      },
+      "title_sort": "GEORGE WASHINGTON BEFORE BOSTON, UNITED STATES, 1790",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Maria H. Stinchfield",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1790",
+          "label": "Date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "NU.247658",
+          "label": "ID Number"
+        },
+        {
+          "content": "47671",
+          "label": "accession number"
+        },
+        {
+          "content": "247658",
+          "label": "catalog number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Duvivier, Benjamin",
+          "label": "reverse engraver"
+        },
+        {
+          "content": "Congress of the United States",
+          "label": "editor"
+        }
+      ],
+      "notes": [
+        {
+          "content": "One (1) George Washington Before Boston medal",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "United States (France), 1790",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Obverse Image: Right facing portrait bust of Washington based on Houdon's work.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Obverse Text: GEORGIO WASHINGTON SVPREMO DVCI EXERCITVVM ADSERTORI LIBERTATIS / COMITIA AMERICANA / DUVIVIER / PARIS. F.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Reverse Image: Washington on horseback speaks with four mounted officers beside several cannons from Fort Ticonderoga; in the background the Continental Army runs toward Boston and eight British ships sail in retreat.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Reverse Text: HOSTIBUS PRIMO FUGATIS / BOSTONIUM RECUPERATUM / XVII MARTII / MDCCLXXVI / DUVIV.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "General Information: Engraved by Benjamin Duvivier.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "On March 20, 1776, General George Washington wrote to the Continental Congress declaring his victory over General Howe and the retreat of the British from Boston Harbor. The following day, Secretary John Adams proposed that Washington receive a gold medal for his successful leadership. It was the first Congressional gold medal awarded to a soldier and the first Comitia Americana medal to be commissioned. The medal\u2019s design and production involved a lengthy process with two failed committees and multiple design attempts. In all it took more than 14 years before Washington received his medal, the sixth Comitia Americana produced despite being the first commissioned.",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "Medal",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "struck (overall production method)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "bronze (overall metal)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "circular (overall shape)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 68.3 mm; 2 11/16 in",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States",
+          "label": "place made"
+        },
+        {
+          "content": "United States",
+          "label": "place of issue"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Work and Industry: National Numismatic Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Comitia Americana",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1790s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "38",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-98",
+                "type": "decimal"
+              }
+            }
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "38",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-98",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Duvivier, Benjamin",
+        "Congress of the United States"
+      ],
+      "object_type": [
+        "Medals"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States"
+      ],
+      "topic": [
+        "Comitia Americana"
+      ]
+    }
+  },
+  "docSignature": "e82835337bb7afdeb815d7408bd4ea59",
+  "hash": "1b0527f2533d8d7283cac63192e0cfb094b1987f",
+  "id": "ld1-1643398775873-1643398797617-0",
+  "lastTimeUpdated": 1793266456,
+  "linkedId": "",
+  "timestamp": 1663781939,
+  "title": "George Washington Before Boston, United States, 1790",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_1121865",
+  "version": ""
+}

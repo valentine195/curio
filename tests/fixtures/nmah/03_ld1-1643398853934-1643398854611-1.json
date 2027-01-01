@@ -1,0 +1,369 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a1-7baa-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00073-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9a00d4912-a700-3d99-e053-15f76fa047f4",
+            "height": 10240,
+            "id": "media:NMAH-JN2020-00073-000001",
+            "idsId": "NMAH-JN2020-00073-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8586x11449",
+                "height": 11449,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00073-000001.jpg",
+                "width": 8586
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00073-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00073-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00073-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7679
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00072-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9a00d4912-a6ff-3d99-e053-15f76fa047f4",
+            "height": 10240,
+            "id": "media:NMAH-JN2020-00072-000001",
+            "idsId": "NMAH-JN2020-00072-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8743x11658",
+                "height": 11658,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00072-000001.jpg",
+                "width": 8743
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00072-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00072-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00072-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7680
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00071-000001",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9a00d4912-a6fe-3d99-e053-15f76fa047f4",
+            "height": 10240,
+            "id": "media:NMAH-JN2020-00071-000001",
+            "idsId": "NMAH-JN2020-00071-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8421x11229",
+                "height": 11229,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00071-000001.jpg",
+                "width": 8421
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00071-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-JN2020-00071-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00071-000001&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7679
+          },
+          {
+            "content": "https://3d-api.si.edu/voyager/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e",
+            "id": "3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e",
+            "resources": [
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 9970365
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "cs_264155_001-100k-4096-obj_std.zip",
+                "name": "dress, 1-piece",
+                "title": "dress, 1-piece (Low Resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/resources/cs_264155_001-100k-4096-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "usdz",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "usdz",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 5540716
+                  }
+                ],
+                "category": "iOS AR model",
+                "filename": "cs_264155_001-150k.usdz",
+                "name": "dress, 1-piece",
+                "title": "dress, 1-piece (iOS AR model 3D mesh, usdz, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/resources/cs_264155_001-150k.usdz"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "glb",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "glb",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 10188876
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "cs_264155_001-100k-4096_std.glb",
+                "name": "dress, 1-piece",
+                "title": "dress, 1-piece (Low Resolution 3D mesh, glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/resources/cs_264155_001-100k-4096_std.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": true,
+                    "MODEL_FILE_TYPE": "gltf",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 9626130
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "cs_264155_001-100k-4096-gltf_std.zip",
+                "name": "dress, 1-piece",
+                "title": "dress, 1-piece (Low Resolution 3D mesh, gltf, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/resources/cs_264155_001-100k-4096-gltf_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": true,
+                    "FILE_TYPE": "draco compressed glb",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "draco compressed glb",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 7957440
+                  }
+                ],
+                "category": "Low Resolution",
+                "filename": "cs_264155_001-100k-4096_std_draco.glb",
+                "name": "dress, 1-piece",
+                "title": "dress, 1-piece (Low Resolution 3D mesh, draco compressed glb, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/resources/cs_264155_001-100k-4096_std_draco.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "DRACO_COMPRESSED": false,
+                    "FILE_TYPE": "zip",
+                    "GLTF_STANDARDIZED": false,
+                    "MODEL_FILE_TYPE": "obj",
+                    "UNITS": "m"
+                  },
+                  {
+                    "FILE_SIZE": 446619798
+                  }
+                ],
+                "category": "Full Resolution",
+                "filename": "cs_264155_001-full_resolution-obj_std.zip",
+                "name": "dress, 1-piece",
+                "title": "dress, 1-piece (Full Resolution 3D mesh, obj, scale in m)",
+                "type": "3D mesh",
+                "url": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/resources/cs_264155_001-full_resolution-obj_std.zip"
+              }
+            ],
+            "thumbnail": "https://3d-api.si.edu/content/document/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e/scene-image-thumb.jpg",
+            "type": "3d_voyager",
+            "usage": {
+              "access": "CC0",
+              "codes": "",
+              "text": ""
+            },
+            "voyagerId": "3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e"
+          }
+        ],
+        "mediaCount": 4
+      },
+      "record_ID": "nmah_365586",
+      "title": {
+        "content": "dress, 1-piece",
+        "label": "Object Name"
+      },
+      "title_sort": "DRESS, 1-PIECE",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Mrs. Nathan B. Scott",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1926",
+          "label": "Date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "CS.264155.001",
+          "label": "ID Number"
+        },
+        {
+          "content": "264155.001",
+          "label": "catalog number"
+        },
+        {
+          "content": "264155",
+          "label": "accession number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "This dress consists of two layers attached at the shoulder. The lower layer consists of a sleeveless pink silk garment with a scalloped picot hem. The top layer consists of a hip-length tunic attached at the hip to a scallop-edged pleated skirt. The bodice overhangs the skirt by 8.5 in. The tunic is made of a machine-made black netted lace with alternating horizontal rows of stripes of solid and repeated rose designs. The lace elements of the tunic are emphasized by hand-stitched pink faux pearls.",
+          "label": "Description"
+        },
+        {
+          "content": "The skirt is made from the same lace as the tunic, with the pattern running vertically rather than horizontally. The tunic has a scoop neck edged by a \u00be in deep row of the same pink pearls used throughout the tunic. The lower layer has a deeper scoop neckline than the top layer, which rises to points where the shoulder straps attach. The neckline is finished with a 1.25 in strip of fine silk pink crepe. The shoulder straps are made of two layers of cotton net finished with a picot edge.",
+          "label": "Description"
+        },
+        {
+          "content": "There is staining on the lower layer of the garment at the center front natural waist. The lace is in good condition, but it is delicate, and there is pearl loss on the lower hip and pulling in the back at the natural waist.",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "Dress, 1-Piece",
+          "label": "Object Name"
+        },
+        {
+          "content": "Dress, 1-Piece; Entire Body; Main Dress; Female",
+          "label": "Other Terms"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "overall, flat: 111 cm x 52 cm; 43 11/16 in x 20 15/32 in",
+          "label": "Measurements"
+        },
+        {
+          "content": "length of bodice: 29 1/2 in; 74.93 cm",
+          "label": "Measurements"
+        },
+        {
+          "content": "length of skirt: 23 in; 58.42 cm",
+          "label": "Measurements"
+        },
+        {
+          "content": "underdress height: 40 in; 101.6 cm",
+          "label": "Measurements"
+        },
+        {
+          "content": "width (seam-seam): 16 1/4 in; 41.275 cm",
+          "label": "Measurements"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Home and Community Life: Costume",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1920s"
+      ],
+      "object_type": [
+        "Dress, 1-Piece",
+        "Dress, 1-Piece; Entire Body; Main Dress; Female"
+      ],
+      "online_media_type": [
+        "Images"
+      ]
+    }
+  },
+  "docSignature": "7459b9c90912747c8ace70cf9eb5934f",
+  "hash": "224d8bd2b6b7f4a3e19a3de24ad08ddc2fe9c2ec",
+  "id": "ld1-1643398853934-1643398854611-1",
+  "lastTimeUpdated": 1793266036,
+  "linkedId": "",
+  "timestamp": 1663781971,
+  "title": "dress, 1-piece",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_365586",
+  "version": ""
+}

@@ -1,0 +1,1120 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140039-1",
+    "source_url": "http://n2t.net/ark:/65665/37969d51c-51e0-4941-b78a-d8964f45b42e",
+    "title": "ALH 81253,2",
+    "object_type": null,
+    "display_date": "1981",
+    "year_start": 1981,
+    "year_end": 1981,
+    "summary": "# NASA data for ALH 81253 Weathering: A/B Fracturing: B Fa: 18 mol % Fs: 16 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "other_numbers": [
+        "Original meteorite number : ALHA81253,2"
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m30c124c54722a415db92ed98da23e4f16",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81253,2",
+        "width": 2560,
+        "height": 2552,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m345763c5ec1f94cd5a394b47dbcf7e175",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81253,2",
+        "width": 2560,
+        "height": 2552,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140043-0",
+    "source_url": "http://n2t.net/ark:/65665/3a444e135-d63a-4254-869a-c341a1534121",
+    "title": "EET 87541,5",
+    "object_type": null,
+    "display_date": "1987",
+    "year_start": 1987,
+    "year_end": 1987,
+    "summary": "# NASA data for EET 87541 Weathering: A Fracturing: A Fa: 24 mol % Fs: 20 mol % NTL: 6.6 ± 0.1 krad",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3715a13e53fab4331a52f22ad2fc5e8d1",
+        "iiif_base_url": null,
+        "alt_text": "EET 87541,5",
+        "width": 2880,
+        "height": 2829,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m309dd1736a9684f099ceb9ea75fffd8d8",
+        "iiif_base_url": null,
+        "alt_text": "EET 87541,5",
+        "width": 2880,
+        "height": 2829,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140047-1",
+    "source_url": "http://n2t.net/ark:/65665/303812c60-824b-4898-b1a4-8d082eba89b7",
+    "title": "EET 90048,2",
+    "object_type": null,
+    "display_date": "1990",
+    "year_start": 1990,
+    "year_end": 1990,
+    "summary": "# NASA data for EET 90048 Weathering: Be Fracturing: A Pairing: EET 87507 Fa: 31 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "other_numbers": [
+        "Pairing Group : 87507"
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3c27dee9d81fe4c6bb51ef734eb8320a0",
+        "iiif_base_url": null,
+        "alt_text": "EET 90048,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ced2b5147b049bda08610f44c96b4a9",
+        "iiif_base_url": null,
+        "alt_text": "EET 90048,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a417293b60974afdaae99ef15845ea28",
+        "iiif_base_url": null,
+        "alt_text": "EET 90048,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35aa14004dc264612aee51f986b74c2a6",
+        "iiif_base_url": null,
+        "alt_text": "EET 90048,2",
+        "width": 640,
+        "height": 621,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140092-1",
+    "source_url": "http://n2t.net/ark:/65665/3c3f3c5bc-9fd9-4e6c-b2ac-a5887283e43f",
+    "title": "EET 87573",
+    "object_type": null,
+    "display_date": "1987",
+    "year_start": 1987,
+    "year_end": 1987,
+    "summary": "# NASA data for EET 87573 Weathering: B Fracturing: B Fa: 23 mol % Fs: 16-20 mol % ²⁶Al: 47.6 ± 3.3 dpm/kg NTL: 53.1 ± 0.9 krad",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ],
+      "usnm_number": [
+        "2"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378abf85c8fd941e6a2096c8b32fe3669",
+        "iiif_base_url": null,
+        "alt_text": "EET 87573",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c757042da73441cbc497c9fe284568c",
+        "iiif_base_url": null,
+        "alt_text": "EET 87573",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ebf50cb29973472b8af49eb28051d82e",
+        "iiif_base_url": null,
+        "alt_text": "EET 87573",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m342a6d6dda51f41caa5e7bd6429f82534",
+        "iiif_base_url": null,
+        "alt_text": "EET 87573",
+        "width": 625,
+        "height": 640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140152-0",
+    "source_url": "http://n2t.net/ark:/65665/364d02558-6401-4ba0-b705-e17b869fe809",
+    "title": "EET 83214,1",
+    "object_type": null,
+    "display_date": "1983",
+    "year_start": 1983,
+    "year_end": 1983,
+    "summary": "# NASA data for EET 83214 Weathering: B Fracturing: A Fa: 24-25 mol % Fs: 22-24 mol % ²⁶Al: 79.8 ± 4.5 dpm/kg",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a26ec8e8d3824159a408431afbcdf4fd",
+        "iiif_base_url": null,
+        "alt_text": "EET 83214,1",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3533eea78ac014e6788064677d178e2ee",
+        "iiif_base_url": null,
+        "alt_text": "EET 83214,1",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d13dfc88a3c74ad2b882fce41f4c50e5",
+        "iiif_base_url": null,
+        "alt_text": "EET 83214,1",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a3d4ee6f76204c2eb8ebfd157959f441",
+        "iiif_base_url": null,
+        "alt_text": "EET 83214,1",
+        "width": 640,
+        "height": 625,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140163-1",
+    "source_url": "http://n2t.net/ark:/65665/36635ab11-2d6a-4784-8939-c0ac4f14f9d8",
+    "title": "ALH 81300,2",
+    "object_type": null,
+    "display_date": "1981",
+    "year_start": 1981,
+    "year_end": 1981,
+    "summary": "# NASA data for ALH 81300 Weathering: A/B Fracturing: A Fa: 19 mol % Fs: 16 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "other_numbers": [
+        "Original meteorite number : ALHA81300,2"
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m391c7bccd17bd44b6885f1188e16e3dad",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81300,2",
+        "width": 2880,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d2d113d0906b4b6681432eb1f1d6c3f3",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81300,2",
+        "width": 2880,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140213-0",
+    "source_url": "http://n2t.net/ark:/65665/3308b40c9-e298-4979-be8d-aecf4da9821e",
+    "title": "ALH 81243,2",
+    "object_type": null,
+    "display_date": "1981",
+    "year_start": 1981,
+    "year_end": 1981,
+    "summary": "# NASA data for ALH 81243 Weathering: C Fracturing: B Pairing: ALH 77011 Fa: 44-5 mol % Fs: 31-6 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "other_numbers": [
+        "Original meteorite number : ALHA81243,2"
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m38b804ec94708436e8b05936071161a9e",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81243,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d32b2777e86c4e0a914e6c929f2b08f0",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81243,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3fdf0c1a015f64f1a8fc5766ca0322580",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81243,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3891f0f77afdc41f1b87c312a1f788397",
+        "iiif_base_url": null,
+        "alt_text": "ALH 81243,2",
+        "width": 640,
+        "height": 626,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140327-1",
+    "source_url": "http://n2t.net/ark:/65665/3cd55db3b-a56c-48d9-8257-fd98e7f027e5",
+    "title": "EET 90412,2",
+    "object_type": null,
+    "display_date": "1990",
+    "year_start": 1990,
+    "year_end": 1990,
+    "summary": "# NASA data for EET 90412 Weathering: C Fracturing: A Fa: 17 mol % Fs: 15 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35ac2008b1db64d9da483f79491a94291",
+        "iiif_base_url": null,
+        "alt_text": "EET 90412,2",
+        "width": 2880,
+        "height": 2862,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m352e965a060fe47c68faf7b513d31bc42",
+        "iiif_base_url": null,
+        "alt_text": "EET 90412,2",
+        "width": 2880,
+        "height": 2862,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140342-0",
+    "source_url": "http://n2t.net/ark:/65665/326bc22a5-37c8-4814-92b8-81791ef4ab84",
+    "title": "EET 90968,2",
+    "object_type": null,
+    "display_date": "1990",
+    "year_start": 1990,
+    "year_end": 1990,
+    "summary": "# NASA data for EET 90968 Weathering: B/C Fracturing: A Fa: 19 mol % Fs: 17 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37c4be8177a3947899af308fb9f18a967",
+        "iiif_base_url": null,
+        "alt_text": "EET 90968,2",
+        "width": 2880,
+        "height": 2857,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3830d8a897b18445db6ea19b36500881d",
+        "iiif_base_url": null,
+        "alt_text": "EET 90968,2",
+        "width": 2880,
+        "height": 2857,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140366-0",
+    "source_url": "http://n2t.net/ark:/65665/3a85bc35d-5bd4-4e29-a550-41ca98c4b823",
+    "title": "EET 83308,3",
+    "object_type": null,
+    "display_date": "1983",
+    "year_start": 1983,
+    "year_end": 1983,
+    "summary": "# NASA data for EET 83308 Weathering: B Fracturing: A Fa: 22 mol % Fs: 18 mol % ²⁶Al: 64 ± 4 dpm/kg",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m33d005969cc1b410cbbb76726fb9c6800",
+        "iiif_base_url": null,
+        "alt_text": "EET 83308,3",
+        "width": 2880,
+        "height": 2836,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m366c8073e58d24e6399596c563559bd99",
+        "iiif_base_url": null,
+        "alt_text": "EET 83308,3",
+        "width": 2880,
+        "height": 2836,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140374-1",
+    "source_url": "http://n2t.net/ark:/65665/3507e653d-958c-4012-af09-af17920032c9",
+    "title": "EET 90640,2",
+    "object_type": null,
+    "display_date": "1990",
+    "year_start": 1990,
+    "year_end": 1990,
+    "summary": "# NASA data for EET 90640 Weathering: B Fracturing: A Fa: 23 mol % Fs: 20 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m373214cd4737b401ca2499dbdaf4cc8f3",
+        "iiif_base_url": null,
+        "alt_text": "EET 90640,2",
+        "width": 2880,
+        "height": 2857,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3713681632b554d81bc8647a581a8a9af",
+        "iiif_base_url": null,
+        "alt_text": "EET 90640,2",
+        "width": 2880,
+        "height": 2857,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140389-1",
+    "source_url": "http://n2t.net/ark:/65665/3477bb3ad-7ffd-4ac8-9649-c1c4215e1bff",
+    "title": "EET 96141,2",
+    "object_type": null,
+    "display_date": "1996",
+    "year_start": 1996,
+    "year_end": 1996,
+    "summary": "# NASA data for EET 96141 Weathering: A/B Fracturing: A/B Fa: 29 mol % Fs: 10-24 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3762f3380df534d61ba0f7293a8fed9d0",
+        "iiif_base_url": null,
+        "alt_text": "EET 96141,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a0bf4a437f354c9c8fd510570edb2318",
+        "iiif_base_url": null,
+        "alt_text": "EET 96141,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ba1fbed8fa0b4a2e8f962489d3faa3d8",
+        "iiif_base_url": null,
+        "alt_text": "EET 96141,2",
+        "width": 599,
+        "height": 640,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140409-1",
+    "source_url": "http://n2t.net/ark:/65665/3a7ae4bc9-1271-4cf5-aac9-857d63ba061a",
+    "title": "EET 87770,2",
+    "object_type": null,
+    "display_date": "1987",
+    "year_start": 1987,
+    "year_end": 1987,
+    "summary": "# NASA data for EET 87770 Weathering: B Fracturing: A Pairing: EET 87711 Fa: 0.5-4 mol % Fs: 0.6-7 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "other_numbers": [
+        "Pairing Group : 87711"
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3005c1532290042358ebcee8a15ed81ba",
+        "iiif_base_url": null,
+        "alt_text": "EET 87770,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35cc5fe8849b848b3bc7398fbafccbfd3",
+        "iiif_base_url": null,
+        "alt_text": "EET 87770,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3722bfdfeceef428eac39bab12ea3cedc",
+        "iiif_base_url": null,
+        "alt_text": "EET 87770,2",
+        "width": 2560,
+        "height": 1920,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m391c319b2e5e84b13900dc8985380f0da",
+        "iiif_base_url": null,
+        "alt_text": "EET 87770,2",
+        "width": 621,
+        "height": 627,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140409-2",
+    "source_url": "http://n2t.net/ark:/65665/37a6467da-200d-414b-8142-2c567006e1b6",
+    "title": "EET 83361,2",
+    "object_type": null,
+    "display_date": "1983",
+    "year_start": 1983,
+    "year_end": 1983,
+    "summary": "# NASA data for EET 83361 Weathering: A/B Fracturing: A Fa: 27 mol % Fs: 23 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31e1c00047fd14822af54a729c6ffc79f",
+        "iiif_base_url": null,
+        "alt_text": "EET 83361,2",
+        "width": 2799,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3b1e0a53284cf499591f69f03fd71b0b1",
+        "iiif_base_url": null,
+        "alt_text": "EET 83361,2",
+        "width": 2799,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmnh",
+    "external_id": "ld1-1643406126934-1643406140415-1",
+    "source_url": "http://n2t.net/ark:/65665/323788336-b30b-4aed-9a7f-981cd689a6bd",
+    "title": "EET 96241,2",
+    "object_type": null,
+    "display_date": "1996",
+    "year_start": 1996,
+    "year_end": 1996,
+    "summary": "# NASA data for EET 96241 Weathering: A/B Fracturing: A/B Fa: 30 mol % Fs: 24 mol %",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "data_source": [
+        "NMNH - Mineral Sciences Dept."
+      ],
+      "place": [
+        "Antarctica"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Antarctic Search for Meteorites (ANSMET)",
+        "sort_name": "Antarctic Search for Meteorites (ANSMET)",
+        "role": "expedition",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m355e979b4cd7440958fcfaeee35927348",
+        "iiif_base_url": null,
+        "alt_text": "EET 96241,2",
+        "width": 2880,
+        "height": 2819,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31cf4911961584caa9ccb53905a1e70a2",
+        "iiif_base_url": null,
+        "alt_text": "EET 96241,2",
+        "width": 2880,
+        "height": 2819,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "meteorites",
+        "vocabulary": "subject"
+      }
+    ]
+  }
+]

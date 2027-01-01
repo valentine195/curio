@@ -1,0 +1,198 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4f8c1a04c-2e63-4850-be1e-632d5b808be2",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "JUDITH, FROM THE SERIES \"HEROES OF THE OLD TESTAMENT\"",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-E3200BB3F7922-000001",
+            "extDescrAccessibility": "Judith stands in the foreground holding aloft the severed head of Holofernes. In her right hand she holds a sword. She is dramatically lit from the left which allows shadows to define her voluminous drapery. In the landscape behind her, there are hills to the left and at right, the tent where Judith is shown killing Holofernes.",
+            "guid": "http://n2t.net/ark:/65665/vc9f7eca07a-1666-4e48-a8e7-6929393f5881",
+            "height": 3200,
+            "id": "media:CHSDM-E3200BB3F7922-000001",
+            "idsId": "CHSDM-E3200BB3F7922-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2070x3235",
+                "height": 3235,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-E3200BB3F7922-000001.jpg",
+                "width": 2070
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-E3200BB3F7922-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-E3200BB3F7922-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-E3200BB3F7922-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2048
+          }
+        ],
+        "mediaCount": 1
+      },
+      "record_ID": "chndm_1896-3-111",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/5762",
+      "title": {
+        "content": "Judith, from the series \"Heroes of the Old Testament\"",
+        "label": "Title"
+      },
+      "title_sort": "JUDITH, FROM THE SERIES \"HEROES OF THE OLD TESTAMENT\"",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Bequest of George Campbell Cooper",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1590",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1896-3-111",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Jacob Matham, Netherlandish, 1571\u20131631",
+          "label": "Engraver"
+        },
+        {
+          "content": "Hendrik Goltzius, Netherlandish, 1558 \u2013 1617",
+          "label": "After"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Judith stands in the foreground holding aloft the severed head of Holofernes. In her right hand she holds a sword. She is dramatically lit from the left which allows shadows to define her voluminous drapery. In the landscape behind her, there are hills to the left and at right, the tent where Judith is shown killing Holofernes.",
+          "label": "Description"
+        },
+        {
+          "content": "Inscribed, lower right: ''H. G. excud.''; lower margin: ''Aspice, quid potuit & flomish Judith preclara virago ?/ Quae caput in palmis en Holofernis habet''. | On reverse, written with pen and ink: K. + G. Bouchier 1780 (Lugt 284)",
+          "label": "Signed"
+        },
+        {
+          "content": "The watermark consists of a double-headed eagle, unrecorded. Verso: Inscribed in pen and brown ink \"J&G Bouchier 1780 [Lugt 284]",
+          "label": "Markings"
+        },
+        {
+          "content": "Inscribed, lower right: \"H.G. excud.\" Inscribed in the margin below the image: \"Aspice, quid potuit Judith preclara virago?/ Quae capnt in palmis en Holofernis habet.\" followed by an engraved flourish. Verso: Inscribed in pen and brown ink \"J&G Bouchier 1780 [Lugt 284].",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "graphic design",
+          "label": "Type"
+        },
+        {
+          "content": "Print",
+          "label": "Object Name"
+        },
+        {
+          "content": "Print",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Engraving on off-white laid paper",
+          "label": "Medium"
+        },
+        {
+          "content": "26.2 x 16.1 cm (10 5/16 x 6 5/16 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Netherlands",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1600s",
+        "1580s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "Netherlands",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Matham, Jacob",
+        "Goltzius, Hendrik"
+      ],
+      "object_type": [
+        "Prints"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Netherlands"
+      ],
+      "topic": [
+        "Graphic arts"
+      ]
+    }
+  },
+  "docSignature": "2a6eb95424b9b8265decbbfd5b645a7f",
+  "hash": "0bec63116ae7eae9e483a9397fbdea2f3ef8e324",
+  "id": "ld1-1643399887910-1643399888110-1",
+  "lastTimeUpdated": 1794311025,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Judith, from the series \"Heroes of the Old Testament\"",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1896-3-111",
+  "version": ""
+}

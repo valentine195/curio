@@ -1,0 +1,262 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4f6f47cd9-d154-4522-8f4c-7a45d9e9db44",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "RUIN FANTASY",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1911-28-505MattFlynn",
+            "extDescrAccessibility": "Statues and columns stand on the top of a city fountain in front of a ruined classical building. A colonade is visible in the background and in the left foreground, a overturned barrel is visible in the shadows. The sheet has additions at top and bottom, and along the left and right sides.",
+            "guid": "http://n2t.net/ark:/65665/vc996211ad9-8d13-487c-b24d-b1e5a614bb1d",
+            "height": 6400,
+            "id": "media:CHSDM-1911-28-505MattFlynn",
+            "idsId": "CHSDM-1911-28-505MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "4373x6451",
+                "height": 6451,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1911-28-505MattFlynn.tif",
+                "width": 4373
+              },
+              {
+                "dimensions": "4373x6451",
+                "height": 6451,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1911-28-505MattFlynn.jpg",
+                "width": 4373
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1911-28-505MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1911-28-505MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1911-28-505MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4338
+          },
+          {
+            "altTextAccessibility": "RUIN FANTASY",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4377",
+            "extDescrAccessibility": "Statues and columns stand on the top of a city fountain in front of a ruined classical building. A colonade is visible in the background and in the left foreground, a overturned barrel is visible in the shadows. The sheet has additions at top and bottom, and along the left and right sides.",
+            "guid": "http://n2t.net/ark:/65665/vc9ac4d1397-c2d4-40f4-8bf1-43633a72055b",
+            "height": 4160,
+            "id": "media:CHSDM-CHP4377",
+            "idsId": "CHSDM-CHP4377",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "2089x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4377.jpg",
+                "width": 2089
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4377_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4377_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4377",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2897
+          },
+          {
+            "altTextAccessibility": "RUIN FANTASY",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CB3E9C737E442-000001",
+            "extDescrAccessibility": "Statues and columns stand on the top of a city fountain in front of a ruined classical building. A colonade is visible in the background and in the left foreground, a overturned barrel is visible in the shadows. The sheet has additions at top and bottom, and along the left and right sides.",
+            "guid": "http://n2t.net/ark:/65665/vc982fa59cc-59ad-4ba3-87a8-1d598736c61b",
+            "height": 5440,
+            "id": "media:CHSDM-CB3E9C737E442-000001",
+            "idsId": "CHSDM-CB3E9C737E442-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3954x5738",
+                "height": 5738,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CB3E9C737E442-000001.jpg",
+                "width": 3954
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CB3E9C737E442-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CB3E9C737E442-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CB3E9C737E442-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3749
+          }
+        ],
+        "mediaCount": 3
+      },
+      "record_ID": "chndm_1911-28-505",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/18570",
+      "title": {
+        "content": "Ruin Fantasy",
+        "label": "Title"
+      },
+      "title_sort": "RUIN FANTASY",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Purchased for the Museum by the Advisory Council",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1762",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1911-28-505",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Louis-Joseph Le Lorrain, French, 1715\u20131759",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Statues and columns stand on the top of a city fountain in front of a ruined classical building. A colonade is visible in the background and in the left foreground, a overturned barrel is visible in the shadows. The sheet has additions at top and bottom, and along the left and right sides.",
+          "label": "Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "architecture",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Brush and black, gray wash, black chalk on cream laid paper",
+          "label": "Medium"
+        },
+        {
+          "content": "Overall sheet size with additions: 34.9 x 23.2 cm (13 3/4 x 9 1/8 in.)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Mat: 55.9 x 40.6 cm (22 x 16 in.)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Original Sheet size: 26.8 x 21.4 cm (10 9/16 x 8 7/16 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1770s",
+        "1750s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Le Lorrain, Louis-Joseph"
+      ],
+      "object_type": [
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ],
+      "topic": [
+        "Architecture"
+      ]
+    }
+  },
+  "docSignature": "b75290b8ca4b6c39943e5f5d59acc68b",
+  "hash": "0c778a5030190aca3afa5ddcf62b69f064fc829c",
+  "id": "ld1-1643399887910-1643399892776-0",
+  "lastTimeUpdated": 1793443075,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Ruin Fantasy",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1911-28-505",
+  "version": ""
+}

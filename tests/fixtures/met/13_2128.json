@@ -1,0 +1,80 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "27.17.24a, b",
+  "accessionYear": "1927",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/es/original/LC-27_17_24ab-002.jpg"
+  ],
+  "artistAlphaSort": "Caughley Factory",
+  "artistBeginDate": "1772",
+  "artistDisplayBio": "British, ca. 1772\u20131799",
+  "artistDisplayName": "Caughley Factory",
+  "artistEndDate": "1799",
+  "artistGender": "",
+  "artistNationality": "British",
+  "artistPrefix": "",
+  "artistRole": "Maker",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500334643",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Ceramics-Porcelain",
+  "constituents": [
+    {
+      "constituentID": 165502,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500334643",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Caughley Factory",
+      "role": "Maker"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Rogers Fund, 1927",
+  "culture": "",
+  "department": "European Sculpture and Decorative Arts",
+  "dimensions": "confirmed: 8 3/8 \u00d7 6 3/4 \u00d7 4 1/2 in. (21.3 \u00d7 17.1 \u00d7 11.4 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "confirmed",
+      "elementMeasurements": {
+        "Depth": 11.430023,
+        "Height": 21.270002,
+        "Width": 17.145035
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Porcelain (soft-paste)",
+  "metadataDate": "2026-12-31T04:51:16.33Z",
+  "objectBeginDate": 1772,
+  "objectDate": "ca. 1775\u201385",
+  "objectEndDate": 1785,
+  "objectID": 2128,
+  "objectName": "Coffeepot",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/2128",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/LC-27_17_24ab-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/LC-27_17_24ab-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": null,
+  "title": "Coffeepot"
+}

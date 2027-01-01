@@ -1,0 +1,88 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "07.225.396",
+  "accessionYear": "1907",
+  "additionalImages": [],
+  "artistAlphaSort": "Vien, Joseph Marie",
+  "artistBeginDate": "1716",
+  "artistDisplayBio": "French, Montpellier 1716\u20131809 Paris",
+  "artistDisplayName": "Joseph Marie Vien",
+  "artistEndDate": "1809",
+  "artistGender": "",
+  "artistNationality": "French",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500018830",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q647934",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 162646,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500018830",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q647934",
+      "gender": "",
+      "name": "Joseph Marie Vien",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of J. Pierpont Morgan, 1906",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "Overall: 12 1/2 \u00d7 8 3/4 in. (31.8 \u00d7 22.2 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 31.8,
+        "Width": 22.2
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on paper",
+  "metadataDate": "2026-03-18T04:54:49.01Z",
+  "objectBeginDate": 1775,
+  "objectDate": "1775\u201381",
+  "objectEndDate": 1781,
+  "objectID": 189656,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/189656",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-44694-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-44694-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300250465",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q284865",
+      "term": "Putti"
+    }
+  ],
+  "title": "Allegory of Smell"
+}

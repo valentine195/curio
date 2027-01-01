@@ -1,0 +1,403 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a4-54fa-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70820-CS-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bb-a17c-7e84-e053-15f76fa05eb7",
+            "height": 5440,
+            "id": "media:NMAH-MAH-70820-CS-000002",
+            "idsId": "NMAH-MAH-70820-CS-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "1894x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-CS-000002.tif",
+                "width": 1894
+              },
+              {
+                "dimensions": "1894x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-CS-000002.jpg",
+                "width": 1894
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-CS-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-CS-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70820-CS-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3434
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70819-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bb-a079-7e84-e053-15f76fa05eb7",
+            "height": 2880,
+            "id": "media:NMAH-MAH-70819-000002",
+            "idsId": "NMAH-MAH-70819-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "1877x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70819-000002.tif",
+                "width": 1877
+              },
+              {
+                "dimensions": "1877x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70819-000002.jpg",
+                "width": 1877
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70819-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70819-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70819-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1802
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70822-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bb-a182-7e84-e053-15f76fa05eb7",
+            "height": 2233,
+            "id": "media:NMAH-MAH-70822-000002",
+            "idsId": "NMAH-MAH-70822-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2326",
+                "height": 2326,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70822-000002.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2326",
+                "height": 2326,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70822-000002.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70822-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70822-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70822-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70821-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bb-a180-7e84-e053-15f76fa05eb7",
+            "height": 2880,
+            "id": "media:NMAH-MAH-70821-000002",
+            "idsId": "NMAH-MAH-70821-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2452x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70821-000002.tif",
+                "width": 2452
+              },
+              {
+                "dimensions": "2452x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70821-000002.jpg",
+                "width": 2452
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70821-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70821-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70821-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2354
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70820-000002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bb-a17e-7e84-e053-15f76fa05eb7",
+            "height": 2880,
+            "id": "media:NMAH-MAH-70820-000002",
+            "idsId": "NMAH-MAH-70820-000002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "1850x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-000002.tif",
+                "width": 1850
+              },
+              {
+                "dimensions": "1850x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-000002.jpg",
+                "width": 1850
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-000002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-MAH-70820-000002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70820-000002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1776
+          }
+        ],
+        "mediaCount": 5
+      },
+      "record_ID": "nmah_606506",
+      "title": {
+        "content": "Schwarzer Zither",
+        "label": "Title"
+      },
+      "title_sort": "SCHWARZER ZITHER",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Mrs. George Saegmuller",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1870-1880",
+          "label": "Date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "MI.387297",
+          "label": "ID Number"
+        },
+        {
+          "content": "186852",
+          "label": "accession number"
+        },
+        {
+          "content": "387297",
+          "label": "catalog number"
+        },
+        {
+          "content": "3456",
+          "label": "serial number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Schwarzer, Franz",
+          "label": "maker"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Made by Franz Schwarzer. Washington, MO. 1870-1880.<p>",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Serial #3456 Elegy Harp model B. Accessioned with original case containing accessories. Bears an original Franz Schwarzer label. According to Schwarzer Factory records this instrument was sold in 1890.",
+          "label": "Description (Brief)"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "zither",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "wood (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "metal (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "ivory (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "mother of pearl (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 3 in x 23 3/4 in x 13 3/4 in; 7.62 cm x 60.325 cm x 34.925 cm",
+          "label": "Measurements"
+        },
+        {
+          "content": "overall: 3 in x 27 1/2 in x 13 3/4 in; 7.62 cm x 69.85 cm x 34.925 cm",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States: Missouri, Washington",
+          "label": "place made"
+        }
+      ],
+      "publisher": [
+        {
+          "content": "Nation of Nations, A",
+          "label": "Related Publication"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Culture and the Arts: Musical Instruments",
+          "label": "See more items in"
+        },
+        {
+          "content": "Music & Musical Instruments",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1880s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Missouri",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Washington",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "38.55",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-91",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Schwarzer, Franz"
+      ],
+      "object_type": [
+        "Zithers"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States",
+        "Missouri",
+        "Washington"
+      ],
+      "topic": [
+        "Musical instruments",
+        "Music"
+      ]
+    }
+  },
+  "docSignature": "150b5c000d6bbed6029987a652909ff0",
+  "hash": "0b1aa7b9e3d57769bed4217d507f91d9162bea95",
+  "id": "ld1-1643398775873-1643398792276-1",
+  "lastTimeUpdated": 1793266456,
+  "linkedId": "",
+  "timestamp": 1663782563,
+  "title": "Schwarzer Zither",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_606506",
+  "version": ""
+}

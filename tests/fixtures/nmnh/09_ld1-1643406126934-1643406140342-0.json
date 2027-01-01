@@ -1,0 +1,211 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "NMNH - Mineral Sciences Dept.",
+      "guid": "http://n2t.net/ark:/65665/326bc22a5-37c8-4814-92b8-81791ef4ab84",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37c4be8177a3947899af308fb9f18a967",
+            "extDescrAccessibility": "",
+            "guid": "http://n2t.net/ark:/65665/m37c4be817-7a39-4789-9af3-08fb9f18a967",
+            "height": 2857,
+            "id": "media:NMNH-EET909682_ppl_20151221T162908-000001",
+            "idsId": "ark:/65665/m37c4be8177a3947899af308fb9f18a967",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2992x2968",
+                "height": 2968,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_ppl_20151221T162908-000001.tif",
+                "width": 2992
+              },
+              {
+                "dimensions": "2992x2968",
+                "height": 2968,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_ppl_20151221T162908-000001.jpg",
+                "width": 2992
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_ppl_20151221T162908-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_ppl_20151221T162908-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37c4be8177a3947899af308fb9f18a967/90",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3830d8a897b18445db6ea19b36500881d",
+            "extDescrAccessibility": "",
+            "guid": "http://n2t.net/ark:/65665/m3830d8a89-7b18-445d-b6ea-19b36500881d",
+            "height": 2857,
+            "id": "media:NMNH-EET909682_xpl_20151221T162928-000001",
+            "idsId": "ark:/65665/m3830d8a897b18445db6ea19b36500881d",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2992x2968",
+                "height": 2968,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_xpl_20151221T162928-000001.tif",
+                "width": 2992
+              },
+              {
+                "dimensions": "2992x2968",
+                "height": 2968,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_xpl_20151221T162928-000001.jpg",
+                "width": 2992
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_xpl_20151221T162928-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET909682_xpl_20151221T162928-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3830d8a897b18445db6ea19b36500881d/90",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nmnhmineralsciences_1036314",
+      "record_link": "http://n2t.net/ark:/65665/326bc22a5-37c8-4814-92b8-81791ef4ab84",
+      "title": {
+        "content": "EET 90968,2",
+        "label": "title"
+      },
+      "title_sort": "EET 909682",
+      "unit_code": "NMNHMINSCI"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "NMNH - Mineral Sciences Dept.",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1990",
+          "label": "Collection Date"
+        }
+      ],
+      "name": [
+        {
+          "content": "Antarctic Search for Meteorites (ANSMET)",
+          "label": "Expedition"
+        }
+      ],
+      "notes": [
+        {
+          "content": "# NASA data for EET 90968 Weathering: B/C Fracturing: A Fa: 19 mol % Fs: 17 mol %",
+          "label": "Notes"
+        },
+        {
+          "content": "4 Aug 2025",
+          "label": "Record Last Modified"
+        },
+        {
+          "content": "1",
+          "label": "Specimen Count"
+        }
+      ],
+      "place": [
+        {
+          "content": "Antarctica",
+          "label": "Place"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Mineral Sciences",
+          "label": "See more items in"
+        },
+        {
+          "content": "Meteorites",
+          "label": "See more items in"
+        },
+        {
+          "content": "Antarctic Polished Thin Section Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Digital Collection: Micrographs",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1990s"
+      ],
+      "geoLocation": [
+        {
+          "L1": {
+            "content": "Antarctica",
+            "type": "Continent"
+          },
+          "L2": {
+            "content": "Antarctica",
+            "type": "Country"
+          },
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "-76.2685",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "156.443",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Antarctica"
+      ],
+      "topic": [
+        "Meteorites"
+      ]
+    }
+  },
+  "docSignature": "c0eac201b262700d438f22da81eb7fe8",
+  "hash": "016a5958b4eeb6235442795009af1f6901322243",
+  "id": "ld1-1643406126934-1643406140342-0",
+  "lastTimeUpdated": 1793200923,
+  "linkedId": "",
+  "timestamp": 1663781120,
+  "title": "EET 90968,2",
+  "type": "edanmdm",
+  "unitCode": "NMNHMINSCI",
+  "url": "edanmdm:nmnhmineralsciences_1036314",
+  "version": ""
+}

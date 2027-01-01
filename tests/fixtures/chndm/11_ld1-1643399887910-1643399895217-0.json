@@ -1,0 +1,223 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq46c7da12f-f352-438d-9da7-650c352eecfb",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "GIRL SHELLING PEAS",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-24033_01-000001",
+            "extDescrAccessibility": "Horizontal view of a porch with a girl, facing right and looking down at bowl held in her lap, seated at left middle ground; at right middle ground outside edge of porch filled with boxes, dog house, bench covered with plants etc. is visible.  A door behind her in far wall gives a view of the distant sky in background.",
+            "guid": "http://n2t.net/ark:/65665/vc9cf908150-901a-4b49-a460-a8f666d4dbe8",
+            "height": 2957,
+            "id": "media:CHSDM-24033_01-000001",
+            "idsId": "CHSDM-24033_01-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4258x3027",
+                "height": 3027,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-24033_01-000001.tif",
+                "width": 4258
+              },
+              {
+                "dimensions": "4258x3027",
+                "height": 3027,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-24033_01-000001.jpg",
+                "width": 4258
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-24033_01-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-24033_01-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-24033_01-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4160
+          },
+          {
+            "altTextAccessibility": "GIRL SHELLING PEAS",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1373",
+            "extDescrAccessibility": "Horizontal view of a porch with a girl, facing right and looking down at bowl held in her lap, seated at left middle ground; at right middle ground outside edge of porch filled with boxes, dog house, bench covered with plants etc. is visible.  A door behind her in far wall gives a view of the distant sky in background.",
+            "guid": "http://n2t.net/ark:/65665/vc9cc74bc0c-5f8e-4e63-83ff-4eca01bc7780",
+            "height": 907,
+            "id": "media:CHSDM-CH1373",
+            "idsId": "CHSDM-CH1373",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1500x1063",
+                "height": 1063,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1373.jpg",
+                "width": 1500
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1373_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH1373_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH1373",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1280
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1918-20-12",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/24033",
+      "title": {
+        "content": "Girl Shelling Peas",
+        "label": "Title"
+      },
+      "title_sort": "GIRL SHELLING PEAS",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Mrs. Charles Savage Homer, Jr.",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1873",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1918-20-12",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Winslow Homer, American, 1836\u20131910",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Horizontal view of a porch with a girl, facing right and looking down at bowl held in her lap, seated at left middle ground; at right middle ground outside edge of porch filled with boxes, dog house, bench covered with plants etc. is visible. A door behind her in far wall gives a view of the distant sky in background.",
+          "label": "Description"
+        },
+        {
+          "content": "Signed in brush and oil paint, lower left: WINSLOW HOMER",
+          "label": "Signed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "figures",
+          "label": "Type"
+        },
+        {
+          "content": "Painting",
+          "label": "Object Name"
+        },
+        {
+          "content": "Painting",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Brush and oil paint on canvas",
+          "label": "Medium"
+        },
+        {
+          "content": "31.1 \u00d7 43.6 cm (12 1/4 \u00d7 17 3/16 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "USA",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1880s",
+        "1860s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "USA",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Homer, Winslow"
+      ],
+      "object_type": [
+        "Paintings",
+        "Figures (representations)"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "USA"
+      ]
+    }
+  },
+  "docSignature": "367a9bc0cdd64a883437a23c7f34d82c",
+  "hash": "0bacd542e05adb9842a72a2884cb186519daa6a5",
+  "id": "ld1-1643399887910-1643399895217-0",
+  "lastTimeUpdated": 1794051351,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Girl Shelling Peas",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1918-20-12",
+  "version": ""
+}

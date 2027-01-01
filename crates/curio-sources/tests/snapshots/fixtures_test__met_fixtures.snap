@@ -1,0 +1,1011 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "met",
+    "external_id": "240179",
+    "source_url": "https://www.metmuseum.org/art/collection/search/240179",
+    "title": "Terracotta skyphos (deep drinking cup)",
+    "object_type": "skyphos",
+    "display_date": "1st half of 8th century BCE",
+    "year_start": -799,
+    "year_end": -750,
+    "summary": "Greek and Roman Art · Greek, Euboean · Geometric · The Cesnola Collection, Purchased by subscription, 1874–76",
+    "medium": "Terracotta",
+    "dimensions_display": "H. 2 15/16 in. (7.49 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "74.51.592"
+      ],
+      "classification": [
+        "Vases"
+      ],
+      "credit_line": [
+        "The Cesnola Collection, Purchased by subscription, 1874–76"
+      ],
+      "culture": [
+        "Greek, Euboean"
+      ],
+      "department": [
+        "Greek and Roman Art"
+      ],
+      "gallery": [
+        "171"
+      ],
+      "period": [
+        "Geometric"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP121670.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Terracotta skyphos (deep drinking cup)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "greek and roman art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "greek, euboean",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "geometric",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "240180",
+    "source_url": "https://www.metmuseum.org/art/collection/search/240180",
+    "title": "Bowl",
+    "object_type": "bowl",
+    "display_date": "8th century BCE",
+    "year_start": -799,
+    "year_end": -700,
+    "summary": "Greek and Roman Art · Greek, Attic · Geometric · The Cesnola Collection, Purchased by subscription, 1874–76",
+    "medium": "Terracotta",
+    "dimensions_display": "H. 2 3/4 in. (7.01 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "74.51.593"
+      ],
+      "classification": [
+        "Vases"
+      ],
+      "credit_line": [
+        "The Cesnola Collection, Purchased by subscription, 1874–76"
+      ],
+      "culture": [
+        "Greek, Attic"
+      ],
+      "department": [
+        "Greek and Roman Art"
+      ],
+      "period": [
+        "Geometric"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/gr/web-large/267497.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Bowl",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "greek and roman art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "greek, attic",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "geometric",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "240181",
+    "source_url": "https://www.metmuseum.org/art/collection/search/240181",
+    "title": "Terracotta skyphos (deep drinking cup)",
+    "object_type": "skyphos",
+    "display_date": "late 8th century BCE",
+    "year_start": -725,
+    "year_end": -700,
+    "summary": "Greek and Roman Art · Euboean or Cypriot · Geometric · The Cesnola Collection, Purchased by subscription, 1874–76",
+    "medium": "Terracotta",
+    "dimensions_display": "H. 2 7/8 in. (7.29 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "74.51.594"
+      ],
+      "classification": [
+        "Vases"
+      ],
+      "credit_line": [
+        "The Cesnola Collection, Purchased by subscription, 1874–76"
+      ],
+      "culture": [
+        "Euboean or Cypriot"
+      ],
+      "department": [
+        "Greek and Roman Art"
+      ],
+      "gallery": [
+        "171"
+      ],
+      "period": [
+        "Geometric"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP132614.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Terracotta skyphos (deep drinking cup)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "greek and roman art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "euboean or cypriot",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "geometric",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "240182",
+    "source_url": "https://www.metmuseum.org/art/collection/search/240182",
+    "title": "Jug",
+    "object_type": "jug",
+    "display_date": "600–480 BCE",
+    "year_start": -600,
+    "year_end": -480,
+    "summary": "Greek and Roman Art · Cypriot · Cypro-Archaic II · The Cesnola Collection, Purchased by subscription, 1874–76",
+    "medium": "Terracotta",
+    "dimensions_display": "16 5/16in. (41.5cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "74.51.595"
+      ],
+      "classification": [
+        "Vases"
+      ],
+      "credit_line": [
+        "The Cesnola Collection, Purchased by subscription, 1874–76"
+      ],
+      "culture": [
+        "Cypriot"
+      ],
+      "department": [
+        "Greek and Roman Art"
+      ],
+      "period": [
+        "Cypro-Archaic II"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/gr/web-large/LC-74_51_595.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Jug",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "greek and roman art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "cypriot",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "cypro-archaic ii",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "1",
+    "source_url": "https://www.metmuseum.org/art/collection/search/1",
+    "title": "One-dollar Liberty Head Coin",
+    "object_type": "coin",
+    "display_date": "1853",
+    "year_start": 1853,
+    "year_end": 1853,
+    "summary": "The American Wing · Gift of Heinz L. Stoppelmann, 1979",
+    "medium": "Gold",
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 55,
+    "attributes": {
+      "accession_number": [
+        "1979.486.1"
+      ],
+      "credit_line": [
+        "Gift of Heinz L. Stoppelmann, 1979"
+      ],
+      "department": [
+        "The American Wing"
+      ]
+    },
+    "makers": [
+      {
+        "name": "James Barton Longacre",
+        "sort_name": "James Barton Longacre",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "the american wing",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "10",
+    "source_url": "https://www.metmuseum.org/art/collection/search/10",
+    "title": "Two-and-a-half-dollar Indian Head Coin",
+    "object_type": "coin",
+    "display_date": "1912",
+    "year_start": 1912,
+    "year_end": 1912,
+    "summary": "The American Wing · Gift of Heinz L. Stoppelmann, 1979",
+    "medium": "Gold",
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 55,
+    "attributes": {
+      "accession_number": [
+        "1979.486.3"
+      ],
+      "credit_line": [
+        "Gift of Heinz L. Stoppelmann, 1979"
+      ],
+      "department": [
+        "The American Wing"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bela Lyon Pratt",
+        "sort_name": "Bela Lyon Pratt",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "the american wing",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "11",
+    "source_url": "https://www.metmuseum.org/art/collection/search/11",
+    "title": "Two-and-a-half-dollar Liberty Head Coin",
+    "object_type": "coin",
+    "display_date": "1907",
+    "year_start": 1907,
+    "year_end": 1907,
+    "summary": "The American Wing · Gift of Heinz L. Stoppelmann, 1979",
+    "medium": "Gold",
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 55,
+    "attributes": {
+      "accession_number": [
+        "1979.486.2"
+      ],
+      "credit_line": [
+        "Gift of Heinz L. Stoppelmann, 1979"
+      ],
+      "department": [
+        "The American Wing"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Christian Gobrecht",
+        "sort_name": "Christian Gobrecht",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "the american wing",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "12",
+    "source_url": "https://www.metmuseum.org/art/collection/search/12",
+    "title": "Twenty-dollar Liberty Head Coin",
+    "object_type": "coin",
+    "display_date": "1876",
+    "year_start": 1876,
+    "year_end": 1876,
+    "summary": "The American Wing · Gift of Heinz L. Stoppelmann, 1979",
+    "medium": "Gold",
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 55,
+    "attributes": {
+      "accession_number": [
+        "1979.486.7"
+      ],
+      "credit_line": [
+        "Gift of Heinz L. Stoppelmann, 1979"
+      ],
+      "department": [
+        "The American Wing"
+      ]
+    },
+    "makers": [
+      {
+        "name": "James Barton Longacre",
+        "sort_name": "James Barton Longacre",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "the american wing",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "13",
+    "source_url": "https://www.metmuseum.org/art/collection/search/13",
+    "title": "Five-dollar Indian Head Coin",
+    "object_type": "coin",
+    "display_date": "1910",
+    "year_start": 1910,
+    "year_end": 1910,
+    "summary": "The American Wing · Gift of Heinz L. Stoppelmann, 1979",
+    "medium": "Gold",
+    "dimensions_display": null,
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": false,
+    "has_3d_model": false,
+    "quality_score": 55,
+    "attributes": {
+      "accession_number": [
+        "1979.486.4"
+      ],
+      "credit_line": [
+        "Gift of Heinz L. Stoppelmann, 1979"
+      ],
+      "department": [
+        "The American Wing"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Bela Lyon Pratt",
+        "sort_name": "Bela Lyon Pratt",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [],
+    "tags": [
+      {
+        "tag": "the american wing",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "159126",
+    "source_url": "https://www.metmuseum.org/art/collection/search/159126",
+    "title": "Toreador cape",
+    "object_type": "toreador cape",
+    "display_date": "fourth quarter 19th century",
+    "year_start": 1876,
+    "year_end": 1899,
+    "summary": "European Sculpture and Decorative Arts · Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Museum Expedition 1922, Robert B. Woodward Memorial Fund, 1922",
+    "medium": "silk, metallic, glass, cotton",
+    "dimensions_display": "Length at CB: 36 in. (91.4 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2009.300.58"
+      ],
+      "classification": [
+        "Outerwear-Menswear"
+      ],
+      "credit_line": [
+        "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Museum Expedition 1922, Robert B. Woodward Memorial Fund, 1922"
+      ],
+      "department": [
+        "European Sculpture and Decorative Arts"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Alejandro Velasco",
+        "sort_name": "Alejandro Velasco",
+        "role": "department store",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/es/web-large/22.1752_front_CP4.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Toreador cape",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/es/original/22.1752_back_CP4.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Toreador cape",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "european sculpture and decorative arts",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "159147",
+    "source_url": "https://www.metmuseum.org/art/collection/search/159147",
+    "title": "Toreador suit",
+    "object_type": "toreador suit",
+    "display_date": "fourth quarter 19th century",
+    "year_start": 1876,
+    "year_end": 1899,
+    "summary": "European Sculpture and Decorative Arts · Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Museum Expedition 1922, Robert B. Woodward Memorial Fund, 1922",
+    "medium": "silk, metal, metallic, glass, linen",
+    "dimensions_display": "Length at CB (a): 17 in. (43.2 cm) Length at CF (b): 16 in. (40.6 cm) Length at CB (c): 35 in. (88.9 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2009.300.59a–c"
+      ],
+      "classification": [
+        "Main dress-Menswear"
+      ],
+      "credit_line": [
+        "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Museum Expedition 1922, Robert B. Woodward Memorial Fund, 1922"
+      ],
+      "department": [
+        "European Sculpture and Decorative Arts"
+      ]
+    },
+    "makers": [
+      {
+        "name": "J. Uriarte",
+        "sort_name": "J. Uriarte",
+        "role": "designer",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Alejandro Velasco",
+        "sort_name": "Alejandro Velasco",
+        "role": "department store",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/es/web-large/22.1753a-c_front_CP4.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Toreador suit",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/es/original/22.1753a-c_back_CP4.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Toreador suit",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "european sculpture and decorative arts",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "189656",
+    "source_url": "https://www.metmuseum.org/art/collection/search/189656",
+    "title": "Allegory of Smell",
+    "object_type": "painting",
+    "display_date": "1775–81",
+    "year_start": 1775,
+    "year_end": 1781,
+    "summary": "European Paintings · Gift of J. Pierpont Morgan, 1906",
+    "medium": "Oil on paper",
+    "dimensions_display": "Overall: 12 1/2 × 8 3/4 in. (31.8 × 22.2 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "07.225.396"
+      ],
+      "classification": [
+        "Paintings"
+      ],
+      "credit_line": [
+        "Gift of J. Pierpont Morgan, 1906"
+      ],
+      "department": [
+        "European Paintings"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Joseph Marie Vien",
+        "sort_name": "Joseph Marie Vien",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-44694-001.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Allegory of Smell",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "women",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "putti",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "european paintings",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "2128",
+    "source_url": "https://www.metmuseum.org/art/collection/search/2128",
+    "title": "Coffeepot",
+    "object_type": "coffeepot",
+    "display_date": "ca. 1775–85",
+    "year_start": 1772,
+    "year_end": 1785,
+    "summary": "European Sculpture and Decorative Arts · Rogers Fund, 1927",
+    "medium": "Porcelain (soft-paste)",
+    "dimensions_display": "confirmed: 8 3/8 × 6 3/4 × 4 1/2 in. (21.3 × 17.1 × 11.4 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "27.17.24a, b"
+      ],
+      "classification": [
+        "Ceramics-Porcelain"
+      ],
+      "credit_line": [
+        "Rogers Fund, 1927"
+      ],
+      "department": [
+        "European Sculpture and Decorative Arts"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Caughley Factory",
+        "sort_name": "Caughley Factory",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/es/web-large/LC-27_17_24ab-001.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Coffeepot",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/es/original/LC-27_17_24ab-002.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Coffeepot",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "european sculpture and decorative arts",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "21830",
+    "source_url": "https://www.metmuseum.org/art/collection/search/21830",
+    "title": "紅葉蒔絵鞘脇指拵 Mounting for a Short Sword (<i>Wakizashi</i>)",
+    "object_type": "blade and mounting for a short sword (<i>wakizashi</i>)",
+    "display_date": "blade, 18th century; mounting, 19th century",
+    "year_start": 1701,
+    "year_end": 1900,
+    "summary": "Arms and Armor · Japanese · Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+    "medium": "Steel, wood, lacquer, rayskin (<i>same</i>), thread, copper-gold alloy (<i>shakudō</i>), gold, copper-silver alloy (<i>shibuichi</i>)",
+    "dimensions_display": "L. 22 13/16 in. (57.9 cm); L. of blade 15 1/16 in. (38.2 cm); L. of cutting edge 11 1/8 in. (28.2 cm); D. of curvature 1/8 in. (0.3 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "91.1.885"
+      ],
+      "classification": [
+        "Daggers"
+      ],
+      "credit_line": [
+        "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891"
+      ],
+      "culture": [
+        "Japanese"
+      ],
+      "department": [
+        "Arms and Armor"
+      ]
+    },
+    "makers": [
+      {
+        "name": "重武 Shigetake",
+        "sort_name": "重武 Shigetake",
+        "role": "swordsmith",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-23360-001.jpg",
+        "iiif_base_url": null,
+        "alt_text": "紅葉蒔絵鞘脇指拵 Mounting for a Short Sword (<i>Wakizashi</i>)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-002.jpg",
+        "iiif_base_url": null,
+        "alt_text": "紅葉蒔絵鞘脇指拵 Mounting for a Short Sword (<i>Wakizashi</i>)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-003.jpg",
+        "iiif_base_url": null,
+        "alt_text": "紅葉蒔絵鞘脇指拵 Mounting for a Short Sword (<i>Wakizashi</i>)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-004.jpg",
+        "iiif_base_url": null,
+        "alt_text": "紅葉蒔絵鞘脇指拵 Mounting for a Short Sword (<i>Wakizashi</i>)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "insects",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "snails",
+        "vocabulary": "aat"
+      },
+      {
+        "tag": "arms and armor",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "japanese",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "met",
+    "external_id": "21888",
+    "source_url": "https://www.metmuseum.org/art/collection/search/21888",
+    "title": "Blade and Mounting for a Dagger (Tantō)",
+    "object_type": "blade and mounting for a dagger (tantō)",
+    "display_date": "blade, dated 1525; mounting, 19th century",
+    "year_start": 1525,
+    "year_end": 1900,
+    "summary": "Arms and Armor · Japanese · Gift of Brayton Ives and W. T. Walters, 1891",
+    "medium": "Steel, wood, copper-gold alloy (shakudō), copper-silver alloy (shibuichi), gold, lacquer, rayskin (samé), silk, abalone shell, silver",
+    "dimensions_display": "L. 17 in. (43.2 cm); L. of blade 13 7/16 in. (34.2cm); L. of cutting edge 10 1/16 in. (25.6 cm)",
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "91.2.54"
+      ],
+      "classification": [
+        "Daggers"
+      ],
+      "credit_line": [
+        "Gift of Brayton Ives and W. T. Walters, 1891"
+      ],
+      "culture": [
+        "Japanese"
+      ],
+      "department": [
+        "Arms and Armor"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Blade inscribed by Kuniyoshi",
+        "sort_name": "Blade inscribed by Kuniyoshi",
+        "role": "swordsmith",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Fittings inscribed by Toshimasa",
+        "sort_name": "Fittings inscribed by Toshimasa",
+        "role": "fittings maker",
+        "qualifier": null,
+        "position": 1
+      },
+      {
+        "name": "Scabbard inscribed by Kajikawa",
+        "sort_name": "Scabbard inscribed by Kajikawa",
+        "role": "fittings maker",
+        "qualifier": null,
+        "position": 2
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/web-large/LC-91_2_54-004.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Blade and Mounting for a Dagger (Tantō)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/original/LC-91_2_54-012.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Blade and Mounting for a Dagger (Tantō)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/original/LC-91_2_54-015.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Blade and Mounting for a Dagger (Tantō)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://images.metmuseum.org/CRDImages/aa/original/LC-91_2_54-003.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Blade and Mounting for a Dagger (Tantō)",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "arms and armor",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "japanese",
+        "vocabulary": "subject"
+      }
+    ]
+  }
+]

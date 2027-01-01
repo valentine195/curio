@@ -1,0 +1,293 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a5-4a31-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "caption": "English Female Bitters",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2012q61504_v1",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq9d5c7cba7-5736-4d8c-8866-34681811b2aa",
+            "height": 2880,
+            "id": "media:NMAH-AHB2012q61504_v1",
+            "idsId": "NMAH-AHB2012q61504_v1",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2690x3091",
+                "height": 3091,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2012q61504_v1.jpg",
+                "width": 2690
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2012q61504_v1_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2012q61504_v1_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2012q61504_v1&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2506
+          }
+        ],
+        "mediaCount": 1
+      },
+      "record_ID": "nmah_715613",
+      "title": {
+        "content": "English Female Bitters",
+        "label": "Title"
+      },
+      "title_sort": "ENGLISH FEMALE BITTERS",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Department of Health, Education and Welfare, Food and Drug Administration",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "after 1906",
+          "label": "date made"
+        },
+        {
+          "content": "ca 1910",
+          "label": "date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "MG.274347.224",
+          "label": "ID Number"
+        },
+        {
+          "content": "274347.224",
+          "label": "catalog number"
+        },
+        {
+          "content": "274347",
+          "label": "accession number"
+        }
+      ],
+      "name": [
+        {
+          "content": "J. P. Dromgoole Company",
+          "label": "maker"
+        }
+      ],
+      "notes": [
+        {
+          "content": "The indications or uses for this product as provided by the manufacturer are:",
+          "label": "Description"
+        },
+        {
+          "content": "Recommended in non-surgical cases for those weaknesses and disorders which have heretofore been known as female complaints. After 40 years this medicine is considered by us an excellent rememdy for female complaints. For Maid or Matron, it is specially recommended for young girls just entering womanhood, and for those at the \"turn of life.\"",
+          "label": "Description"
+        },
+        {
+          "content": "Dose: 1 tablespoonful 3 times a day, taken in water or water and sugar",
+          "label": "Description"
+        },
+        {
+          "content": "The label on the side of the box reads: \"For Maid and Matron: This is not a sweetened Stomach Bitters, recommended for any and everything that the flesh is heir to, but it is a Prescription formulated expressly for the relief of disease for which it is recommended.\"",
+          "label": "Description"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "otc preparation",
+          "label": "Object Name"
+        },
+        {
+          "content": "Patent Medicines; Drugs; Liquid",
+          "label": "Other Terms"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "alcohol, 18.5% (drug active ingredients)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "glass (container material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "paper (container material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "cork (container material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "box: 8 5/8 in x 3 1/8 in x 2 in; 21.9075 cm x 7.9375 cm x 5.08 cm",
+          "label": "Measurements"
+        },
+        {
+          "content": "bottle: 8 3/8 in x 3 in x 1 15/16 in; 21.2725 cm x 7.62 cm x 4.92125 cm",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States: Kentucky, Louisville",
+          "label": "place made"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Medicine and Science: Medicine",
+          "label": "See more items in"
+        },
+        {
+          "content": "Health & Medicine",
+          "label": "See more items in"
+        },
+        {
+          "content": "American Enterprise",
+          "label": "See more items in"
+        },
+        {
+          "content": "Menstruation: Symptom Relief",
+          "label": "See more items in"
+        },
+        {
+          "content": "Balm of America",
+          "label": "See more items in"
+        },
+        {
+          "content": "Menstruation",
+          "label": "See more items in"
+        },
+        {
+          "content": "American Enterprise",
+          "label": "Exhibition"
+        },
+        {
+          "content": "National Museum of American History",
+          "label": "Exhibition Location"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Bitters",
+          "label": "Subject"
+        },
+        {
+          "content": "Women's Health Products",
+          "label": "Subject"
+        },
+        {
+          "content": "Women's Health",
+          "label": "Subject"
+        },
+        {
+          "content": "Menstruation",
+          "label": "Subject"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1910s"
+      ],
+      "exhibition": [
+        {
+          "building": "NMAH",
+          "exhibitionTitle": "American Enterprise"
+        }
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Kentucky",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Louisville",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "38.25",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-85.75",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "J. P. Dromgoole Company"
+      ],
+      "object_type": [
+        "Medicine",
+        "Patent Medicines; Drugs; Liquid"
+      ],
+      "onPhysicalExhibit": [
+        "Yes"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States",
+        "Kentucky",
+        "Louisville"
+      ],
+      "topic": [
+        "Women's Health Products",
+        "Menstruation: Symptom Relief",
+        "Bitters",
+        "Health & Medicine"
+      ]
+    }
+  },
+  "docSignature": "548a3d3f9394a205ae723521c32f0de8",
+  "hash": "32466b2d84ff6a3085626504428f6322a1b05647",
+  "id": "ld1-1643398775873-1643398779883-0",
+  "lastTimeUpdated": 1793266456,
+  "linkedId": "",
+  "timestamp": 1663782597,
+  "title": "English Female Bitters",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_715613",
+  "version": ""
+}

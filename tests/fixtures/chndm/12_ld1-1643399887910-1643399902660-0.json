@@ -1,0 +1,208 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4ea77ca46-74ff-4bad-bc6d-63a0e591cdfa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-9B05B3657B212-000001",
+            "extDescrAccessibility": "Design simulating ribbon-like brocade, with vertical stripes of white line-work and vertical rows of pink flowers, singly and in sprays. Vertical rectangle.",
+            "guid": "http://n2t.net/ark:/65665/vc9d68c7c95-9ea2-41da-a482-adfcddf168f8",
+            "height": 4800,
+            "id": "media:CHSDM-9B05B3657B212-000001",
+            "idsId": "CHSDM-9B05B3657B212-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4319x4907",
+                "height": 4907,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-9B05B3657B212-000001.jpg",
+                "width": 4319
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-9B05B3657B212-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-9B05B3657B212-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-9B05B3657B212-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4225
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH521",
+            "extDescrAccessibility": "Design simulating ribbon-like brocade, with vertical stripes of white line-work and vertical rows of pink flowers, singly and in sprays. Vertical rectangle.",
+            "guid": "http://n2t.net/ark:/65665/vc9d6cad5d1-649e-4457-81b9-1aee169f11ea",
+            "height": 1280,
+            "id": "media:CHSDM-CH521",
+            "idsId": "CHSDM-CH521",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1277x1500",
+                "height": 1500,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH521.jpg",
+                "width": 1277
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH521_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH521_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH521",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1090
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1931-45-25",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/44814",
+      "title": {
+        "content": "Sidewall",
+        "label": "Title"
+      },
+      "title_sort": "SIDEWALL",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Eleanor and Sarah Hewitt",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1780",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1931-45-25",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Jean-Baptiste R\u00e9veillon, French, 1725\u20131811",
+          "label": "Attributed to"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Design simulating ribbon-like brocade, with vertical stripes of white line-work and vertical rows of pink flowers, singly and in sprays. Vertical rectangle.",
+          "label": "Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "Wallcoverings",
+          "label": "Type"
+        },
+        {
+          "content": "Sidewall",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Block-printed on handmade paper",
+          "label": "Medium"
+        },
+        {
+          "content": "H x W: 64 x 55 cm (25 3/16 x 21 5/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Wallcoverings Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1770s",
+        "1780s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "R\u00e9veillon, Jean-Baptiste"
+      ],
+      "object_type": [
+        "Fill papers",
+        "Wall coverings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ]
+    }
+  },
+  "docSignature": "8b7b8fd8792f5206899f6fb98c6f7bcb",
+  "hash": "0a70666accd2e41c344d341470798a7a86279f3d",
+  "id": "ld1-1643399887910-1643399902660-0",
+  "lastTimeUpdated": 1793443075,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Sidewall",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1931-45-25",
+  "version": ""
+}

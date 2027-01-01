@@ -1,0 +1,269 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a1-0275-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069504",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b7-c28d-704b-e053-15f76fa0b4fa",
+            "height": 2880,
+            "id": "media:NMAH-AHB2014q069504",
+            "idsId": "NMAH-AHB2014q069504",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4000x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q069504.jpg",
+                "width": 4000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q069504_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q069504_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069504&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3840
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069505",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b7-c28e-704b-e053-15f76fa0b4fa",
+            "height": 2880,
+            "id": "media:NMAH-AHB2014q069505",
+            "idsId": "NMAH-AHB2014q069505",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4000x3000",
+                "height": 3000,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q069505.jpg",
+                "width": 4000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q069505_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2014q069505_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069505&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3840
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nmah_307519",
+      "title": {
+        "content": "Butter Stamp",
+        "label": "Title"
+      },
+      "title_sort": "BUTTER STAMP",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of John Brenton Copp",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1819",
+          "label": "date made"
+        },
+        {
+          "content": "1819",
+          "label": "carved date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "DL.006636.01",
+          "label": "ID Number"
+        },
+        {
+          "content": "28810",
+          "label": "accession number"
+        },
+        {
+          "content": "6636.01",
+          "label": "catalog number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Copp Family",
+          "label": "user"
+        }
+      ],
+      "notes": [
+        {
+          "content": "This wooden butter paddle was owned by the Copp family in Stonington, Connecticut around 1819. The paddle has a partner in object DL*00636.02. These butter paddles were used as scoops for taking butter out of the churn, cutting and shaping the butter into a block or pressing it into a mold, and finally imprinting the butter with the repousse floral pattern seen on the paddle.",
+          "label": "Description"
+        },
+        {
+          "content": "The Copp Collection contains a variety of household objects that the Copp family of Connecticut used from around 1700 until the mid-1800s. Part of the Puritan Great Migration from England to Boston, the family eventually made their home in New London County, Connecticut, where their textiles, clothes, utensils, ceramics, books, bibles, and letters provide a vivid picture of daily life. More of the collection from the Division of Home and Community Life can be viewed by searching accession number 28810.",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "stamp, butter",
+          "label": "Object Name"
+        },
+        {
+          "content": "Butter Print; Fire Making Apparatus",
+          "label": "Other Terms"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "cedar, white (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 5/8 in x 10 1/4 in x 3 1/8 in; 1.5875 cm x 26.035 cm x 7.9375 cm",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States: New England",
+          "label": "place made"
+        },
+        {
+          "content": "United States: Connecticut, Stonington",
+          "label": "place used"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Home and Community Life: Domestic Life",
+          "label": "See more items in"
+        },
+        {
+          "content": "Copp Collection",
+          "label": "See more items in"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Food Processing",
+          "label": "Subject"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1810s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "New England",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Connecticut",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Stonington",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "41.3333",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-71.9",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Copp Family"
+      ],
+      "object_type": [
+        "Butter Print; Fire Making Apparatus",
+        "stamp, butter"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States",
+        "New England",
+        "Connecticut",
+        "Stonington"
+      ],
+      "topic": [
+        "Copp Collection",
+        "Food Processing"
+      ]
+    }
+  },
+  "docSignature": "6584ad45712a1731eb6ccbb3c01599ae",
+  "hash": "1edf3c14a253761c9ffefe71f0533006d4feaeea",
+  "id": "ld1-1643398853934-1643398856589-0",
+  "lastTimeUpdated": 1793266036,
+  "linkedId": "",
+  "timestamp": 1663781971,
+  "title": "Butter Stamp",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_307519",
+  "version": ""
+}

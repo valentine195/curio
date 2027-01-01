@@ -1,0 +1,1269 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "mia",
+    "external_id": "1035",
+    "source_url": "https://collections.artsmia.org/art/1035",
+    "title": "Tiger",
+    "object_type": "metalwork, sculpture",
+    "display_date": "6th-5th century BCE",
+    "year_start": -500,
+    "year_end": -401,
+    "summary": "This tiger with socket clearly served as the base for an upright support of some sort. Treatment of certain details like the rope patterns around the eyes, on the socket and eyebrows, and fetlocks and the granulation pattern on the ears indicate a date around 500 B.C.E.",
+    "medium": "Bronze",
+    "dimensions_display": "5 9/16 × 10 1/2 × 3 3/8 in., 6.2 lb. (14.2 × 26.7 × 8.6 cm, 2.8 kg)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "50.46.36"
+      ],
+      "country": [
+        "China"
+      ],
+      "credit_line": [
+        "Bequest of Alfred F. Pillsbury"
+      ],
+      "department": [
+        "Asian Art"
+      ],
+      "location": [
+        "Not on View"
+      ],
+      "nationality": [
+        "Chinese"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "China",
+        "sort_name": "China",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/1035.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Figure",
+        "width": 8411,
+        "height": 6245,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "model3d",
+        "url": "https://sketchfab.com/models/8fe05f974a004d348d75ef76e045946b/embed",
+        "iiif_base_url": null,
+        "alt_text": "Chinese Tiger, 5th C BCE",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "china",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asia",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asian art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "metalwork, sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "1143",
+    "source_url": "https://collections.artsmia.org/art/1143",
+    "title": "Fangding food vessel",
+    "object_type": "metalwork",
+    "display_date": "11th century BCE",
+    "year_start": -1100,
+    "year_end": -1001,
+    "summary": "This fangding, or “squared ding, ” shows an interesting development in ding design as the decoration tends toward the abstract—possibly influenced by textile design of the time. Long-tailed birds flank the short flanges forming the central ridge of a rudimentary taotie mask. Notably, all the linear patterns on this small vessel have been filled with a black carbon-based substance, to emphasize the graphic designs.",
+    "medium": "Bronze",
+    "dimensions_display": "8 9/16 × 6 5/8 × 5 1/4 in., 6.8 lb. (21.7 × 16.9 × 13.4 cm, 3.1 kg)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "50.46.81"
+      ],
+      "country": [
+        "China"
+      ],
+      "credit_line": [
+        "Bequest of Alfred F. Pillsbury"
+      ],
+      "department": [
+        "Asian Art"
+      ],
+      "location": [
+        "G214"
+      ],
+      "nationality": [
+        "Chinese"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "China",
+        "sort_name": "China",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/1143.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Vessel",
+        "width": 7760,
+        "height": 5964,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "model3d",
+        "url": "https://sketchfab.com/models/aae4f51f1c874a0dad5f59eec2340811/embed",
+        "iiif_base_url": null,
+        "alt_text": "Fangding (Chinese food vessel)",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "china",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asia",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asian art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "metalwork",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "123223",
+    "source_url": "https://collections.artsmia.org/art/123223",
+    "title": "Crucifixion",
+    "object_type": "sculpture",
+    "display_date": "c. 1180",
+    "year_start": 1180,
+    "year_end": 1180,
+    "summary": "Jesus is seen dead on the cross while his mother, Mary, and his favorite disciple, the Evangelist Saint John, mourn below. This large-scale work embodies the characteristics of Romanesque sculpture in the medieval period, with its heavy stylized bodies, calligraphic depiction of hair, and linear, energetic approach to rendering the folds of the fabric. A new interest in monumental stone sculptures, particularly those with an architectural purpose, arose in the 1100's in Europe. This relief would likely have been used as the centerpiece of a tympanum—an arched area above a church entrance that was covered with sculpted decoration. It is not known where the relief comes from, but it bears a resemblance to the sculpture of northern Spain, particularly to works in churches on the still-active pilgrimage route leading to Santiago de Compostela.",
+    "medium": "Limestone",
+    "dimensions_display": "60 5/8 x 38 9/16 x 7 7/8 in. (154 x 98 x 20 cm.)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2015.69a-d"
+      ],
+      "country": [
+        "Spain"
+      ],
+      "credit_line": [
+        "The John R. Van Derlip Fund"
+      ],
+      "department": [
+        "European Art"
+      ],
+      "location": [
+        "G340"
+      ],
+      "nationality": [
+        "Spanish"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Spain",
+        "sort_name": "Spain",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/123223.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Sculpture",
+        "width": 6987,
+        "height": 8869,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "model3d",
+        "url": "https://sketchfab.com/models/fa55ab3c45764be5b203cd8e60ea59a4/embed",
+        "iiif_base_url": null,
+        "alt_text": "Crucifixion, c.1180",
+        "width": null,
+        "height": null,
+        "license": "public_domain",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "spain",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "europe",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "1046",
+    "source_url": "https://collections.artsmia.org/art/1046",
+    "title": "Winged dragon, one of a pair",
+    "object_type": "metalwork, sculpture",
+    "display_date": "5th–4th century BCE",
+    "year_start": -400,
+    "year_end": -301,
+    "summary": "The sculptural quality of these dashing beasts is conveyed by their stances, the proud carriage of their heads, and the apparent agility of their bodies. The forceful comma-shaped tails and their jaunty tufts, as well as the double-rope patterns on the moustaches, are typical elements of Warring States period art.",
+    "medium": "Bronze",
+    "dimensions_display": "7 x 8 3/16 in. (17.78 x 20.8 cm)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "50.46.37.1"
+      ],
+      "country": [
+        "China"
+      ],
+      "credit_line": [
+        "Bequest of Alfred F. Pillsbury"
+      ],
+      "department": [
+        "Asian Art"
+      ],
+      "location": [
+        "G214"
+      ],
+      "nationality": [
+        "Chinese"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "China",
+        "sort_name": "China",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/1046.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Sculpture, Pair of Winged Dragons",
+        "width": 6507,
+        "height": 5189,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "china",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asia",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asian art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "metalwork, sculpture",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "1049",
+    "source_url": "https://collections.artsmia.org/art/1049",
+    "title": "Pendant in the form of a dragon",
+    "object_type": "adornment/jewelry (worn)",
+    "display_date": "475–221 BCE",
+    "year_start": -475,
+    "year_end": -221,
+    "summary": "During the Eastern Zhou period, jade dragons were highly stylized, with a focus on fluidity, symmetry, and balance. This example highlights an innovation in Eastern Zhou decorative techniques, as one end of the dragon’s body is carved in the same curved shape as the other. It is decorated with the so-called “grain pattern, ” composed of spiral shapes in relief. These spirals reference the shape of sprouting grains, a symbol of fertility and good harvest. This was a common decorative element in dragon ornaments of this time and the succeeding Han dynasty.",
+    "medium": "Mottled pale yellow jade with brown markings",
+    "dimensions_display": "2 3/4 x 1 9/16 x 1/4 in. (6.99 x 3.97 x 0.64 cm)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "50.46.372"
+      ],
+      "country": [
+        "China"
+      ],
+      "credit_line": [
+        "Bequest of Alfred F. Pillsbury"
+      ],
+      "department": [
+        "Asian Art"
+      ],
+      "location": [
+        "G215"
+      ],
+      "nationality": [
+        "Chinese"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "China",
+        "sort_name": "China",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/1049.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Pendant",
+        "width": 4380,
+        "height": 2644,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "china",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asia",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asian art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "adornment/jewelry (worn)",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "1064",
+    "source_url": "https://collections.artsmia.org/art/1064",
+    "title": "Yazhang ceremonial scepter",
+    "object_type": "ceremonial objects",
+    "display_date": "1600–1100 BCE",
+    "year_start": -1600,
+    "year_end": -1100,
+    "summary": "Known as <i>yazhang</i>, this type of jade originated during the Longshan culture (c. 2500–c. 2000 BCE) in northeast China and was used as a ceremonial scepter until the Western Zhou dynasty. <i>Yazhang</i> scepters vary in their form and scale according to culture and geography. This <i>yazhang</i> has a long, narrow blade that curves slightly and ends in a nearly symmetrical, lunar-shaped cutting edge. On the other end, between the rectangular handle and blade, pairs of ornate teeth project beyond the edges of the scepter and are connected by incised horizontal bands. A central perforation has been drilled from one side at the stem of the handle. In its scale, shape, and toothed projections, this scepter resembles those from the late period of the Erlitou culture, which flourished in the central plains of China.",
+    "medium": "Dark olive-green jade with light brown clouds",
+    "dimensions_display": "17 1/4 x 3 1/2 x 1/4 in. (43.82 x 8.89 x 0.64 cm)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "50.46.387"
+      ],
+      "country": [
+        "China"
+      ],
+      "credit_line": [
+        "Bequest of Alfred F. Pillsbury"
+      ],
+      "department": [
+        "Asian Art"
+      ],
+      "location": [
+        "G215"
+      ],
+      "nationality": [
+        "Chinese"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "China",
+        "sort_name": "China",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/1064.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Scepter",
+        "width": 5194,
+        "height": 1524,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "china",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asia",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asian art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ceremonial objects",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100591",
+    "source_url": "https://collections.artsmia.org/art/100591",
+    "title": "Farming Family",
+    "object_type": "photographs",
+    "display_date": "c. 1910",
+    "year_start": 1910,
+    "year_end": 1910,
+    "summary": "In the 1920s and 1930s, in his studio and around Cologne, Germany, August Sander (1876 – 1964) photographed every type of person he came across, in an attempt to capture the then-changing and diverse German society as a whole, in a project entitled “People of the 20th Century.” This endeavor is largely considered to be one of the most monumental collective portraits created in photographic history. Sander presented each of his subjects as entirely individual within their respective categories: Farmers, Workers, Women, Artists, and Urban Inhabitants as well as Handicapped people and Death Portraits. (A list of these categories is on the right.) Altogether, they present their peculiarities and unrepeatable details as well as how they are representative of a broader ‘type’ of person. Many of these portraits were published in his book Face of Our Time (1929). Sander captured a version of Germany that included many people who the Nazi Party considered to be “undesirable” and didn’t fit the Aryan vision that they sought to maintain. The Nazis suppressed Sander’s project and destroyed the printing block of the book, preventing him from printing additional copies. Sander and his family moved to Kuchhausen in the Westerwald region in 1942, taking with them a large portion of his archive, including many glass negatives from People of the 20th Century. During the war, his Cologne studio was bombed, but the 25, 000 to 30, 000 glass negatives he left in the cellar survived, only to be destroyed in a fire in 1946. This incident left behind approximately 11, 000 negatives and 6, 000 prints, which includes many images from People of the 20th Century.",
+    "medium": "Gelatin silver print",
+    "dimensions_display": "8 1/2 x 11 1/4 in. (21.59 x 28.58 cm) (image, sheet) 17 3/8 x 13 7/16 in. (44.13 x 34.13 cm) (mount)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2007.35.182"
+      ],
+      "country": [
+        "Germany"
+      ],
+      "credit_line": [
+        "Gift of Frederick B. Scheel"
+      ],
+      "department": [
+        "European Art"
+      ],
+      "inscriptions": [
+        "on back of mount, in pencil: [November 2, 1978 / No 16]; on back of sheet: photographer's stamp; lower left corner, impressed in paper: [AUG. SANDER / KÖHN / LINDENTHAL]"
+      ],
+      "location": [
+        "G365"
+      ],
+      "nationality": [
+        "German"
+      ],
+      "rights": [
+        "In Copyright"
+      ]
+    },
+    "makers": [
+      {
+        "name": "August Sander",
+        "sort_name": "August Sander",
+        "role": "photographer",
+        "qualifier": "German, 1876–1964",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100591.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Photograph",
+        "width": 4011,
+        "height": 2994,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "germany",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "europe",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "photographs",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100594",
+    "source_url": "https://collections.artsmia.org/art/100594",
+    "title": "The Painter, Heinrich Hoerle",
+    "object_type": "photographs",
+    "display_date": "1928",
+    "year_start": 1928,
+    "year_end": 1928,
+    "summary": "In the 1920s and 1930s, in his studio and around Cologne, Germany, August Sander (1876 – 1964) photographed every type of person he came across, in an attempt to capture the then-changing and diverse German society as a whole, in a project entitled “People of the 20th Century.” This endeavor is largely considered to be one of the most monumental collective portraits created in photographic history. Sander presented each of his subjects as entirely individual within their respective categories: Farmers, Workers, Women, Artists, and Urban Inhabitants as well as Handicapped people and Death Portraits. (A list of these categories is on the right.) Altogether, they present their peculiarities and unrepeatable details as well as how they are representative of a broader ‘type’ of person. Many of these portraits were published in his book Face of Our Time (1929). Sander captured a version of Germany that included many people who the Nazi Party considered to be “undesirable” and didn’t fit the Aryan vision that they sought to maintain. The Nazis suppressed Sander’s project and destroyed the printing block of the book, preventing him from printing additional copies. Sander and his family moved to Kuchhausen in the Westerwald region in 1942, taking with them a large portion of his archive, including many glass negatives from People of the 20th Century. During the war, his Cologne studio was bombed, but the 25, 000 to 30, 000 glass negatives he left in the cellar survived, only to be destroyed in a fire in 1946. This incident left behind approximately 11, 000 negatives and 6, 000 prints, which includes many images from People of the 20th Century.",
+    "medium": "Gelatin silver print",
+    "dimensions_display": "10 x 7 11/16 in. (25.4 x 19.53 cm) (image, sheet) 17 5/16 x 13 1/4 in. (43.97 x 33.66 cm) (mount)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2007.35.185"
+      ],
+      "country": [
+        "Germany"
+      ],
+      "credit_line": [
+        "Gift of Frederick B. Scheel"
+      ],
+      "department": [
+        "European Art"
+      ],
+      "inscriptions": [
+        "on back, in pencil: [Aug. (?) Sander / 1982] and [AS.V.32/1, , 764]; lower left corner, impressed in paper: [AUG. SANDER / KÖLN / LINDENTHAL]"
+      ],
+      "location": [
+        "G365"
+      ],
+      "nationality": [
+        "German"
+      ],
+      "rights": [
+        "In Copyright"
+      ]
+    },
+    "makers": [
+      {
+        "name": "August Sander",
+        "sort_name": "August Sander",
+        "role": "photographer",
+        "qualifier": "German, 1876–1964",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100594.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Photograph",
+        "width": 2858,
+        "height": 3701,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "germany",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "europe",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "photographs",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100936",
+    "source_url": "https://collections.artsmia.org/art/100936",
+    "title": "Misty",
+    "object_type": "photographs",
+    "display_date": "2005",
+    "year_start": 2005,
+    "year_end": 2005,
+    "summary": "<p> From 2004 to 2005 Alec Soth traveled to Niagara Falls, photographing on both sides of the U.S.–Canada border. He “went to Niagara for the same reason as the honeymooners and suicide jumpers, ” he said. “The relentless thunder of the falls just calls for big passion.” While in Canada he photographed Misty with her bright blue swim cap. Her self-possession and intense stare suggest that she is in control of this portrait session. </p>",
+    "medium": "Chromogenic print",
+    "dimensions_display": "40 x 32 in. (101.6 x 81.28 cm) (image) 48 x 40 in. (121.92 x 101.6 cm) (sheet) 49 3/16 x 41 1/8 in. (124.94 x 104.46 cm) (outer frame)",
+    "license": "restricted",
+    "is_public_domain": false,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2006.85.2"
+      ],
+      "country": [
+        "United States"
+      ],
+      "credit_line": [
+        "The Tess E. Armstrong Fund"
+      ],
+      "department": [
+        "Global Contemporary Art"
+      ],
+      "inscriptions": [
+        "on back of mount, typed (or printed): [Misty edition 7/7 2006]; on back of mount below inscription, in black: [Alec Soth]"
+      ],
+      "location": [
+        "G365"
+      ],
+      "nationality": [
+        "American"
+      ],
+      "rights": [
+        "In Copyright"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Alec Soth",
+        "sort_name": "Alec Soth",
+        "role": "photographer",
+        "qualifier": "American, born 1969",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100936.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Misty",
+        "width": 3745,
+        "height": 4666,
+        "license": "restricted",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "americas",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "global contemporary art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "photographs",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "10020",
+    "source_url": "https://collections.artsmia.org/art/10020",
+    "title": "Ewer in the shape of a gourd",
+    "object_type": "ceramics",
+    "display_date": "12th century",
+    "year_start": 1100,
+    "year_end": 1199,
+    "summary": "The organic forms they encountered in the natural world inspired Korean potters of the Koryo dynasty (918-1392). They fashioned tea pots and wine vessels in the shape of a pumpkin-squash, a peach, and in this case, a gourd. In fact, dried gourds had long been used as storage containers and decanters. Because of the gourd's natural durability, it was believed that drinking liquid from a gourd would help insure a long life. And because ripe gourds contain hundreds of seeds, they also became symbols of fertility and bountiful offspring. <p>The beautiful shape of this vessel, with its bulbous neck, generously swelling body, and elegantly formed spout and handle, is particularly noteworthy. Such finely formed, undecorated works were probably influenced by Chinese imperial Ru ware, although the glaze is somewhat thinner and more translucent. Like Ru ware, the vessel is carefully glazed even on the bottom.",
+    "medium": "Porcelaneous stoneware under celadon glaze",
+    "dimensions_display": "11 3/4 x 7 1/8 x 7 1/2 in. (29.85 x 18.1 x 19.05 cm)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "99.41a, b"
+      ],
+      "country": [
+        "Korea"
+      ],
+      "credit_line": [
+        "The Ethel Morrison Van Derlip Fund and gift of funds from the Wells Family Foundation Trust"
+      ],
+      "department": [
+        "Asian Art"
+      ],
+      "location": [
+        "G206"
+      ],
+      "nationality": [
+        "Korean"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Korea",
+        "sort_name": "Korea",
+        "role": "artist",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/10020.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Ewer",
+        "width": 5349,
+        "height": 6597,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "korea",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asia",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "asian art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ceramics",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100553",
+    "source_url": "https://collections.artsmia.org/art/100553",
+    "title": "George Sand",
+    "object_type": "photographs",
+    "display_date": "1864",
+    "year_start": 1864,
+    "year_end": 1864,
+    "summary": "<p> In writing about Nadar’s photographic portraits on view at the 1859 Photography Salon in Paris, the critic Philippe Burty could not have been more effusive. His portraits, Burty explained, were “works of art in every sense, in the way he lights his sitters, in the bearing and freedom of movement he allows them, in his absorbed search for the characteristic expression of each one’s nature.” It is no surprise, then, that his Paris studios were frequented by such luminaries as the feminist George Sand (Amantine Lucile Aurore Dupin, 18041876). She looks off to her left, into the near distance, as if lost in thought, a pose reflective of her career as a prolific novelist. </p>",
+    "medium": "Woodburytype",
+    "dimensions_display": "9 1/4 x 7 9/16 in. (23.5 x 19.21 cm) (image) 13 1/2 x 10 3/8 in. (34.29 x 26.35 cm) (sheet)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2007.35.166"
+      ],
+      "country": [
+        "France"
+      ],
+      "credit_line": [
+        "Gift of Frederick B. Scheel"
+      ],
+      "department": [
+        "European Art"
+      ],
+      "location": [
+        "G365"
+      ],
+      "nationality": [
+        "French"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Félix Nadar",
+        "sort_name": "Félix Nadar",
+        "role": "photographer",
+        "qualifier": "French, 1820–1910",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100553.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Photograph",
+        "width": 2656,
+        "height": 3201,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "france",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "europe",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "photographs",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100638",
+    "source_url": "https://collections.artsmia.org/art/100638",
+    "title": "Canyon Portal",
+    "object_type": "paintings",
+    "display_date": "c. 1935",
+    "year_start": 1935,
+    "year_end": 1935,
+    "summary": "Payne loved to paint the dramatic landscapes of the southwestern United States. One of his favorite locations was Canyon de Chelly, an 18-mile-long desert canyon in northeastern Arizona. <i>Canyon Portal</i> shows the massive red sandstone cliffs marking the entrance—striking rock formations that surely looked exotic to viewers from the eastern United States and Europe. Overwhelmed by this powerful landscape, two small figures on horseback make humans seem insignificant.",
+    "medium": "Oil on canvas",
+    "dimensions_display": "24 1/2 x 29 1/2 in. (62.23 x 74.93 cm) (sight) 32 x 37 x 1 1/2 in. (81.28 x 93.98 x 3.81 cm) (outer frame)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2006.84"
+      ],
+      "country": [
+        "United States"
+      ],
+      "credit_line": [
+        "The Julia B. Bigelow Fund"
+      ],
+      "department": [
+        "Arts of the Americas"
+      ],
+      "inscriptions": [
+        "in brown oil at lower left corner: [Edgar Payne]; back stretcher has inscription; two labels on back"
+      ],
+      "location": [
+        "G301"
+      ],
+      "nationality": [
+        "American"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Edgar Payne",
+        "sort_name": "Edgar Payne",
+        "role": "artist",
+        "qualifier": "American, 1883–1947",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100638.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Painting",
+        "width": 4212,
+        "height": 3492,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "americas",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "arts of the americas",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "paintings",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100917",
+    "source_url": "https://collections.artsmia.org/art/100917",
+    "title": "Salad bowl",
+    "object_type": "ceramics",
+    "display_date": "c. 1810",
+    "year_start": 1810,
+    "year_end": 1810,
+    "summary": "This square salad bowl form was commonly made in China for export to the European market in the 1790s. At about the same time, England introduced protective tariffs on imported porcelain, paving the way for English manufacturers such as Worcester to fill consumer demand by producing their own versions of Chinese export forms. This in turn forced the Chinese into the American market and led to the ascension of domestic English porcelain.",
+    "medium": "Glazed porcelain",
+    "dimensions_display": "3 3/4 x 10 11/16 x 10 11/16 in. (9.53 x 27.15 x 27.15 cm)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2008.22.2"
+      ],
+      "country": [
+        "England"
+      ],
+      "credit_line": [
+        "Gift of the estate of Margaret Lamberton Sweatt and Charles Baxter Sweatt, Sr."
+      ],
+      "department": [
+        "European Art"
+      ],
+      "location": [
+        "G209"
+      ],
+      "nationality": [
+        "English"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Manufacturer: Worcester Porcelain Factory (Royal Worcester)",
+        "sort_name": "Manufacturer: Worcester Porcelain Factory (Royal Worcester)",
+        "role": "manufacturer",
+        "qualifier": "Worcester, England, 1751–2009",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100917.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Salad bowl",
+        "width": 6135,
+        "height": 4133,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "england",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "europe",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "ceramics",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "100985",
+    "source_url": "https://collections.artsmia.org/art/100985",
+    "title": "Dinner knife, from a twelve-piece place setting",
+    "object_type": "metalwork",
+    "display_date": "1912",
+    "year_start": 1912,
+    "year_end": 1912,
+    "summary": "In addition to the coffee and tea service shown here, the extensive silver service for Rockledge included an extensive set of flatware for formal dining. The Gorham Manufacturing Company produced twelve place settings consisting of twelve pieces each--from dinner knife to coffee spoon. These also featured the motifs for Rockledge: the King monogram, the flattened arch (here seen on the terminus of each piece), and the tiger lily.",
+    "medium": "Silver",
+    "dimensions_display": "9 3/4 x 7/8 x 1/2 in. (24.77 x 2.22 x 1.27 cm)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2006.68.1"
+      ],
+      "country": [
+        "United States"
+      ],
+      "credit_line": [
+        "Gift of funds from the Decorative Arts Council with proceeds from the 2005 Antiques Show and Sale"
+      ],
+      "department": [
+        "Arts of the Americas"
+      ],
+      "location": [
+        "G300"
+      ],
+      "nationality": [
+        "American"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Designer: George Washington Maher; Manufacturer: Gorham Manufacturing Company; Retailer: Spaulding & Company, Chicago, Illinois",
+        "sort_name": "Designer: George Washington Maher; Manufacturer: Gorham Manufacturing Company; Retailer: Spaulding & Company, Chicago, Illinois",
+        "role": "designer",
+        "qualifier": "American, 1864–1926",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/100985.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Dinner knife, from a twelve-piece place setting, Twelve-piece place setting",
+        "width": 1257,
+        "height": 3692,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "united states",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "americas",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "arts of the americas",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "metalwork",
+        "vocabulary": "local"
+      }
+    ]
+  },
+  {
+    "source_id": "mia",
+    "external_id": "101553",
+    "source_url": "https://collections.artsmia.org/art/101553",
+    "title": "Chariot Scene",
+    "object_type": "sculpture, models",
+    "display_date": "c. 1808",
+    "year_start": 1808,
+    "year_end": 1808,
+    "summary": "The French bronzeworker Pierre-Phillipe Thomire trained as a sculptor with the celebrated artists Augustin Pajou and Jean-Antoine Houdon. Thomire became a specialist in ornamental bronze work. This Neoclassical chariot scene was inspired by Greek and Roman antiquities. The wax model was made in preparation for a gilt bronze mount to decorate furniture. It is rare for such a wax model to survive, and even more so for it to be signed by the designer (lower right corner).",
+    "medium": "Wax on slate",
+    "dimensions_display": "13 11/16 x 23 7/8 in. (34.77 x 60.64 cm) (sight) 16 x 26 in. (40.64 x 66.04 cm) (outer frame)",
+    "license": "public_domain",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "2007.4"
+      ],
+      "country": [
+        "France"
+      ],
+      "credit_line": [
+        "Gift of funds from the Decorative Arts Council with proceeds from the 2005 Antiques Show and Sale"
+      ],
+      "department": [
+        "European Art"
+      ],
+      "inscriptions": [
+        "LRC, in wax: [Thomire]"
+      ],
+      "location": [
+        "G322"
+      ],
+      "nationality": [
+        "French"
+      ],
+      "rights": [
+        "Public Domain"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Pierre-Philippe Thomire",
+        "sort_name": "Pierre-Philippe Thomire",
+        "role": "artist",
+        "qualifier": "French, 1751–1843",
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://1.api.artsmia.org/full/101553.jpg",
+        "iiif_base_url": null,
+        "alt_text": "Model",
+        "width": 5662,
+        "height": 3497,
+        "license": "public_domain",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "france",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "europe",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "european art",
+        "vocabulary": "local"
+      },
+      {
+        "tag": "sculpture, models",
+        "vocabulary": "local"
+      }
+    ]
+  }
+]

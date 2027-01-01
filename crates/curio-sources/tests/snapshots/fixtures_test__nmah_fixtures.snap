@@ -1,0 +1,1792 @@
+---
+source: crates/curio-sources/tests/fixtures_test.rs
+expression: normalized
+---
+[
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643399055209-1643399110315-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746ab-7128-704b-e053-15f76fa0b4fa",
+    "title": "Sunstone Capital",
+    "object_type": "capital, part of",
+    "display_date": "1846",
+    "year_start": 1846,
+    "year_end": 1846,
+    "summary": "Members of the Church of Jesus Christ of Latter Day Saints founded the town of Nauvoo, Illinois in 1839 and finished construction of their elaborate temple in 1846. Initially welcomed by the Illinois General Assembly, growing anti-Mormonism and the 1844 murder of leader Joseph Smith drove them to abandon the town less than three years after completing the temple.",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "1989.0453"
+      ],
+      "associated_place": [
+        "United States: Illinois, Nauvoo"
+      ],
+      "catalog_number": [
+        "1989.0453.01a"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "1989.0453.01a"
+      ],
+      "measurements": [
+        "capital, part of (1989.0453.01a): 38 1/4 in x 62 3/8 in x 21 in; 97.155 cm x 158.4325 cm x 53.34 cm",
+        "sunstone (two sections assembled): 54 in x 71 3/4 in x 20 3/8 in; 137.16 cm x 182.245 cm x 51.7525 cm"
+      ],
+      "physical_description": [
+        "limestone (overall material)",
+        "white (overall color)"
+      ],
+      "place_made": [
+        "United States: Illinois, Nauvoo"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Weeks, William",
+        "sort_name": "Weeks, William",
+        "role": "architect",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Church of Jesus Christ of Latter-day Saints",
+        "sort_name": "Church of Jesus Christ of Latter-day Saints",
+        "role": "associated institution",
+        "qualifier": null,
+        "position": 1
+      },
+      {
+        "name": "Smith, Joseph",
+        "sort_name": "Smith, Joseph",
+        "role": "associated person",
+        "qualifier": null,
+        "position": 2
+      },
+      {
+        "name": "Weeks, William",
+        "sort_name": "Weeks, William",
+        "role": "maker",
+        "qualifier": null,
+        "position": 3
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-90-13700",
+        "iiif_base_url": null,
+        "alt_text": "Sunstone Capital",
+        "width": 1838,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2015-7738-000001",
+        "iiif_base_url": null,
+        "alt_text": "Sunstone Capital",
+        "width": 7680,
+        "height": 5665,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "model3d",
+        "url": "https://3d-api.si.edu/voyager/3d_package:d9b6756d-f0a9-43c2-af51-d8c48638d850",
+        "iiif_base_url": null,
+        "alt_text": "Sunstone Capital",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "model3d",
+        "url": "https://3d-api.si.edu/voyager/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19",
+        "iiif_base_url": null,
+        "alt_text": "Sunstone Capital",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": [
+      {
+        "tag": "engineering",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "emigration and immigration",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "discrimination",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "architecture",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "social life and customs",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "latter day saints",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "migrations",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "religion",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "family",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643399625297-1643399671505-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a0-e40b-704b-e053-15f76fa0b4fa",
+    "title": "Abraham Lincoln's Patent Model",
+    "object_type": "patents",
+    "display_date": "prior to 1849",
+    "year_start": 1849,
+    "year_end": 1849,
+    "summary": "Like many people of his era, Lincoln believed deeply in the value of personal initiative, inventiveness, and scientific and technological change. Lincoln’s mechanical and scientific interests began with his training as a surveyor in New Salem and continued throughout his life.",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "48865"
+      ],
+      "catalog_number": [
+        "31940"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "PL.031940"
+      ],
+      "measurements": [
+        "overall: 9 3/4 in x 26 1/4 in x 4 3/4 in; 24.765 cm x 66.675 cm x 12.065 cm"
+      ],
+      "patent_number": [
+        "6469"
+      ],
+      "physical_description": [
+        "wood (overall material)",
+        "brown (overall color)",
+        "fabric (part material)"
+      ],
+      "place_made": [
+        "United States: Illinois"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Lincoln, Abraham",
+        "sort_name": "Lincoln, Abraham",
+        "role": "patentee",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Lincoln, Abraham",
+        "sort_name": "Lincoln, Abraham",
+        "role": "maker",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10155",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 4160,
+        "height": 2580,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10156",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 4160,
+        "height": 2569,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2008q15002",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 3503,
+        "height": 3840,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7898",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 2880,
+        "height": 2337,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7894",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 2560,
+        "height": 2089,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7896",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 2334,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10157",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 4160,
+        "height": 2763,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7895",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 2880,
+        "height": 1951,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-86-6162",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 2880,
+        "height": 2256,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 8
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-15811",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 8000,
+        "height": 6000,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 9
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-15818",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": 8000,
+        "height": 6000,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 10
+      },
+      {
+        "kind": "model3d",
+        "url": "https://3d-api.si.edu/voyager/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd",
+        "iiif_base_url": null,
+        "alt_text": "Abraham Lincoln's Patent Model",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 11
+      }
+    ],
+    "tags": [
+      {
+        "tag": "patents",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "government",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "social reformers",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "transportation",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "models (representations)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "politics",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398853934-1643398854611-1",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a1-7baa-704b-e053-15f76fa0b4fa",
+    "title": "dress, 1-piece",
+    "object_type": "dress, 1-piece",
+    "display_date": "1926",
+    "year_start": 1926,
+    "year_end": 1926,
+    "summary": "This dress consists of two layers attached at the shoulder. The lower layer consists of a sleeveless pink silk garment with a scalloped picot hem. The top layer consists of a hip-length tunic attached at the hip to a scallop-edged pleated skirt. The bodice overhangs the skirt by 8.5 in. The tunic is made of a machine-made black netted lace with alternating horizontal rows of stripes of solid and repeated rose designs. The lace elements of the tunic are emphasized by hand-stitched pink faux pearls.",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": true,
+    "quality_score": 90,
+    "attributes": {
+      "accession_number": [
+        "264155"
+      ],
+      "catalog_number": [
+        "264155.001"
+      ],
+      "credit_line": [
+        "Gift of Mrs. Nathan B. Scott"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "CS.264155.001"
+      ],
+      "measurements": [
+        "overall, flat: 111 cm x 52 cm; 43 11/16 in x 20 15/32 in",
+        "length of bodice: 29 1/2 in; 74.93 cm",
+        "length of skirt: 23 in; 58.42 cm",
+        "underdress height: 40 in; 101.6 cm",
+        "width (seam-seam): 16 1/4 in; 41.275 cm"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00073-000001",
+        "iiif_base_url": null,
+        "alt_text": "dress, 1-piece",
+        "width": 7679,
+        "height": 10240,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00072-000001",
+        "iiif_base_url": null,
+        "alt_text": "dress, 1-piece",
+        "width": 7680,
+        "height": 10240,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2020-00071-000001",
+        "iiif_base_url": null,
+        "alt_text": "dress, 1-piece",
+        "width": 7679,
+        "height": 10240,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "model3d",
+        "url": "https://3d-api.si.edu/voyager/3d_package:05d811c7-c0de-466b-93ec-1f2c3f07b00e",
+        "iiif_base_url": null,
+        "alt_text": "dress, 1-piece",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398853934-1643398855409-1",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a1-73f8-704b-e053-15f76fa0b4fa",
+    "title": "shirtwaist",
+    "object_type": "shirtwaist",
+    "display_date": "1901 - 1911",
+    "year_start": 1901,
+    "year_end": 1911,
+    "summary": "Currently not on view",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": false,
+    "has_3d_model": true,
+    "quality_score": 30,
+    "attributes": {
+      "accession_number": [
+        "306101"
+      ],
+      "catalog_number": [
+        "306101.002"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "CS.306101.002"
+      ],
+      "measurements": [
+        "overall, flat: 66 cm x 91 cm; 25 31/32 in x 35 13/16 in",
+        "part, armpit to cuff: 49 cm; 19 9/32 in",
+        "overall, mounted: 20 in x 20 1/2 in x 11 in; 50.8 cm x 52.07 cm x 27.94 cm"
+      ]
+    },
+    "makers": [],
+    "media": [
+      {
+        "kind": "model3d",
+        "url": "https://3d-api.si.edu/voyager/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7",
+        "iiif_base_url": null,
+        "alt_text": "shirtwaist",
+        "width": null,
+        "height": null,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 0
+      }
+    ],
+    "tags": []
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398779396-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a5-866b-704b-e053-15f76fa0b4fa",
+    "title": "Jonas Salk's Syringe",
+    "object_type": "syringe, hypodermic; hypodermic",
+    "display_date": "ca 1950",
+    "year_start": 1950,
+    "year_end": 1950,
+    "summary": "Jonas Salk used this syringe during the testing of his polio vaccine. In the early tests carried out in 1952 and 1953, Salk gave all the vaccinations himself. The first subjects included children at the D. T. Watson Home for Crippled Children, residents of the Polk State Home, Salk, and members of his laboratory staff. In 1953, the first community-based, pilot vaccine trial was carried out with volunteer families in the Pittsburgh area. A second pilot trial included thousands of Pittsburgh schoolchildren. The success of these early tests paved the way for the Salk Vaccine National Field Trial of 1954.",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "221419"
+      ],
+      "catalog_number": [
+        "221419.07"
+      ],
+      "credit_line": [
+        "Gift of The National Foundation for Infantile Paralysis"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "MG.221419.07"
+      ],
+      "measurements": [
+        "overall: 10.4 cm x 2.8 cm x 1 cm; 4 3/32 in x 1 3/32 in x 13/32 in",
+        "overall: 4 1/8 in x 1 1/8 in x 3/8 in; 10.4775 cm x 2.8575 cm x .9525 cm"
+      ],
+      "physical_description": [
+        "glass (plunger; barrel; tip material)",
+        "steel (handle; needle material)"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Becton, Dickinson and Company",
+        "sort_name": "Becton, Dickinson and Company",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2005-2469",
+        "iiif_base_url": null,
+        "alt_text": "Jonas Salk's Syringe",
+        "width": 3840,
+        "height": 3840,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2005-2467",
+        "iiif_base_url": null,
+        "alt_text": "Jonas Salk's Syringe",
+        "width": 3840,
+        "height": 3840,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "antibody initiative: polio",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "the antibody initiative",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "health & medicine",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398779883-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a5-4a31-704b-e053-15f76fa0b4fa",
+    "title": "English Female Bitters",
+    "object_type": "medicine",
+    "display_date": "after 1906",
+    "year_start": 1906,
+    "year_end": 1906,
+    "summary": "The indications or uses for this product as provided by the manufacturer are:",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "274347"
+      ],
+      "catalog_number": [
+        "274347.224"
+      ],
+      "credit_line": [
+        "Department of Health, Education and Welfare, Food and Drug Administration"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "MG.274347.224"
+      ],
+      "measurements": [
+        "box: 8 5/8 in x 3 1/8 in x 2 in; 21.9075 cm x 7.9375 cm x 5.08 cm",
+        "bottle: 8 3/8 in x 3 in x 1 15/16 in; 21.2725 cm x 7.62 cm x 4.92125 cm"
+      ],
+      "physical_description": [
+        "alcohol, 18.5% (drug active ingredients)",
+        "glass (container material)",
+        "paper (container material)",
+        "cork (container material)"
+      ],
+      "place_made": [
+        "United States: Kentucky, Louisville"
+      ]
+    },
+    "makers": [
+      {
+        "name": "J. P. Dromgoole Company",
+        "sort_name": "J. P. Dromgoole Company",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2012q61504_v1",
+        "iiif_base_url": null,
+        "alt_text": "English Female Bitters",
+        "width": 2506,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "women's health products",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "menstruation: symptom relief",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "bitters",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "health & medicine",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398791562-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a4-4cc0-704b-e053-15f76fa0b4fa",
+    "title": "De Quoco Single Manual Harpsichord",
+    "object_type": "harpsichord",
+    "display_date": "1694",
+    "year_start": 1694,
+    "year_end": 1694,
+    "summary": "<p>This harpsichord was made by Nicolaus De Quoco in Florence, Italy in 1694. It is a single manual harpsichord with a compass of C - c3 (no C#), and a disposition of 2 x 8’, 1 x 4’, with ornate iron hand stops. The harpsichord has a spruce soundboard, a carved cartouche on nameboard and keywell end blocks, and boxwood-covered naturals and ebony-covered accidentals with boxwood inlay. The the wrestplank is inscribed:<p>",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "26256"
+      ],
+      "catalog_number": [
+        "95234"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "MI.095234"
+      ],
+      "measurements": [
+        "overall: 39 1/2 in x 34 1/2 in x 86 in; 100.33 cm x 87.63 cm x 218.44 cm"
+      ],
+      "physical_description": [
+        "metal (overall material)",
+        "wood (overall material)",
+        "paint (overall material)"
+      ]
+    },
+    "makers": [
+      {
+        "name": "De Quoco, Nicolas",
+        "sort_name": "De Quoco, Nicolas",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-56301-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 2880,
+        "height": 2393,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-80-18269",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 5440,
+        "height": 2997,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70174-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 1571,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70175-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 2880,
+        "height": 1739,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70176-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 2880,
+        "height": 1854,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-27399-000002",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 3843,
+        "height": 5120,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 5
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-27402-000002",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 5120,
+        "height": 3843,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 6
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70173-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 2880,
+        "height": 1295,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 7
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00751-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7679,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 8
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00752-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7677,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 9
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00753-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7678,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 10
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00754-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7677,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 11
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00754-2",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7678,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 12
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00755-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7674,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 13
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00755-2",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7674,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 14
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00756-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7679,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 15
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00756-2",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 4853,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 16
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00757-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7679,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 17
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00757-2",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 4895,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 18
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2024-00758-000001",
+        "iiif_base_url": null,
+        "alt_text": "De Quoco Single Manual Harpsichord",
+        "width": 10240,
+        "height": 7678,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 19
+      }
+    ],
+    "tags": [
+      {
+        "tag": "musical instruments",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "harpsichords",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "music",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398792276-1",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a4-54fa-704b-e053-15f76fa0b4fa",
+    "title": "Schwarzer Zither",
+    "object_type": "zithers",
+    "display_date": "1870-1880",
+    "year_start": 1870,
+    "year_end": 1880,
+    "summary": "Made by Franz Schwarzer. Washington, MO. 1870-1880.<p>",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "186852"
+      ],
+      "catalog_number": [
+        "387297"
+      ],
+      "credit_line": [
+        "Gift of Mrs. George Saegmuller"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "MI.387297"
+      ],
+      "measurements": [
+        "overall: 3 in x 23 3/4 in x 13 3/4 in; 7.62 cm x 60.325 cm x 34.925 cm",
+        "overall: 3 in x 27 1/2 in x 13 3/4 in; 7.62 cm x 69.85 cm x 34.925 cm"
+      ],
+      "physical_description": [
+        "wood (overall material)",
+        "metal (overall material)",
+        "ivory (overall material)",
+        "mother of pearl (overall material)"
+      ],
+      "place_made": [
+        "United States: Missouri, Washington"
+      ],
+      "serial_number": [
+        "3456"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Schwarzer, Franz",
+        "sort_name": "Schwarzer, Franz",
+        "role": "maker",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70820-CS-000002",
+        "iiif_base_url": null,
+        "alt_text": "Schwarzer Zither",
+        "width": 3434,
+        "height": 5440,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70819-000002",
+        "iiif_base_url": null,
+        "alt_text": "Schwarzer Zither",
+        "width": 1802,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70822-000002",
+        "iiif_base_url": null,
+        "alt_text": "Schwarzer Zither",
+        "width": 2880,
+        "height": 2233,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70821-000002",
+        "iiif_base_url": null,
+        "alt_text": "Schwarzer Zither",
+        "width": 2354,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-70820-000002",
+        "iiif_base_url": null,
+        "alt_text": "Schwarzer Zither",
+        "width": 1776,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": [
+      {
+        "tag": "musical instruments",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "music",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398792396-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a4-61c0-704b-e053-15f76fa0b4fa",
+    "title": "Jenny Lind Concert Ticket, October 18, 1850",
+    "object_type": "ticket",
+    "display_date": "1850",
+    "year_start": 1850,
+    "year_end": 1850,
+    "summary": "<p>This ticket is from a concert given by Jenny Lind on October 18, 1850. The ticket is printed:</p>",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "71118"
+      ],
+      "catalog_number": [
+        "63.251a"
+      ],
+      "credit_line": [
+        "Gift of Sarah Ella Cummings"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "MI.63.251a"
+      ],
+      "measurements": [
+        "overall: 1 7/8 in x 3 1/8 in; 4.7625 cm x 7.9375 cm"
+      ],
+      "physical_description": [
+        "paper (overall material)",
+        "ink (overall material)"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Lind, Jenny",
+        "sort_name": "Lind, Jenny",
+        "role": "referenced",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Barnum, P. T.",
+        "sort_name": "Barnum, P. T.",
+        "role": "referenced",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2016q046387",
+        "iiif_base_url": null,
+        "alt_text": "Jenny Lind Concert Ticket, October 18, 1850",
+        "width": 4480,
+        "height": 3360,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2011q01267",
+        "iiif_base_url": null,
+        "alt_text": "Jenny Lind Concert Ticket, October 18, 1850",
+        "width": 2880,
+        "height": 1765,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "musical instruments",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "amusements",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "music",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398792554-1",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a4-3356-704b-e053-15f76fa0b4fa",
+    "title": "French Violin Bow",
+    "object_type": "bows (weapons)",
+    "display_date": "1898-1902",
+    "year_start": 1898,
+    "year_end": 1902,
+    "summary": "<p>This bow was made by an unknown maker in France, around 1898-1902. It is a violin bow made of a Pernambuco stick with a celluloid face, full nickel silver mounted ebony frog with pearl slide and eyes, and an ebony button with two nickel silver rings and a pearl eye (not original). Accessioned with violin (Cat. #66.095) The stick is stamped:</p>",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "182022"
+      ],
+      "catalog_number": [
+        "66.095a"
+      ],
+      "credit_line": [
+        "Gift of Dr. and Mrs. Arthur M. Greenwood"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "MI.66.095a"
+      ],
+      "measurements": [
+        "overall: 29 1/4 in x 1 3/16 in x 7/16 in; 74.295 cm x 3.01625 cm x 1.11125 cm"
+      ],
+      "physical_description": [
+        "pernambuco (overall material)",
+        "ebony (overall material)",
+        "pearl (overall material)",
+        "nickel silver (overall material)",
+        "horsehair (overall material)"
+      ],
+      "place_made": [
+        "France"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Oliver Ditson Company",
+        "sort_name": "Oliver Ditson Company",
+        "role": "retailer",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2018q047297",
+        "iiif_base_url": null,
+        "alt_text": "French Violin Bow",
+        "width": 4480,
+        "height": 3360,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "musical instruments",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "music",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398797617-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746ab-4263-704b-e053-15f76fa0b4fa",
+    "title": "George Washington Before Boston, United States, 1790",
+    "object_type": "medals",
+    "display_date": "1790",
+    "year_start": 1790,
+    "year_end": 1790,
+    "summary": "One (1) George Washington Before Boston medal",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "47671"
+      ],
+      "catalog_number": [
+        "247658"
+      ],
+      "credit_line": [
+        "Maria H. Stinchfield"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "NU.247658"
+      ],
+      "measurements": [
+        "overall: 68.3 mm; 2 11/16 in"
+      ],
+      "physical_description": [
+        "struck (overall production method)",
+        "bronze (overall metal)",
+        "circular (overall shape)"
+      ],
+      "place_made": [
+        "United States"
+      ],
+      "place_of_issue": [
+        "United States"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Duvivier, Benjamin",
+        "sort_name": "Duvivier, Benjamin",
+        "role": "reverse engraver",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Congress of the United States",
+        "sort_name": "Congress of the United States",
+        "role": "editor",
+        "qualifier": null,
+        "position": 1
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01899",
+        "iiif_base_url": null,
+        "alt_text": "George Washington Before Boston, United States, 1790",
+        "width": 7360,
+        "height": 5520,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01900",
+        "iiif_base_url": null,
+        "alt_text": "George Washington Before Boston, United States, 1790",
+        "width": 7360,
+        "height": 5520,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "comitia americana",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398775873-1643398800468-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a9-572c-704b-e053-15f76fa0b4fa",
+    "title": "John Eager Howard at the Cowpens, United States, 1781/1881 (U.S. Mint copy dies)",
+    "object_type": "medals",
+    "display_date": "1781",
+    "year_start": 1781,
+    "year_end": 1781,
+    "summary": "One (1) John Eager Howard at the Cowpens medal, reproduction",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "275799"
+      ],
+      "catalog_number": [
+        "67.98173"
+      ],
+      "credit_line": [
+        "Library of Congress"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "NU.275799.0082"
+      ],
+      "measurements": [
+        "overall: 45.1 mm; 1 25/32 in"
+      ],
+      "physical_description": [
+        "struck (overall production method)",
+        "bronze (overall metal)",
+        "circular (overall shape)"
+      ],
+      "place_made": [
+        "France"
+      ],
+      "place_of_issue": [
+        "United States"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Duvivier, Benjamin",
+        "sort_name": "Duvivier, Benjamin",
+        "role": "obverse engraver",
+        "qualifier": null,
+        "position": 0
+      },
+      {
+        "name": "Duvivier, Benjamin",
+        "sort_name": "Duvivier, Benjamin",
+        "role": "reverse engraver",
+        "qualifier": null,
+        "position": 1
+      },
+      {
+        "name": "United States Mint",
+        "sort_name": "United States Mint",
+        "role": "manufacturer",
+        "qualifier": null,
+        "position": 2
+      },
+      {
+        "name": "United States Mint",
+        "sort_name": "United States Mint",
+        "role": "maker",
+        "qualifier": null,
+        "position": 3
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01991-000001",
+        "iiif_base_url": null,
+        "alt_text": "John Eager Howard at the Cowpens, United States, 1781/1881 (U.S. Mint copy dies)",
+        "width": 2880,
+        "height": 2160,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2016-01992-000001",
+        "iiif_base_url": null,
+        "alt_text": "John Eager Howard at the Cowpens, United States, 1781/1881 (U.S. Mint copy dies)",
+        "width": 2880,
+        "height": 2160,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "cowpens, battle of (south carolina : 1781)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "american revolution (1775-1783)",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "comitia americana",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398853934-1643398854684-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a1-8bcf-704b-e053-15f76fa0b4fa",
+    "title": "bonnet",
+    "object_type": "bonnet; headwear; accessories worn on the body; female; quaker",
+    "display_date": "1845? - 1900",
+    "year_start": 1845,
+    "year_end": 1845,
+    "summary": "Dark gray/green silk; gathered crown to resemble pleating; narrow curtain; dark gray silk ties",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "268643"
+      ],
+      "catalog_number": [
+        "268643.002"
+      ],
+      "credit_line": [
+        "Gift of Lucretia Mott (Churchill) Jordan (Mrs. H. Donaldson Jordan)"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "CS.268643.002"
+      ],
+      "measurements": [
+        "overall: 31 cm x 17.5 cm x 24.13 cm; 12 7/32 in x 6 7/8 in x 9 1/2 in"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Mott, Lucretia Coffin",
+        "sort_name": "Mott, Lucretia Coffin",
+        "role": "user",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09093",
+        "iiif_base_url": null,
+        "alt_text": "bonnet",
+        "width": 4084,
+        "height": 5440,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2001-43276",
+        "iiif_base_url": null,
+        "alt_text": "bonnet",
+        "width": 1920,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09090",
+        "iiif_base_url": null,
+        "alt_text": "bonnet",
+        "width": 4084,
+        "height": 5440,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 2
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09091",
+        "iiif_base_url": null,
+        "alt_text": "bonnet",
+        "width": 4084,
+        "height": 5440,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 3
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09092",
+        "iiif_base_url": null,
+        "alt_text": "bonnet",
+        "width": 4084,
+        "height": 5440,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 4
+      }
+    ],
+    "tags": [
+      {
+        "tag": "quakers",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398853934-1643398856565-1",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746b3-8570-704b-e053-15f76fa0b4fa",
+    "title": "Flints",
+    "object_type": "flints",
+    "display_date": "1825 - 1875",
+    "year_start": 1825,
+    "year_end": 1875,
+    "summary": "The Copp family of Stonington, Connecticut owned these three gun-flints for flintlock rifles. In a flintlock rifle, a wedge-shaped flint would be held in the jaw of the hammer. Once cocked, the trigger pull propels the hammer forward, the flint strikes the steel frizzen, simultaneously creating a spark and opening the pan to reveal the gunpowder. The spark ignites the gunpowder, firing the rifle.",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "28810"
+      ],
+      "catalog_number": [
+        "6511"
+      ],
+      "credit_line": [
+        "Gift of John Brenton Copp"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "DL.006511"
+      ],
+      "measurements": [
+        "overall: 1/2 in x 4 in x 6 in; 1.27 cm x 10.16 cm x 15.24 cm"
+      ],
+      "physical_description": [
+        "flint (overall material)",
+        "paper (backing material)"
+      ],
+      "place_made": [
+        "United Kingdom: England"
+      ],
+      "place_used": [
+        "United States: Connecticut, Stonington"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Copp Family",
+        "sort_name": "Copp Family",
+        "role": "user",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q066489",
+        "iiif_base_url": null,
+        "alt_text": "Flints",
+        "width": 3840,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      }
+    ],
+    "tags": [
+      {
+        "tag": "copp collection",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "lighting",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "furnishings",
+        "vocabulary": "subject"
+      }
+    ]
+  },
+  {
+    "source_id": "nmah",
+    "external_id": "ld1-1643398853934-1643398856589-0",
+    "source_url": "https://n2t.net/ark:/65665/ng49ca746a1-0275-704b-e053-15f76fa0b4fa",
+    "title": "Butter Stamp",
+    "object_type": "butter print; fire making apparatus",
+    "display_date": "1819",
+    "year_start": 1819,
+    "year_end": 1819,
+    "summary": "This wooden butter paddle was owned by the Copp family in Stonington, Connecticut around 1819. The paddle has a partner in object DL*00636.02. These butter paddles were used as scoops for taking butter out of the churn, cutting and shaping the butter into a block or pressing it into a mold, and finally imprinting the butter with the repousse floral pattern seen on the paddle.",
+    "medium": null,
+    "dimensions_display": null,
+    "license": "cc0",
+    "is_public_domain": true,
+    "has_primary_image": true,
+    "has_3d_model": false,
+    "quality_score": 100,
+    "attributes": {
+      "accession_number": [
+        "28810"
+      ],
+      "catalog_number": [
+        "6636.01"
+      ],
+      "credit_line": [
+        "Gift of John Brenton Copp"
+      ],
+      "data_source": [
+        "National Museum of American History"
+      ],
+      "id_number": [
+        "DL.006636.01"
+      ],
+      "measurements": [
+        "overall: 5/8 in x 10 1/4 in x 3 1/8 in; 1.5875 cm x 26.035 cm x 7.9375 cm"
+      ],
+      "physical_description": [
+        "cedar, white (overall material)"
+      ],
+      "place_made": [
+        "United States: New England"
+      ],
+      "place_used": [
+        "United States: Connecticut, Stonington"
+      ]
+    },
+    "makers": [
+      {
+        "name": "Copp Family",
+        "sort_name": "Copp Family",
+        "role": "user",
+        "qualifier": null,
+        "position": 0
+      }
+    ],
+    "media": [
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069504",
+        "iiif_base_url": null,
+        "alt_text": "Butter Stamp",
+        "width": 3840,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": true,
+        "position": 0
+      },
+      {
+        "kind": "direct_image",
+        "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069505",
+        "iiif_base_url": null,
+        "alt_text": "Butter Stamp",
+        "width": 3840,
+        "height": 2880,
+        "license": "cc0",
+        "is_primary": false,
+        "position": 1
+      }
+    ],
+    "tags": [
+      {
+        "tag": "copp collection",
+        "vocabulary": "subject"
+      },
+      {
+        "tag": "food processing",
+        "vocabulary": "subject"
+      }
+    ]
+  }
+]

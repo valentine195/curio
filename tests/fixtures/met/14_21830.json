@@ -1,0 +1,83 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "91.1.885",
+  "accessionYear": "1891",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-002.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-003.jpg",
+    "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-004.jpg"
+  ],
+  "artistAlphaSort": "\u91cd\u6b66 Shigetake",
+  "artistBeginDate": "1701",
+  "artistDisplayBio": "Japanese, Edo, active 18th century",
+  "artistDisplayName": "\u91cd\u6b66 Shigetake",
+  "artistEndDate": "1800",
+  "artistGender": "",
+  "artistNationality": "Japanese",
+  "artistPrefix": "",
+  "artistRole": "Swordsmith",
+  "artistSuffix": "",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Daggers",
+  "constituents": [
+    {
+      "constituentID": 219567,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "\u91cd\u6b66 Shigetake",
+      "role": "Swordsmith"
+    }
+  ],
+  "country": "Japan",
+  "county": "",
+  "creditLine": "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891",
+  "culture": "Japanese",
+  "department": "Arms and Armor",
+  "dimensions": "L. 22 13/16 in. (57.9 cm); L. of blade 15 1/16 in. (38.2 cm); L. of cutting edge 11 1/8 in. (28.2 cm); D. of curvature 1/8 in. (0.3 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Country of Origin",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": null,
+  "medium": "Steel, wood, lacquer, rayskin (<i>same</i>), thread, copper-gold alloy (<i>shakud\u014d</i>), gold, copper-silver alloy (<i>shibuichi</i>)",
+  "metadataDate": "2025-03-24T14:20:02.323Z",
+  "objectBeginDate": 1701,
+  "objectDate": "blade, 18th century; mounting, 19th century",
+  "objectEndDate": 1900,
+  "objectID": 21830,
+  "objectName": "Blade and mounting for a short sword (<i>Wakizashi</i>)",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/21830",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116394077",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/aa/original/DP-23360-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/aa/web-large/DP-23360-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300310470",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q1390",
+      "term": "Insects"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300249702",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q308841",
+      "term": "Snails"
+    }
+  ],
+  "title": "\u7d05\u8449\u8494\u7d75\u9798\u8107\u6307\u62f5 Mounting for a Short Sword (<i>Wakizashi</i>)"
+}

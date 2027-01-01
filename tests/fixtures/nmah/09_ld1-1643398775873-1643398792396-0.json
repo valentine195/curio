@@ -1,0 +1,227 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a4-61c0-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2016q046387",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783c2-04cb-7e84-e053-15f76fa05eb7",
+            "height": 3360,
+            "id": "media:NMAH-AHB2016q046387",
+            "idsId": "NMAH-AHB2016q046387",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2250",
+                "height": 2250,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2016q046387.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2016q046387_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2016q046387_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2016q046387&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4480
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2011q01267",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783ba-d443-7e84-e053-15f76fa05eb7",
+            "height": 1765,
+            "id": "media:NMAH-AHB2011q01267",
+            "idsId": "NMAH-AHB2011q01267",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x1839",
+                "height": 1839,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2011q01267.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x1839",
+                "height": 1839,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2011q01267.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2011q01267_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2011q01267_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2011q01267&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "nmah_607126",
+      "title": {
+        "content": "Jenny Lind Concert Ticket, October 18, 1850",
+        "label": "Title"
+      },
+      "title_sort": "JENNY LIND CONCERT TICKET, OCTOBER 18, 1850",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Sarah Ella Cummings",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1850",
+          "label": "date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "MI.63.251a",
+          "label": "ID Number"
+        },
+        {
+          "content": "71118",
+          "label": "accession number"
+        },
+        {
+          "content": "63.251a",
+          "label": "catalog number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Lind, Jenny",
+          "label": "referenced"
+        },
+        {
+          "content": "Barnum, P. T.",
+          "label": "referenced"
+        }
+      ],
+      "notes": [
+        {
+          "content": "<p>This ticket is from a concert given by Jenny Lind on October 18, 1850. The ticket is printed:</p>",
+          "label": "Description"
+        },
+        {
+          "content": "<p>THIS ENTITLES THE BEARER TO A<br>$7.00 SEAT<br>At Mad'lle Jenny Lind's Concert,<br>Friday Evening, October 18, 1850.<br>The Seat will be pointed out by the Ushers.<br>P.T. Barnum</p>",
+          "label": "Description"
+        },
+        {
+          "content": "<p>Johanna Maria \u201cJenny\u201d Lind (1820-1887) was a Swedish soprano, famously known as the \"Swedish Nightingale.\" She was one of the most highly regarded singers of the 19th century. American showman P. T. Barnum contracted Lind to undertake a concert tour throughout the United States beginning in 1850. Lind terminated her contract with Barnum amicably in 1851 and continued to tour for nearly a year under her own management.</p>",
+          "label": "Description"
+        },
+        {
+          "content": "<p>Advance publicity created such a demand for concert tickets that Barnum sold them at auction. Throughout the tour, popular frenzy for Jenny Lind tickets and merchandise created \u201cLindomania\u201d raising large sums of money for Lind and Barnum. Lind donated much of her profits to charitable causes.</p>",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "ticket",
+          "label": "Object Name"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "paper (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "ink (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 1 7/8 in x 3 1/8 in; 4.7625 cm x 7.9375 cm",
+          "label": "Measurements"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Culture and the Arts: Musical Instruments",
+          "label": "See more items in"
+        },
+        {
+          "content": "Music & Musical Instruments",
+          "label": "See more items in"
+        },
+        {
+          "content": "Popular Entertainment",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1850s"
+      ],
+      "name": [
+        "Lind, Jenny",
+        "Barnum, P. T."
+      ],
+      "object_type": [
+        "ticket"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "topic": [
+        "Musical instruments",
+        "Amusements",
+        "Music"
+      ]
+    }
+  },
+  "docSignature": "5863c428bf63cdda418af5f093ac483c",
+  "hash": "143aa252fdf8fabc8a7ceb863066ea53ddbad08f",
+  "id": "ld1-1643398775873-1643398792396-0",
+  "lastTimeUpdated": 1793266456,
+  "linkedId": "",
+  "timestamp": 1663782564,
+  "title": "Jenny Lind Concert Ticket, October 18, 1850",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_607126",
+  "version": ""
+}

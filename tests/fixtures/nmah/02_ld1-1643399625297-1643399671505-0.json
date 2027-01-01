@@ -1,0 +1,726 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a0-e40b-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10155",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-32d4-704b-e053-15f76fa0b4fa",
+            "height": 2580,
+            "id": "media:NMAH-2008-10155",
+            "idsId": "NMAH-2008-10155",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4193x2600",
+                "height": 2600,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10155.tif",
+                "width": 4193
+              },
+              {
+                "dimensions": "4193x2600",
+                "height": 2600,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10155.jpg",
+                "width": 4193
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10155_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10155_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10155&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4160
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10156",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-32d5-704b-e053-15f76fa0b4fa",
+            "height": 2569,
+            "id": "media:NMAH-2008-10156",
+            "idsId": "NMAH-2008-10156",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4288x2648",
+                "height": 2648,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10156.tif",
+                "width": 4288
+              },
+              {
+                "dimensions": "4288x2648",
+                "height": 2648,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10156.jpg",
+                "width": 4288
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10156_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10156_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10156&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4160
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2008q15002",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746be-038a-704b-e053-15f76fa0b4fa",
+            "height": 3840,
+            "id": "media:NMAH-AHB2008q15002",
+            "idsId": "NMAH-AHB2008q15002",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3529x3869",
+                "height": 3869,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2008q15002.tif",
+                "width": 3529
+              },
+              {
+                "dimensions": "3529x3869",
+                "height": 3869,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2008q15002.jpg",
+                "width": 3529
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2008q15002_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-AHB2008q15002_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2008q15002&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3503
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7898",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-3434-704b-e053-15f76fa0b4fa",
+            "height": 2337,
+            "id": "media:NMAH-72-7898",
+            "idsId": "NMAH-72-7898",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2944x2389",
+                "height": 2389,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7898.tif",
+                "width": 2944
+              },
+              {
+                "dimensions": "2944x2389",
+                "height": 2389,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7898.jpg",
+                "width": 2944
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7898_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7898_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7898&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7894",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-3432-704b-e053-15f76fa0b4fa",
+            "height": 2089,
+            "id": "media:NMAH-72-7894",
+            "idsId": "NMAH-72-7894",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2846x2322",
+                "height": 2322,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7894.tif",
+                "width": 2846
+              },
+              {
+                "dimensions": "2846x2322",
+                "height": 2322,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7894.jpg",
+                "width": 2846
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7894_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7894_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7894&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2560
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7896",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-3433-704b-e053-15f76fa0b4fa",
+            "height": 2880,
+            "id": "media:NMAH-72-7896",
+            "idsId": "NMAH-72-7896",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2411x2975",
+                "height": 2975,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7896.tif",
+                "width": 2411
+              },
+              {
+                "dimensions": "2411x2975",
+                "height": 2975,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7896.jpg",
+                "width": 2411
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7896_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7896_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7896&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2334
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10157",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca746b5-3316-704b-e053-15f76fa0b4fa",
+            "height": 2763,
+            "id": "media:NMAH-2008-10157",
+            "idsId": "NMAH-2008-10157",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4288x2848",
+                "height": 2848,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10157.tif",
+                "width": 4288
+              },
+              {
+                "dimensions": "4288x2848",
+                "height": 2848,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10157.jpg",
+                "width": 4288
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10157_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2008-10157_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10157&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4160
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7895",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783b7-5f7c-7e84-e053-15f76fa05eb7",
+            "height": 1951,
+            "id": "media:NMAH-72-7895",
+            "idsId": "NMAH-72-7895",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3000x2032",
+                "height": 2032,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7895.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7895_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-72-7895_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-72-7895&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-86-6162",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783c3-180a-7e84-e053-15f76fa05eb7",
+            "height": 2256,
+            "id": "media:NMAH-86-6162",
+            "idsId": "NMAH-86-6162",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3117x2442",
+                "height": 2442,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-86-6162.tif",
+                "width": 3117
+              },
+              {
+                "dimensions": "3117x2442",
+                "height": 2442,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-86-6162.jpg",
+                "width": 3117
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-86-6162_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-86-6162_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-86-6162&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2880
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-15811",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bd-fddc-7e84-e053-15f76fa05eb7",
+            "height": 6000,
+            "id": "media:NMAH-ET2013-15811",
+            "idsId": "NMAH-ET2013-15811",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8176x6132",
+                "height": 6132,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15811.tif",
+                "width": 8176
+              },
+              {
+                "dimensions": "8176x6132",
+                "height": 6132,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15811.jpg",
+                "width": 8176
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15811_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15811_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-15811&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8000
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-15818",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783bd-fdde-7e84-e053-15f76fa05eb7",
+            "height": 6000,
+            "id": "media:NMAH-ET2013-15818",
+            "idsId": "NMAH-ET2013-15818",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "8176x6132",
+                "height": 6132,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15818.tif",
+                "width": 8176
+              },
+              {
+                "dimensions": "8176x6132",
+                "height": 6132,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15818.jpg",
+                "width": 8176
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15818_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-ET2013-15818_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-15818&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 8000
+          },
+          {
+            "content": "https://3d-api.si.edu/voyager/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd",
+            "id": "3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd",
+            "resources": [
+              {
+                "attributes": [
+                  {
+                    "FILE_SIZE": 2223008
+                  }
+                ],
+                "filename": "lincoln_patent_model-100k-2048_std_draco.glb",
+                "name": "lincoln_patent_model-100k-2048_std_draco.glb",
+                "title": "lincoln_patent_model-100k-2048_std_draco.glb",
+                "url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/resources/lincoln_patent_model-100k-2048_std_draco.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "FILE_SIZE": 8583524
+                  }
+                ],
+                "filename": "lincoln_patent_model-150k-4096-obj_std.zip",
+                "name": "lincoln_patent_model-150k-4096-obj_std.zip",
+                "title": "lincoln_patent_model-150k-4096-obj_std.zip",
+                "url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/resources/lincoln_patent_model-150k-4096-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "FILE_SIZE": 8340668
+                  }
+                ],
+                "filename": "lincoln_patent_model-150k-4096-gltf_std.zip",
+                "name": "lincoln_patent_model-150k-4096-gltf_std.zip",
+                "title": "lincoln_patent_model-150k-4096-gltf_std.zip",
+                "url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/resources/lincoln_patent_model-150k-4096-gltf_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "FILE_SIZE": 10205544
+                  }
+                ],
+                "filename": "lincoln_patent_model-150k-4096_std.glb",
+                "name": "lincoln_patent_model-150k-4096_std.glb",
+                "title": "lincoln_patent_model-150k-4096_std.glb",
+                "url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/resources/lincoln_patent_model-150k-4096_std.glb"
+              },
+              {
+                "attributes": [
+                  {
+                    "FILE_SIZE": 623383950
+                  }
+                ],
+                "filename": "lincoln_patent_model-full_resolution-obj_std.zip",
+                "name": "lincoln_patent_model-full_resolution-obj_std.zip",
+                "title": "lincoln_patent_model-full_resolution-obj_std.zip",
+                "url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/resources/lincoln_patent_model-full_resolution-obj_std.zip"
+              },
+              {
+                "attributes": [
+                  {
+                    "FILE_SIZE": 11430246
+                  }
+                ],
+                "filename": "lincoln_patent_model-100k-2048_std.usdz",
+                "name": "lincoln_patent_model-100k-2048_std.usdz",
+                "title": "lincoln_patent_model-100k-2048_std.usdz",
+                "url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/resources/lincoln_patent_model-100k-2048_std.usdz"
+              }
+            ],
+            "thumbnail": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/scene-image-thumb.jpg",
+            "type": "3d_voyager",
+            "usage": {
+              "access": "CC0",
+              "codes": "",
+              "text": ""
+            },
+            "voyagerId": "3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd"
+          }
+        ],
+        "mediaCount": 12
+      },
+      "record_ID": "nmah_213141",
+      "title": {
+        "content": "Abraham Lincoln's Patent Model",
+        "label": "Title"
+      },
+      "title_sort": "ABRAHAM LINCOLN'S PATENT MODEL",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "prior to 1849",
+          "label": "date made"
+        },
+        {
+          "content": "1849-05-22",
+          "label": "date patented"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "PL.031940",
+          "label": "ID Number"
+        },
+        {
+          "content": "31940",
+          "label": "catalog number"
+        },
+        {
+          "content": "48865",
+          "label": "accession number"
+        },
+        {
+          "content": "6469",
+          "label": "patent number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Lincoln, Abraham",
+          "label": "patentee"
+        },
+        {
+          "content": "Lincoln, Abraham",
+          "label": "maker"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Like many people of his era, Lincoln believed deeply in the value of personal initiative, inventiveness, and scientific and technological change. Lincoln\u2019s mechanical and scientific interests began with his training as a surveyor in New Salem and continued throughout his life.",
+          "label": "Description"
+        },
+        {
+          "content": "In 1848 he decided try his own hand at developing an invention to lift boats grounded in shallow water. On May 22, 1849, Congressman Abraham Lincoln received a patent for his method of lifting boats over shoals. A trip to Niagara Falls inspired the design, when he witnessed a grounded boat being lifted over shallow waters. Lincoln produced the model with the help of Walter Davis, a Springfield mechanic. There is no evidence that he ever sought to put the idea into production.",
+          "label": "Description"
+        },
+        {
+          "content": "Transfer from the U.S. Patent Office, 1922",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "patent model",
+          "label": "Object Name"
+        },
+        {
+          "content": "Patent Model",
+          "label": "Object Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "wood (overall material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "brown (overall color)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "fabric (part material)",
+          "label": "Physical Description"
+        },
+        {
+          "content": "overall: 9 3/4 in x 26 1/4 in x 4 3/4 in; 24.765 cm x 66.675 cm x 12.065 cm",
+          "label": "Measurements"
+        }
+      ],
+      "place": [
+        {
+          "content": "United States: Illinois",
+          "label": "place made"
+        }
+      ],
+      "publisher": [
+        {
+          "content": "Rubenstein, Harry R.. Abraham Lincoln: An Extraordinary Life",
+          "label": "Related Publication"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Political History: Political History, Presidential History Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Government, Politics, and Reform",
+          "label": "See more items in"
+        },
+        {
+          "content": "Transportation",
+          "label": "See more items in"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Patent Models",
+          "label": "general subject association"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1840s"
+      ],
+      "geoLocation": [
+        {
+          "Other": {
+            "content": "United States",
+            "type": "Place"
+          }
+        },
+        {
+          "Other": {
+            "content": "Illinois",
+            "type": "Place"
+          }
+        },
+        {
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "40",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "-89",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "name": [
+        "Lincoln, Abraham"
+      ],
+      "object_type": [
+        "Patents",
+        "Models"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "United States",
+        "Illinois"
+      ],
+      "topic": [
+        "Patents",
+        "Government",
+        "Social reformers",
+        "Transportation",
+        "Models (representations)",
+        "Politics"
+      ]
+    }
+  },
+  "docSignature": "f1229f4fc1a458686ee4f150affe3f45",
+  "hash": "32742953a776829a0bc7cf19708f70f56737f2ba",
+  "id": "ld1-1643399625297-1643399671505-0",
+  "lastTimeUpdated": 1793267833,
+  "linkedId": "",
+  "timestamp": 1663782240,
+  "title": "Abraham Lincoln's Patent Model",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_213141",
+  "version": ""
+}

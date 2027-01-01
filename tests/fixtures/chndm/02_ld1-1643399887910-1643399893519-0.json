@@ -1,0 +1,324 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4e44a0d81-5a86-4e50-9f82-ab917d4bcc0a",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37ver3MattFlynn",
+            "extDescrAccessibility": "Exterior decorated with two groups of three figures, each with central figure of woman holding vessel. Palmettes at handles. Interior centered with fretwork medallion containing woman facing seated man with staff.",
+            "guid": "http://n2t.net/ark:/65665/vc9e158fe65-d308-4390-b053-f5d339c864a2",
+            "height": 3777,
+            "id": "media:CHSDM-1915-11-37ver3MattFlynn",
+            "idsId": "CHSDM-1915-11-37ver3MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2213",
+                "height": 2213,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver3MattFlynn.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2213",
+                "height": 2213,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver3MattFlynn.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver3MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver3MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37ver3MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5120
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHA2512",
+            "extDescrAccessibility": "Exterior decorated with two groups of three figures, each with central figure of woman holding vessel. Palmettes at handles. Interior centered with fretwork medallion containing woman facing seated man with staff.",
+            "guid": "http://n2t.net/ark:/65665/vc9de897706-ce4f-4724-bc8e-8b7470fdb825",
+            "height": 540,
+            "id": "media:CHSDM-CHA2512",
+            "idsId": "CHSDM-CHA2512",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1545x652",
+                "height": 652,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHA2512.jpg",
+                "width": 1545
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHA2512_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHA2512_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHA2512",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1280
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-79AE30998CF12-000001",
+            "extDescrAccessibility": "Exterior decorated with two groups of three figures, each with central figure of woman holding vessel. Palmettes at handles. Interior centered with fretwork medallion containing woman facing seated man with staff.",
+            "guid": "http://n2t.net/ark:/65665/vc9cf53dcc4-3c03-407b-9ffc-8c9598010e5c",
+            "height": 4010,
+            "id": "media:CHSDM-79AE30998CF12-000001",
+            "idsId": "CHSDM-79AE30998CF12-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "7051x4016",
+                "height": 4016,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-79AE30998CF12-000001.jpg",
+                "width": 7051
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-79AE30998CF12-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-79AE30998CF12-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-79AE30998CF12-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 7040
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37MattFlynn",
+            "extDescrAccessibility": "Exterior decorated with two groups of three figures, each with central figure of woman holding vessel. Palmettes at handles. Interior centered with fretwork medallion containing woman facing seated man with staff.",
+            "guid": "http://n2t.net/ark:/65665/vc9e5fd2178-a356-406c-8eef-7cc563065f9a",
+            "height": 3760,
+            "id": "media:CHSDM-1915-11-37MattFlynn",
+            "idsId": "CHSDM-1915-11-37MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2073",
+                "height": 2073,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37MattFlynn.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2073",
+                "height": 2073,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37MattFlynn.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37ver2MattFlynn",
+            "extDescrAccessibility": "Exterior decorated with two groups of three figures, each with central figure of woman holding vessel. Palmettes at handles. Interior centered with fretwork medallion containing woman facing seated man with staff.",
+            "guid": "http://n2t.net/ark:/65665/vc93cc03f2e-a2a8-486b-8cb0-0c3b3e4f695f",
+            "height": 4319,
+            "id": "media:CHSDM-1915-11-37ver2MattFlynn",
+            "idsId": "CHSDM-1915-11-37ver2MattFlynn",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2382",
+                "height": 2382,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver2MattFlynn.tif",
+                "width": 3000
+              },
+              {
+                "dimensions": "3000x2382",
+                "height": 2382,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver2MattFlynn.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver2MattFlynn_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-1915-11-37ver2MattFlynn_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1915-11-37ver2MattFlynn",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 5440
+          }
+        ],
+        "mediaCount": 5
+      },
+      "record_ID": "chndm_1915-11-37",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/20638",
+      "title": {
+        "content": "Kylix",
+        "label": "Title"
+      },
+      "title_sort": "KYLIX",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Charles W. Gould",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 440 BC",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1915-11-37",
+          "label": "Accession Number"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Research in Progress",
+          "label": "Catalogue Status"
+        },
+        {
+          "content": "Exterior decorated with two groups of three figures, each with central figure of woman holding vessel. Palmettes at handles. Interior centered with fretwork medallion containing woman facing seated man with staff.",
+          "label": "Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "ceramics",
+          "label": "Type"
+        },
+        {
+          "content": "Decorative Arts",
+          "label": "Type"
+        },
+        {
+          "content": "Kylix",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Glazed terra-cotta",
+          "label": "Medium"
+        },
+        {
+          "content": "H x W x D: 10 x 32.5 x 26.3 cm (3 15/16 x 12 13/16 x 10 3/8 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Greece",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Product Design and Decorative Arts Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "Greece",
+            "type": "Country"
+          }
+        }
+      ],
+      "object_type": [
+        "Ceramics (objects)",
+        "Decorative arts",
+        "Kylikes"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Greece"
+      ]
+    }
+  },
+  "docSignature": "4ac484ee1af8e5737ba346a909fd514b",
+  "hash": "081ee30b8e5f97de9273197474c52e883b4bce19",
+  "id": "ld1-1643399887910-1643399893519-0",
+  "lastTimeUpdated": 1793443075,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Kylix",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1915-11-37",
+  "version": ""
+}

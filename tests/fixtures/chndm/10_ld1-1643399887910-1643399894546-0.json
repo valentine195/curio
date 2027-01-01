@@ -1,0 +1,260 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq4b3cdecb6-d68e-403c-8618-453a690e2b8b",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "NIGHTFALL NEAR OLANA",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-23310_01-000001",
+            "extDescrAccessibility": "Landscape and atmosphere sketch showing a view of a vividly-illuminated pink cloud after sunset near the artist's New York estate, known as Olana. In the lower right corner, the tops of several nearby trees are visible, highlighted in a deep, saturated green. Beside them, heavily wooded hilltops are also shown along the lower margin. Dominating the composition at center, a puffy cumulus cloud catches the fiery pink light of the setting sun on its left edge, which grows fainter and darker as it extends across the cloud. At left, the sky is rendered in a deep shade of brownish purple, while at right, it is a deep, saturated, and dark greenish blue. The same paint tone is used to outline the right contour of the central cloud, figuring the cloud as a canvas that reflects the light around it. The paint is loosely and masterfully handled for a convincing illusionistic effect of light and color.",
+            "guid": "http://n2t.net/ark:/65665/vc9d6353409-e3e0-4240-8400-4590ec56523d",
+            "height": 4508,
+            "id": "media:CHSDM-23310_01-000001",
+            "idsId": "CHSDM-23310_01-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6480x4564",
+                "height": 4564,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-23310_01-000001.tif",
+                "width": 6480
+              },
+              {
+                "dimensions": "6480x4564",
+                "height": 4564,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-23310_01-000001.jpg",
+                "width": 6480
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-23310_01-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-23310_01-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-23310_01-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6400
+          },
+          {
+            "altTextAccessibility": "NIGHTFALL NEAR OLANA",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4461",
+            "extDescrAccessibility": "Landscape and atmosphere sketch showing a view of a vividly-illuminated pink cloud after sunset near the artist's New York estate, known as Olana. In the lower right corner, the tops of several nearby trees are visible, highlighted in a deep, saturated green. Beside them, heavily wooded hilltops are also shown along the lower margin. Dominating the composition at center, a puffy cumulus cloud catches the fiery pink light of the setting sun on its left edge, which grows fainter and darker as it extends across the cloud. At left, the sky is rendered in a deep shade of brownish purple, while at right, it is a deep, saturated, and dark greenish blue. The same paint tone is used to outline the right contour of the central cloud, figuring the cloud as a canvas that reflects the light around it. The paint is loosely and masterfully handled for a convincing illusionistic effect of light and color.",
+            "guid": "http://n2t.net/ark:/65665/vc91a225ed9-5c4f-4597-84ec-0e7ccfdcd7c2",
+            "height": 1539,
+            "id": "media:CHSDM-CHP4461",
+            "idsId": "CHSDM-CHP4461",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "2500x1718",
+                "height": 1718,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4461.jpg",
+                "width": 2500
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4461_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4461_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4461",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2240
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1917-4-587",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/23310",
+      "title": {
+        "content": "Nightfall near Olana",
+        "label": "Title"
+      },
+      "title_sort": "NIGHTFALL NEAR OLANA",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Louis P. Church",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "August 1872",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1917-4-587",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Frederic Edwin Church, American, 1826\u20131900",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Landscape and atmosphere sketch showing a view of a vividly-illuminated pink cloud after sunset near the artist's New York estate, known as Olana. In the lower right corner, the tops of several nearby trees are visible, highlighted in a deep, saturated green. Beside them, heavily wooded hilltops are also shown along the lower margin. Dominating the composition at center, a puffy cumulus cloud catches the fiery pink light of the setting sun on its left edge, which grows fainter and darker as it extends across the cloud. At left, the sky is rendered in a deep shade of brownish purple, while at right, it is a deep, saturated, and dark greenish blue. The same paint tone is used to outline the right contour of the central cloud, figuring the cloud as a canvas that reflects the light around it. The paint is loosely and masterfully handled for a convincing illusionistic effect of light and color.",
+          "label": "Description"
+        },
+        {
+          "content": "Signed in scratched paint, lower left: FEC",
+          "label": "Signed"
+        },
+        {
+          "content": "Stamped in black ink, verso center: L.457c",
+          "label": "Markings"
+        },
+        {
+          "content": "Inscribed in scratched paint, lower left: FEC Aug.1872",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "landscapes",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Brush and oil on tan paperboard",
+          "label": "Medium"
+        },
+        {
+          "content": "24.3 \u00d7 35.6 cm (9 9/16 \u00d7 14 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Hudson, New York, USA",
+          "label": "made in"
+        },
+        {
+          "content": "Hudson, New York, USA",
+          "label": "place depicted"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1870s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "USA",
+            "type": "Country"
+          },
+          "L3": {
+            "content": "New York",
+            "type": "State"
+          },
+          "L5": {
+            "content": "Hudson",
+            "type": "City"
+          }
+        },
+        {
+          "L2": {
+            "content": "USA",
+            "type": "Country"
+          },
+          "L3": {
+            "content": "New York",
+            "type": "State"
+          },
+          "L5": {
+            "content": "Hudson",
+            "type": "City"
+          }
+        }
+      ],
+      "name": [
+        "Church, Frederic Edwin"
+      ],
+      "object_type": [
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "New York",
+        "USA",
+        "Hudson"
+      ],
+      "topic": [
+        "Landscapes"
+      ]
+    }
+  },
+  "docSignature": "3da7e220da9ee1ed9d176139a40e3c4c",
+  "hash": "068996f94c8a87727119feffd51ff285160d820c",
+  "id": "ld1-1643399887910-1643399894546-0",
+  "lastTimeUpdated": 1794311025,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Nightfall near Olana",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1917-4-587",
+  "version": ""
+}

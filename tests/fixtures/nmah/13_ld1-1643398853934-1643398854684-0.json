@@ -1,0 +1,327 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "National Museum of American History",
+      "guid": "https://n2t.net/ark:/65665/ng49ca746a1-8bcf-704b-e053-15f76fa0b4fa",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09093",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783c2-523f-7e84-e053-15f76fa05eb7",
+            "height": 5440,
+            "id": "media:NMAH-RWS2016-09093",
+            "idsId": "NMAH-RWS2016-09093",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2252x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09093.tif",
+                "width": 2252
+              },
+              {
+                "dimensions": "4098x5458",
+                "height": 5458,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09093.jpg",
+                "width": 4098
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09093_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09093_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09093&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4084
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-2001-43276",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783be-784f-7e84-e053-15f76fa05eb7",
+            "height": 2880,
+            "id": "media:NMAH-2001-43276",
+            "idsId": "NMAH-2001-43276",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2048x3072",
+                "height": 3072,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2001-43276.jpg",
+                "width": 2048
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2001-43276_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-2001-43276_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-2001-43276&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1920
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09090",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783c2-5182-7e84-e053-15f76fa05eb7",
+            "height": 5440,
+            "id": "media:NMAH-RWS2016-09090",
+            "idsId": "NMAH-RWS2016-09090",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2252x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09090.tif",
+                "width": 2252
+              },
+              {
+                "dimensions": "4098x5458",
+                "height": 5458,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09090.jpg",
+                "width": 4098
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09090_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09090_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09090&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4084
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09091",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783c2-5184-7e84-e053-15f76fa05eb7",
+            "height": 5440,
+            "id": "media:NMAH-RWS2016-09091",
+            "idsId": "NMAH-RWS2016-09091",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2252x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09091.tif",
+                "width": 2252
+              },
+              {
+                "dimensions": "4098x5458",
+                "height": 5458,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09091.jpg",
+                "width": 4098
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09091_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09091_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09091&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4084
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09092",
+            "extDescrAccessibility": "",
+            "guid": "https://n2t.net/ark:/65665/bq99ca783c2-5186-7e84-e053-15f76fa05eb7",
+            "height": 5440,
+            "id": "media:NMAH-RWS2016-09092",
+            "idsId": "NMAH-RWS2016-09092",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2252x3000",
+                "height": 3000,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09092.tif",
+                "width": 2252
+              },
+              {
+                "dimensions": "4098x5458",
+                "height": 5458,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09092.jpg",
+                "width": 4098
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09092_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMAH-RWS2016-09092_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAH-RWS2016-09092&max=150",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4084
+          }
+        ],
+        "mediaCount": 5
+      },
+      "record_ID": "nmah_370015",
+      "title": {
+        "content": "bonnet",
+        "label": "Object Name"
+      },
+      "title_sort": "BONNET",
+      "unit_code": "NMAH"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Lucretia Mott (Churchill) Jordan (Mrs. H. Donaldson Jordan)",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "National Museum of American History",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1845? - 1900",
+          "label": "Date made"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "CS.268643.002",
+          "label": "ID Number"
+        },
+        {
+          "content": "268643.002",
+          "label": "catalog number"
+        },
+        {
+          "content": "268643",
+          "label": "accession number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Mott, Lucretia Coffin",
+          "label": "user"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Dark gray/green silk; gathered crown to resemble pleating; narrow curtain; dark gray silk ties",
+          "label": "Description"
+        },
+        {
+          "content": "Massachusetts-born Quaker minister Lucretia Coffin Mott (1793\u20131880) was an educator, abolitionist, and pioneer of women\u2019s rights. She led efforts to avoid the use of goods produced through the labor of enslaved people and organized the 1848 Seneca Falls Convention with suffragist Elizabeth Cady Stanton.",
+          "label": "Description"
+        },
+        {
+          "content": "Currently not on view",
+          "label": "Location"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "Bonnet",
+          "label": "Object Name"
+        },
+        {
+          "content": "Bonnet; Headwear; Accessories Worn on the Body; Female; Quaker",
+          "label": "Other Terms"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "overall: 31 cm x 17.5 cm x 24.13 cm; 12 7/32 in x 6 7/8 in x 9 1/2 in",
+          "label": "Measurements"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Home and Community Life: Costume",
+          "label": "See more items in"
+        }
+      ],
+      "topic": [
+        {
+          "content": "Quakers",
+          "label": "used by"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1900s"
+      ],
+      "name": [
+        "Mott, Lucretia Coffin"
+      ],
+      "object_type": [
+        "Bonnet; Headwear; Accessories Worn on the Body; Female; Quaker",
+        "Bonnets (hats)"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "topic": [
+        "Quakers"
+      ]
+    }
+  },
+  "docSignature": "0db772e8dba93562f57edb1a54cc825c",
+  "hash": "19b38d304b417ddd5f65cc6085e5689bf8db3a1d",
+  "id": "ld1-1643398853934-1643398854684-0",
+  "lastTimeUpdated": 1793266036,
+  "linkedId": "",
+  "timestamp": 1663781971,
+  "title": "bonnet",
+  "type": "edanmdm",
+  "unitCode": "NMAH",
+  "url": "edanmdm:nmah_370015",
+  "version": ""
+}

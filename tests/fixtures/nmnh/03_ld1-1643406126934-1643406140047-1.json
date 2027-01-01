@@ -1,0 +1,301 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "NMNH - Mineral Sciences Dept.",
+      "guid": "http://n2t.net/ark:/65665/303812c60-824b-4898-b1a4-8d082eba89b7",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3c27dee9d81fe4c6bb51ef734eb8320a0",
+            "extDescrAccessibility": "",
+            "guid": "http://n2t.net/ark:/65665/m3c27dee9d-81fe-4c6b-b51e-f734eb8320a0",
+            "height": 1920,
+            "id": "media:NMNH-EET90048c2_1pt25x_ppl",
+            "idsId": "ark:/65665/m3c27dee9d81fe4c6bb51ef734eb8320a0",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2560x1920",
+                "height": 1920,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_ppl.tif",
+                "width": 2560
+              },
+              {
+                "dimensions": "2560x1920",
+                "height": 1920,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_ppl.jpg",
+                "width": 2560
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_ppl_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_ppl_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3c27dee9d81fe4c6bb51ef734eb8320a0/90",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2560
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ced2b5147b049bda08610f44c96b4a9",
+            "extDescrAccessibility": "",
+            "guid": "http://n2t.net/ark:/65665/m37ced2b51-47b0-49bd-a086-10f44c96b4a9",
+            "height": 1920,
+            "id": "media:NMNH-EET90048c2_1pt25x_rl",
+            "idsId": "ark:/65665/m37ced2b5147b049bda08610f44c96b4a9",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2560x1920",
+                "height": 1920,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_rl.tif",
+                "width": 2560
+              },
+              {
+                "dimensions": "2560x1920",
+                "height": 1920,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_rl.jpg",
+                "width": 2560
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_rl_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_rl_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ced2b5147b049bda08610f44c96b4a9/90",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2560
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a417293b60974afdaae99ef15845ea28",
+            "extDescrAccessibility": "",
+            "guid": "http://n2t.net/ark:/65665/m3a417293b-6097-4afd-aae9-9ef15845ea28",
+            "height": 1920,
+            "id": "media:NMNH-EET90048c2_1pt25x_xpl",
+            "idsId": "ark:/65665/m3a417293b60974afdaae99ef15845ea28",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "2560x1920",
+                "height": 1920,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_xpl.tif",
+                "width": 2560
+              },
+              {
+                "dimensions": "2560x1920",
+                "height": 1920,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_xpl.jpg",
+                "width": 2560
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_xpl_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_1pt25x_xpl_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a417293b60974afdaae99ef15845ea28/90",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2560
+          },
+          {
+            "altTextAccessibility": "",
+            "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35aa14004dc264612aee51f986b74c2a6",
+            "extDescrAccessibility": "",
+            "guid": "http://n2t.net/ark:/65665/m35aa14004-dc26-4612-aee5-1f986b74c2a6",
+            "height": 621,
+            "id": "media:NMNH-EET90048c2_MacroScan",
+            "idsId": "ark:/65665/m35aa14004dc264612aee51f986b74c2a6",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "652x633",
+                "height": 633,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_MacroScan.tif",
+                "width": 652
+              },
+              {
+                "dimensions": "652x633",
+                "height": 633,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_MacroScan.jpg",
+                "width": 652
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_MacroScan_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=NMNH-EET90048c2_MacroScan_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35aa14004dc264612aee51f986b74c2a6/90",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 640
+          }
+        ],
+        "mediaCount": 4
+      },
+      "record_ID": "nmnhmineralsciences_1036218",
+      "record_link": "http://n2t.net/ark:/65665/303812c60-824b-4898-b1a4-8d082eba89b7",
+      "title": {
+        "content": "EET 90048,2",
+        "label": "title"
+      },
+      "title_sort": "EET 900482",
+      "unit_code": "NMNHMINSCI"
+    },
+    "freetext": {
+      "dataSource": [
+        {
+          "content": "NMNH - Mineral Sciences Dept.",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1990",
+          "label": "Collection Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "Pairing Group : 87507",
+          "label": "Other Numbers"
+        }
+      ],
+      "name": [
+        {
+          "content": "Antarctic Search for Meteorites (ANSMET)",
+          "label": "Expedition"
+        }
+      ],
+      "notes": [
+        {
+          "content": "# NASA data for EET 90048 Weathering: Be Fracturing: A Pairing: EET 87507 Fa: 31 mol %",
+          "label": "Notes"
+        },
+        {
+          "content": "see description for EET 87507 and pairs",
+          "label": "Notes"
+        },
+        {
+          "content": "4 Aug 2025",
+          "label": "Record Last Modified"
+        },
+        {
+          "content": "1",
+          "label": "Specimen Count"
+        }
+      ],
+      "place": [
+        {
+          "content": "Antarctica",
+          "label": "Place"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Mineral Sciences",
+          "label": "See more items in"
+        },
+        {
+          "content": "Meteorites",
+          "label": "See more items in"
+        },
+        {
+          "content": "Antarctic Polished Thin Section Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Digital Collection: Micrographs",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1990s"
+      ],
+      "geoLocation": [
+        {
+          "L1": {
+            "content": "Antarctica",
+            "type": "Continent"
+          },
+          "L2": {
+            "content": "Antarctica",
+            "type": "Country"
+          },
+          "points": {
+            "point": {
+              "latitude": {
+                "content": "-76.2861",
+                "type": "decimal"
+              },
+              "longitude": {
+                "content": "156.463",
+                "type": "decimal"
+              }
+            }
+          }
+        }
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "Antarctica"
+      ],
+      "topic": [
+        "Meteorites"
+      ]
+    }
+  },
+  "docSignature": "2142d292f1ee90d1993b13c27029436b",
+  "hash": "0359777c5a8df9508ff9e577fbebed7e5f068225",
+  "id": "ld1-1643406126934-1643406140047-1",
+  "lastTimeUpdated": 1793806389,
+  "linkedId": "",
+  "timestamp": 1663781120,
+  "title": "EET 90048,2",
+  "type": "edanmdm",
+  "unitCode": "NMNHMINSCI",
+  "url": "edanmdm:nmnhmineralsciences_1036218",
+  "version": ""
+}

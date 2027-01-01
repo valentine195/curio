@@ -1,0 +1,348 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq44282f7d4-5248-4bef-9f93-f0da4e1dcde4",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-18865_02-000001",
+            "extDescrAccessibility": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach.  Framing lines.  In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+            "guid": "http://n2t.net/ark:/65665/vc9861aab51-7aeb-4232-ab93-237ae41daca5",
+            "height": 4800,
+            "id": "media:CHSDM-18865_02-000001",
+            "idsId": "CHSDM-18865_02-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4455x4883",
+                "height": 4883,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_02-000001.tif",
+                "width": 4455
+              },
+              {
+                "dimensions": "4455x4883",
+                "height": 4883,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_02-000001.jpg",
+                "width": 4455
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_02-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_02-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-18865_02-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4379
+          },
+          {
+            "altTextAccessibility": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-18865_03-000001",
+            "extDescrAccessibility": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach.  Framing lines.  In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+            "guid": "http://n2t.net/ark:/65665/vc9ad63697e-bc93-4d45-9927-1e856e0b43a1",
+            "height": 4800,
+            "id": "media:CHSDM-18865_03-000001",
+            "idsId": "CHSDM-18865_03-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "4459x4914",
+                "height": 4914,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_03-000001.tif",
+                "width": 4459
+              },
+              {
+                "dimensions": "4459x4914",
+                "height": 4914,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_03-000001.jpg",
+                "width": 4459
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_03-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-18865_03-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-18865_03-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 4356
+          },
+          {
+            "altTextAccessibility": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH103",
+            "extDescrAccessibility": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach.  Framing lines.  In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+            "guid": "http://n2t.net/ark:/65665/vc9f8eb9edb-ea47-497d-b591-ca6fb153f886",
+            "height": 1280,
+            "id": "media:CHSDM-CH103",
+            "idsId": "CHSDM-CH103",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1436x1500",
+                "height": 1500,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH103.jpg",
+                "width": 1436
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH103_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH103_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH103",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1225
+          },
+          {
+            "altTextAccessibility": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH104",
+            "extDescrAccessibility": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach.  Framing lines.  In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+            "guid": "http://n2t.net/ark:/65665/vc9887c486b-29d5-4d5b-a033-5ce6bcce9271",
+            "height": 1280,
+            "id": "media:CHSDM-CH104",
+            "idsId": "CHSDM-CH104",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1359x1500",
+                "height": 1500,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH104.jpg",
+                "width": 1359
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH104_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH104_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH104",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1160
+          },
+          {
+            "altTextAccessibility": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-A871245A12902-000001",
+            "extDescrAccessibility": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach.  Framing lines.  In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+            "guid": "http://n2t.net/ark:/65665/vc94cd81214-d877-422d-96e3-0619ab90f8e7",
+            "height": 3200,
+            "id": "media:CHSDM-A871245A12902-000001",
+            "idsId": "CHSDM-A871245A12902-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "3233x3518",
+                "height": 3518,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-A871245A12902-000001.jpg",
+                "width": 3233
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-A871245A12902-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-A871245A12902-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-A871245A12902-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 2941
+          }
+        ],
+        "mediaCount": 5
+      },
+      "record_ID": "chndm_1912-12-16",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/18865",
+      "title": {
+        "content": "Two Studies of Women Standing behind Railing, Looking at the Launching of Dories, Cullercoats, England",
+        "label": "Title"
+      },
+      "title_sort": "TWO STUDIES OF WOMEN STANDING BEHIND RAILING, LOOKING AT THE LAUNCHING OF DORIES, CULLERCOATS, ENGLAND",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Charles Savage Homer, Jr.",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1881",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1912-12-16",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Winslow Homer, American, 1836\u20131910",
+          "label": "Artist"
+        }
+      ],
+      "notes": [
+        {
+          "content": "In upper half of composition, figures of women stand at a railing and watch the fishermen and the sea; at left is a house with a hipped roof and porch; beyond the railing, four dories are drawn up on beach. Framing lines. In lower half: details of three women [in a grouping similar to the one on the verso], and one dory with color notations. Verso: drawn in opposite direction: three women and a child stand behind a railing; in background are dories, heads of fishermen, sea.",
+          "label": "Description"
+        },
+        {
+          "content": "Watermark: monogram CFI; Stamp in red ink, lower right: Cooper Union Museum for the Arts of Decoration",
+          "label": "Markings"
+        },
+        {
+          "content": "Inscribed in pen and brown ink on dory: red, green.",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "seascapes",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Pen and brown ink on off-white wove paper",
+          "label": "Medium"
+        },
+        {
+          "content": "19.9 x 17.9 cm (7 13/16 x 7 1/16 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "Cullercoats, England",
+          "label": "place depicted"
+        },
+        {
+          "content": "USA",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1880s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "England",
+            "type": "Country"
+          },
+          "L5": {
+            "content": "Cullercoats",
+            "type": "City"
+          }
+        },
+        {
+          "L2": {
+            "content": "USA",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Homer, Winslow"
+      ],
+      "object_type": [
+        "Seascapes",
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "USA",
+        "England",
+        "Cullercoats"
+      ]
+    }
+  },
+  "docSignature": "61dd8394250557f00e498bde59062674",
+  "hash": "04a63a6a132e5a9e5f05dc3703695ddaf574e559",
+  "id": "ld1-1643399887910-1643399892888-1",
+  "lastTimeUpdated": 1794311025,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Two Studies of Women Standing behind Railing, Looking at the Launching of Dories, Cullercoats, England",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1912-12-16",
+  "version": ""
+}

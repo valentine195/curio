@@ -1,0 +1,227 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq430448abe-334c-436e-bd60-90e4b8053722",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "THE RIVERSIDE",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH627",
+            "extDescrAccessibility": "Landscape frieze, with two clusters of trees in foreground, and large clusters of trees in background, printed in silhouette. Printed in shades of greens and browns on ground that shades from light yellow at top to green at bottom.",
+            "guid": "http://n2t.net/ark:/65665/vc948ce1c5d-ca48-4ae5-9353-f4208bcbfba4",
+            "height": 810,
+            "id": "media:CHSDM-CH627",
+            "idsId": "CHSDM-CH627",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "1500x949",
+                "height": 949,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH627.jpg",
+                "width": 1500
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH627_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CH627_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH627",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 1280
+          },
+          {
+            "altTextAccessibility": "THE RIVERSIDE",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-148398_01-000001",
+            "extDescrAccessibility": "Landscape frieze, with two clusters of trees in foreground, and large clusters of trees in background, printed in silhouette. Printed in shades of greens and browns on ground that shades from light yellow at top to green at bottom.",
+            "guid": "http://n2t.net/ark:/65665/vc91a9e092e-c82a-4f47-becc-1a44a7658294",
+            "height": 4029,
+            "id": "media:CHSDM-148398_01-000001",
+            "idsId": "CHSDM-148398_01-000001",
+            "maxsize": 0,
+            "resources": [
+              {
+                "dimensions": "6209x4114",
+                "height": 4114,
+                "label": "High-resolution TIFF",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-148398_01-000001.tif",
+                "width": 6209
+              },
+              {
+                "dimensions": "6209x4114",
+                "height": 4114,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-148398_01-000001.jpg",
+                "width": 6209
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-148398_01-000001_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-148398_01-000001_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-148398_01-000001",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 6080
+          }
+        ],
+        "mediaCount": 2
+      },
+      "record_ID": "chndm_1971-58-47",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/148398",
+      "title": {
+        "content": "The Riverside",
+        "label": "Title"
+      },
+      "title_sort": "THE RIVERSIDE",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Gift of Philadelphia Museum of Art",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "1905\u201315",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1971-58-47",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Becker, Smith & Page, Inc., founded 1899",
+          "label": "Manufacturer"
+        }
+      ],
+      "notes": [
+        {
+          "content": "Landscape frieze, with two clusters of trees in foreground, and large clusters of trees in background, printed in silhouette. Printed in shades of greens and browns on ground that shades from light yellow at top to green at bottom.",
+          "label": "Description"
+        },
+        {
+          "content": "Printed in margin: THE RIVERSIDE !!! BSP !!! 1632 1",
+          "label": "Signed"
+        },
+        {
+          "content": "Printed in margin: THE RIVERSIDE \u0192 BSP \u0192 1632 1",
+          "label": "Inscribed"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "Wallcoverings",
+          "label": "Type"
+        },
+        {
+          "content": "Frieze",
+          "label": "Object Name"
+        },
+        {
+          "content": "Frieze",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Machine-printed on paper",
+          "label": "Medium"
+        },
+        {
+          "content": "H x W: 75 x 49 cm (29 1/2 x 19 5/16in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "USA",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Wallcoverings Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1910s",
+        "1900s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "USA",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Becker, Smith & Page, Inc."
+      ],
+      "object_type": [
+        "Friezes (ornamental areas)",
+        "Wall coverings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "USA"
+      ]
+    }
+  },
+  "docSignature": "9476ce4130c0dd7f1fa917764abccdd9",
+  "hash": "03550a74bc2a1957de65baacc73bd5e754b5b215",
+  "id": "ld1-1643399887910-1643399942818-1",
+  "lastTimeUpdated": 1794051351,
+  "linkedId": "",
+  "timestamp": 1663784558,
+  "title": "The Riverside",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1971-58-47",
+  "version": ""
+}

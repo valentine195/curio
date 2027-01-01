@@ -1,0 +1,190 @@
+{
+  "content": {
+    "descriptiveNonRepeating": {
+      "data_source": "Cooper Hewitt, Smithsonian Design Museum",
+      "guid": "http://n2t.net/ark:/65665/kq40250748d-83c3-40e2-a432-727ced67260f",
+      "metadata_usage": {
+        "access": "CC0"
+      },
+      "online_media": {
+        "media": [
+          {
+            "altTextAccessibility": "PIAZZA DEL POPOLO, ROME",
+            "content": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4418",
+            "extDescrAccessibility": "View across the Piazza del Popolo of the twin churches of S. Maria in Montesanto on the left, and S. Maria dei Miracoli on the right, behind the Obelisk of Ramses II.",
+            "guid": "http://n2t.net/ark:/65665/vc9086fa533-ca47-43d4-a774-63d785ca24ab",
+            "height": 2732,
+            "id": "media:CHSDM-CHP4418",
+            "idsId": "CHSDM-CHP4418",
+            "maxsize": 3000,
+            "resources": [
+              {
+                "dimensions": "3000x2135",
+                "height": 2135,
+                "label": "High-resolution JPEG",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4418.jpg",
+                "width": 3000
+              },
+              {
+                "label": "Screen Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4418_screen"
+              },
+              {
+                "label": "Thumbnail Image",
+                "url": "https://ids.si.edu/ids/download?id=CHSDM-CHP4418_thumb"
+              }
+            ],
+            "thumbnail": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP4418",
+            "type": "Images",
+            "usage": {
+              "access": "CC0"
+            },
+            "width": 3840
+          }
+        ],
+        "mediaCount": 1
+      },
+      "record_ID": "chndm_1911-28-448",
+      "record_link": "https://collection.cooperhewitt.org/view/objects/asitem/id/18501",
+      "title": {
+        "content": "Piazza del Popolo, Rome",
+        "label": "Title"
+      },
+      "title_sort": "PIAZZA DEL POPOLO, ROME",
+      "unit_code": "CHNDM"
+    },
+    "freetext": {
+      "creditLine": [
+        {
+          "content": "Purchased for the Museum by the Advisory Council",
+          "label": "Credit Line"
+        }
+      ],
+      "dataSource": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum",
+          "label": "Data Source"
+        }
+      ],
+      "date": [
+        {
+          "content": "ca. 1754",
+          "label": "Date"
+        }
+      ],
+      "identifier": [
+        {
+          "content": "1911-28-448",
+          "label": "Accession Number"
+        }
+      ],
+      "name": [
+        {
+          "content": "Jean-Baptiste Lallemand, French, 1716 \u2013 1803",
+          "label": "Artist"
+        },
+        {
+          "content": "Charles Michel-Ange Challe, French, 1718 \u2013 1778",
+          "label": "Attributions"
+        }
+      ],
+      "notes": [
+        {
+          "content": "View across the Piazza del Popolo of the twin churches of S. Maria in Montesanto on the left, and S. Maria dei Miracoli on the right, behind the Obelisk of Ramses II.",
+          "label": "Description"
+        }
+      ],
+      "objectRights": [
+        {
+          "content": "CC0",
+          "label": "Restrictions & Rights"
+        }
+      ],
+      "objectType": [
+        {
+          "content": "architecture",
+          "label": "Type"
+        },
+        {
+          "content": "Drawing",
+          "label": "Object Name"
+        },
+        {
+          "content": "Drawing",
+          "label": "Type"
+        }
+      ],
+      "physicalDescription": [
+        {
+          "content": "Pen and ink, brush and gray wash, charcoal on cream laid paper",
+          "label": "Medium"
+        },
+        {
+          "content": "34.4 x 44.3 cm (13 9/16 x 17 7/16 in.)",
+          "label": "Dimensions"
+        },
+        {
+          "content": "Mat: 55.9 \u00d7 71.1 cm (22 \u00d7 28 in.)",
+          "label": "Dimensions"
+        }
+      ],
+      "place": [
+        {
+          "content": "France",
+          "label": "made in"
+        }
+      ],
+      "setName": [
+        {
+          "content": "Cooper Hewitt, Smithsonian Design Museum Collection",
+          "label": "See more items in"
+        },
+        {
+          "content": "Drawings, Prints, and Graphic Design Department",
+          "label": "See more items in"
+        }
+      ]
+    },
+    "indexedStructured": {
+      "date": [
+        "1740s",
+        "1760s"
+      ],
+      "geoLocation": [
+        {
+          "L2": {
+            "content": "France",
+            "type": "Country"
+          }
+        }
+      ],
+      "name": [
+        "Challe, Charles Michel-Ange",
+        "Lallemand, Jean-Baptiste"
+      ],
+      "object_type": [
+        "Drawings"
+      ],
+      "online_media_type": [
+        "Images"
+      ],
+      "place": [
+        "France"
+      ],
+      "topic": [
+        "Architecture"
+      ]
+    }
+  },
+  "docSignature": "63f7ba956ebabfaf7d9208d3235a9db4",
+  "hash": "0c2754c448b903eb6ef90635bcbaa8a70625f81b",
+  "id": "ld1-1643399887910-1643399892742-0",
+  "lastTimeUpdated": 1793443075,
+  "linkedId": "",
+  "timestamp": 1663784056,
+  "title": "Piazza del Popolo, Rome",
+  "type": "edanmdm",
+  "unitCode": "CHNDM",
+  "url": "edanmdm:chndm_1911-28-448",
+  "version": ""
+}
