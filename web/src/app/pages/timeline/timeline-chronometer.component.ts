@@ -12,19 +12,6 @@ import {
 } from '@angular/core';
 import { TimelineEraBucket } from '../../models/curio.models';
 
-const MUSEUM_PIGMENTS = [
-  '#1e40af',
-  '#0369a1',
-  '#be185d',
-  '#15803d',
-  '#9f1239',
-  '#4338ca',
-  '#9a3412',
-  '#6b21a8',
-  '#a16207',
-  '#0f766e',
-];
-
 @Component({
   selector: 'app-timeline-chronometer',
   standalone: true,
@@ -40,7 +27,6 @@ const MUSEUM_PIGMENTS = [
         <span class="readout-sep" aria-hidden="true">·</span>
         <span class="readout-era">{{ readoutEra() }}</span>
         <span class="readout-meta tabular">{{ readoutMeta() }}</span>
-        <span class="readout-hint">Drag or flick across centuries</span>
       </div>
 
       <div class="canvas-stage" #stageRef>
@@ -64,7 +50,6 @@ const MUSEUM_PIGMENTS = [
         ></canvas>
       </div>
 
-      <!-- Accessible & scannable era index rail synced with the chronometer -->
       <div class="era-rail" role="tablist" aria-label="Historical eras">
         @for (era of eras(); track era.slug; let i = $index) {
           <button
@@ -84,8 +69,6 @@ const MUSEUM_PIGMENTS = [
   `,
   styles: `
     .chrono-shell {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.6rem;
       user-select: none;
     }
 
@@ -94,13 +77,13 @@ const MUSEUM_PIGMENTS = [
       align-items: baseline;
       gap: 0.45rem;
       flex-wrap: wrap;
-      margin-bottom: 0.5rem;
-      min-height: 1.5rem;
+      margin-bottom: 0.45rem;
+      min-height: 1.45rem;
     }
 
     .readout-year {
       font-family: var(--font-serif);
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       line-height: 1.1;
       color: var(--ink);
     }
@@ -120,16 +103,10 @@ const MUSEUM_PIGMENTS = [
       color: var(--ink-faint);
     }
 
-    .readout-hint {
-      margin-left: auto;
-      font-size: var(--text-label);
-      color: var(--ink-faint);
-    }
-
     .canvas-stage {
       position: relative;
       width: 100%;
-      height: 112px;
+      height: 88px;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
       background: var(--bg);
@@ -158,7 +135,8 @@ const MUSEUM_PIGMENTS = [
       grid-template-columns: repeat(10, minmax(84px, 1fr));
       gap: 0.15rem;
       overflow-x: auto;
-      padding-top: 0.4rem;
+      padding: 0.35rem 0 0.25rem;
+      border-bottom: 1px solid var(--border);
       scrollbar-width: thin;
     }
 
@@ -167,11 +145,11 @@ const MUSEUM_PIGMENTS = [
       background: transparent;
       border: 0;
       border-bottom: 2px solid transparent;
-      padding: 0.35rem 0.3rem 0.4rem;
+      padding: 0.3rem 0.25rem 0.35rem;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 0.1rem;
+      gap: 0.08rem;
       cursor: pointer;
       color: var(--ink-muted);
       text-align: left;
@@ -199,12 +177,8 @@ const MUSEUM_PIGMENTS = [
     }
 
     @media (max-width: 720px) {
-      .readout-hint {
-        display: none;
-      }
-
       .canvas-stage {
-        height: 96px;
+        height: 76px;
       }
 
       .rail-btn {
@@ -225,16 +199,14 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
   protected readonly Math = Math;
 
   readonly dragging = signal<boolean>(false);
-  readonly readoutYear = signal<string>('1850 – 1899');
+  readonly readoutYear = signal<string>('1850–1899');
   readonly readoutEra = signal<string>('Gilded & Victorian');
   readonly readoutMeta = signal<string>('');
 
-  // Continuous normalized position in [0, N] where i + 0.5 is the center of era i
   private pos = 7.5;
   private targetPos = 7.5;
   private vel = 0;
 
-  // Hover & drag state
   private hoverNorm: number | null = null;
   private isPointerDown = false;
   private dragMoved = false;
@@ -244,12 +216,11 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
   private dragVelocity = 0;
   private coasting = false;
 
-  // Rendering loop state (sleeps when settled for 0% idle CPU)
   private rafId: number | null = null;
   private lastFrameTime = 0;
   private resizeObserver: ResizeObserver | null = null;
   private width = 960;
-  private height = 112;
+  private height = 88;
   private dpr = 1;
   private reducedMotion = false;
   private initialized = false;
@@ -311,8 +282,7 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
 
   onPointerDown(ev: PointerEvent): void {
     if (ev.button !== 0 || this.eras().length === 0) return;
-    const canvas = this.canvasRef.nativeElement;
-    canvas.setPointerCapture(ev.pointerId);
+    this.canvasRef.nativeElement.setPointerCapture(ev.pointerId);
     this.isPointerDown = true;
     this.dragging.set(true);
     this.dragMoved = false;
@@ -339,13 +309,10 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
 
     if (this.isPointerDown) {
       const dx = ev.clientX - this.lastPointerX;
-      if (Math.abs(ev.clientX - this.pointerStartX) > 4) {
-        this.dragMoved = true;
-      }
+      if (Math.abs(ev.clientX - this.pointerStartX) > 4) this.dragMoved = true;
       const now = performance.now();
       const dt = Math.max(8, now - this.lastPointerTime);
       const normDelta = (dx / Math.max(1, this.width)) * n;
-      // Exponential smoothing of flick velocity (eras per second)
       const instantVel = (normDelta / dt) * 1000;
       this.dragVelocity = this.dragVelocity * 0.55 + instantVel * 0.45;
 
@@ -364,29 +331,22 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
   onPointerUp(ev: PointerEvent): void {
     if (!this.isPointerDown) return;
     const canvas = this.canvasRef.nativeElement;
-    if (canvas.hasPointerCapture(ev.pointerId)) {
-      canvas.releasePointerCapture(ev.pointerId);
-    }
+    if (canvas.hasPointerCapture(ev.pointerId)) canvas.releasePointerCapture(ev.pointerId);
     this.isPointerDown = false;
     this.dragging.set(false);
 
-    const n = this.eras().length;
-    if (n === 0) return;
-
+    if (this.eras().length === 0) return;
     if (!this.dragMoved || this.reducedMotion) {
-      const idx = this.normToIndex(this.pos);
-      this.commitIndex(idx);
+      this.commitIndex(this.normToIndex(this.pos));
       return;
     }
 
-    // Apply inertial flick if released with meaningful momentum
     if (Math.abs(this.dragVelocity) > 1.2) {
       this.vel = Math.max(-18, Math.min(18, this.dragVelocity));
       this.coasting = true;
       this.scheduleLoop();
     } else {
-      const idx = this.normToIndex(this.pos);
-      this.commitIndex(idx);
+      this.commitIndex(this.normToIndex(this.pos));
     }
   }
 
@@ -400,17 +360,13 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
   onWheel(ev: WheelEvent): void {
     const n = this.eras().length;
     if (n === 0) return;
-    // Respond to horizontal trackpad swipes or Shift+Wheel without hijacking vertical scroll
     const horiz = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.shiftKey ? ev.deltaY : 0;
     if (Math.abs(horiz) < 8) return;
     ev.preventDefault();
-
     const step = horiz > 0 ? 1 : -1;
     const current = this.activeIndex() >= 0 ? this.activeIndex() : this.normToIndex(this.pos);
     const next = Math.max(0, Math.min(n - 1, current + step));
-    if (next !== current) {
-      this.selectByIndex(next);
-    }
+    if (next !== current) this.selectByIndex(next);
   }
 
   onKeyDown(ev: KeyboardEvent): void {
@@ -444,9 +400,7 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     this.updateReadout(this.targetPos);
     this.scheduleLoop();
     const era = list[clamped];
-    if (era && clamped !== this.activeIndex()) {
-      this.eraSelect.emit(era);
-    }
+    if (era && clamped !== this.activeIndex()) this.eraSelect.emit(era);
   }
 
   private scheduleLoop(): void {
@@ -463,7 +417,6 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
 
     if (this.coasting && n > 0) {
       this.pos += this.vel * dt;
-      // Exponential friction decay
       this.vel *= Math.pow(0.06, dt);
       if (this.pos < 0.15) {
         this.pos = 0.15;
@@ -474,8 +427,7 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       }
       this.updateReadout(this.pos);
       if (Math.abs(this.vel) < 0.65) {
-        const idx = this.normToIndex(this.pos);
-        this.commitIndex(idx);
+        this.commitIndex(this.normToIndex(this.pos));
       } else {
         this.draw();
         this.scheduleLoop();
@@ -483,19 +435,13 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       }
     }
 
-    // Critically-damped spring toward targetPos
-    const stiffness = 220;
-    const damping = 26;
-    const force = (this.targetPos - this.pos) * stiffness;
-    const accel = force - this.vel * damping;
+    const force = (this.targetPos - this.pos) * 220;
+    const accel = force - this.vel * 26;
     this.vel += accel * dt;
     this.pos += this.vel * dt;
-
     this.draw();
 
-    const settled =
-      Math.abs(this.targetPos - this.pos) < 0.0015 && Math.abs(this.vel) < 0.005;
-    if (settled) {
+    if (Math.abs(this.targetPos - this.pos) < 0.0015 && Math.abs(this.vel) < 0.005) {
       this.pos = this.targetPos;
       this.vel = 0;
       this.draw();
@@ -505,13 +451,11 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
   }
 
   private measureAndDraw(): void {
-    const stage = this.stageRef.nativeElement;
-    const canvas = this.canvasRef.nativeElement;
-    const rect = stage.getBoundingClientRect();
+    const rect = this.stageRef.nativeElement.getBoundingClientRect();
     this.width = Math.max(280, Math.round(rect.width));
-    this.height = Math.max(88, Math.round(rect.height));
+    this.height = Math.max(72, Math.round(rect.height));
     this.dpr = Math.min(2, window.devicePixelRatio || 1);
-
+    const canvas = this.canvasRef.nativeElement;
     canvas.width = Math.round(this.width * this.dpr);
     canvas.height = Math.round(this.height * this.dpr);
     this.draw();
@@ -547,29 +491,25 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
         ? Math.min(9, Math.max(0, Math.floor((this.hoverNorm - hoverIdx) * 10)))
         : -1;
 
-    const topPad = 14;
-    const baseY = h - 18;
-    const maxBarH = baseY - topPad - 12;
+    const topPad = 10;
+    const baseY = h - 14;
+    const maxBarH = baseY - topPad - 6;
 
-    // 1. Active era archival paper wash (Linen Wash #f2f0ea)
-    const activeX = activeIdx * colW;
+    // Active era paper wash (Linen Wash)
     ctx.fillStyle = '#f2f0ea';
-    ctx.fillRect(activeX, 0, colW, h);
+    ctx.fillRect(activeIdx * colW, 0, colW, h);
 
-    // Subtle hover wash on hovered inactive era
     if (hoverIdx >= 0 && hoverIdx !== activeIdx) {
-      ctx.fillStyle = 'rgba(242, 240, 234, 0.52)';
+      ctx.fillStyle = 'rgba(242, 240, 234, 0.5)';
       ctx.fillRect(hoverIdx * colW, 0, colW, h);
     }
 
-    // 2. Era dividers, ruler ticks, density strata, and museum pigment pips
     for (let i = 0; i < n; i++) {
       const era = list[i];
       const x0 = i * colW;
       const isAct = i === activeIdx;
       const isHov = i === hoverIdx;
 
-      // Vertical hairline era boundary
       if (i > 0) {
         ctx.strokeStyle = '#e6e2da';
         ctx.lineWidth = 1;
@@ -579,33 +519,7 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
         ctx.stroke();
       }
 
-      // Fine ruler sub-ticks along the bottom baseline (5 per era)
-      for (let t = 1; t < 5; t++) {
-        const tx = Math.round(x0 + (colW * t) / 5) + 0.5;
-        ctx.strokeStyle = isAct ? '#8f887d' : '#e6e2da';
-        ctx.lineWidth = 1;
-        ctx.beginPath();
-        ctx.moveTo(tx, baseY);
-        ctx.lineTo(tx, baseY + (t === 2 ? 7 : 4));
-        ctx.stroke();
-      }
-
-      // Museum pigment constellation pips along the top margin (one per museum in era)
-      const mCount = Math.min(MUSEUM_PIGMENTS.length, Math.max(0, era.museum_count));
-      if (mCount > 0) {
-        const compact = colW < 56;
-        const pipRadius = compact ? (isAct ? 1.45 : 1.15) : isAct ? 2.1 : 1.6;
-        const pipGap = Math.min(compact ? 3.4 : 7, (colW - (compact ? 6 : 16)) / Math.max(1, mCount - 1));
-        const pipStartX = x0 + (colW - (mCount - 1) * pipGap) / 2;
-        for (let m = 0; m < mCount; m++) {
-          ctx.fillStyle = isAct || isHov ? MUSEUM_PIGMENTS[m] : 'rgba(143, 136, 125, 0.55)';
-          ctx.beginPath();
-          ctx.arc(pipStartX + m * pipGap, 8, pipRadius, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      }
-
-      // Real 10-bin chronological histogram inside each era column (100 real buckets total)
+      // Real 10-bin chronological histogram (100 real buckets total)
       const bins = era.bins && era.bins.length > 0 ? era.bins : [era.count];
       const binCount = bins.length;
       const padX = colW < 56 ? 3 : 6;
@@ -637,7 +551,7 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       }
     }
 
-    // 3. Baseline hairline rule
+    // Baseline hairline rule
     ctx.strokeStyle = '#8f887d';
     ctx.lineWidth = 1;
     ctx.beginPath();
@@ -645,10 +559,10 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     ctx.lineTo(w, baseY + 0.5);
     ctx.stroke();
 
-    // 4. Hover vernier hairline (Warm Slate)
+    // Hover vernier hairline
     if (this.hoverNorm !== null && !this.isPointerDown) {
       const hx = Math.round((this.hoverNorm / n) * w) + 0.5;
-      ctx.strokeStyle = 'rgba(87, 83, 78, 0.55)';
+      ctx.strokeStyle = 'rgba(87, 83, 78, 0.5)';
       ctx.lineWidth = 1;
       ctx.setLineDash([3, 3]);
       ctx.beginPath();
@@ -658,29 +572,27 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       ctx.setLineDash([]);
     }
 
-    // 5. Spring-driven Venetian Terracotta chronometer needle + precision diamond reticle
+    // Spring-driven Venetian Terracotta needle + precision diamond reticle
     const needleX = Math.max(2, Math.min(w - 2, (this.pos / n) * w));
     ctx.strokeStyle = '#9a3412';
-    ctx.lineWidth = 1.75;
+    ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(needleX, 0);
     ctx.lineTo(needleX, baseY);
     ctx.stroke();
 
-    // Precision diamond reticle on the baseline
     ctx.fillStyle = '#9a3412';
     ctx.beginPath();
-    ctx.moveTo(needleX, baseY - 5);
-    ctx.lineTo(needleX + 5, baseY);
-    ctx.lineTo(needleX, baseY + 5);
-    ctx.lineTo(needleX - 5, baseY);
+    ctx.moveTo(needleX, baseY - 4.5);
+    ctx.lineTo(needleX + 4.5, baseY);
+    ctx.lineTo(needleX, baseY + 4.5);
+    ctx.lineTo(needleX - 4.5, baseY);
     ctx.closePath();
     ctx.fill();
 
-    // Center pinhole on diamond (Gallery Alabaster)
     ctx.fillStyle = '#faf9f6';
     ctx.beginPath();
-    ctx.arc(needleX, baseY, 1.4, 0, Math.PI * 2);
+    ctx.arc(needleX, baseY, 1.3, 0, Math.PI * 2);
     ctx.fill();
 
     ctx.restore();
@@ -705,7 +617,6 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
     const idx = this.normToIndex(norm);
     const era = list[idx];
     const frac = Math.max(0, Math.min(1, norm - idx));
-    const approxYear = Math.round(era.year_min + frac * (era.year_max - era.year_min));
 
     if ((this.isPointerDown || this.hoverNorm !== null) && era.bins && era.bins.length === 10) {
       const binIdx = Math.min(9, Math.max(0, Math.floor(frac * 10)));
@@ -720,19 +631,15 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       );
       this.readoutEra.set(era.label);
       this.readoutMeta.set(
-        `${binCount.toLocaleString()} ${binCount === 1 ? 'work' : 'works'} in slice · ${era.count.toLocaleString()} in era`
+        `${binCount.toLocaleString()} ${binCount === 1 ? 'work' : 'works'} · ${era.museum_count} ${era.museum_count === 1 ? 'museum' : 'museums'}`
       );
       return;
     }
 
-    if (this.isPointerDown || this.hoverNorm !== null) {
-      this.readoutYear.set(`c. ${this.formatYear(approxYear)}`);
-    } else {
-      this.readoutYear.set(era.short_label);
-    }
+    this.readoutYear.set(era.short_label);
     this.readoutEra.set(era.label);
     this.readoutMeta.set(
-      `${era.count.toLocaleString()} works · ${era.museum_count} ${era.museum_count === 1 ? 'museum' : 'museums'}`
+      `${era.count.toLocaleString()} works across ${era.museum_count} ${era.museum_count === 1 ? 'museum' : 'museums'}`
     );
   }
 
