@@ -205,6 +205,42 @@ export interface SearchParams {
   limit?: number;
 }
 
+export interface TimelineEraBucket {
+  slug: string;
+  label: string;
+  short_label: string;
+  year_min: number;
+  year_max: number;
+  count: number;
+  museum_count: number;
+}
+
+export interface TimelineMuseumLane {
+  source_id: string;
+  source_name: string;
+  total_count: number;
+  items: ObjectSummary[];
+}
+
+export interface TimelineResponse {
+  from: number;
+  to: number;
+  active_era: string | null;
+  total_in_window: number;
+  total_dated: number;
+  eras: TimelineEraBucket[];
+  museums: TimelineMuseumLane[];
+  chronological: ObjectSummary[];
+}
+
+export interface TimelineParams {
+  era?: string;
+  from?: number;
+  to?: number;
+  source?: string;
+  per_museum?: number;
+}
+
 export function licenseLabel(license: string): string {
   switch (license) {
     case 'cc0': return 'CC0';

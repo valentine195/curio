@@ -146,6 +146,25 @@ async fn test_health_search_legacy_redirect_and_media_proxy() {
         .unwrap();
     assert_eq!(resp.status(), StatusCode::OK);
 
+    // 4b. Timeline endpoint (era histogram + side-by-side museum lanes)
+    let resp = app
+        .clone()
+        .oneshot(
+            Request::builder()
+                .uri("/api/v1/timeline?era=late-19th&per_museum=3")
+                .body(Body::empty())
+                .unwrap(),
+        )
+        .await
+        .unwrap();
+    assert_eq!(resp.status(), StatusCode::OK);
+    let tl_body = axum::body::to_bytes(resp.into_body(), usize::MAX).await.unwrap();
+    let tl_json: Value = serde_json::from_slice(&tl_body).unwrap();
+    assert_eq!(tl_json["from"], 1850);
+    assert_eq!(tl_json["to"], 1899);
+    assert_eq!(tl_json["active_era"], "late-19th");
+    assert_eq!(tl_json["eras"].as_array().unwrap().len(), 10);
+
     // 5. Media proxy width/format validation
     let random_id = Uuid::new_v4();
     let resp = app

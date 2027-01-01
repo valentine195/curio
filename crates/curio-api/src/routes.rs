@@ -9,6 +9,7 @@ use curio_db::search::{
     find_related_grouped, get_ingestion_status, get_object_by_id_or_external, search_objects,
     suggest as db_suggest, ObjectLookupResult, SearchQuery,
 };
+use curio_db::timeline::{get_timeline, TimelineQuery};
 use serde::Deserialize;
 use serde_json::json;
 use uuid::Uuid;
@@ -360,4 +361,56 @@ pub async fn object_opengraph(
         HeaderValue::from_static("public, max-age=3600"),
     );
     (StatusCode::OK, headers, html).into_response()
+}
+
+#[derive(Debug, Deserialize)]
+pub struct TimelineParams {
+    pub era: Option<String>,
+    pub from: Option<i32>,
+    pub to: Option<i32>,
+    pub source: Option<String>,
+    pub per_museum: Option<i64>,
+}
+
+pub async fn timeline(
+    State(state): State<AppState>,
+    Query(params): Query<TimelineParams>,
+) -> Response {
+    let sources: Vec<String> = params
+        .source
+        .as_deref()
+        .map(|s| {
+            s.split(',')
+                .map(|part| part.trim().to_ascii_lowercase())
+                .filter(|part| !part.is_empty())
+                .collect()
+        })
+        .unwrap_or_default();
+
+    let query = TimelineQuery {
+        era: params.era,
+        from: params.from,
+        to: params.to,
+        sources,
+        per_museum: params.per_museum.unwrap_or(3).clamp(1, 6),
+    };
+
+    match get_timeline(&state.pool, &query).await {
+        Ok(res) => {
+            let mut headers = HeaderMap::new();
+            headers.insert(
+                header::CACHE_CONTROL,
+                HeaderValue::from_static("public, max-age=300"),
+            );
+            (StatusCode::OK, headers, Json(res)).into_response()
+        }
+        Err(e) => {
+            tracing::error!(error = %e, "Timeline query failed");
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Json(json!({ "error": "Failed to load timeline" })),
+            )
+                .into_response()
+        }
+    }
 }

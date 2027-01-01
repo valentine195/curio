@@ -5,6 +5,7 @@
     <a routerLink="/" class="brand">Curio</a>
     <nav class="nav" aria-label="Primary navigation">
       <a routerLink="/collections" routerLinkActive="active">Collections</a>
+      <a routerLink="/timeline" routerLinkActive="active">Timeline</a>
       @if (auth.user(); as u) {
         <a routerLink="/saved" routerLinkActive="active">{{ u.display_name }}</a>
       } @else {
@@ -32,6 +33,7 @@
 
       <nav class="footer-nav" aria-label="Footer navigation">
         <a routerLink="/collections">Collections</a>
+        <a routerLink="/timeline">Timeline</a>
         <a routerLink="/attribution">Attribution &amp; Rights</a>
         <a routerLink="/status">Status</a>
         @if (auth.user(); as u) {

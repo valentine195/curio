@@ -8,6 +8,8 @@ import {
   SearchResponse,
   SourceIngestionStatus,
   SuggestItem,
+  TimelineParams,
+  TimelineResponse,
 } from '../models/curio.models';
 
 @Injectable({ providedIn: 'root' })
@@ -72,5 +74,17 @@ export class CurioApiService {
     return this.http
       .get<{ sources: SourceIngestionStatus[] }>('/api/v1/status/ingestion')
       .pipe(map((r) => r.sources));
+  }
+
+  getTimeline(params: TimelineParams = {}): Observable<TimelineResponse> {
+    let httpParams = new HttpParams();
+    if (params.era) httpParams = httpParams.set('era', params.era);
+    if (params.from !== undefined) httpParams = httpParams.set('from', String(params.from));
+    if (params.to !== undefined) httpParams = httpParams.set('to', String(params.to));
+    if (params.source) httpParams = httpParams.set('source', params.source);
+    if (params.per_museum !== undefined) {
+      httpParams = httpParams.set('per_museum', String(params.per_museum));
+    }
+    return this.http.get<TimelineResponse>('/api/v1/timeline', { params: httpParams });
   }
 }
