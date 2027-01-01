@@ -588,12 +588,14 @@ export class TimelineChronometerComponent implements AfterViewInit, OnChanges, O
       // Museum pigment constellation pips along the top margin (one per museum in era)
       const mCount = Math.min(MUSEUM_PIGMENTS.length, Math.max(0, era.museum_count));
       if (mCount > 0) {
-        const pipGap = Math.min(7, (colW - 16) / Math.max(1, mCount));
+        const compact = colW < 56;
+        const pipRadius = compact ? (isAct ? 1.45 : 1.15) : isAct ? 2.1 : 1.6;
+        const pipGap = Math.min(compact ? 3.4 : 7, (colW - (compact ? 6 : 16)) / Math.max(1, mCount - 1));
         const pipStartX = x0 + (colW - (mCount - 1) * pipGap) / 2;
         for (let m = 0; m < mCount; m++) {
           ctx.fillStyle = isAct || isHov ? MUSEUM_PIGMENTS[m] : 'rgba(143, 136, 125, 0.55)';
           ctx.beginPath();
-          ctx.arc(pipStartX + m * pipGap, 8, isAct ? 2.1 : 1.6, 0, Math.PI * 2);
+          ctx.arc(pipStartX + m * pipGap, 8, pipRadius, 0, Math.PI * 2);
           ctx.fill();
         }
       }

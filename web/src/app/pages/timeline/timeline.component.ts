@@ -371,12 +371,28 @@ interface SimultaneityPair {
 
     .tl-browse-link,
     .tl-copy-btn,
-    .surprise-btn {
+    .surprise-btn,
+    .range-apply {
+      appearance: none;
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
       white-space: nowrap;
       text-decoration: none;
+      padding: 0.42rem 0.78rem;
+      font-size: var(--text-meta);
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+
+      &:hover {
+        background: var(--surface-subtle);
+        border-color: var(--ink);
+      }
     }
 
     .tl-copy-btn.copied {
