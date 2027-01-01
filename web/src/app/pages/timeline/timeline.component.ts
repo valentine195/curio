@@ -316,7 +316,11 @@ const ALL_MUSEUMS = [
 
                 <div class="lane-grid">
                   @for (item of lane.items; track item.id) {
-                    <app-object-card [item]="item" />
+                    <app-object-card
+                      [item]="item"
+                      [returnTo]="currentTimelineUrl()"
+                      [returnLabel]="timelineReturnLabel()"
+                    />
                   }
                 </div>
               </section>
@@ -334,7 +338,11 @@ const ALL_MUSEUMS = [
                 <span class="year-num tabular">{{ group.yearLabel }}</span>
                 <div class="lane-grid">
                   @for (item of group.items; track item.id) {
-                    <app-object-card [item]="item" />
+                    <app-object-card
+                      [item]="item"
+                      [returnTo]="currentTimelineUrl()"
+                      [returnLabel]="timelineReturnLabel()"
+                    />
                   }
                 </div>
               </section>
@@ -663,6 +671,15 @@ export class TimelineComponent implements OnInit {
   });
 
   readonly isCustomSlice = computed(() => this.data() !== null && this.activeEraIndex() < 0);
+
+  readonly timelineReturnLabel = computed(() => {
+    const d = this.data();
+    return d ? `Timeline · ${this.formatSpan(d.from, d.to)}` : 'Timeline';
+  });
+
+  currentTimelineUrl(): string {
+    return this.router.url.startsWith('/timeline') ? this.router.url : '/timeline';
+  }
 
   readonly activeFilterCount = computed(
     () =>

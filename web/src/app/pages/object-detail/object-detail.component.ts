@@ -13,12 +13,21 @@ import { CurioApiService } from '../../services/curio-api.service';
   template: `
     <div class="container detail-page">
       <nav class="breadcrumb">
-        <a routerLink="/collections">
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          Collections
-        </a>
+        @if (returnTo(); as backUrl) {
+          <a [href]="backUrl" (click)="goBack($event, backUrl)">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            {{ returnLabel() }}
+          </a>
+        } @else {
+          <a routerLink="/collections">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Collections
+          </a>
+        }
       </nav>
 
       @if (loading()) {
@@ -710,6 +719,13 @@ export class ObjectDetailComponent implements OnInit {
   readonly copied = signal(false);
   readonly pickerOpen = signal(false);
   readonly objectCollectionIds = signal<Set<string>>(new Set());
+  readonly returnTo = signal<string | null>(null);
+  readonly returnLabel = signal<string>('Collections');
+
+  goBack(ev: Event, url: string): void {
+    ev.preventDefault();
+    this.router.navigateByUrl(url);
+  }
 
   private touchStartX = 0;
   private touchStartY = 0;
@@ -748,6 +764,16 @@ export class ObjectDetailComponent implements OnInit {
 
   ngOnInit(): void {
     this.route.paramMap.subscribe((params) => {
+      const state = typeof window !== 'undefined' ? (window.history.state as Record<string, unknown> | null) : null;
+      const back = typeof state?.['returnTo'] === 'string' && state['returnTo'].startsWith('/')
+        ? state['returnTo']
+        : null;
+      const label = typeof state?.['returnLabel'] === 'string' && state['returnLabel'].trim()
+        ? state['returnLabel']
+        : 'Collections';
+      this.returnTo.set(back);
+      this.returnLabel.set(label);
+
       const id = params.get('id');
       if (!id) return;
       this.loadObject(id);

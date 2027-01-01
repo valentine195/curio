@@ -7,7 +7,12 @@ import { ObjectSummary, licenseLabel, museumName } from '../models/curio.models'
   standalone: true,
   imports: [RouterLink],
   template: `
-    <a class="artifact" [class.featured]="featured()" [routerLink]="['/collections', item().id]">
+    <a
+      class="artifact"
+      [class.featured]="featured()"
+      [routerLink]="['/collections', item().id]"
+      [state]="navState()"
+    >
       <div class="frame">
         @if (item().primary_image_url && !imgError()) {
           <img
@@ -193,8 +198,19 @@ export class ObjectCardComponent {
   readonly item = input.required<ObjectSummary>();
   readonly eager = input(false);
   readonly featured = input(false);
+  readonly returnTo = input<string | null>(null);
+  readonly returnLabel = input<string | null>(null);
   readonly imgError = signal(false);
   readonly imgLoaded = signal(false);
+
+  navState(): Record<string, string> | undefined {
+    const to = this.returnTo();
+    if (!to) return undefined;
+    return {
+      returnTo: to,
+      returnLabel: this.returnLabel() || 'Back',
+    };
+  }
 
   labelForLicense(lic: string): string {
     return licenseLabel(lic);
