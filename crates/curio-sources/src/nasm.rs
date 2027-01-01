@@ -19,10 +19,10 @@ struct NasmCursor {
     line_offset: usize,
 }
 
-/// Generic Smithsonian Open Access EDAN S3 NDJSON connector (supports `nasm`, `nmah`, etc.).
+/// Generic Smithsonian Open Access EDAN S3 NDJSON connector (supports `nasm`, `nmah`, `chndm`, `nmnh`, etc.).
 pub struct NasmConnector {
     source_id: &'static str,
-    index_url: String,
+    index_urls: Vec<String>,
     require_online_media: bool,
     http: RateLimitedClient,
     shard_urls: OnceCell<Vec<String>>,
@@ -34,11 +34,25 @@ impl NasmConnector {
     }
 
     pub fn for_unit(source_id: &'static str, rate_limit_rps: f64) -> Result<Self, reqwest::Error> {
+        Self::for_units(source_id, &[source_id], rate_limit_rps)
+    }
+
+    pub fn for_units(
+        source_id: &'static str,
+        units: &[&'static str],
+        rate_limit_rps: f64,
+    ) -> Result<Self, reqwest::Error> {
+        let index_urls = units
+            .iter()
+            .map(|u| {
+                format!(
+                    "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/{u}/index.txt"
+                )
+            })
+            .collect();
         Ok(Self {
             source_id,
-            index_url: format!(
-                "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/{source_id}/index.txt"
-            ),
+            index_urls,
             require_online_media: source_id != "nasm",
             http: RateLimitedClient::new(rate_limit_rps)?,
             shard_urls: OnceCell::new(),
@@ -49,26 +63,42 @@ impl NasmConnector {
         let urls = self
             .shard_urls
             .get_or_try_init(|| async {
-                let text = self
-                    .http
-                    .get(&self.index_url)
-                    .await?
-                    .text()
-                    .await
-                    .map_err(|e| SourceError::Http(e.to_string()))?;
-                let list: Vec<String> = text
-                    .lines()
-                    .map(str::trim)
-                    .filter(|l| !l.is_empty())
-                    .map(String::from)
-                    .collect();
-                if list.is_empty() {
+                let mut per_unit: Vec<Vec<String>> = Vec::with_capacity(self.index_urls.len());
+                for url in &self.index_urls {
+                    let text = self
+                        .http
+                        .get(url)
+                        .await?
+                        .text()
+                        .await
+                        .map_err(|e| SourceError::Http(e.to_string()))?;
+                    let list: Vec<String> = text
+                        .lines()
+                        .map(str::trim)
+                        .filter(|l| !l.is_empty())
+                        .map(String::from)
+                        .collect();
+                    if !list.is_empty() {
+                        per_unit.push(list);
+                    }
+                }
+                // Round-robin interleave shards across units so bounded backfills sample each subunit evenly.
+                let max_len = per_unit.iter().map(Vec::len).max().unwrap_or(0);
+                let mut combined = Vec::new();
+                for idx in 0..max_len {
+                    for unit_shards in &per_unit {
+                        if let Some(shard) = unit_shards.get(idx) {
+                            combined.push(shard.clone());
+                        }
+                    }
+                }
+                if combined.is_empty() {
                     return Err(SourceError::Parse(format!(
                         "Empty Smithsonian {} S3 index.txt",
                         self.source_id
                     )));
                 }
-                Ok(list)
+                Ok(combined)
             })
             .await?;
         Ok(urls.as_slice())
@@ -222,7 +252,11 @@ impl SourceConnector for NasmConnector {
             .or_else(|| dnr.and_then(|v| v.get("guid")).and_then(Value::as_str))
             .and_then(sanitize_media_url)
             .unwrap_or_else(|| {
-                format!("https://airandspace.si.edu/collection-objects/{external_id}")
+                if self.source_id == "nasm" {
+                    format!("https://airandspace.si.edu/collection-objects/{external_id}")
+                } else {
+                    format!("https://collections.si.edu/search/detail/{external_id}")
+                }
             });
 
         // Date
@@ -449,7 +483,6 @@ impl SourceConnector for NasmConnector {
 
         let quality_score = compute_quality_score(
             has_primary_image,
-            has_3d_model,
             is_fallback_title,
             summary.as_deref(),
             year_start,

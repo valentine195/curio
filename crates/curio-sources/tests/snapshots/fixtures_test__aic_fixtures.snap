@@ -19,7 +19,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "W. Moses Willner Fund"
@@ -184,7 +184,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "Museum Purchase Fund"
@@ -375,7 +375,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 90,
     "attributes": {
       "credit_line": [
         "Major Acquisitions Centennial Fund"
@@ -455,7 +455,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "copyright_notice": [
         "© Estate of Alma Thomas (Courtesy of the Hart Family) / Artists Rights Society (ARS), New York"
@@ -554,7 +554,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "Max V. Kohnstamm Fund"
@@ -670,7 +670,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 60,
+    "quality_score": 70,
     "attributes": {
       "credit_line": [
         "Through prior purchase from the Mary and Leigh Block Fund"
@@ -727,7 +727,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "Chester D. Tripp Fund; Chester D. Tripp Endowment; through prior acquisition of Max and Leola Epstein"
@@ -875,7 +875,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "Gift of James Deering Danielson"
@@ -1067,7 +1067,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "Mr. and Mrs. Martin A. Ryerson Collection"
@@ -1195,7 +1195,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "credit_line": [
         "Gift of Lloyd Morgan Yost"
@@ -1264,7 +1264,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "credit_line": [
         "Gift of the Goldberg Family"
@@ -1364,7 +1364,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "credit_line": [
         "Gift of the Goldberg Family"
@@ -1477,7 +1477,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "credit_line": [
         "Gift of the Goldberg Family"
@@ -1554,7 +1554,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "credit_line": [
         "Gift of the Goldberg Family"
@@ -1686,7 +1686,7 @@ expression: normalized
     "is_public_domain": false,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "copyright_notice": [
         "© 1995-1998 Andrew Lord"

@@ -118,8 +118,11 @@ async fn main() -> Result<()> {
                 .ok_or_else(|| anyhow::anyhow!("Invalid mode '{mode}'. Use backfill or delta."))?;
 
             let targets: Vec<&str> = match source.as_str() {
-                "all" => vec!["nasm", "nmah", "met", "aic", "va", "smg", "cma"],
-                "nasm" | "nmah" | "met" | "smg" | "va" | "aic" | "cma" => vec![source.as_str()],
+                "all" => vec![
+                    "nasm", "nmah", "chndm", "nmnh", "met", "mia", "aic", "va", "smg", "cma",
+                ],
+                "nasm" | "nmah" | "chndm" | "nmnh" | "met" | "mia" | "smg" | "va" | "aic"
+                | "cma" => vec![source.as_str()],
                 other => anyhow::bail!("Unknown source '{other}'"),
             };
 

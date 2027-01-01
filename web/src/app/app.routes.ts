@@ -1,4 +1,5 @@
 import { Routes } from '@angular/router';
+import { AttributionComponent } from './pages/attribution/attribution.component';
 import { CollectionsComponent } from './pages/collections/collections.component';
 import { HomeComponent } from './pages/home/home.component';
 import { ObjectDetailComponent } from './pages/object-detail/object-detail.component';
@@ -15,5 +16,6 @@ export const routes: Routes = [
   { path: 'c/:slug', component: SharedCollectionComponent },
   { path: 'signin', component: SigninComponent },
   { path: 'status', component: StatusComponent },
+  { path: 'attribution', component: AttributionComponent },
   { path: '**', redirectTo: '' },
 ];

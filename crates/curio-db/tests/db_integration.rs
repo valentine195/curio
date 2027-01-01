@@ -44,7 +44,12 @@ async fn test_migrations_queue_ingestion_and_search() {
     // 1. Verify seeded sources
     let sources = list_sources(&pool).await.unwrap();
     let ids: Vec<&str> = sources.iter().map(|s| s.id.as_str()).collect();
-    assert_eq!(ids, vec!["aic", "cma", "nasm", "smg", "va"]);
+    assert_eq!(
+        ids,
+        vec![
+            "aic", "chndm", "cma", "met", "mia", "nasm", "nmah", "nmnh", "smg", "va"
+        ]
+    );
 
     // 2. Verify SKIP LOCKED queue & per-source exclusivity
     let j1 = enqueue_job(

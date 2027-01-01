@@ -1,13 +1,13 @@
 import { Component, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ObjectSummary, licenseLabel } from '../models/curio.models';
+import { ObjectSummary, licenseLabel, museumName } from '../models/curio.models';
 
 @Component({
   selector: 'app-object-card',
   standalone: true,
   imports: [RouterLink],
   template: `
-    <a class="artifact" [routerLink]="['/collections', item().id]">
+    <a class="artifact" [class.featured]="featured()" [routerLink]="['/collections', item().id]">
       <div class="frame">
         @if (item().primary_image_url && !imgError()) {
           <img
@@ -24,7 +24,7 @@ import { ObjectSummary, licenseLabel } from '../models/curio.models';
           <div class="typo-plate">
             <span class="plate-source">
               <span class="museum-dot" [class]="item().source_id" aria-hidden="true"></span>
-              {{ shortSource(item().source_id) }}
+              {{ sourceLabel() }}
             </span>
             <p class="plate-title">{{ item().title }}</p>
           </div>
@@ -45,7 +45,7 @@ import { ObjectSummary, licenseLabel } from '../models/curio.models';
             <span class="tabular">{{ item().display_date }}</span>
             <span class="sep" aria-hidden="true">/</span>
           }
-          <span>{{ shortSource(item().source_id) }}</span>
+          <span>{{ sourceLabel() }}</span>
           @if (item().is_public_domain) {
             <span class="sep" aria-hidden="true">/</span>
             <span class="pd-mark">{{ labelForLicense(item().license) }}</span>
@@ -162,6 +162,13 @@ import { ObjectSummary, licenseLabel } from '../models/curio.models';
       overflow: hidden;
     }
 
+    .artifact.featured .title {
+      font-family: var(--font-serif);
+      font-size: 1.375rem;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
     .meta {
       margin: 0;
       font-size: var(--text-label);
@@ -185,6 +192,7 @@ import { ObjectSummary, licenseLabel } from '../models/curio.models';
 export class ObjectCardComponent {
   readonly item = input.required<ObjectSummary>();
   readonly eager = input(false);
+  readonly featured = input(false);
   readonly imgError = signal(false);
   readonly imgLoaded = signal(false);
 
@@ -192,16 +200,7 @@ export class ObjectCardComponent {
     return licenseLabel(lic);
   }
 
-  shortSource(id: string): string {
-    switch (id) {
-      case 'nasm': return 'Air & Space';
-      case 'nmah': return 'American History';
-      case 'met': return 'The Met';
-      case 'aic': return 'Art Institute';
-      case 'va': return 'V&A';
-      case 'smg': return 'Science Museum';
-      case 'cma': return 'Cleveland';
-      default: return id.toUpperCase();
-    }
+  sourceLabel(): string {
+    return this.item().source_name || museumName(this.item().source_id);
   }
 }

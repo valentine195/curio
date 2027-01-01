@@ -47,7 +47,10 @@
   /* Museum wayfinding pigments (paired with text labels) */
   --museum-nasm: #1e40af;
   --museum-nmah: #0369a1;
+  --museum-chndm: #be185d;
+  --museum-nmnh: #15803d;
   --museum-met: #9f1239;
+  --museum-mia: #4338ca;
   --museum-aic: #9a3412;
   --museum-va: #6b21a8;
   --museum-smg: #a16207;
@@ -152,7 +155,10 @@ select {
 
   &.nasm { background: var(--museum-nasm); }
   &.nmah { background: var(--museum-nmah); }
+  &.chndm { background: var(--museum-chndm); }
+  &.nmnh { background: var(--museum-nmnh); }
   &.met { background: var(--museum-met); }
+  &.mia { background: var(--museum-mia); }
   &.aic { background: var(--museum-aic); }
   &.va { background: var(--museum-va); }
   &.smg { background: var(--museum-smg); }

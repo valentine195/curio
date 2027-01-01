@@ -19,7 +19,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1991.1"
@@ -285,7 +285,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 90,
     "attributes": {
       "accession_number": [
         "1984.68"
@@ -405,7 +405,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1915.534"
@@ -493,7 +493,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1922.1133"
@@ -734,7 +734,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1921.1239"
@@ -811,7 +811,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1927.1984"
@@ -943,7 +943,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1928.8"
@@ -1064,7 +1064,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1965.233"
@@ -1152,7 +1152,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1977.43"
@@ -1251,7 +1251,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1958.31"
@@ -1350,7 +1350,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1917.1335"
@@ -1449,7 +1449,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1958.39"
@@ -1548,7 +1548,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "accession_number": [
         "1951.355"

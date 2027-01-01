@@ -302,7 +302,6 @@ impl SourceConnector for VaConnector {
 
         let quality_score = compute_quality_score(
             has_primary_image,
-            false,
             is_fallback_title,
             summary.as_deref(),
             year_start,

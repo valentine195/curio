@@ -386,7 +386,13 @@ pub async fn warm_thumbnails(pool: &PgPool, api_base_url: &str, limit: i64) -> R
             LIMIT 1
         ) pm ON true
         WHERE o.is_archived = false AND o.has_primary_image = true
-        ORDER BY o.quality_score DESC, md5(o.id::text || current_date::text) ASC, o.id ASC
+        ORDER BY
+            ROW_NUMBER() OVER (
+                PARTITION BY o.source_id
+                ORDER BY (o.quality_score >= 75) DESC, md5(o.id::text || current_date::text) ASC, o.id ASC
+            ) ASC,
+            md5(o.source_id || current_date::text) ASC,
+            o.id ASC
         LIMIT $1
         "#,
     )

@@ -19,7 +19,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "country_of_origin": [
         "United States of America"
@@ -96,7 +96,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 65,
+    "quality_score": 75,
     "attributes": {
       "country_of_origin": [
         "Japan"
@@ -212,7 +212,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "country_of_origin": [
         "United States of America"
@@ -275,7 +275,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 65,
+    "quality_score": 75,
     "attributes": {
       "country_of_origin": [
         "Germany"
@@ -394,7 +394,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "country_of_origin": [
         "France"
@@ -543,7 +543,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 90,
     "attributes": {
       "country_of_origin": [
         "France"
@@ -658,7 +658,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "country_of_origin": [
         "United Kingdom"
@@ -790,7 +790,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "country_of_origin": [
         "Unknown"
@@ -895,7 +895,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": false,
     "has_3d_model": false,
-    "quality_score": 45,
+    "quality_score": 55,
     "attributes": {
       "country_of_origin": [
         "France"
@@ -1909,7 +1909,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": false,
     "has_3d_model": false,
-    "quality_score": 45,
+    "quality_score": 55,
     "attributes": {
       "country_of_origin": [
         "United States of America"
@@ -1960,7 +1960,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "country_of_origin": [
         "United States of America"
@@ -2092,7 +2092,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "country_of_origin": [
         "United States of America"
@@ -2219,7 +2219,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 85,
+    "quality_score": 100,
     "attributes": {
       "country_of_origin": [
         "United States of America"
@@ -2346,7 +2346,7 @@ expression: normalized
     "is_public_domain": true,
     "has_primary_image": true,
     "has_3d_model": false,
-    "quality_score": 75,
+    "quality_score": 85,
     "attributes": {
       "country_of_origin": [
         "United States of America"

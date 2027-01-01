@@ -377,7 +377,6 @@ impl SourceConnector for CmaConnector {
 
         let quality_score = compute_quality_score(
             has_primary_image,
-            has_3d_model,
             is_fallback_title,
             summary.as_deref(),
             year_start,

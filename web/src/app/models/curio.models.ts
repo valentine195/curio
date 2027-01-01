@@ -216,3 +216,19 @@ export function licenseLabel(license: string): string {
     default: return 'Rights Unknown';
   }
 }
+
+export function museumName(id: string): string {
+  switch (id) {
+    case 'nasm': return 'National Air and Space Museum';
+    case 'nmah': return 'National Museum of American History';
+    case 'chndm': return 'Cooper Hewitt, Smithsonian Design Museum';
+    case 'nmnh': return 'National Museum of Natural History';
+    case 'met': return 'The Metropolitan Museum of Art';
+    case 'mia': return 'Minneapolis Institute of Art';
+    case 'aic': return 'Art Institute of Chicago';
+    case 'cma': return 'Cleveland Museum of Art';
+    case 'va': return 'Victoria and Albert Museum';
+    case 'smg': return 'Science Museum Group';
+    default: return id.toUpperCase();
+  }
+}

@@ -20,8 +20,30 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <span>Curio v2 · Open Museum Discovery</span>
-    <span>NASM · NMAH · The Met · Art Institute of Chicago · Cleveland Museum of Art · Victoria &amp; Albert · Science Museum Group</span>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a routerLink="/" class="footer-mark">Curio</a>
+        <p class="footer-disclaimer">
+          Independent open-museum discovery index. Not affiliated with or endorsed by any
+          participating institution.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a routerLink="/collections">Collections</a>
+        <a routerLink="/attribution">Attribution &amp; Rights</a>
+        <a routerLink="/status">Status</a>
+        @if (auth.user(); as u) {
+          <a routerLink="/saved">{{ u.display_name }}</a>
+        } @else {
+          <a routerLink="/signin">Sign in</a>
+        }
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Catalog records, imagery, and 3D scans belong to their respective museums and rights holders.</span>
+    </div>
   </div>
 </footer>

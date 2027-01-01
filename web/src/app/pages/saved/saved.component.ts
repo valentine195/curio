@@ -23,7 +23,7 @@ import { AuthService } from '../../services/auth.service';
       } @else if (!auth.user()) {
         <div class="empty-box">
           <h1>Sign in to view your collections</h1>
-          <p>Save objects across all seven museums, keep a viewing history, and get tailored recommendations.</p>
+          <p>Save objects across all ten museums, keep a viewing history, and get tailored recommendations.</p>
           <a class="btn btn-primary" routerLink="/signin" [queryParams]="{ return_to: '/saved' }">
             Sign in
           </a>

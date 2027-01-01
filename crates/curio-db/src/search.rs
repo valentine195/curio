@@ -222,8 +222,17 @@ pub async fn search_objects(
             qb.push(" ORDER BY o.created_at DESC, o.id ASC");
         }
         _ => {
-            // Default discovery sort: has_primary_image DESC, quality_score DESC, deterministic daily-seeded tie-breaker
-            qb.push(" ORDER BY o.has_primary_image DESC, o.quality_score DESC, md5(o.id::text || current_date::text) ASC, o.id ASC");
+            // Default discovery sort: imaged objects first, interleaved across all museums
+            // in daily-rotated round-robin order using tiered quality + daily deterministic shuffle.
+            qb.push(
+                " ORDER BY o.has_primary_image DESC, \
+                 ROW_NUMBER() OVER (\
+                   PARTITION BY o.source_id \
+                   ORDER BY o.has_primary_image DESC, (o.quality_score >= 75) DESC, md5(o.id::text || current_date::text) ASC, o.id ASC\
+                 ) ASC, \
+                 md5(o.source_id || current_date::text) ASC, \
+                 o.id ASC",
+            );
         }
     }
 

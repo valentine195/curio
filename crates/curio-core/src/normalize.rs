@@ -359,10 +359,10 @@ fn normalize_attr_key(raw: &str) -> String {
     out.trim_end_matches('_').to_string()
 }
 
-/// Computes the deterministic 0–100 quality score specified in Section 3.
+/// Computes the deterministic 0–100 quality score based on visual and metadata completeness.
+/// 3D model availability is intentionally excluded so 3D scans do not crowd out 2D works.
 pub fn compute_quality_score(
     has_primary_image: bool,
-    has_3d_model: bool,
     is_fallback_title: bool,
     summary: Option<&str>,
     year_start: Option<i32>,
@@ -370,19 +370,16 @@ pub fn compute_quality_score(
 ) -> i16 {
     let mut score: i16 = 0;
     if has_primary_image {
-        score += 40;
-    }
-    if has_3d_model {
-        score += 15;
+        score += 45;
     }
     if !is_fallback_title {
         score += 15;
     }
     if summary.is_some_and(|s| s.trim().len() > 40) {
-        score += 10;
+        score += 15;
     }
     if year_start.is_some() {
-        score += 10;
+        score += 15;
     }
     if has_maker {
         score += 10;
@@ -554,7 +551,6 @@ mod tests {
         assert_eq!(
             compute_quality_score(
                 true,
-                true,
                 false,
                 Some("A detailed summary that is definitely longer than forty characters."),
                 Some(1969),
@@ -562,7 +558,7 @@ mod tests {
             ),
             100
         );
-        assert_eq!(compute_quality_score(false, false, true, None, None, false), 0);
+        assert_eq!(compute_quality_score(false, true, None, None, false), 0);
     }
 
     #[test]
